@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "satellite-claim-check"
+version = "0.1.0"
+description = "Check claims about physical events (destroyed, burned, flooded, built, untouched) against open satellite data, and say when space can't tell."
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Michele Vittorio" }]
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26", "pandas>=2.1"]
+
+[project.optional-dependencies]
+# Imagery access (runs in GitHub Actions; catalogues are not reachable everywhere)
+eo = [
+    "zarr>=3",
+    "fsspec>=2024.6",
+    "aiohttp>=3.9",
+    "pystac-client>=0.8",
+    "planetary-computer>=1.0",
+    "odc-stac>=0.3.10",
+    "pyproj>=3.6",
+    "requests>=2.31",
+]
+dev = ["pytest>=8"]
+
+[project.scripts]
+satcheck = "satcheck.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["network: needs internet access to Source Cooperative"]

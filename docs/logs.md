@@ -1,0 +1,26 @@
+# Provenance, audit and deviations log
+
+## Provenance (downloads)
+
+| Date | File | Source | SHA-256 | Notes |
+|---|---|---|---|---|
+| 2026-12-06 | euvsdisinfo_base.csv | https://zenodo.org/records/10514307 (CC BY 4.0) | d80c30120cdf7e2f48b36d5bfadc97187d4c6aee8aa149dd446abacd9b56cab3 | 18,249 rows, 8,522 debunks; debunk dates up to 30 July 2023, so this pool feeds the development set only |
+
+## Audit log
+
+| Date | What | Result |
+|---|---|---|
+| 2026-12-06 | Unit tests (27), including: Welch t vs SciPy; same-size ring null unbiased on pure noise (mean z near 0, sd near 1 over 200 simulations); verdict rules; Wilson interval 3/60 = 1.7% to 13.7% | All pass |
+| 2026-12-06 | Smoke test, AlphaEarth only: Mariupol Drama Theatre (destroyed 16 March 2022; coordinates 47.0959, 37.5491 to be checked against a mapped source before benchmark use) | 2022 vs 2021: z = 16.6. Shifted date (2021 vs 2020): z = -0.3. Shifted place (12 km away): z = -23.0. Development use only |
+| 2026-12-06 | Design check: site percentile vs ring pixels would bias towards "change"; replaced by a same-size null before any benchmark data | Protocol updated |
+| 2026-12-06 | Design check: city-wide damage could make a destroyed site look normal relative to its ring, causing false contradictions; contradiction now also needs a low absolute signal | Protocol updated |
+
+## To verify on the first Actions run
+
+- Planetary Computer `sentinel-1-rtc` still served and signed anonymously; band names `vv`, `vh`.
+- Earth Search `sentinel-2-c1-l2a` reflectance scale and offset as loaded by odc-stac (the code guesses from value range).
+- FIRMS area API: maximum day range per request (`MAX_DAYS`) and archive source names.
+
+## Deviations from the protocol
+
+None yet (protocol not frozen).

@@ -1,0 +1,52 @@
+name: evidence
+# Fetch satellite evidence for a claims file and open a pull request with the
+# cached results. Runs here because the imagery catalogues are reachable from
+# GitHub Actions.
+on:
+  workflow_dispatch:
+    inputs:
+      claims:
+        description: "Claims file (JSON Lines)"
+        default: "data/claims/dev.jsonl"
+      sources:
+        description: "Comma list (blank = all applicable)"
+        default: ""
+      refresh:
+        description: "Refetch even if cached"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  gather:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[eo]"
+      - name: Gather evidence
+        env:
+          FIRMS_MAP_KEY: ${{ secrets.FIRMS_MAP_KEY }}
+        run: |
+          satcheck gather "${{ inputs.claims }}" --sources "${{ inputs.sources }}" \
+            ${{ inputs.refresh && '--refresh' || '' }} | tee gather.log
+      - name: Score (development thresholds)
+        run: satcheck score "${{ inputs.claims }}" | tee score.log
+      - name: Open pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          branch="evidence-$(date +%Y%m%d-%H%M%S)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add data/evidence
+          git diff --cached --quiet && { echo "no new evidence"; exit 0; }
+          git commit -m "Evidence for ${{ inputs.claims }}"
+          git push origin "$branch"
+          { echo '```'; cat score.log; echo '```'; } > body.md
+          gh pr create --title "Evidence: ${{ inputs.claims }}" --body-file body.md

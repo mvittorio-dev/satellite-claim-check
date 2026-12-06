@@ -1,0 +1,196 @@
+import math
+from datetime import date
+
+import numpy as np
+import pytest
+
+from satcheck.claims import ChangeType, Claim, Truth, load_claims, save_claims
+from satcheck.controls import haversine_km, shift_date, shift_place
+from satcheck.geometry import footprint, masks_xy
+from satcheck.scoring import score, wilson
+from satcheck.stats import site_z, welch_t
+from satcheck.verdict import Evidence, Thresholds, Verdict, decide
+
+
+def claim(change="destroyed", truth="true", **kw):
+    base = dict(claim_id="c1", text="x", change=change, lat=47.8, lon=35.2,
+                radius_km=0.5, start=date(2023, 6, 1), end=date(2023, 6, 6), truth=truth)
+    base.update(kw)
+    return Claim(**base)
+
+
+def ev(source, z, absolute=0.0, usable=True):
+    return Evidence(source, z=z, absolute=absolute, usable=usable)
+
+
+# --- claims ---------------------------------------------------------------
+
+def test_claim_roundtrip(tmp_path):
+    cs = [claim(), claim(claim_id="c2", change="flooded", truth="false")]
+    p = tmp_path / "c.jsonl"
+    save_claims(cs, p)
+    back = load_claims(p)
+    assert [c.claim_id for c in back] == ["c1", "c2"]
+    assert back[1].change is ChangeType.FLOODED and back[1].truth is Truth.FALSE
+    assert back[0].start == date(2023, 6, 1)
+
+
+def test_claim_validation():
+    with pytest.raises(ValueError):
+        claim(start=date(2023, 6, 6), end=date(2023, 6, 1))
+    assert claim(start=date(2014, 1, 1), end=date(2014, 1, 2)).inclusion_problems() == ["before_sentinel1"]
+
+
+# --- verdict rules --------------------------------------------------------
+
+def test_vague_place_and_small_object_cant_tell():
+    assert decide(claim(radius_km=8), [ev("sentinel1", 9)]).reason == "location_too_vague"
+    assert decide(claim(object_m2=100), [ev("sentinel1", 9)]).reason == "below_resolution"
+
+
+def test_supported_when_one_source_changes():
+    r = decide(claim(), [ev("sentinel1", 5, 6), ev("sentinel2", 0.5, 0.05)])
+    assert r.verdict is Verdict.SUPPORTED
+
+
+def test_contradiction_needs_two_quiet_sources():
+    one = decide(claim(), [ev("sentinel1", 0.2, 1.0)])
+    assert one.verdict is Verdict.CANT_TELL
+    two = decide(claim(), [ev("sentinel1", 0.2, 1.0), ev("sentinel2", 0.1, 0.02)])
+    assert two.verdict is Verdict.CONTRADICTED
+
+
+def test_widespread_damage_does_not_contradict():
+    # Site looks normal relative to a ring that was also hit (low z), but the
+    # absolute signal is high: must not be "contradicted".
+    r = decide(claim(), [ev("sentinel1", 0.3, 8.0), ev("sentinel2", 0.2, 0.3)])
+    assert r.verdict is Verdict.CANT_TELL
+
+
+def test_untouched_swaps():
+    quiet = [ev("sentinel1", 0.1, 1.0), ev("sentinel2", 0.1, 0.02)]
+    assert decide(claim("untouched"), quiet).verdict is Verdict.SUPPORTED
+    hit = [ev("sentinel1", 6.0, 7.0), ev("sentinel2", 0.1, 0.02)]
+    assert decide(claim("untouched"), hit).verdict is Verdict.CONTRADICTED
+
+
+def test_opposite_signal_alone_is_not_contradiction():
+    r = decide(claim("flooded"), [ev("sentinel1", -5, -5), ev("sentinel2", 0.5, 0.05)])
+    assert r.verdict is Verdict.CANT_TELL
+
+
+def test_inapplicable_and_unusable_sources_ignored():
+    r = decide(claim("burned"), [ev("sentinel1", 9, 9), ev("firms", 0, 0, usable=False)])
+    assert r.verdict is Verdict.CANT_TELL and r.reason.startswith("no_usable_source")
+
+
+def test_thresholds_from_toml(tmp_path):
+    p = tmp_path / "t.toml"
+    p.write_text('t_hi = 4.0\nt_lo = 0.5\nmin_sources_to_contradict = 2\n[abs_lo]\nsentinel1 = 2.0\n')
+    th = Thresholds.from_toml(p)
+    assert th.t_hi == 4.0 and th.abs_lo == {"sentinel1": 2.0}
+
+
+# --- statistics -----------------------------------------------------------
+
+def test_welch_t_matches_scipy():
+    scipy_stats = pytest.importorskip("scipy.stats")
+    rng = np.random.default_rng(1)
+    a, b = rng.normal(0, 1, (12, 5)), rng.normal(1, 2, (4, 5))
+    ours = welch_t(a, b)
+    ref = scipy_stats.ttest_ind(b, a, equal_var=False, axis=0).statistic
+    assert np.allclose(ours, ref)
+
+
+def test_welch_t_needs_two_values():
+    pre = np.array([[1.0], [np.nan], [np.nan]])
+    assert np.isnan(welch_t(pre, np.array([[1.0], [2.0]]))[0])
+
+
+def test_site_z_null_is_unbiased_on_pure_noise():
+    # A site drawn from the same noise as its ring should average z near 0;
+    # the naive comparison (site percentile vs ring pixels) would not.
+    rng = np.random.default_rng(2)
+    zs = []
+    for _ in range(200):
+        v = rng.normal(size=(60, 60))
+        site = np.zeros_like(v, bool); site[25:35, 25:35] = True
+        ring = np.zeros_like(v, bool); ring[:10, :] = True; ring[-10:, :] = True
+        zs.append(site_z(v, site, ring, n_draws=200, seed=int(rng.integers(1e9))))
+    assert abs(np.mean(zs)) < 0.2
+    assert 0.7 < np.std(zs) < 1.3
+
+
+def test_site_z_detects_changed_site():
+    rng = np.random.default_rng(3)
+    v = rng.normal(size=(60, 60))
+    site = np.zeros_like(v, bool); site[25:35, 25:35] = True
+    ring = np.zeros_like(v, bool); ring[:10, :] = True
+    v[site] += 3
+    assert site_z(v, site, ring) > 5
+
+
+# --- geometry and controls ------------------------------------------------
+
+def test_footprint_and_masks():
+    fp = footprint(claim(radius_km=0.05, object_m2=None))
+    assert fp.site_m == 100 and fp.ring_in_m == 1100 and fp.ring_out_m == 3100
+    x = y = np.arange(-3200, 3201, 10.0)
+    site, ring = masks_xy(x, y, 0, 0, fp)
+    assert site.sum() > 0 and ring.sum() > site.sum() and not (site & ring).any()
+
+
+def test_controls():
+    rng = np.random.default_rng(0)
+    c = claim()
+    moved = shift_place(c, rng)
+    d = haversine_km(c.lat, c.lon, moved.lat, moved.lon)
+    assert 5 <= d <= 20.001 and moved.claim_id == "c1__place"
+    back = shift_date(claim(start=date(2024, 2, 29), end=date(2024, 3, 2)))
+    assert back.start == date(2023, 2, 28) and back.end == date(2023, 3, 2)
+
+
+# --- scoring --------------------------------------------------------------
+
+def test_wilson_known_value():
+    lo, hi = wilson(3, 60)
+    assert math.isclose(lo, 0.0171, abs_tol=5e-4) and math.isclose(hi, 0.1370, abs_tol=5e-4)
+
+
+def test_score_counts():
+    cs = [claim(claim_id=f"t{i}", truth="true") for i in range(4)] + \
+         [claim(claim_id=f"f{i}", truth="false") for i in range(2)]
+    th = Thresholds()
+    evs = {
+        "t0": [ev("sentinel1", 5, 6)],                                  # supported
+        "t1": [ev("sentinel1", 0.1, 1), ev("sentinel2", 0.1, 0.01)],    # contradicted (harm)
+        "t2": [],                                                       # can't tell
+        "t3": [ev("sentinel1", 5, 6)],                                  # supported
+        "f0": [ev("sentinel1", 0.1, 1), ev("sentinel2", 0.1, 0.01)],    # contradicted
+        "f1": [ev("sentinel1", 5, 6)],                                  # supported (wrong)
+    }
+    res = [decide(c, evs[c.claim_id], th) for c in cs]
+    s = score(cs, res)
+    assert (s["false_contradiction"].k, s["false_contradiction"].n) == (1, 4)
+    assert (s["false_support"].k, s["false_support"].n) == (1, 2)
+    assert (s["coverage"].k, s["coverage"].n) == (5, 6)
+    assert (s["accuracy_decided"].k, s["accuracy_decided"].n) == (3, 5)
+
+
+def test_engine_retries_cached_errors(tmp_path, monkeypatch):
+    import json
+    from satcheck import engine
+    c = claim("burned")
+    p = engine.cache_path(tmp_path, c.claim_id, "firms")
+    p.parent.mkdir(parents=True)
+    p.write_text(json.dumps({"source": "firms", "z": None, "absolute": None, "usable": False,
+                             "reason": "error:Timeout", "details": {}}))
+
+    class Fake:
+        @staticmethod
+        def evidence(cl):
+            return Evidence("firms", z=5.0, absolute=7.0, usable=True)
+    monkeypatch.setattr(engine.ev_mod, "get", lambda name: Fake)
+    evs = engine.gather(c, tmp_path, sources=("firms",))
+    assert evs[0].usable and evs[0].z == 5.0
+    assert engine.load_cached(c, tmp_path)[0].z == 5.0

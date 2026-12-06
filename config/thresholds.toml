@@ -1,0 +1,13 @@
+# Verdict thresholds (protocol section 4).
+# Placeholder values. They are tuned on the development set only, then frozen
+# with the protocol-v1 tag. Do not change after the held-out set is scored.
+
+t_hi = 3.0          # z above this = clear change
+t_lo = 1.0          # z below this = no sign of change
+min_sources_to_contradict = 2
+
+[abs_lo]            # absolute ceilings for "no change" (both z and absolute must be low)
+sentinel1 = 3.3     # 90th percentile |t|; 3.3 is the PWTT default damage threshold
+sentinel2 = 0.10    # 90th percentile of the change index
+firms = 0.5         # detections in the site (i.e. none)
+alphaearth = 0.15   # 90th percentile cosine distance between years
