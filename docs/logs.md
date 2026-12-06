@@ -14,6 +14,7 @@
 | 2026-12-06 | Smoke test, AlphaEarth only: Mariupol Drama Theatre (destroyed 16 March 2022; coordinates 47.0959, 37.5491 to be checked against a mapped source before benchmark use) | 2022 vs 2021: z = 16.6. Shifted date (2021 vs 2020): z = -0.3. Shifted place (12 km away): z = -23.0. Development use only |
 | 2026-12-06 | Design check: site percentile vs ring pixels would bias towards "change"; replaced by a same-size null before any benchmark data | Protocol updated |
 | 2026-12-06 | Design check: city-wide damage could make a destroyed site look normal relative to its ring, causing false contradictions; contradiction now also needs a low absolute signal | Protocol updated |
+| 2026-12-06 | Referee re-read of protocol v0.1 | Three fixes: label only the physical part of a claim; flag truth labels mapped from Sentinel imagery as circular and report apart; report every rate by pool |
 
 ## To verify on the first Actions run
 
