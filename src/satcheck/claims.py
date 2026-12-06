@@ -58,6 +58,7 @@ class Claim:
     truth_source: str = ""
     source_url: str = ""
     pool: str = ""                  # disinfo / true_event / factcheck
+    circular: bool = False          # truth label rests on Sentinel imagery (report apart)
     notes: str = ""
     tags: list[str] = field(default_factory=list)
 

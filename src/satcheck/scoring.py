@@ -51,13 +51,17 @@ def table(claims: list[Claim], results: list[Result]) -> pd.DataFrame:
     for c in claims:
         r = by_id[c.claim_id]
         rows.append({"claim_id": c.claim_id, "change": c.change.value,
-                     "truth": c.truth.value, "pool": c.pool,
+                     "truth": c.truth.value, "pool": c.pool, "circular": c.circular,
                      "verdict": r.verdict.value, "reason": r.reason})
     return pd.DataFrame(rows)
 
 
-def score(claims: list[Claim], results: list[Result]) -> dict[str, Rate]:
+def score(claims: list[Claim], results: list[Result],
+          include_circular: bool = False) -> dict[str, Rate]:
+    """Main rates. Claims whose truth label is circular are left out unless asked."""
     df = table(claims, results)
+    if not include_circular:
+        df = df[~df.circular]
     resolved = df[df.truth != Truth.UNRESOLVED.value]
     true_ = resolved[resolved.truth == Truth.TRUE.value]
     false_ = resolved[resolved.truth == Truth.FALSE.value]
@@ -73,6 +77,13 @@ def score(claims: list[Claim], results: list[Result]) -> dict[str, Rate]:
                               int((false_.verdict == "supported").sum()), len(false_)),
         "accuracy_decided": Rate("Correct among decided", int(correct.sum()), len(decided)),
     }
+
+
+def score_by_pool(claims: list[Claim], results: list[Result]) -> dict[str, dict[str, Rate]]:
+    pools = sorted({c.pool for c in claims})
+    ids = {p: {c.claim_id for c in claims if c.pool == p} for p in pools}
+    return {p: score([c for c in claims if c.claim_id in ids[p]],
+                     [r for r in results if r.claim_id in ids[p]]) for p in pools}
 
 
 def cant_tell_reasons(claims: list[Claim], results: list[Result]) -> pd.DataFrame:

@@ -36,9 +36,13 @@ Claims come from three pools, collected and labelled before any engine output is
 
 ## 3. Truth labels
 
+**Only the physical part of a claim is labelled.** Each source statement is reduced to its physical component (place, window, change type). Many debunked statements are false about who acted or why, while the physical event did happen ("they shelled their own town": the town was shelled). In that case the physical claim is labelled *true*. Disinformation therefore supplies true as well as false physical claims; false ones come mainly from staged or invented events and from denials ("untouched").
+
+**Independence.** A truth label must not rest on the same open imagery the engine uses. Copernicus EMS and UNOSAT products record the imagery they were mapped from; if that is Sentinel-1 or Sentinel-2 (common for flood maps), the claim is kept but flagged `circular`, and reported separately rather than in the main rates.
+
 Each claim gets, before scoring: `truth` (true / false / unresolved), the source of that label, and a short note. Unresolved claims are reported but excluded from Q2 and Q3.
 
-Labels are assigned by Michele Vittorio. A second annotator labels a random 20% sample; agreement (Cohen's kappa) is reported. Annotators do not see engine output.
+Labels are assigned by Michele Vittorio. A second annotator (to be named before the protocol is frozen) labels a random 20% sample; agreement (Cohen's kappa) is reported. Annotators do not see engine output.
 
 ## 4. Engine (registered settings)
 
@@ -78,7 +82,8 @@ For each set, with Wilson 95% intervals:
 - **false-contradiction rate:** P(contradicted | true) (primary);
 - false-support rate: P(supported | false);
 - accuracy on decided claims;
-- *can't tell* reasons, by claim type.
+- *can't tell* reasons, by claim type;
+- all of the above by pool (disinformation, true-event, fact-check), because mapped emergencies are likely easier cases than claims from disinformation, and a pooled rate could hide that.
 
 Q4 compares two engine settings on the same claims: Sentinel-2 alone vs all sources.
 

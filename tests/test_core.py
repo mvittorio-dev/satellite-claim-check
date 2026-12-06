@@ -194,3 +194,13 @@ def test_engine_retries_cached_errors(tmp_path, monkeypatch):
     evs = engine.gather(c, tmp_path, sources=("firms",))
     assert evs[0].usable and evs[0].z == 5.0
     assert engine.load_cached(c, tmp_path)[0].z == 5.0
+
+
+def test_circular_claims_left_out_and_pools():
+    from satcheck.scoring import score_by_pool
+    cs = [claim(claim_id="a", pool="true_event"), claim(claim_id="b", pool="true_event", circular=True),
+          claim(claim_id="c", pool="disinfo", truth="false")]
+    res = [decide(c, [ev("sentinel1", 5, 6)]) for c in cs]
+    assert score(cs, res)["coverage"].n == 2
+    assert score(cs, res, include_circular=True)["coverage"].n == 3
+    assert set(score_by_pool(cs, res)) == {"true_event", "disinfo"}

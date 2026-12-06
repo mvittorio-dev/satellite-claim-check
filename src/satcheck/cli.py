@@ -10,7 +10,7 @@ import numpy as np
 from .claims import Truth, load_claims, save_claims
 from .controls import shift_date, shift_place
 from .engine import gather, verdicts
-from .scoring import cant_tell_reasons, score, table
+from .scoring import cant_tell_reasons, score, score_by_pool, table
 from .verdict import Thresholds
 
 DEFAULT_THRESHOLDS = Path("config/thresholds.toml")
@@ -57,6 +57,12 @@ def main(argv: list[str] | None = None) -> None:
         res = verdicts(claims, Path(a.cache), _thresholds(a.thresholds), only)
         for r in score(claims, res).values():
             print(r.plain())
+        pools = score_by_pool(claims, res)
+        if len(pools) > 1:
+            for pool, rates in pools.items():
+                print(f"\n[{pool}]")
+                for r in rates.values():
+                    print("  " + r.plain())
         print()
         reasons = cant_tell_reasons(claims, res)
         print("No can't-tell verdicts." if reasons.empty else
