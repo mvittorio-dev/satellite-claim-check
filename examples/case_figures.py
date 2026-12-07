@@ -92,8 +92,9 @@ def radar_map(claim, log):
     by_orbit, site, ring, grid = sentinel1._load(claim)
     if by_orbit is None:
         return None
+    need = sentinel1.MIN_POST_BY_TYPE.get(claim.change, sentinel1.MIN_POST)
     stats = [sentinel1.oriented_t(pre, post, claim.change) for pre, post in by_orbit
-             if pre["vv"].shape[0] >= sentinel1.MIN_PRE and post["vv"].shape[0] >= sentinel1.MIN_POST]
+             if pre["vv"].shape[0] >= sentinel1.MIN_PRE and post["vv"].shape[0] >= need]
     log(f"radar: {len(stats)} usable orbits of {len(by_orbit)}")
     if not stats:
         return None

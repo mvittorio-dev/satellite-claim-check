@@ -18,13 +18,16 @@ import numpy as np
 
 from ..claims import POST_EXTRA_DAYS as POST_DAYS_BY_TYPE, ChangeType, Claim
 from ..geometry import footprint, masks_xy, utm_epsg
-from ..stats import site_z, welch_t
+from ..stats import anomaly_z, site_z, welch_t
 from ..verdict import Evidence
 
 STAC_URL = "https://planetarycomputer.microsoft.com/api/stac/v1"
 COLLECTION = "sentinel-1-rtc"
 PRE_DAYS = 365
 MIN_PRE, MIN_POST = 10, 2
+# A flood can be judged from one after-pass: water darkens radar sharply
+# against the pixel's own history (anomaly z instead of a two-sample test).
+MIN_POST_BY_TYPE = {ChangeType.FLOODED: 1}
 
 
 def to_db(linear: np.ndarray) -> np.ndarray:
@@ -43,6 +46,8 @@ def oriented_t(pre: dict[str, np.ndarray], post: dict[str, np.ndarray],
     minus the VV t-value. For other types any change counts: max |t| over VV, VH.
     """
     if change is ChangeType.FLOODED:
+        if post["vv"].shape[0] < 2:
+            return -anomaly_z(pre["vv"], post["vv"])
         return -welch_t(pre["vv"], post["vv"])
     ts = [np.abs(welch_t(pre[p], post[p])) for p in ("vv", "vh") if p in pre]
     return np.nanmax(np.stack(ts), axis=0)
@@ -55,7 +60,7 @@ def from_arrays(by_orbit: list[tuple[dict, dict]], change: ChangeType,
     for pre, post in by_orbit:
         n_pre, n_post = pre["vv"].shape[0], post["vv"].shape[0]
         counts.append((n_pre, n_post))
-        if n_pre >= MIN_PRE and n_post >= MIN_POST:
+        if n_pre >= MIN_PRE and n_post >= MIN_POST_BY_TYPE.get(change, MIN_POST):
             stats.append(oriented_t(pre, post, change))
     if not stats:
         return Evidence("sentinel1", usable=False, reason="too_few_acquisitions",

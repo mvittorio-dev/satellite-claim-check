@@ -41,6 +41,22 @@ def site_value(values: np.ndarray, site_mask: np.ndarray, q: float = 90.0) -> fl
     return float(np.percentile(v, q)) if v.size else float("nan")
 
 
+def anomaly_z(pre: np.ndarray, post: np.ndarray, axis: int = 0) -> np.ndarray:
+    """Per-pixel z-score of the mean after-value against the before history.
+
+    Used when there is only one after-image (e.g. a flood seen on a single
+    radar pass): (mean(post) - mean(pre)) / sd(pre). Pixels with fewer than
+    three before-values return NaN.
+    """
+    pre = np.asarray(pre, dtype=float)
+    post = np.asarray(post, dtype=float)
+    with np.errstate(invalid="ignore", divide="ignore"), warnings.catch_warnings():
+        warnings.simplefilter("ignore", RuntimeWarning)
+        n1 = np.sum(~np.isnan(pre), axis=axis)
+        z = (np.nanmean(post, axis=axis) - np.nanmean(pre, axis=axis)) / np.nanstd(pre, axis=axis, ddof=1)
+    return np.where(n1 < 3, np.nan, z)
+
+
 def site_z(values: np.ndarray, site_mask: np.ndarray, copy_masks: list[np.ndarray],
            q: float = 90.0, min_copies: int = 6) -> float:
     """How unusual the site is compared with same-size patches around it.

@@ -104,3 +104,13 @@ def test_firms_counts():
     assert e.z > 3 and e.absolute == 12
     q = firms.from_counts(0, [0, 0, 0])
     assert q.z <= 0 and q.absolute == 0
+
+
+def test_sentinel1_flood_single_pass():
+    rng = np.random.default_rng(7)
+    site, copies = masks()
+    pre, post = s1_stacks(rng, N, shift_site=-8, n_post=1)
+    e = sentinel1.from_arrays([(pre, post)], ChangeType.FLOODED, site, copies)
+    assert e.usable and e.z > 3
+    e2 = sentinel1.from_arrays([s1_stacks(rng, N, shift_site=-8, n_post=1)], ChangeType.DESTROYED, site, copies)
+    assert not e2.usable   # other types still need two after-passes
