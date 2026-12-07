@@ -1,0 +1,27 @@
+{
+ "source": "sentinel1",
+ "z": null,
+ "absolute": null,
+ "usable": false,
+ "reason": "too_few_acquisitions",
+ "details": {
+  "counts": [
+   [
+    31,
+    1
+   ],
+   [
+    31,
+    1
+   ],
+   [
+    28,
+    1
+   ],
+   [
+    30,
+    1
+   ]
+  ]
+ }
+}
