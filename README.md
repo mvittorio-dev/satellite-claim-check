@@ -1,77 +1,155 @@
 # satellite-claim-check
 
-**Claim in, satellite evidence and verdict out, including "can't tell from space".**
+**Someone says a building was destroyed, a town flooded or a base built. Can free satellite data confirm it, contradict it, or not tell?**
 
-Someone says a bridge was destroyed, a village flooded, a base built or a plant left untouched. This library checks that kind of claim against free, open satellite data and returns one of three verdicts:
+This library takes a claim about a physical event at a place and time, looks at four sources of open satellite data, and returns one of three verdicts with the evidence behind it:
 
-- **supported**: the satellites show the change the claim describes;
-- **contradicted**: at least two independent sources show nothing happened there;
-- **can't tell**: the data cannot decide (clouds, place too vague, object too small, too few images, sources disagree). This is expected to be the most common answer, and the library says why.
+| Verdict | Meaning |
+|---|---|
+| **supported** | the claimed place stands out from its surroundings in the way the claim describes |
+| **contradicted** | at least two independent sources show nothing happened there, both compared with the surroundings and in absolute terms |
+| **can't tell** | the open data cannot decide, and the library says why: clouds, place too vague, object too small, too few images, sources disagree |
 
-It is a triage tool for fact-checkers and analysts: it ranks what deserves a closer look and shows the before/after evidence. It does not replace human verification.
+It is a triage tool for fact-checkers, analysts and researchers. It ranks claims worth a closer look and shows the pictures. It does not replace human verification.
 
-> **Status (December 2026):** engine and benchmark protocol in place; the benchmark claims are being collected. No accuracy figures yet. Findings will appear here first when they exist.
+> **Status, December 2026.** The engine works end to end on real imagery (examples below). The benchmark of real claims is being collected under a fixed [protocol](docs/protocol.md); there are no accuracy figures yet. Thresholds are provisional until that benchmark sets them.
 
-## What it can and cannot prove
+---
+
+## A real case: the Mariupol Drama Theatre
+
+**The claim.** On 16 March 2022 an air strike destroyed the Donetsk Regional Academic Drama Theatre in Mariupol, Ukraine, where hundreds of civilians were sheltering. Amnesty International documented the attack ([report EUR 50/5713/2022](https://www.amnesty.org/en/documents/eur50/5713/2022/en/)). In the tool, the claim is one line: a point (47.0960 N, 37.5487 E, from Amnesty's satellite image caption), a date, the type *destroyed* and an approximate building size.
+
+![Mariupol Drama Theatre: Sentinel-2 before and after, Sentinel-1 radar change, AlphaEarth year-on-year change](docs/img/example-mariupol-theatre.png)
+
+**What each panel shows**
+
+1. **Before, 14 November 2021** (Sentinel-2, 10 m pixels). The theatre's red roof is visible inside the orange circle.
+2. **After, 19 March 2022**, three days after the strike. The roof is gone.
+3. **Radar change** (Sentinel-1, before vs after). Darker blue means a bigger change in the radar echo. The whole city is dark: Mariupol was under siege and damaged everywhere, so the theatre does **not** stand out from the patches around it (dashed circles).
+4. **Year-on-year change** (AlphaEarth embeddings, 2021 to 2022). The theatre stands out from its surroundings.
+
+**Verdict: supported.** AlphaEarth shows the site changing more than the patches around it (z = 3.1, just above the provisional threshold of 3; z measures how many "typical spreads" the site sits above its neighbours). The radar shows heavy change at the site in raw terms, but so much changed nearby that it cannot single the theatre out.
+
+**Why this case matters.** A tool that only asked "does the site look different from its neighbours?" would see the radar panel and conclude *nothing special happened here*. In a city destroyed everywhere, it could then "contradict" a true claim. That is the most harmful mistake this tool can make, so the rules forbid it: a *contradicted* verdict needs every source to be quiet both relative to the surroundings **and** in absolute terms. Here the raw radar change is large, so contradiction is impossible.
+
+## A second case: the Kakhovka dam flood
+
+**The claim.** After the Kakhovka dam was breached on 6 June 2023, the town of Oleshky (Kherson region) was almost completely flooded.
+
+![Oleshky: Sentinel-2 before and after the Kakhovka dam breach, and Sentinel-1 radar darkening](docs/img/example-oleshky-flood.png)
+
+**What each panel shows**
+
+1. **Before, 3 June 2023**: the town (orange circle), green fields and the river plain.
+2. **After, 18 June 2023**, the first mostly cloud-free image: dark, waterlogged ground south of the town and across the plain. Under cloud there was no clear optical view of the peak.
+3. **Radar darkening** in the first days after the breach (one pass on each of four tracks). Open water darkens radar, and parts of the plain are darker. The town itself is not.
+
+**Verdict: can't tell.** The radar was quiet over the town, and the optical image was 41% cloud over the site. One quiet source is not enough to contradict a claim, so the tool did not.
+
+**What this case teaches.** The town *was* flooded. The radar misses it because water in a built-up area bounces the radar signal off walls and back to the satellite, so flooded streets often look brighter, not darker. A flood test that only looks for darkening is blind in towns. The two-source rule kept this true claim from being marked *contradicted*. Fixing the blind spot (looking for brightening in built-up areas too) is on the list, and will be settled on past events before the final test.
+
+## A third case: too small to see
+
+**The claim** (illustrative). "A single vehicle was destroyed outside the theatre on 16 March 2022."
+
+**Verdict: can't tell (below resolution).** A car covers about 15 m², a fraction of one 10 m pixel. The tool stops before looking at any imagery. It never "confirms" or "contradicts" something free satellites cannot resolve.
+
+---
+
+## What it can and cannot show
 
 | Can show | Cannot show |
 |---|---|
 | Large changes on the ground: destroyed buildings, burn scars, floods, new construction | Who did it, why, or how many people were hurt |
 | That a large site looks unchanged in a time window | Small or brief things: a vehicle, one room, damage repaired within days |
-| Through cloud, using radar (Sentinel-1) | Anything finer than about 10 m per pixel |
+| Changes under cloud, using radar (Sentinel-1) | Anything much finer than 10 m per pixel |
+| The same check for anyone, anywhere, with free data | A legal finding. A verdict is evidence to weigh, not proof |
 
-A "contradicted" verdict means the open data show no change of the claimed kind at that place and time. It is evidence, not proof that the claim is false.
+A *contradicted* verdict means the open data show no change of the claimed kind at that place and time. It does not prove the claim false.
 
 ## How it decides
 
-1. **The claim** is a place (with how uncertain the location is), a time window and one of five change types: destroyed, burned, flooded, built, untouched.
-2. **Four sources** look at the site and at a ring around it:
-   - Sentinel-1 radar: before/after test of backscatter, in the style of the Pixel-Wise T-Test (Ballinger 2024); sees through cloud;
-   - Sentinel-2 optical: burn, water or general change indices between cloud-free composites;
-   - NASA FIRMS: active-fire detections compared with the same weeks in earlier years;
-   - AlphaEarth Foundations embeddings: year-on-year change (annual, so year-level timing only).
-3. **Each source** reports how unusual the site is compared with random patches of the same size from its surroundings, plus the raw size of the change.
-4. **The verdict rules** are fixed in advance ([protocol](docs/protocol.md)). "Contradicted" needs two quiet sources, each quiet both relative to the surroundings and in absolute terms. This means a site in a city that was heavily hit all over is not wrongly cleared just because everything around it changed too.
+1. **The claim** is a place (with how uncertain the location is), a time window and one of five change types: *destroyed*, *burned*, *flooded*, *built*, *untouched*.
+2. **Four open sources** look at the site:
 
-The most harmful mistake is calling a true claim "contradicted"; the benchmark reports that rate first.
+   | Source | What it measures | Strength | Limit |
+   |---|---|---|---|
+   | Sentinel-1 radar | change in radar echo, before vs after (in the style of the Pixel-Wise T-Test, Ballinger 2024) | sees through cloud and at night | noisy; one pass every 6–12 days per track, depending on the year |
+   | Sentinel-2 optical | burn, water or colour change between cloud-free images | easy to read, 10 m | blocked by cloud |
+   | NASA FIRMS | satellite fire detections vs the same weeks in earlier years | daily | fires only |
+   | AlphaEarth Foundations | how much the yearly "fingerprint" of each 10 m pixel changed | sums up a whole year of imagery | annual: no date within the year |
 
-## Benchmark
+3. **Fair comparison.** Each source compares the claimed site with 6 to 24 patches of the same size and shape around it (the dashed circles). Whole patches are used, not scattered pixels, because real landscapes are patchy. In simulations, the scattered-pixel shortcut overstated how unusual a site was by a factor of 6 to 16.
+4. **Fixed rules** turn the evidence into a verdict ([protocol, section 4](docs/protocol.md)). They are set on past events and frozen before the final test.
 
-Real claims with known outcomes, from three pools: debunked disinformation (EUvsDisinfo), mapped emergencies (Copernicus EMS, UNOSAT) and professional fact-checks. Claims about events before 2025 are used to set thresholds; claims about events from 2025 onwards are scored once, at the end. The full plan, including negative controls (same claim moved in place or in time), is in [docs/protocol.md](docs/protocol.md).
+## Test it yourself: where to find claims
+
+Good test claims have a **named place**, a **date or short window**, a **physical change** visible from above (at least the size of a large building or a field), and an **independent source** for whether it happened.
+
+| Source | What you get | Good for | Notes |
+|---|---|---|---|
+| [EUvsDisinfo database](https://euvsdisinfo.eu/disinformation-cases/) | debunked pro-Kremlin claims since 2015, with the disproof | false claims, and true events wrapped in false stories | The research file by Leite et al. (2024, [Zenodo 10514307](https://zenodo.org/records/10514307), CC BY 4.0) lists cases to July 2023; this repo screens it with `scripts/screen_euvsdisinfo.py`. Label only the physical part: "they shelled their own town" still means the town was shelled. |
+| [Copernicus EMS Rapid Mapping](https://mapping.emergency.copernicus.eu/) | floods, fires, earthquakes and storms mapped by the EU service, with dates and outlines; public [activations API](https://mapping.emergency.copernicus.eu/about/how-to-harvest-cems-mapping-data/) | true events with mapped extent | Many flood maps are themselves made from Sentinel-1 or Sentinel-2. Note the source imagery; such claims are not independent tests. |
+| [UNOSAT on HDX](https://data.humdata.org/organization/unosat) | UN damage assessments and flood extents | true events, often building by building | Mostly from very high resolution imagery; check each product's source. |
+| [Google Fact Check Explorer](https://toolbox.google.com/factcheck/explorer) and the [Claim Search API](https://developers.google.com/fact-check/tools/api) | professional fact-checks in many languages | real-world claims with verdicts | API needs a free key. Keep claims whose verdict rests on evidence other than the same satellite data. |
+| [SkyScraper](https://source.coop/planet/skyscraper) (Anderson et al. 2026) | about 5,000 image series of news events (PlanetScope, Sentinel-2) | events known to be visible from space | CC BY-NC 4.0 (non-commercial). Visibility is not truth: use as positives, not as a truth label. |
+| Investigations by [Amnesty International's Evidence Lab](https://citizenevidence.org/), [Bellingcat](https://www.bellingcat.com/) and newsrooms | well-documented single events with exact places and times | careful test cases | Cite the investigation; copy coordinates only from the source. |
+
+### Writing a claim
+
+One claim per line in a [JSON Lines](https://jsonlines.org/) file:
+
+```json
+{"claim_id": "oleshky-flood", "text": "Oleshky flooded after the Kakhovka dam breach",
+ "change": "flooded", "lat": 46.6167, "lon": 32.7167, "radius_km": 1.5,
+ "start": "2023-06-06", "end": "2023-06-10", "object_m2": null,
+ "truth": "true", "truth_source": "widely reported", "source_url": "https://...",
+ "pool": "true_event"}
+```
+
+- `radius_km`: how uncertain the place is (a town: 1–2 km; a known building: 0.05). Above 5 km the verdict is *can't tell*.
+- `object_m2`: size of the thing claimed, if known. Under 400 m² the verdict is *can't tell*.
+- `start`, `end`: at most 31 days apart.
 
 ## Quick start (developers)
 
 ```bash
-pip install -e ".[eo]"          # imagery access; core logic needs only numpy and pandas
-satcheck gather data/claims/smoke.jsonl --sources alphaearth
-satcheck score  data/claims/smoke.jsonl
+pip install -e ".[eo]"            # imagery access; the core needs only numpy and pandas
+satcheck gather data/claims/examples.jsonl --sources alphaearth
+satcheck score  data/claims/examples.jsonl
 ```
 
-Sentinel-1 and Sentinel-2 are read from public STAC catalogues (Microsoft Planetary Computer, Element 84 Earth Search) and FIRMS needs a free key (`FIRMS_MAP_KEY`). The `evidence` workflow runs these in GitHub Actions and opens a pull request with the cached results.
+Sentinel-1 and Sentinel-2 come from public catalogues (Microsoft Planetary Computer and Element 84 Earth Search). FIRMS needs a free key in `FIRMS_MAP_KEY`. In this repository the GitHub Actions workflows do the downloading:
+
+- `evidence`: gathers evidence for a claims file and opens a pull request with the results;
+- `figures`: redraws the pictures on this page;
+- `probe`: checks that every data source answers.
 
 ```
 src/satcheck/
   claims.py      claim format, change types, which sources apply
   evidence/      sentinel1, sentinel2, firms, alphaearth
-  stats.py       Welch t-test, same-size ring comparison, indices
+  stats.py       radar test, patch comparison, indices
   verdict.py     the fixed decision rules
   scoring.py     benchmark rates with 95% intervals
   controls.py    shifted-place and shifted-date negative controls
 docs/protocol.md benchmark protocol (pre-registration style)
+docs/logs.md     data provenance, checks, and every change to the method
 ```
 
 ## Related work
 
-- **SkyScraper** (Anderson et al. 2026, arXiv:2604.12772) finds news events that are visible in satellite imagery. This library instead judges claims, and says when it cannot.
-- **Pixel-Wise T-Test** (Ballinger 2024, arXiv:2405.06323) and Dietrich et al. (2025, arXiv:2406.02506) map war damage from Sentinel-1; the radar test here follows the PWTT idea.
-- [influence-ops-analytics](https://github.com/mvittorio-dev/influence-ops-analytics) (same author) studies the narratives and networks; this repo checks the physical claims inside them.
+- **SkyScraper** (Anderson et al. 2026, [arXiv:2604.12772](https://arxiv.org/abs/2604.12772)) finds news events visible in satellite imagery. This library instead judges claims, and says when it cannot.
+- **Pixel-Wise T-Test** (Ballinger 2024, [arXiv:2405.06323](https://arxiv.org/abs/2405.06323)) and Dietrich et al. (2025, [arXiv:2406.02506](https://arxiv.org/abs/2406.02506)) map war damage from Sentinel-1; the radar test here follows the PWTT idea.
+- [influence-ops-analytics](https://github.com/mvittorio-dev/influence-ops-analytics) (same author) studies the narratives and networks behind influence operations; this repository checks the physical claims inside them.
 
 ## Responsible use
 
-Built to detect and explain influence operations, not to produce them. It works on places and events, never on individuals. Verdicts should be read with the evidence images and the "can't tell" reasons, and confirmed by people before publication.
+Built to detect and explain influence operations, not to produce them. It works on places and events, never on individuals. Verdicts should be read with the pictures and the *can't tell* reasons, and confirmed by people before anything is published. The examples above concern events in which people were killed; they are used because they are well documented, not to make a point about them.
 
 ## Data and licences
 
-Code: MIT. Copernicus Sentinel-1 and Sentinel-2 data (free and open). NASA FIRMS (open). AlphaEarth Foundations Satellite Embedding dataset, CC BY 4.0: *"The AlphaEarth Foundations Satellite Embedding dataset is produced by Google and Google DeepMind."* EUvsDisinfo base list: Leite et al. 2024, Zenodo 10514307, CC BY 4.0. Claim texts are stored as short paraphrases with links to their sources.
+Code: MIT. Contains modified Copernicus Sentinel data (free and open). NASA FIRMS (open). AlphaEarth Foundations Satellite Embedding dataset, CC BY 4.0: *"The AlphaEarth Foundations Satellite Embedding dataset is produced by Google and Google DeepMind."* EUvsDisinfo research list: Leite et al. 2024, CC BY 4.0. Claim texts are stored as short paraphrases with links to their sources.
 
 AI assistance: developed with Claude (Anthropic), disclosed in commit trailers; the author is responsible for the content.

@@ -1,0 +1,143 @@
+{
+ "example-mariupol-theatre": {
+  "verdict": "supported",
+  "reason": "change_in:alphaearth",
+  "evidence": {
+   "sentinel1": {
+    "z": -0.01,
+    "absolute": 8.191,
+    "usable": true,
+    "reason": "",
+    "orbits_used": 2,
+    "counts": [
+     [
+      53,
+      3
+     ],
+     [
+      52,
+      2
+     ]
+    ]
+   },
+   "sentinel2": {
+    "z": 0.19,
+    "absolute": 0.055,
+    "usable": true,
+    "reason": "",
+    "site_missing_fraction": 0.0,
+    "catalogue": "planetary-computer",
+    "scenes_pre": 5,
+    "scenes_post": 1
+   },
+   "alphaearth": {
+    "z": 3.07,
+    "absolute": 0.073,
+    "usable": true,
+    "reason": "",
+    "site_pixels": 463,
+    "years": [
+     2021,
+     2022
+    ],
+    "step": 1
+   }
+  },
+  "photos": {
+   "before": "2021-11-14",
+   "after": "2022-03-19",
+   "catalogue": "earth-search"
+  }
+ },
+ "example-oleshky-flood": {
+  "verdict": "cant_tell",
+  "reason": "only_one_quiet_source",
+  "evidence": {
+   "sentinel1": {
+    "z": -0.91,
+    "absolute": 2.323,
+    "usable": true,
+    "reason": "",
+    "orbits_used": 4,
+    "counts": [
+     [
+      31,
+      1
+     ],
+     [
+      31,
+      1
+     ],
+     [
+      28,
+      1
+     ],
+     [
+      30,
+      1
+     ]
+    ]
+   },
+   "sentinel2": {
+    "z": null,
+    "absolute": null,
+    "usable": false,
+    "reason": "cloud_over_site",
+    "site_missing_fraction": 0.413,
+    "catalogue": "earth-search",
+    "scenes_pre": 12,
+    "scenes_post": 2
+   }
+  },
+  "photos": {
+   "before": "2023-06-03",
+   "after": "2023-06-18",
+   "catalogue": "earth-search"
+  }
+ },
+ "example-single-vehicle": {
+  "verdict": "cant_tell",
+  "reason": "below_resolution",
+  "evidence": {
+   "sentinel1": {
+    "z": -0.01,
+    "absolute": 8.191,
+    "usable": true,
+    "reason": "",
+    "orbits_used": 2,
+    "counts": [
+     [
+      53,
+      3
+     ],
+     [
+      52,
+      2
+     ]
+    ]
+   },
+   "sentinel2": {
+    "z": 0.19,
+    "absolute": 0.055,
+    "usable": true,
+    "reason": "",
+    "site_missing_fraction": 0.0,
+    "catalogue": "planetary-computer",
+    "scenes_pre": 5,
+    "scenes_post": 1
+   },
+   "alphaearth": {
+    "z": 3.07,
+    "absolute": 0.073,
+    "usable": true,
+    "reason": "",
+    "site_pixels": 463,
+    "years": [
+     2021,
+     2022
+    ],
+    "step": 1
+   }
+  }
+ }
+}
