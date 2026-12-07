@@ -89,11 +89,11 @@ def _load(claim: Claim):  # pragma: no cover - needs network (runs in Actions)
     items = list(cat.search(collections=[COLLECTION], bbox=bbox_lonlat(claim, fp),
                             datetime=f"{pre_start}/{post_end}").items())
     if not items:
-        return None, None, None
+        return None, None, None, None
     groups: dict = {}
     for it in items:
         groups.setdefault(it.properties.get("sat:relative_orbit"), []).append(it)
-    by_orbit, site, ring = [], None, None
+    by_orbit, site, ring, grid = [], None, None, None
     start = np.datetime64(claim.start)
     for orbit_items in groups.values():
         # Load each relative orbit on its own so passes with different look
@@ -103,15 +103,16 @@ def _load(claim: Claim):  # pragma: no cover - needs network (runs in Actions)
                            groupby="solar_day")
         if site is None:
             site, ring = masks_xy(ds.x.values, ds.y.values, cx, cy, fp)
+            grid = (ds.x.values - cx, ds.y.values - cy)
         when = ds.time.values.astype("datetime64[D]")
         pre = {p: to_db(ds[p].values[when < start]) for p in ("vv", "vh")}
         post = {p: to_db(ds[p].values[when >= start]) for p in ("vv", "vh")}
         by_orbit.append((pre, post))
-    return by_orbit, site, ring
+    return by_orbit, site, ring, grid
 
 
 def evidence(claim: Claim) -> Evidence:  # pragma: no cover - needs network
-    by_orbit, site, ring = _load(claim)
+    by_orbit, site, ring, _ = _load(claim)
     if by_orbit is None:
         return Evidence("sentinel1", usable=False, reason="no_scenes")
     return from_arrays(by_orbit, claim.change, site, ring)
