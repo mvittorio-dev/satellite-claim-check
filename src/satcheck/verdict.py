@@ -141,7 +141,7 @@ _REASONS = {
     "change_in": "In {src}, the site changes more than the area around it.",
     "opposite_in": "{src} show the opposite of the claimed change at the site.",
     "sources_disagree": "The sources disagree about the site.",
-    "area_change_in": "The wider area clearly changed ({src}), but the site does not stand out "
+    "area_change_in": "In {src}, the wider area clearly changed, but the site does not stand out "
                       "from its surroundings, so this specific place cannot be confirmed.",
     "quiet_in": "In {src}, no sign of the claimed change at the site, compared with the "
                 "surroundings and in absolute terms.",

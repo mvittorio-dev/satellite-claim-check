@@ -2,6 +2,7 @@
  "example-mariupol-theatre": {
   "verdict": "supported",
   "reason": "change_in:alphaearth",
+  "explanation": "Supported. In yearly change (AlphaEarth), the site changes more than the area around it.",
   "evidence": {
    "sentinel1": {
     "z": -0.01,
@@ -50,12 +51,13 @@
   }
  },
  "example-oleshky-flood": {
-  "verdict": "cant_tell",
-  "reason": "only_one_quiet_source",
+  "verdict": "area_changed",
+  "reason": "area_change_in:sentinel1",
+  "explanation": "Area changed, site not confirmed. In radar (Sentinel-1), the wider area clearly changed, but the site does not stand out from its surroundings, so this specific place cannot be confirmed.",
   "evidence": {
    "sentinel1": {
-    "z": -0.91,
-    "absolute": 2.323,
+    "z": -0.42,
+    "absolute": 3.93,
     "usable": true,
     "reason": "",
     "orbits_used": 4,
@@ -98,6 +100,7 @@
  "example-single-vehicle": {
   "verdict": "cant_tell",
   "reason": "below_resolution",
+  "explanation": "Can't tell. The object is too small for free 10 m satellite images.",
   "evidence": {
    "sentinel1": {
     "z": -0.01,

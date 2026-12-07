@@ -43,12 +43,14 @@ It is a triage tool for fact-checkers, analysts and researchers. It ranks claims
 **What each panel shows**
 
 1. **Before, 3 June 2023**: the town (orange circle), green fields and the river plain.
-2. **After, 18 June 2023**, the first mostly cloud-free image: dark, waterlogged ground south of the town and across the plain. Under cloud there was no clear optical view of the peak.
-3. **Radar darkening** in the first days after the breach (one pass on each of four tracks). Open water darkens radar, and parts of the plain are darker. The town itself is not.
+2. **After, 18 June 2023**, the first mostly cloud-free image: dark, waterlogged ground south of the town and across the plain. Clouds hid the peak of the flood from optical satellites.
+3. **Radar change** in the first days after the breach (one pass on each of four tracks), compared with each pixel's own history over the previous year. Change shows up across the whole plain and inside the town.
 
-**Verdict: can't tell.** The radar was quiet over the town, and the optical image was 41% cloud over the site. One quiet source is not enough to contradict a claim, so the tool did not.
+**Verdict: area changed, site not confirmed.** The radar change is large (3.9 on the scale where 3.3 is the usual damage threshold), but the town changed about as much as the flooded land around it, and the optical view was 41% cloud. So the tool confirms a flood across the area without claiming it can single out the town.
 
-**What this case teaches.** The town *was* flooded. The radar misses it because water in a built-up area bounces the radar signal off walls and back to the satellite, so flooded streets often look brighter, not darker. A flood test that only looks for darkening is blind in towns. The two-source rule kept this true claim from being marked *contradicted*. Fixing the blind spot (looking for brightening in built-up areas too) is on the list, and will be settled on past events before the final test.
+**What this case teaches.**
+- *Floods look different in towns.* Open water darkens radar, but flooded streets often brighten it, because the signal bounces off the water and then off walls. The tool counts radar change in both directions for flood claims. A darkening-only test, tried first, saw nothing in the town.
+- *A big event can swallow the site.* When everything around a place changed, the honest answer is about the area, not the place. Reporting it as "supported" would let a false claim about one spot ride on a real disaster nearby.
 
 ## A third case: too small to see
 
