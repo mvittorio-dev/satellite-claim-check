@@ -12,7 +12,8 @@ from .claims import APPLICABLE, MAX_RADIUS_KM, MIN_OBJECT_M2, ChangeType, Claim
 
 
 class Verdict(str, Enum):
-    SUPPORTED = "supported"
+    SUPPORTED = "supported"            # the site itself stands out as claimed
+    AREA_CHANGED = "area_changed"      # large change in the area; site not singled out
     CONTRADICTED = "contradicted"
     CANT_TELL = "cant_tell"
 
@@ -38,11 +39,16 @@ class Evidence:
 
 @dataclass
 class Thresholds:
-    t_hi: float = 3.0                 # z above this = clear change
-    t_lo: float = 1.0                 # z below this = no sign of change
-    # Absolute ceilings per source for "no change" (contradiction needs both)
+    """Provisional values; tuned on the development set, then frozen."""
+    t_hi: float = 3.0                 # z above this = site stands out
+    t_lo: float = 1.0                 # z below this = site does not stand out
+    # Raw change below these = "quiet" (contradiction needs quiet in z AND raw)
     abs_lo: dict[str, float] = field(default_factory=lambda: {
-        "sentinel1": 3.3, "sentinel2": 0.10, "firms": 0.5, "alphaearth": 0.15})
+        "sentinel1": 2.0, "sentinel2": 0.05, "firms": 0.5, "alphaearth": 0.10})
+    # Raw change above these = clear change in the area (sentinel1: 3.3 is
+    # the PWTT default damage threshold, Ballinger 2024)
+    abs_hi: dict[str, float] = field(default_factory=lambda: {
+        "sentinel1": 3.3, "sentinel2": 0.10, "firms": 3.0, "alphaearth": 0.20})
     min_sources_to_contradict: int = 2
 
     @classmethod
@@ -91,29 +97,74 @@ def decide(claim: Claim, evidence: list[Evidence],
     opposite = [e for e in usable if e.z < -th.t_hi
                 and not math.isnan(e.absolute) and e.absolute < 0]
     quiet = [e for e in usable if _quiet(e, th)]
+    # Large raw change in the claimed direction, whether or not the site stands out
+    area = [e for e in usable if not math.isnan(e.absolute)
+            and e.absolute >= th.abs_hi.get(e.source, math.inf)]
 
-    # "Change happened" vs "nothing happened", before applying claim polarity
+    names = lambda es: ",".join(e.source for e in es)  # noqa: E731
     if changed and not opposite:
-        state, why = "change", "change_in:" + ",".join(e.source for e in changed)
+        state, why = "change", "change_in:" + names(changed)
     elif opposite and not changed:
-        state, why = "opposite", "opposite_in:" + ",".join(e.source for e in opposite)
+        state, why = "opposite", "opposite_in:" + names(opposite)
     elif changed and opposite:
         state, why = "mixed", "sources_disagree"
+    elif area:
+        state, why = "area", "area_change_in:" + names(area)
     elif len(quiet) == len(usable) and len(quiet) >= th.min_sources_to_contradict:
-        state, why = "nothing", "quiet_in:" + ",".join(e.source for e in quiet)
+        state, why = "nothing", "quiet_in:" + names(quiet)
     elif len(quiet) == len(usable):
         state, why = "weak_nothing", "only_one_quiet_source"
     else:
         state, why = "unclear", "between_thresholds"
 
     if claim.change is ChangeType.UNTOUCHED:
-        # Change of any kind contradicts "untouched"; quiet sources support it.
+        # Change at the site contradicts "untouched"; quiet sources support it.
+        # Change only in the wider area cannot say whether the site was hit.
         mapping = {"change": Verdict.CONTRADICTED, "opposite": Verdict.CONTRADICTED,
                    "nothing": Verdict.SUPPORTED}
     else:
-        # An opposite signal (e.g. less water after a "flood") counts as no
-        # support but is not enough on its own to contradict: it could be a
+        # An opposite signal alone is not enough to contradict: it could be a
         # recession after an earlier peak.
-        mapping = {"change": Verdict.SUPPORTED, "nothing": Verdict.CONTRADICTED}
+        mapping = {"change": Verdict.SUPPORTED, "area": Verdict.AREA_CHANGED,
+                   "nothing": Verdict.CONTRADICTED}
 
     return Result(claim.claim_id, mapping.get(state, Verdict.CANT_TELL), why, evidence)
+
+
+SOURCE_NAMES = {"sentinel1": "radar (Sentinel-1)", "sentinel2": "optical images (Sentinel-2)",
+                "firms": "fire detections (NASA FIRMS)", "alphaearth": "yearly change (AlphaEarth)"}
+
+_REASONS = {
+    "location_too_vague": "The place is too vague (more than 5 km of uncertainty) to check from space.",
+    "below_resolution": "The object is too small for free 10 m satellite images.",
+    "no_usable_source": "No satellite source had usable images (cloud, too few passes or no data).",
+    "change_in": "In {src}, the site changes more than the area around it.",
+    "opposite_in": "{src} show the opposite of the claimed change at the site.",
+    "sources_disagree": "The sources disagree about the site.",
+    "area_change_in": "The wider area clearly changed ({src}), but the site does not stand out "
+                      "from its surroundings, so this specific place cannot be confirmed.",
+    "quiet_in": "In {src}, no sign of the claimed change at the site, compared with the "
+                "surroundings and in absolute terms.",
+    "only_one_quiet_source": "Only one source could look, and it saw no change; one source is "
+                             "not enough to contradict a claim.",
+    "between_thresholds": "Some change at the site, but not enough to call either way.",
+}
+
+VERDICT_LABEL = {
+    Verdict.SUPPORTED: "Supported",
+    Verdict.AREA_CHANGED: "Area changed, site not confirmed",
+    Verdict.CONTRADICTED: "Contradicted",
+    Verdict.CANT_TELL: "Can't tell",
+}
+
+
+def explain(result: Result) -> str:
+    """One plain-language sentence for a verdict, e.g. for a triage list."""
+    code, _, srcs = result.reason.partition(":")
+    template = _REASONS.get(code, result.reason)
+    if "{src}" in template:
+        names = [SOURCE_NAMES.get(s, s) for s in srcs.split(",") if s]
+        joined = " and ".join(names) if len(names) < 3 else ", ".join(names[:-1]) + " and " + names[-1]
+        template = template.replace("{src}", joined)
+        template = template[0].upper() + template[1:]
+    return f"{VERDICT_LABEL[result.verdict]}. {template}"

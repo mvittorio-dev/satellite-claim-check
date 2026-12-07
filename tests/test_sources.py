@@ -41,12 +41,13 @@ def test_sentinel1_quiet_site():
     assert e.usable and e.z < 3
 
 
-def test_sentinel1_flood_orientation():
+def test_sentinel1_flood_two_sided():
     rng = np.random.default_rng(2)
     site, copies = masks()
     darker = sentinel1.from_arrays([s1_stacks(rng, N, shift_site=-6)], ChangeType.FLOODED, site, copies)
     brighter = sentinel1.from_arrays([s1_stacks(rng, N, shift_site=+6)], ChangeType.FLOODED, site, copies)
-    assert darker.z > 3 and brighter.z < -3
+    # Floods count both ways: open water darkens, flooded streets brighten
+    assert darker.z > 3 and brighter.z > 3
 
 
 def test_sentinel1_too_few_acquisitions():

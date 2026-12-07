@@ -65,12 +65,16 @@ def score(claims: list[Claim], results: list[Result],
     resolved = df[df.truth != Truth.UNRESOLVED.value]
     true_ = resolved[resolved.truth == Truth.TRUE.value]
     false_ = resolved[resolved.truth == Truth.FALSE.value]
-    decided = resolved[resolved.verdict != Verdict.CANT_TELL.value]
+    decided = resolved[resolved.verdict.isin([Verdict.SUPPORTED.value, Verdict.CONTRADICTED.value])]
     correct = (((decided.truth == "true") & (decided.verdict == "supported"))
                | ((decided.truth == "false") & (decided.verdict == "contradicted")))
     return {
-        "coverage": Rate("Decided (not can't tell)",
-                         int((df.verdict != Verdict.CANT_TELL.value).sum()), len(df)),
+        "coverage": Rate("Decided at site level (supported or contradicted)",
+                         int(df.verdict.isin(["supported", "contradicted"]).sum()), len(df)),
+        "area_level": Rate("Area changed, site not confirmed",
+                           int((df.verdict == Verdict.AREA_CHANGED.value).sum()), len(df)),
+        "false_area": Rate("False claims with area change",
+                           int((false_.verdict == "area_changed").sum()), len(false_)),
         "false_contradiction": Rate("True claims marked contradicted",
                                     int((true_.verdict == "contradicted").sum()), len(true_)),
         "false_support": Rate("False claims marked supported",

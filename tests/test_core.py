@@ -60,11 +60,24 @@ def test_contradiction_needs_two_quiet_sources():
     assert two.verdict is Verdict.CONTRADICTED
 
 
-def test_widespread_damage_does_not_contradict():
-    # Site looks normal relative to a ring that was also hit (low z), but the
-    # absolute signal is high: must not be "contradicted".
+def test_widespread_damage_gives_area_level_verdict():
+    # Site looks normal next to surroundings that were also hit (low z), but
+    # the raw change is large: area changed, site not confirmed; never contradicted.
     r = decide(claim(), [ev("sentinel1", 0.3, 8.0), ev("sentinel2", 0.2, 0.3)])
-    assert r.verdict is Verdict.CANT_TELL
+    assert r.verdict is Verdict.AREA_CHANGED
+    # For "untouched" claims, area-wide change cannot say whether the site was hit
+    u = decide(claim("untouched"), [ev("sentinel1", 0.3, 8.0), ev("sentinel2", 0.2, 0.3)])
+    assert u.verdict is Verdict.CANT_TELL
+
+
+def test_explanations_are_plain_sentences():
+    from satcheck.verdict import explain
+    r = decide(claim(), [ev("sentinel1", 0.3, 8.0), ev("sentinel2", 0.2, 0.02)])
+    text = explain(r)
+    assert text.startswith("Area changed, site not confirmed.") and "radar (Sentinel-1)" in text
+    assert explain(decide(claim(object_m2=15), [])).startswith("Can't tell. The object is too small")
+    q = explain(decide(claim(), [ev("sentinel1", 0.1, 1.0), ev("sentinel2", 0.1, 0.01)]))
+    assert q.startswith("Contradicted. In radar (Sentinel-1) and optical images (Sentinel-2), no sign")
 
 
 def test_untouched_swaps():
@@ -96,6 +109,7 @@ def test_thresholds_from_toml(tmp_path):
     p.write_text('t_hi = 4.0\nt_lo = 0.5\nmin_sources_to_contradict = 2\n[abs_lo]\nsentinel1 = 2.0\n')
     th = Thresholds.from_toml(p)
     assert th.t_hi == 4.0 and th.abs_lo == {"sentinel1": 2.0}
+    assert th.abs_hi["sentinel1"] == 3.3   # default kept when not in the file
 
 
 # --- statistics -----------------------------------------------------------

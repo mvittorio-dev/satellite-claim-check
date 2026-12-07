@@ -57,15 +57,20 @@ Labels are assigned by Michele Vittorio. A second annotator (to be named before 
 - **FIRMS:** count of VIIRS/MODIS detections within the site in the window, compared with the same calendar window in the previous three years.
 - **AlphaEarth:** cosine distance between the annual embeddings of the year before and the year of the claim, standardised the same way. Used only for `built` and `destroyed`, because the embeddings are annual.
 
-**Fusion.** For each claim type a source is *applicable* if it can carry that signal, and *usable* if its quality flag passes.
+**Fusion.** For each claim type a source is *applicable* if it can carry that signal, and *usable* if its quality flag passes. Each usable source gives a z-score (how far the site stands out from its comparison patches) and a raw change on a fixed scale.
 
-- **Supported:** at least one usable source shows the expected signal above the upper threshold `T_hi`, and no usable source shows the opposite signal. An *opposite* signal needs both z below −`T_hi` and a raw change in the opposite direction; a site that changed in the claimed direction but less than its surroundings (a flooded town inside an even wetter flood plain) is not opposite.
-- **Contradicted:** at least two usable sources are applicable, and every one of them is *quiet*: its z-score is below the lower threshold `T_lo` **and** its raw signal is below a fixed absolute ceiling for that source. The absolute ceiling stops a widely damaged area (where the comparison patches changed too) from making a changed site look normal; without it, true claims in heavily hit cities would be marked contradicted.
-- **Can't tell:** everything else, with the reason recorded. This includes sources that disagree, values between the thresholds, a single quiet source, and an opposite signal alone (for example less water after a claimed flood, which could be a recession after an earlier peak).
+- **Supported:** at least one usable source shows the site standing out (z above `T_hi`), and no usable source shows a real opposite change (z below −`T_hi` **and** a raw change in the opposite direction; a site that changed in the claimed direction but less than its surroundings is not opposite).
+- **Area changed, site not confirmed:** no source shows the site standing out, but at least one shows a large raw change (above the source's ceiling `A_hi`; for Sentinel-1, 3.3, the default damage threshold of the Pixel-Wise T-Test). This is how a site inside a widely changed area is reported: the area clearly changed, but this specific place cannot be singled out. It is never counted as support for the specific claim.
+- **Contradicted:** at least two usable sources are applicable, and every one of them is *quiet*: z below `T_lo` **and** raw change below the source's floor `A_lo`. Without the raw-change condition, true claims in heavily hit cities would be marked contradicted.
+- **Can't tell:** everything else, with the reason recorded (sources disagree, values between thresholds, a single quiet source, an opposite signal alone, no usable source).
 
-For `untouched`, any clear change (either direction) contradicts the claim, and two or more quiet sources support it.
+For `untouched`: change at the site (either direction) contradicts the claim; two or more quiet sources support it; area-wide change alone is *can't tell*, because it cannot say whether the site itself was hit.
 
-`T_hi`, `T_lo` and the absolute ceilings are chosen on the development set only, to keep the false-contradiction rate at or below 5% on true claims. They are then frozen in `config/thresholds.toml` with the protocol tag.
+**Floods** count radar change in both directions: open water darkens radar, but flooded built-up areas often brighten it (the signal bounces off water and walls). The Sentinel-2 water index stays one-directional.
+
+Each verdict comes with one plain-language sentence giving its reason, for use in a triage list.
+
+`T_hi`, `T_lo`, `A_lo` and `A_hi` are chosen on the development set only, to keep the false-contradiction rate at or below 5% on true claims. They are then frozen in `config/thresholds.toml` with the protocol tag.
 
 Claims are hand-structured (place, window, type) for the main analysis. This keeps geocoding errors from the language model out of the satellite evaluation. Automatic extraction is evaluated separately (section 7).
 
@@ -78,7 +83,8 @@ Claims are hand-structured (place, window, type) for the main analysis. This kee
 
 For each set, with Wilson 95% intervals:
 
-- coverage: share of claims not *can't tell*;
+- coverage: share of claims decided at site level (*supported* or *contradicted*);
+- share of claims at *area changed, site not confirmed*, and how many of those are false claims;
 - **false-contradiction rate:** P(contradicted | true) (primary);
 - false-support rate: P(supported | false);
 - accuracy on decided claims;

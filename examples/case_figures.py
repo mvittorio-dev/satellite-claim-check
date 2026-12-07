@@ -133,8 +133,9 @@ def run(claims_path: str, out_dir: str) -> None:
         log = lambda msg, cid=c.claim_id: print(f"[{cid}] {msg}", flush=True)  # noqa: E731
         evs = gather(c, Path("data/evidence"), refresh=True)
         res = decide(c, evs, th)
+        from satcheck.verdict import explain
         summary[c.claim_id] = {
-            "verdict": res.verdict.value, "reason": res.reason,
+            "verdict": res.verdict.value, "reason": res.reason, "explanation": explain(res),
             "evidence": {e.source: {"z": None if math.isnan(e.z) else round(e.z, 2),
                                      "absolute": None if math.isnan(e.absolute) else round(e.absolute, 3),
                                      "usable": e.usable, "reason": e.reason,
@@ -165,8 +166,7 @@ def run(claims_path: str, out_dir: str) -> None:
                            f"After: {post.dates[j]:%d %b %Y}"))
         rm = radar_map(c, log)
         if rm is not None:
-            label = ("Radar darkening (water), Sentinel-1" if c.change is ChangeType.FLOODED
-                     else "Radar change, Sentinel-1")
+            label = "Radar change, Sentinel-1"
             panels.append(("radar", rm[0], rm[1], label))
         if c.change in (ChangeType.DESTROYED, ChangeType.BUILT):
             panels.append(("aef", *alphaearth_map(c),

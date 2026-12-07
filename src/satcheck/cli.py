@@ -11,7 +11,7 @@ from .claims import Truth, load_claims, save_claims
 from .controls import shift_date, shift_place
 from .engine import gather, verdicts
 from .scoring import cant_tell_reasons, score, score_by_pool, table
-from .verdict import Thresholds
+from .verdict import Thresholds, explain
 
 DEFAULT_THRESHOLDS = Path("config/thresholds.toml")
 
@@ -55,6 +55,9 @@ def main(argv: list[str] | None = None) -> None:
     elif a.cmd == "score":
         only = tuple(x for x in a.only.split(",") if x) or None
         res = verdicts(claims, Path(a.cache), _thresholds(a.thresholds), only)
+        for r in res:
+            print(f"{r.claim_id}: {explain(r)}")
+        print()
         for r in score(claims, res).values():
             print(r.plain())
         pools = score_by_pool(claims, res)

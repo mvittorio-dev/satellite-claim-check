@@ -2,13 +2,14 @@
 
 **Someone says a building was destroyed, a town flooded or a base built. Can free satellite data confirm it, contradict it, or not tell?**
 
-This library takes a claim about a physical event at a place and time, looks at four sources of open satellite data, and returns one of three verdicts with the evidence behind it:
+This library takes a claim about a physical event at a place and time, looks at four sources of open satellite data, and returns one of four verdicts, each with the pictures and a one-sentence reason:
 
 | Verdict | Meaning |
 |---|---|
-| **supported** | the claimed place stands out from its surroundings in the way the claim describes |
-| **contradicted** | at least two independent sources show nothing happened there, both compared with the surroundings and in absolute terms |
-| **can't tell** | the open data cannot decide, and the library says why: clouds, place too vague, object too small, too few images, sources disagree |
+| **Supported** | the claimed place stands out from its surroundings in the way the claim describes |
+| **Area changed, site not confirmed** | the wider area clearly changed (a city under bombardment, a region-wide flood), but this specific place does not stand out, so it cannot be confirmed on its own |
+| **Contradicted** | at least two independent sources show nothing happened there, both compared with the surroundings and in absolute terms |
+| **Can't tell** | the open data cannot decide, and the reason is given: clouds, place too vague, object too small, too few images, sources disagree |
 
 It is a triage tool for fact-checkers, analysts and researchers. It ranks claims worth a closer look and shows the pictures. It does not replace human verification.
 
@@ -81,7 +82,16 @@ A *contradicted* verdict means the open data show no change of the claimed kind 
    | AlphaEarth Foundations | how much the yearly "fingerprint" of each 10 m pixel changed | sums up a whole year of imagery | annual: no date within the year |
 
 3. **Fair comparison.** Each source compares the claimed site with 6 to 24 patches of the same size and shape around it (the dashed circles). Whole patches are used, not scattered pixels, because real landscapes are patchy. In simulations, the scattered-pixel shortcut overstated how unusual a site was by a factor of 6 to 16.
-4. **Fixed rules** turn the evidence into a verdict ([protocol, section 4](docs/protocol.md)). They are set on past events and frozen before the final test.
+4. **Fixed rules** turn the evidence into a verdict ([protocol, section 4](docs/protocol.md)). They are set on past events and frozen before the final test. Two rules matter most in practice:
+   - a large change across a whole area is reported as *area changed, site not confirmed*, never as proof about one building in it;
+   - floods count radar change in both directions, because flooded streets often brighten radar instead of darkening it.
+
+Example output for a list of claims:
+
+```
+mariupol-theatre: Supported. In yearly change (AlphaEarth), the site changes more than the area around it.
+single-vehicle:   Can't tell. The object is too small for free 10 m satellite images.
+```
 
 ## Test it yourself: where to find claims
 

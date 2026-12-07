@@ -20,8 +20,8 @@
 | 2026-12-06 | Same example: optical index rose at the town but more in the surrounding flood plain, and the rule read this as an opposite signal | "Opposite" now also needs a raw change in the opposite direction. Protocol updated |
 | 2026-12-06 | Oleshky flood example: a 30-day after-window mixes the flood peak with draining | After-window for `flooded` shortened to claim window + 6 days (others stay at + 30). Protocol updated |
 | 2026-12-06 | With the shorter flood window, no track had two after-passes (12-day repeat since Sentinel-1B failed) | Floods may use one after-pass, scored against the pixel's own history. Protocol updated |
-| 2026-12-06 | Open question (decide on development set before freezing): should a very large raw change support a claim even when the site does not stand out from its surroundings (region-wide floods)? Risk: in a heavily damaged city, any building claim would be supported | Not changed; to be settled with development data |
-| 2026-12-06 | Oleshky flood example with the single-pass rule: radar quiet over the town (z = -0.9, raw 2.3), optical 41% cloud over site | Can't tell (only one quiet source). Likely cause: flooded built-up areas often brighten radar (double bounce), so a darkening-only test is blind in towns. Open question: two-sided change for `flooded` claims in built-up sites; decide on development data |
+| 2026-12-06 | Decided (Michele, 6 Dec 2026): region-wide change is reported as a separate verdict, "area changed, site not confirmed", never as support for the specific site | Verdict rules, scoring and protocol updated |
+| 2026-12-06 | Oleshky flood example with the single-pass rule: radar quiet over the town (z = -0.9, raw 2.3), optical 41% cloud over site | Can't tell (only one quiet source). Likely cause: flooded built-up areas often brighten radar (double bounce), so a darkening-only test is blind in towns. Decided (Michele, 6 Dec 2026): flood claims count radar change in both directions |
 
 ## To verify on the first Actions run
 

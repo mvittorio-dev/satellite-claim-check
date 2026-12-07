@@ -39,17 +39,17 @@ def to_db(linear: np.ndarray) -> np.ndarray:
 
 def oriented_t(pre: dict[str, np.ndarray], post: dict[str, np.ndarray],
                change: ChangeType) -> np.ndarray:
-    """Per-pixel statistic oriented so that larger = the claimed change.
+    """Per-pixel change statistic (larger = more change), any direction.
 
     ``pre``/``post`` map polarisation ("vv", "vh") to (time, rows, cols) dB stacks.
-    Floods darken radar (specular water), so for ``flooded`` the statistic is
-    minus the VV t-value. For other types any change counts: max |t| over VV, VH.
+    The largest |t| over VV and VH is used for every claim type. Floods count
+    in both directions: open water darkens radar, but flooded streets often
+    brighten it (the signal bounces off water and walls). With a single
+    after-pass the statistic is the pixel's anomaly against its own history.
     """
-    if change is ChangeType.FLOODED:
-        if post["vv"].shape[0] < 2:
-            return -anomaly_z(pre["vv"], post["vv"])
-        return -welch_t(pre["vv"], post["vv"])
-    ts = [np.abs(welch_t(pre[p], post[p])) for p in ("vv", "vh") if p in pre]
+    single = post["vv"].shape[0] < 2
+    test = anomaly_z if single else welch_t
+    ts = [np.abs(test(pre[p], post[p])) for p in ("vv", "vh") if p in pre]
     return np.nanmax(np.stack(ts), axis=0)
 
 
