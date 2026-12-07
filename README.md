@@ -138,6 +138,10 @@ docs/protocol.md benchmark protocol (pre-registration style)
 docs/logs.md     data provenance, checks, and every change to the method
 ```
 
+## Learning with this repo
+
+If you are studying open-source verification, this repo doubles as a course module: what makes a claim checkable, fair comparison with the surroundings, why "contradicted" is deliberately hard to reach, and how to measure a tool honestly with small numbers. The questions and exercises are in [LEARNING.md](LEARNING.md), with answer sketches you can open after trying them. Corrections and better answers are welcome.
+
 ## Related work
 
 - **SkyScraper** (Anderson et al. 2026, [arXiv:2604.12772](https://arxiv.org/abs/2604.12772)) finds news events visible in satellite imagery. This library instead judges claims, and says when it cannot.
