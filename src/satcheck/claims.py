@@ -37,6 +37,13 @@ APPLICABLE: dict[ChangeType, tuple[str, ...]] = {
     ChangeType.UNTOUCHED: ("sentinel1", "sentinel2", "firms", "alphaearth"),
 }
 
+# Days added after the claim window when looking for "after" images.
+# Floods drain within days, so their window hugs the event.
+POST_EXTRA_DAYS: dict[ChangeType, int] = {
+    ChangeType.DESTROYED: 30, ChangeType.BURNED: 30, ChangeType.FLOODED: 6,
+    ChangeType.BUILT: 30, ChangeType.UNTOUCHED: 30,
+}
+
 MAX_RADIUS_KM = 5.0          # protocol: vaguer places are "can't tell"
 MAX_WINDOW_DAYS = 31         # protocol inclusion rule
 MIN_OBJECT_M2 = 400.0        # four Sentinel-2 pixels

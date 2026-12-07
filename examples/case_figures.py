@@ -147,7 +147,8 @@ def run(claims_path: str, out_dir: str) -> None:
         half = PHOTO_HALF_M[c.claim_id]
         pre = sentinel2.load_stack(c.lon, c.lat, half, c.start - timedelta(days=150),
                                    c.start - timedelta(days=1), log)
-        post = sentinel2.load_stack(c.lon, c.lat, half, c.start, c.end + timedelta(days=60), log)
+        post_days = 12 if c.change is ChangeType.FLOODED else 60
+        post = sentinel2.load_stack(c.lon, c.lat, half, c.start, c.end + timedelta(days=post_days), log)
         panels = []
         if pre is not None and post is not None:
             xx, yy = np.meshgrid(pre.x, pre.y)
@@ -193,10 +194,11 @@ def run(claims_path: str, out_dir: str) -> None:
                              "more change (cosine distance) →", color=TEXT2, fontsize=8)
                 cb.outline.set_visible(False)
         year = c.start.year
-        fig.text(0.0, -0.02,
-                 f"Orange circle: claimed site. Dashed circles: same-size comparison patches. Contains modified Copernicus "
-                 f"Sentinel data {year - 1}-{year}. AlphaEarth Foundations embeddings: Google and "
-                 f"Google DeepMind (CC BY 4.0).", fontsize=7, color=TEXT2, ha="left")
+        credit = (f"Orange circle: claimed site. Dashed circles: same-size comparison patches. "
+                  f"Contains modified Copernicus Sentinel data {year - 1}-{year}.")
+        if any(p[0] == "aef" for p in panels):
+            credit += " AlphaEarth Foundations embeddings: Google and Google DeepMind (CC BY 4.0)."
+        fig.text(0.0, -0.02, credit, fontsize=7, color=TEXT2, ha="left")
         fig.savefig(out / f"{c.claim_id}.png", dpi=150, bbox_inches="tight", facecolor="white")
         plt.close(fig)
         log(f"wrote {out / (c.claim_id + '.png')}")

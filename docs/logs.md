@@ -18,6 +18,8 @@
 | 2026-12-06 | First Actions runs (smoke and README example claims, development period) | Sentinel-1 works on Planetary Computer (3–4 orbits, about 30–53 pre and 2–3 post acquisitions). Sentinel-2: Earth Search had no post-window scenes for the theatre; fallback to Planetary Computer added |
 | 2026-12-06 | Oleshky flood example gave z = 85 (radar) and -89 (optical): the scattered-pixel comparison has almost no spread for large sites | Replaced by same-shape comparison patches. Simulation with spatially smooth noise: spread of z was 6.5 (100 m site) and 16.0 (1.5 km site) with the old method, 1.15 and 1.22 with patches (expected 1). Protocol updated |
 | 2026-12-06 | Same example: optical index rose at the town but more in the surrounding flood plain, and the rule read this as an opposite signal | "Opposite" now also needs a raw change in the opposite direction. Protocol updated |
+| 2026-12-06 | Oleshky flood example: a 30-day after-window mixes the flood peak with draining | After-window for `flooded` shortened to claim window + 6 days (others stay at + 30). Protocol updated |
+| 2026-12-06 | Open question (decide on development set before freezing): should a very large raw change support a claim even when the site does not stand out from its surroundings (region-wide floods)? Risk: in a heavily damaged city, any building claim would be supported | Not changed; to be settled with development data |
 
 ## To verify on the first Actions run
 

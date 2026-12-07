@@ -20,13 +20,12 @@ from datetime import date, timedelta
 
 import numpy as np
 
-from ..claims import ChangeType, Claim
+from ..claims import POST_EXTRA_DAYS as POST_DAYS_BY_TYPE, ChangeType, Claim
 from ..geometry import footprint, masks_xy, utm_epsg
 from ..stats import nbr, ndwi, site_z
 from ..verdict import Evidence
 
 PRE_DAYS = 90
-POST_EXTRA_DAYS = 30
 MAX_SCENE_CLOUD = 80          # scene-level filter; the pixel mask does the rest
 MAX_SITE_CLOUD = 0.20
 CLEAR_SCL = (4, 5, 6, 7, 11)  # vegetation, bare, water, unclassified, snow
@@ -160,7 +159,7 @@ def evidence(claim: Claim) -> Evidence:  # pragma: no cover - needs network
     pre = load_stack(claim.lon, claim.lat, fp.half_width_m,
                      claim.start - timedelta(days=PRE_DAYS), claim.start - timedelta(days=1))
     post = load_stack(claim.lon, claim.lat, fp.half_width_m,
-                      claim.start, claim.end + timedelta(days=POST_EXTRA_DAYS))
+                      claim.start, claim.end + timedelta(days=POST_DAYS_BY_TYPE[claim.change]))
     if pre is None or post is None:
         return Evidence("sentinel2", usable=False, reason="no_scenes")
     before, after = composite(pre.bands, pre.clear), composite(post.bands, post.clear)

@@ -16,7 +16,7 @@ from datetime import timedelta
 
 import numpy as np
 
-from ..claims import ChangeType, Claim
+from ..claims import POST_EXTRA_DAYS as POST_DAYS_BY_TYPE, ChangeType, Claim
 from ..geometry import footprint, masks_xy, utm_epsg
 from ..stats import site_z, welch_t
 from ..verdict import Evidence
@@ -24,7 +24,6 @@ from ..verdict import Evidence
 STAC_URL = "https://planetarycomputer.microsoft.com/api/stac/v1"
 COLLECTION = "sentinel-1-rtc"
 PRE_DAYS = 365
-POST_EXTRA_DAYS = 30
 MIN_PRE, MIN_POST = 10, 2
 
 
@@ -81,7 +80,7 @@ def _load(claim: Claim):  # pragma: no cover - needs network (runs in Actions)
 
     fp = footprint(claim)
     pre_start = claim.start - timedelta(days=PRE_DAYS)
-    post_end = claim.end + timedelta(days=POST_EXTRA_DAYS)
+    post_end = claim.end + timedelta(days=POST_DAYS_BY_TYPE[claim.change])
     epsg = utm_epsg(claim.lon, claim.lat)
     cx, cy = Transformer.from_crs(4326, epsg, always_xy=True).transform(claim.lon, claim.lat)
     h = fp.half_width_m
