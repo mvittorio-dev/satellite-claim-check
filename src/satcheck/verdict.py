@@ -24,7 +24,8 @@ class Evidence:
     ``z`` is oriented so that positive means "the change the claim describes"
     (for ``untouched`` claims the orientation is that of any change; the
     verdict rules swap the outcome). ``absolute`` is the same signal on a
-    fixed scale, used to stop a widely changed area from hiding a changed site.
+    fixed scale, used to stop a widely changed area from hiding a changed site,
+    and to tell a real opposite change from merely less change than nearby.
     """
 
     source: str
@@ -60,7 +61,7 @@ class Result:
 
 
 def _quiet(e: Evidence, th: Thresholds) -> bool:
-    """No sign of change, relative to the ring AND on the absolute scale."""
+    """No sign of change, relative to the comparison patches AND on the absolute scale."""
     ceiling = th.abs_lo.get(e.source, math.inf)
     return (not math.isnan(e.z) and e.z < th.t_lo
             and not math.isnan(e.absolute) and e.absolute < ceiling)
@@ -85,7 +86,10 @@ def decide(claim: Claim, evidence: list[Evidence],
                       evidence)
 
     changed = [e for e in usable if e.z > th.t_hi]
-    opposite = [e for e in usable if e.z < -th.t_hi]
+    # "Opposite" needs the raw signal to go the other way, not just less change
+    # than the surroundings (e.g. a flooded town inside an even wetter plain).
+    opposite = [e for e in usable if e.z < -th.t_hi
+                and not math.isnan(e.absolute) and e.absolute < 0]
     quiet = [e for e in usable if _quiet(e, th)]
 
     # "Change happened" vs "nothing happened", before applying claim polarity

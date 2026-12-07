@@ -41,33 +41,34 @@ def site_value(values: np.ndarray, site_mask: np.ndarray, q: float = 90.0) -> fl
     return float(np.percentile(v, q)) if v.size else float("nan")
 
 
-def site_z(values: np.ndarray, site_mask: np.ndarray, ring_mask: np.ndarray,
-           q: float = 90.0, n_draws: int = 500, seed: int = 0) -> float:
-    """How unusual the site is compared with its surroundings.
+def site_z(values: np.ndarray, site_mask: np.ndarray, copy_masks: list[np.ndarray],
+           q: float = 90.0, min_copies: int = 6) -> float:
+    """How unusual the site is compared with same-size patches around it.
 
     The site summary (q-th percentile of the per-pixel statistic) is compared
-    with the same summary computed on ``n_draws`` random pixel sets drawn from
-    the ring, each the size of the site. Comparing like with like avoids the
-    upward bias of setting a site percentile against the ring's typical pixel.
-
-    Returns (site - mean(null)) / sd(null), or NaN if the ring has too few
-    valid pixels (< 30 or < site size) or the null has no spread.
+    with the same summary in each comparison patch (copies of the site disc
+    placed around it). Patches with less than half the site's valid pixels are
+    skipped. Returns (site - mean(patches)) / sd(patches), or NaN if fewer
+    than ``min_copies`` patches are valid or they have no spread.
     """
     v = np.asarray(values, dtype=float)
     site = v[np.asarray(site_mask, dtype=bool)]
     site = site[~np.isnan(site)]
-    ring = v[np.asarray(ring_mask, dtype=bool)]
-    ring = ring[~np.isnan(ring)]
-    k = site.size
-    if k == 0 or ring.size < max(30, k):
+    if site.size == 0:
         return float("nan")
-    rng = np.random.default_rng(seed)
-    null = np.array([np.percentile(rng.choice(ring, k, replace=False), q)
-                     for _ in range(n_draws)])
-    sd = null.std(ddof=1)
+    vals = []
+    for m in copy_masks:
+        c = v[np.asarray(m, dtype=bool)]
+        c = c[~np.isnan(c)]
+        if c.size >= 0.5 * site.size and c.size > 0:
+            vals.append(np.percentile(c, q))
+    if len(vals) < min_copies:
+        return float("nan")
+    vals = np.asarray(vals)
+    sd = vals.std(ddof=1)
     if not np.isfinite(sd) or sd == 0:
         return float("nan")
-    return float((np.percentile(site, q) - null.mean()) / sd)
+    return float((np.percentile(site, q) - vals.mean()) / sd)
 
 
 def cosine_distance(a: np.ndarray, b: np.ndarray) -> np.ndarray:

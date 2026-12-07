@@ -50,7 +50,7 @@ def oriented_t(pre: dict[str, np.ndarray], post: dict[str, np.ndarray],
 
 
 def from_arrays(by_orbit: list[tuple[dict, dict]], change: ChangeType,
-                site: np.ndarray, ring: np.ndarray) -> Evidence:
+                site: np.ndarray, copies: list) -> Evidence:
     """Evidence from per-orbit (pre, post) stacks on a common grid."""
     stats, counts = [], []
     for pre, post in by_orbit:
@@ -66,7 +66,7 @@ def from_arrays(by_orbit: list[tuple[dict, dict]], change: ChangeType,
     s = s[~np.isnan(s)]
     if s.size == 0:
         return Evidence("sentinel1", usable=False, reason="no_valid_pixels")
-    return Evidence("sentinel1", z=site_z(t, site, ring),
+    return Evidence("sentinel1", z=site_z(t, site, copies),
                     absolute=float(np.percentile(s, 90)), usable=True,
                     details={"orbits_used": len(stats), "counts": counts})
 
@@ -93,7 +93,7 @@ def _load(claim: Claim):  # pragma: no cover - needs network (runs in Actions)
     groups: dict = {}
     for it in items:
         groups.setdefault(it.properties.get("sat:relative_orbit"), []).append(it)
-    by_orbit, site, ring, grid = [], None, None, None
+    by_orbit, site, copies, grid = [], None, None, None
     start = np.datetime64(claim.start)
     for orbit_items in groups.values():
         # Load each relative orbit on its own so passes with different look
@@ -102,17 +102,17 @@ def _load(claim: Claim):  # pragma: no cover - needs network (runs in Actions)
                            resolution=10, x=(cx - h, cx + h), y=(cy - h, cy + h),
                            groupby="solar_day")
         if site is None:
-            site, ring = masks_xy(ds.x.values, ds.y.values, cx, cy, fp)
+            site, copies = masks_xy(ds.x.values, ds.y.values, cx, cy, fp)
             grid = (ds.x.values - cx, ds.y.values - cy)
         when = ds.time.values.astype("datetime64[D]")
         pre = {p: to_db(ds[p].values[when < start]) for p in ("vv", "vh")}
         post = {p: to_db(ds[p].values[when >= start]) for p in ("vv", "vh")}
         by_orbit.append((pre, post))
-    return by_orbit, site, ring, grid
+    return by_orbit, site, copies, grid
 
 
 def evidence(claim: Claim) -> Evidence:  # pragma: no cover - needs network
-    by_orbit, site, ring, _ = _load(claim)
+    by_orbit, site, copies, _ = _load(claim)
     if by_orbit is None:
         return Evidence("sentinel1", usable=False, reason="no_scenes")
-    return from_arrays(by_orbit, claim.change, site, ring)
+    return from_arrays(by_orbit, claim.change, site, copies)

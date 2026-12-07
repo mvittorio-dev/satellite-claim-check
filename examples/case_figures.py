@@ -60,10 +60,14 @@ def clearest(st, after: bool, view_mask):
     return i, float(frac[i])
 
 
-def draw_site(ax, fp, ring=True):
-    for r, ls in [(fp.site_m, "-")] + ([(fp.ring_in_m, "--"), (fp.ring_out_m, "--")] if ring else []):
-        ax.add_patch(Circle((0, 0), r, fill=False, ec="#191919", lw=2.6, ls=ls, alpha=0.6))
-        ax.add_patch(Circle((0, 0), r, fill=False, ec=OVERLAY, lw=1.4, ls=ls))
+def draw_site(ax, fp, patches=True):
+    """Claimed site (solid) and, on change maps, the comparison patches (dashed)."""
+    circles = [((0.0, 0.0), "-")]
+    if patches:
+        circles += [(c, (0, (3, 2))) for c in fp.copy_centres()]
+    for (px, py), ls in circles:
+        ax.add_patch(Circle((px, py), fp.site_m, fill=False, ec="#191919", lw=2.4, ls=ls, alpha=0.55))
+        ax.add_patch(Circle((px, py), fp.site_m, fill=False, ec=OVERLAY, lw=1.3, ls=ls))
 
 
 def scalebar(ax, half_m, km):
@@ -173,7 +177,7 @@ def run(claims_path: str, out_dir: str) -> None:
             if kind == "photo":
                 ax.imshow(arr, extent=extent(grid), interpolation="nearest")
                 style(ax, half, title)
-                draw_site(ax, fp, ring=False)
+                draw_site(ax, fp, patches=False)
                 scalebar(ax, half, 0.5 if half < 1500 else 2)
             else:
                 vmax = 10 if kind == "radar" else 0.3
@@ -181,8 +185,8 @@ def run(claims_path: str, out_dir: str) -> None:
                 im = ax.imshow(arr, extent=extent(grid), cmap=BLUES, vmin=0, vmax=vmax,
                                interpolation="nearest")
                 style(ax, fp.ring_out_m * 1.05, title)
-                draw_site(ax, fp, ring=True)
-                scalebar(ax, fp.ring_out_m * 1.05, 1 if fp.ring_out_m < 4000 else 2)
+                draw_site(ax, fp, patches=True)
+                scalebar(ax, fp.ring_out_m * 1.05, 0.5 if fp.ring_out_m < 2000 else 2)
                 cb = fig.colorbar(im, ax=ax, orientation="horizontal", fraction=0.05, pad=0.02,
                                   shrink=0.85)
                 cb.set_label("more change →" if kind == "radar" else
@@ -190,7 +194,7 @@ def run(claims_path: str, out_dir: str) -> None:
                 cb.outline.set_visible(False)
         year = c.start.year
         fig.text(0.0, -0.02,
-                 f"Orange circle: claimed site. Dashed: comparison ring. Contains modified Copernicus "
+                 f"Orange circle: claimed site. Dashed circles: same-size comparison patches. Contains modified Copernicus "
                  f"Sentinel data {year - 1}-{year}. AlphaEarth Foundations embeddings: Google and "
                  f"Google DeepMind (CC BY 4.0).", fontsize=7, color=TEXT2, ha="left")
         fig.savefig(out / f"{c.claim_id}.png", dpi=150, bbox_inches="tight", facecolor="white")

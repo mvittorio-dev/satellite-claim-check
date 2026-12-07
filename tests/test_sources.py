@@ -6,10 +6,16 @@ from satcheck.claims import ChangeType
 from satcheck.evidence import alphaearth, firms, sentinel1, sentinel2
 
 
-def masks(n=80):
-    site = np.zeros((n, n), bool); site[35:45, 35:45] = True
-    ring = np.zeros((n, n), bool); ring[:12, :] = True; ring[-12:, :] = True
-    return site, ring
+from satcheck.geometry import Footprint, masks_xy
+
+# 100 m site, comparison patches 1.2 km out; 10 m grid, 2.8 km wide
+FP = Footprint(100.0)
+X = np.arange(-1395, 1400, 10.0)
+N = X.size
+
+
+def masks(n=None):
+    return masks_xy(X, X, 0.0, 0.0, FP)
 
 
 def s1_stacks(rng, n, shift_site=0.0, n_pre=20, n_post=4):
@@ -23,30 +29,30 @@ def s1_stacks(rng, n, shift_site=0.0, n_pre=20, n_post=4):
 
 def test_sentinel1_destroyed_site_stands_out():
     rng = np.random.default_rng(0)
-    site, ring = masks()
-    e = sentinel1.from_arrays([s1_stacks(rng, 80, shift_site=-4)], ChangeType.DESTROYED, site, ring)
+    site, copies = masks()
+    e = sentinel1.from_arrays([s1_stacks(rng, N, shift_site=-4)], ChangeType.DESTROYED, site, copies)
     assert e.usable and e.z > 3 and e.absolute > 3.3
 
 
 def test_sentinel1_quiet_site():
     rng = np.random.default_rng(1)
-    site, ring = masks()
-    e = sentinel1.from_arrays([s1_stacks(rng, 80)], ChangeType.DESTROYED, site, ring)
+    site, copies = masks()
+    e = sentinel1.from_arrays([s1_stacks(rng, N)], ChangeType.DESTROYED, site, copies)
     assert e.usable and e.z < 3
 
 
 def test_sentinel1_flood_orientation():
     rng = np.random.default_rng(2)
-    site, ring = masks()
-    darker = sentinel1.from_arrays([s1_stacks(rng, 80, shift_site=-6)], ChangeType.FLOODED, site, ring)
-    brighter = sentinel1.from_arrays([s1_stacks(rng, 80, shift_site=+6)], ChangeType.FLOODED, site, ring)
+    site, copies = masks()
+    darker = sentinel1.from_arrays([s1_stacks(rng, N, shift_site=-6)], ChangeType.FLOODED, site, copies)
+    brighter = sentinel1.from_arrays([s1_stacks(rng, N, shift_site=+6)], ChangeType.FLOODED, site, copies)
     assert darker.z > 3 and brighter.z < -3
 
 
 def test_sentinel1_too_few_acquisitions():
     rng = np.random.default_rng(3)
-    site, ring = masks()
-    e = sentinel1.from_arrays([s1_stacks(rng, 80, n_pre=5)], ChangeType.DESTROYED, site, ring)
+    site, copies = masks()
+    e = sentinel1.from_arrays([s1_stacks(rng, N, n_pre=5)], ChangeType.DESTROYED, site, copies)
     assert not e.usable and e.reason == "too_few_acquisitions"
 
 
@@ -56,22 +62,22 @@ def _refl(rng, n, val):
 
 def test_sentinel2_burn_scar():
     rng = np.random.default_rng(4)
-    site, ring = masks()
+    site, copies = masks()
     healthy = {"blue": .04, "green": .07, "red": .05, "nir": .35, "swir22": .12}
-    before, after = _refl(rng, 80, healthy), _refl(rng, 80, healthy)
+    before, after = _refl(rng, N, healthy), _refl(rng, N, healthy)
     after["nir"][site] = 0.12
     after["swir22"][site] = 0.25
-    e = sentinel2.from_arrays(before, after, ChangeType.BURNED, site, ring)
+    e = sentinel2.from_arrays(before, after, ChangeType.BURNED, site, copies)
     assert e.usable and e.z > 3 and e.absolute > 0.3
 
 
 def test_sentinel2_cloudy_site_unusable():
     rng = np.random.default_rng(5)
-    site, ring = masks()
+    site, copies = masks()
     v = {"blue": .04, "green": .07, "red": .05, "nir": .35, "swir22": .12}
-    before, after = _refl(rng, 80, v), _refl(rng, 80, v)
+    before, after = _refl(rng, N, v), _refl(rng, N, v)
     after["green"][site] = np.nan
-    e = sentinel2.from_arrays(before, after, ChangeType.FLOODED, site, ring)
+    e = sentinel2.from_arrays(before, after, ChangeType.FLOODED, site, copies)
     assert not e.usable and e.reason == "cloud_over_site"
 
 
@@ -83,13 +89,13 @@ def test_sentinel2_composite_ignores_clouds():
 
 def test_alphaearth_change():
     rng = np.random.default_rng(6)
-    site, ring = masks()
+    site, copies = masks()
     def unit(a):
         return a / np.linalg.norm(a, axis=0, keepdims=True)
-    before = unit(rng.normal(size=(64, 80, 80)))
+    before = unit(rng.normal(size=(64, N, N)))
     after = unit(before + rng.normal(0, 0.05, before.shape))
     after[:, site] = unit(rng.normal(size=(64, site.sum())))
-    e = alphaearth.from_arrays(before, after, site, ring)
+    e = alphaearth.from_arrays(before, after, site, copies)
     assert e.usable and e.z > 3
 
 

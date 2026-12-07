@@ -79,6 +79,13 @@ def test_opposite_signal_alone_is_not_contradiction():
     assert r.verdict is Verdict.CANT_TELL
 
 
+def test_less_change_than_surroundings_is_not_opposite():
+    # Flooded town inside an even wetter plain: optical z very negative but the
+    # raw index still rose. Radar shows clear darkening: supported.
+    r = decide(claim("flooded"), [ev("sentinel1", 6, 3.1), ev("sentinel2", -9, 0.17)])
+    assert r.verdict is Verdict.SUPPORTED
+
+
 def test_inapplicable_and_unusable_sources_ignored():
     r = decide(claim("burned"), [ev("sentinel1", 9, 9), ev("firms", 0, 0, usable=False)])
     assert r.verdict is Verdict.CANT_TELL and r.reason.startswith("no_usable_source")
@@ -107,37 +114,51 @@ def test_welch_t_needs_two_values():
     assert np.isnan(welch_t(pre, np.array([[1.0], [2.0]]))[0])
 
 
-def test_site_z_null_is_unbiased_on_pure_noise():
-    # A site drawn from the same noise as its ring should average z near 0;
-    # the naive comparison (site percentile vs ring pixels) would not.
+def _grid_masks(site_m=100.0):
+    from satcheck.geometry import Footprint
+    fp = Footprint(site_m)
+    x = np.arange(-fp.half_width_m, fp.half_width_m + 1, 20.0)
+    return fp, x, masks_xy(x, x, 0.0, 0.0, fp)
+
+
+def test_site_z_unbiased_on_patchy_noise():
+    # Spatially smooth noise (patchy landscape): a site drawn from it should
+    # get z near 0 with spread near 1, for a small and a large site. Random
+    # scattered-pixel nulls fail this for large sites (spread far above 1).
+    ndimage = pytest.importorskip("scipy.ndimage")
     rng = np.random.default_rng(2)
-    zs = []
-    for _ in range(200):
-        v = rng.normal(size=(60, 60))
-        site = np.zeros_like(v, bool); site[25:35, 25:35] = True
-        ring = np.zeros_like(v, bool); ring[:10, :] = True; ring[-10:, :] = True
-        zs.append(site_z(v, site, ring, n_draws=200, seed=int(rng.integers(1e9))))
-    assert abs(np.mean(zs)) < 0.2
-    assert 0.7 < np.std(zs) < 1.3
+    for site_m in (100.0, 1500.0):
+        fp, x, (site, copies) = _grid_masks(site_m)
+        zs = []
+        for _ in range(150):
+            v = ndimage.gaussian_filter(rng.normal(size=(x.size, x.size)), 6)
+            zs.append(site_z(v, site, copies))
+        zs = np.array(zs)
+        assert abs(zs.mean()) < 0.35, site_m
+        assert 0.6 < zs.std() < 1.8, site_m
 
 
 def test_site_z_detects_changed_site():
     rng = np.random.default_rng(3)
-    v = rng.normal(size=(60, 60))
-    site = np.zeros_like(v, bool); site[25:35, 25:35] = True
-    ring = np.zeros_like(v, bool); ring[:10, :] = True
+    fp, x, (site, copies) = _grid_masks()
+    v = rng.normal(size=(x.size, x.size))
     v[site] += 3
-    assert site_z(v, site, ring) > 5
+    assert site_z(v, site, copies) > 5
 
 
 # --- geometry and controls ------------------------------------------------
 
 def test_footprint_and_masks():
     fp = footprint(claim(radius_km=0.05, object_m2=None))
-    assert fp.site_m == 100 and fp.ring_in_m == 1100 and fp.ring_out_m == 3100
-    x = y = np.arange(-3200, 3201, 10.0)
-    site, ring = masks_xy(x, y, 0, 0, fp)
-    assert site.sum() > 0 and ring.sum() > site.sum() and not (site & ring).any()
+    assert fp.site_m == 100 and fp.ring_in_m == 1100 and fp.ring_out_m == 1300
+    assert fp.n_copies == 24
+    big = footprint(claim(radius_km=1.5))
+    assert big.n_copies == 8 and big.ring_out_m == 5500
+    x = np.arange(-fp.half_width_m, fp.half_width_m + 1, 10.0)
+    site, copies = masks_xy(x, x, 0, 0, fp)
+    assert site.sum() > 0 and len(copies) == 24
+    assert all(not (site & c).any() for c in copies)
+    assert all(abs(int(c.sum()) - int(site.sum())) <= 0.15 * site.sum() for c in copies)
 
 
 def test_controls():

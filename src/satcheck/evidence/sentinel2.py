@@ -72,7 +72,7 @@ def change_index(before: dict, after: dict, change: ChangeType) -> np.ndarray:
 
 
 def from_arrays(before: dict, after: dict, change: ChangeType,
-                site: np.ndarray, ring: np.ndarray) -> Evidence:
+                site: np.ndarray, copies: list) -> Evidence:
     idx = change_index(before, after, change)
     s = idx[site]
     valid = ~np.isnan(s)
@@ -80,7 +80,7 @@ def from_arrays(before: dict, after: dict, change: ChangeType,
     if cloud_frac > MAX_SITE_CLOUD:
         return Evidence("sentinel2", usable=False, reason="cloud_over_site",
                         details={"site_missing_fraction": round(float(cloud_frac), 3)})
-    return Evidence("sentinel2", z=site_z(idx, site, ring),
+    return Evidence("sentinel2", z=site_z(idx, site, copies),
                     absolute=float(np.percentile(s[valid], 90)), usable=True,
                     details={"site_missing_fraction": round(float(cloud_frac), 3)})
 
@@ -166,8 +166,8 @@ def evidence(claim: Claim) -> Evidence:  # pragma: no cover - needs network
     before, after = composite(pre.bands, pre.clear), composite(post.bands, post.clear)
     if before["red"].shape != after["red"].shape:
         return Evidence("sentinel2", usable=False, reason="grid_mismatch")
-    site, ring = masks_xy(pre.x, pre.y, 0.0, 0.0, fp)
-    ev = from_arrays(before, after, claim.change, site, ring)
+    site, copies = masks_xy(pre.x, pre.y, 0.0, 0.0, fp)
+    ev = from_arrays(before, after, claim.change, site, copies)
     ev.details.update({"catalogue": pre.catalogue, "scenes_pre": len(pre.dates),
                        "scenes_post": len(post.dates)})
     return ev

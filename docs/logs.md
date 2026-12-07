@@ -15,10 +15,13 @@
 | 2026-12-06 | Design check: site percentile vs ring pixels would bias towards "change"; replaced by a same-size null before any benchmark data | Protocol updated |
 | 2026-12-06 | Design check: city-wide damage could make a destroyed site look normal relative to its ring, causing false contradictions; contradiction now also needs a low absolute signal | Protocol updated |
 | 2026-12-06 | Referee re-read of protocol v0.1 | Three fixes: label only the physical part of a claim; flag truth labels mapped from Sentinel imagery as circular and report apart; report every rate by pool |
+| 2026-12-06 | First Actions runs (smoke and README example claims, development period) | Sentinel-1 works on Planetary Computer (3–4 orbits, about 30–53 pre and 2–3 post acquisitions). Sentinel-2: Earth Search had no post-window scenes for the theatre; fallback to Planetary Computer added |
+| 2026-12-06 | Oleshky flood example gave z = 85 (radar) and -89 (optical): the scattered-pixel comparison has almost no spread for large sites | Replaced by same-shape comparison patches. Simulation with spatially smooth noise: spread of z was 6.5 (100 m site) and 16.0 (1.5 km site) with the old method, 1.15 and 1.22 with patches (expected 1). Protocol updated |
+| 2026-12-06 | Same example: optical index rose at the town but more in the surrounding flood plain, and the rule read this as an opposite signal | "Opposite" now also needs a raw change in the opposite direction. Protocol updated |
 
 ## To verify on the first Actions run
 
-- Planetary Computer `sentinel-1-rtc` still served and signed anonymously; band names `vv`, `vh`.
+- ~~Planetary Computer `sentinel-1-rtc`~~ confirmed working (6 Dec 2026).
 - Earth Search `sentinel-2-c1-l2a` reflectance scale and offset as loaded by odc-stac (the code guesses from value range).
 - FIRMS area API: maximum day range per request (`MAX_DAYS`) and archive source names.
 

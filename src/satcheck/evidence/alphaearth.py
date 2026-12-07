@@ -56,14 +56,14 @@ class Mosaic:
 
 
 def from_arrays(before: np.ndarray, after: np.ndarray, site: np.ndarray,
-                ring: np.ndarray) -> Evidence:
+                copies: list) -> Evidence:
     """Evidence from two (64, rows, cols) embedding windows and masks."""
     dist = cosine_distance(np.moveaxis(before, 0, -1), np.moveaxis(after, 0, -1))
     s = dist[site]
     s = s[~np.isnan(s)]
     if s.size == 0:
         return Evidence("alphaearth", usable=False, reason="no_valid_pixels")
-    return Evidence("alphaearth", z=site_z(dist, site, ring),
+    return Evidence("alphaearth", z=site_z(dist, site, copies),
                     absolute=float(np.percentile(s, 90)), usable=True,
                     details={"site_pixels": int(s.size)})
 
@@ -79,7 +79,7 @@ def evidence(claim: Claim, mosaic: Mosaic | None = None) -> Evidence:
     step = max(1, int(fp.half_width_m // 4000))   # about 800 x 800 pixels at most
     before, lon, lat = m.window(*box, year - 1, step=step)
     after, _, _ = m.window(*box, year, step=step)
-    site, ring = masks_lonlat(lon, lat, claim.lon, claim.lat, fp)
-    ev = from_arrays(before, after, site, ring)
+    site, copies = masks_lonlat(lon, lat, claim.lon, claim.lat, fp)
+    ev = from_arrays(before, after, site, copies)
     ev.details.update({"years": [year - 1, year], "step": step})
     return ev
