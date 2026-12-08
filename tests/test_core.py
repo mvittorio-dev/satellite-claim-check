@@ -289,3 +289,13 @@ def test_resolution_coarsens_only_for_large_sites():
     assert resolution_m(footprint(claim(radius_km=0.05))) == 10
     assert resolution_m(footprint(claim(radius_km=1.5))) == 20
     assert resolution_m(footprint(claim(radius_km=5.0))) == 40
+
+
+def test_explain_fire_compares_with_earlier_years():
+    from satcheck.verdict import explain
+    r = decide(claim("burned"), [ev("firms", 40, 433), ev("sentinel2", 0.6, 0.86)])
+    assert explain(r) == ("Supported. Far more fires were detected at the site than in the "
+                          "same weeks of earlier years (NASA FIRMS).")
+    both = decide(claim("burned"), [ev("firms", 40, 433), ev("sentinel2", 4.0, 0.86)])
+    assert explain(both).startswith("Supported. In optical images (Sentinel-2), the site changes")
+    assert "earlier years (NASA FIRMS)." in explain(both)

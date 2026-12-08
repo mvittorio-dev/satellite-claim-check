@@ -184,6 +184,19 @@ def explain(result: Result) -> str:
                       for r in srcs.split(",") if r})
         tail = f" ({'; '.join(why)})" if why else ""
         return f"{VERDICT_LABEL[result.verdict]}. No satellite source had usable data{tail}."
+    if code == "change_in":
+        # FIRMS compares the site with earlier years; the others with nearby patches
+        srcs_l = [x for x in srcs.split(",") if x]
+        parts = []
+        spatial = [x for x in srcs_l if x != "firms"]
+        if spatial:
+            names = [SOURCE_NAMES.get(x, x) for x in spatial]
+            parts.append(f"in {' and '.join(names)}, the site changes more than the area around it")
+        if "firms" in srcs_l:
+            parts.append("far more fires were detected at the site than in the same weeks "
+                         "of earlier years (NASA FIRMS)")
+        text = "; ".join(parts)
+        return f"{VERDICT_LABEL[result.verdict]}. {text[0].upper()}{text[1:]}."
     template = _REASONS.get(code, result.reason)
     if "{src}" in template:
         names = [SOURCE_NAMES.get(s, s) for s in srcs.split(",") if s]
