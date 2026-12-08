@@ -108,7 +108,7 @@ def test_thresholds_from_toml(tmp_path):
     p = tmp_path / "t.toml"
     p.write_text('t_hi = 4.0\nt_lo = 0.5\nmin_sources_to_contradict = 2\n[abs_lo]\nsentinel1 = 2.0\n')
     th = Thresholds.from_toml(p)
-    assert th.t_hi == 4.0 and th.abs_lo == {"sentinel1": 2.0}
+    assert th.t_hi == 4.0 and th.abs_lo["sentinel1"] == 2.0 and "sentinel2" in th.abs_lo
     assert th.abs_hi["sentinel1"] == 3.3   # default kept when not in the file
 
 
@@ -239,3 +239,46 @@ def test_circular_claims_left_out_and_pools():
     assert score(cs, res)["coverage"].n == 2
     assert score(cs, res, include_circular=True)["coverage"].n == 3
     assert set(score_by_pool(cs, res)) == {"true_event", "disinfo"}
+
+
+def test_cache_is_invalidated_when_claim_changes(tmp_path, monkeypatch):
+    from dataclasses import replace
+    from satcheck import engine
+    calls = []
+
+    class Fake:
+        @staticmethod
+        def evidence(cl):
+            calls.append(cl.lat)
+            return Evidence("firms", z=5.0, absolute=7.0, usable=True)
+    monkeypatch.setattr(engine.ev_mod, "get", lambda name: Fake)
+    c = claim("burned")
+    engine.gather(c, tmp_path, sources=("firms",))
+    engine.gather(c, tmp_path, sources=("firms",))            # cached
+    moved = replace(c, lat=c.lat + 0.01)
+    assert engine.load_cached(moved, tmp_path)[0].reason == "stale_cache"
+    engine.gather(moved, tmp_path, sources=("firms",))        # refetched
+    assert len(calls) == 2
+
+
+def test_partial_threshold_file_keeps_other_defaults(tmp_path):
+    p = tmp_path / "t.toml"
+    p.write_text("t_hi = 3.0\n[abs_lo]\nsentinel1 = 1.5\n")
+    th = Thresholds.from_toml(p)
+    assert th.abs_lo["sentinel1"] == 1.5 and th.abs_lo["sentinel2"] == 0.05
+    p.write_text("t_hii = 3.0\n")
+    with pytest.raises(ValueError):
+        Thresholds.from_toml(p)
+
+
+def test_explain_lists_why_no_source_was_usable():
+    from satcheck.verdict import explain
+    r = decide(claim(), [Evidence("sentinel2", usable=False, reason="cloud_over_site"),
+                         Evidence("sentinel1", usable=False, reason="too_few_acquisitions")])
+    assert explain(r) == ("Can't tell. No satellite source had usable data "
+                          "(cloud over the site; too few radar passes).")
+
+
+def test_shipped_thresholds_file_loads():
+    th = Thresholds.from_toml("config/thresholds.toml")
+    assert th.abs_hi["sentinel1"] == 3.3 and th.abs_lo["sentinel1"] < th.abs_hi["sentinel1"]

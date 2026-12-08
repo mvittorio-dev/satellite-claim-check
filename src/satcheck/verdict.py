@@ -53,8 +53,17 @@ class Thresholds:
 
     @classmethod
     def from_toml(cls, path: str | Path) -> "Thresholds":
+        """Read thresholds; per-source tables are merged over the defaults, so a
+        file that lists only some sources keeps the others."""
         with open(path, "rb") as fh:
             d = tomllib.load(fh)
+        base = cls()
+        for k in ("abs_lo", "abs_hi"):
+            if k in d:
+                d[k] = {**getattr(base, k), **d[k]}
+        unknown = set(d) - set(cls.__dataclass_fields__)
+        if unknown:
+            raise ValueError(f"unknown threshold keys: {sorted(unknown)}")
         return cls(**d)
 
 
@@ -158,9 +167,23 @@ VERDICT_LABEL = {
 }
 
 
+_UNUSABLE = {
+    "cloud_over_site": "cloud over the site", "no_scenes": "no images in the window",
+    "too_few_acquisitions": "too few radar passes", "no_valid_pixels": "no valid pixels",
+    "no_map_key": "no fire-data key", "stale_cache": "results out of date (run gather again)",
+    "late_in_year": "the event is late in the year and the next yearly layer is not out yet",
+    "year_not_available": "no yearly layer for that year",
+}
+
+
 def explain(result: Result) -> str:
     """One plain-language sentence for a verdict, e.g. for a triage list."""
     code, _, srcs = result.reason.partition(":")
+    if code == "no_usable_source":
+        why = sorted({_UNUSABLE.get(r.split(":")[0], r.split(":")[0].replace("_", " "))
+                      for r in srcs.split(",") if r})
+        tail = f" ({'; '.join(why)})" if why else ""
+        return f"{VERDICT_LABEL[result.verdict]}. No satellite source had usable data{tail}."
     template = _REASONS.get(code, result.reason)
     if "{src}" in template:
         names = [SOURCE_NAMES.get(s, s) for s in srcs.split(",") if s]

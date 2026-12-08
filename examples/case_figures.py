@@ -105,16 +105,18 @@ def radar_map(claim, log):
 def alphaearth_map(claim):
     m = alphaearth.Mosaic()
     fp = footprint(claim)
-    year = claim.start.year
+    years = alphaearth.years_to_compare(claim, m.years)
+    if isinstance(years, str):
+        return None
     from satcheck.geometry import bbox_lonlat
     box = bbox_lonlat(claim, fp)
-    before, lon, lat = m.window(*box, year - 1)
-    after, _, _ = m.window(*box, year)
+    before, lon, lat = m.window(*box, years[0])
+    after, _, _ = m.window(*box, years[1])
     d = cosine_distance(np.moveaxis(before, 0, -1), np.moveaxis(after, 0, -1))
     k = 111_320.0
     x = (lon - claim.lon) * k * math.cos(math.radians(claim.lat))
     y = (lat - claim.lat) * k
-    return d, (x, y)
+    return d, (x, y), years
 
 
 def extent(grid):
@@ -169,8 +171,10 @@ def run(claims_path: str, out_dir: str) -> None:
             label = "Radar change, Sentinel-1"
             panels.append(("radar", rm[0], rm[1], label))
         if c.change in (ChangeType.DESTROYED, ChangeType.BUILT):
-            panels.append(("aef", *alphaearth_map(c),
-                           f"Year-on-year change, AlphaEarth ({c.start.year - 1} to {c.start.year})"))
+            am = alphaearth_map(c)
+            if am is not None:
+                panels.append(("aef", am[0], am[1],
+                               f"Year-on-year change, AlphaEarth ({am[2][0]} to {am[2][1]})"))
 
         fig, axes = plt.subplots(1, len(panels), figsize=(3.6 * len(panels), 4.1),
                                  constrained_layout=True)

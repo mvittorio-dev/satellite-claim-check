@@ -76,7 +76,8 @@ Vary the correlation length of the noise. When does the pixel shortcut start to 
 - **Two safeguards:**
   - *Contradicted* needs at least two independent sources, each quiet *relative to the surroundings and on an absolute scale*. In a city damaged everywhere (Mariupol), the site does not stand out from its neighbours, but the absolute change is large, so the radar is not "quiet".
   - An *opposite* signal (less water after a claimed flood) needs the raw signal to go the other way too. It never contradicts on its own: the water may already have receded.
-- **Know the blind spots.** In Oleshky, flooded streets do not darken the radar (the signal bounces off walls), so one quiet source alone must not decide.
+- **Area-wide change is not proof about one place.** When the raw change is large but the site does not stand out, the verdict is *area changed, site not confirmed*, never *supported*. Otherwise a false claim about one building could ride on real destruction around it.
+- **Know the blind spots.** In Oleshky, flooded streets did not darken the radar (the signal bounces off water and walls), so a darkening-only test saw nothing. The tool now counts radar change in both directions for floods.
 </details>
 
 ### 3.2 ●● Play with the rules
@@ -101,7 +102,7 @@ for name, ev in cases.items():
     print(name, r.verdict.value, r.reason)
 ```
 
-You should get, in order: *can't tell* (between thresholds), *contradicted* (quiet in both sources), *can't tell* (only one quiet source) and *supported* (change in AlphaEarth).
+You should get, in order: *area changed, site not confirmed* (large raw change everywhere, but the site does not stand out), *contradicted* (quiet in both sources), *can't tell* (only one quiet source) and *supported* (change in AlphaEarth).
 
 1. Explain each result from the code.
 2. Change the claim type to `"untouched"` and run "truly quiet x2" again: the verdict becomes *supported*. Why?
@@ -133,7 +134,7 @@ Zero false contradictions out of 20 claims still allows a true rate of up to 16%
 
 *Look at:* [`controls.py`](src/satcheck/controls.py) and the `circular` field of `Claim`.
 
-1. Shifting a true claim to a nearby place, or to the same dates one year earlier, should produce *contradicted* or *can't tell*, never *supported*. What does a *supported* verdict on a shifted claim tell you?
+1. Shifting a true claim to a nearby place, or to the same dates one year earlier, should produce *contradicted*, *can't tell* or (near a large event) *area changed, site not confirmed*, never *supported*. What does a *supported* verdict on a shifted claim tell you?
 2. Why are claims whose truth label was itself made from Sentinel imagery (many flood maps, for example) reported separately?
 
 ---

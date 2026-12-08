@@ -38,7 +38,7 @@ It is a triage tool for fact-checkers, analysts and researchers. It ranks claims
 
 **The claim.** After the Kakhovka dam was breached on 6 June 2023, the town of Oleshky (Kherson region) was almost completely flooded.
 
-![Oleshky: Sentinel-2 before and after the Kakhovka dam breach, and Sentinel-1 radar darkening](docs/img/example-oleshky-flood.png)
+![Oleshky: Sentinel-2 before and after the Kakhovka dam breach, and Sentinel-1 radar change](docs/img/example-oleshky-flood.png)
 
 **What each panel shows**
 
@@ -80,8 +80,8 @@ A *contradicted* verdict means the open data show no change of the claimed kind 
    |---|---|---|---|
    | Sentinel-1 radar | change in radar echo, before vs after (in the style of the Pixel-Wise T-Test, Ballinger 2024) | sees through cloud and at night | noisy; one pass every 6–12 days per track, depending on the year |
    | Sentinel-2 optical | burn, water or colour change between cloud-free images | easy to read, 10 m | blocked by cloud |
-   | NASA FIRMS | satellite fire detections vs the same weeks in earlier years | daily | fires only |
-   | AlphaEarth Foundations | how much the yearly "fingerprint" of each 10 m pixel changed | sums up a whole year of imagery | annual: no date within the year |
+   | NASA FIRMS | satellite fire detections vs the same weeks in earlier years (archive, or near-real-time for recent months) | daily | fires only |
+   | AlphaEarth Foundations | how much the yearly "fingerprint" of each 10 m pixel changed | sums up a whole year of imagery | annual: no date within the year; events late in a year are compared with the next year's layer |
 
 3. **Fair comparison.** Each source compares the claimed site with 6 to 24 patches of the same size and shape around it (the dashed circles). Whole patches are used, not scattered pixels, because real landscapes are patchy. In simulations, the scattered-pixel shortcut overstated how unusual a site was by a factor of 6 to 16.
 4. **Fixed rules** turn the evidence into a verdict ([protocol, section 4](docs/protocol.md)). They are set on past events and frozen before the final test. Two rules matter most in practice:

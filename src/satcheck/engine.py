@@ -7,6 +7,7 @@ imagery again.
 
 from __future__ import annotations
 
+import hashlib
 import json
 import math
 import traceback
@@ -18,8 +19,21 @@ from .claims import APPLICABLE, Claim
 from .verdict import Evidence, Result, Thresholds, decide
 
 
-def _ev_to_json(e: Evidence) -> dict:
+# Bump when a source's method changes, so cached evidence is refetched.
+METHOD_VERSION = "2026-12-08"
+
+
+def fingerprint(claim: Claim, source: str) -> str:
+    """Short hash of everything that determines a source's evidence for a claim."""
+    key = json.dumps([METHOD_VERSION, source, claim.change.value, round(claim.lat, 6),
+                      round(claim.lon, 6), claim.radius_km, claim.object_m2,
+                      claim.start.isoformat(), claim.end.isoformat()])
+    return hashlib.sha256(key.encode()).hexdigest()[:16]
+
+
+def _ev_to_json(e: Evidence, fp: str = "") -> dict:
     d = asdict(e)
+    d["fingerprint"] = fp
     for k in ("z", "absolute"):
         if isinstance(d[k], float) and math.isnan(d[k]):
             d[k] = None
@@ -28,6 +42,7 @@ def _ev_to_json(e: Evidence) -> dict:
 
 def _ev_from_json(d: dict) -> Evidence:
     d = dict(d)
+    d.pop("fingerprint", None)
     for k in ("z", "absolute"):
         d[k] = math.nan if d.get(k) is None else float(d[k])
     return Evidence(**d)
@@ -45,9 +60,12 @@ def gather(claim: Claim, root: Path, sources: tuple[str, ...] | None = None,
         if sources and name not in sources:
             continue
         path = cache_path(root, claim.claim_id, name)
+        fp = fingerprint(claim, name)
         if path.exists() and not refresh:
-            cached = _ev_from_json(json.loads(path.read_text()))
-            if not cached.reason.startswith("error:"):   # failures are retried
+            raw = json.loads(path.read_text())
+            cached = _ev_from_json(raw)
+            # Reuse only if the claim and method are unchanged; failures are retried
+            if raw.get("fingerprint") == fp and not cached.reason.startswith("error:"):
                 out.append(cached)
                 continue
         try:
@@ -57,17 +75,26 @@ def gather(claim: Claim, root: Path, sources: tuple[str, ...] | None = None,
                          details={"message": str(exc)[:500],
                                   "trace": traceback.format_exc(limit=3)[-1500:]})
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(json.dumps(_ev_to_json(e), indent=1, default=str))
+        path.write_text(json.dumps(_ev_to_json(e, fp), indent=1, default=str))
         out.append(e)
     return out
 
 
 def load_cached(claim: Claim, root: Path) -> list[Evidence]:
+    """Cached evidence that still matches the claim and method.
+
+    Stale entries (claim edited, or method changed since) come back as unusable
+    with reason ``stale_cache``, so scoring never silently uses old results.
+    """
     out = []
     for name in APPLICABLE[claim.change]:
         p = cache_path(root, claim.claim_id, name)
         if p.exists():
-            out.append(_ev_from_json(json.loads(p.read_text())))
+            raw = json.loads(p.read_text())
+            if raw.get("fingerprint") != fingerprint(claim, name):
+                out.append(Evidence(name, usable=False, reason="stale_cache"))
+            else:
+                out.append(_ev_from_json(raw))
     return out
 
 

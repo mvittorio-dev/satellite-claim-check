@@ -68,18 +68,35 @@ def from_arrays(before: np.ndarray, after: np.ndarray, site: np.ndarray,
                     details={"site_pixels": int(s.size)})
 
 
+def years_to_compare(claim: Claim, available: list[int]) -> tuple[int, int] | str:
+    """Which yearly layers to compare, or the reason none can be used.
+
+    The year before the event is compared with the event year if the event is
+    in the first half of the year; otherwise with the following year, because
+    an annual layer for a late event is mostly made of pre-event images and
+    would make a changed site look quiet.
+    """
+    y = claim.start.year
+    after = y if claim.start.month <= 6 else y + 1
+    if (y - 1) not in available:
+        return "year_not_available"
+    if after not in available:
+        return "late_in_year" if after == y + 1 and y in available else "year_not_available"
+    return (y - 1, after)
+
+
 def evidence(claim: Claim, mosaic: Mosaic | None = None) -> Evidence:
     m = mosaic or Mosaic()
-    year = claim.start.year
-    if year not in m.years or (year - 1) not in m.years:
+    years = years_to_compare(claim, m.years)
+    if isinstance(years, str):
         return Evidence("alphaearth", usable=False,
-                        reason=f"year_not_available:{m.years[0]}-{m.years[-1]}")
+                        reason=f"{years}:{m.years[0]}-{m.years[-1]}")
     fp = footprint(claim)
     box = bbox_lonlat(claim, fp)
     step = max(1, int(fp.half_width_m // 4000))   # about 800 x 800 pixels at most
-    before, lon, lat = m.window(*box, year - 1, step=step)
-    after, _, _ = m.window(*box, year, step=step)
+    before, lon, lat = m.window(*box, years[0], step=step)
+    after, _, _ = m.window(*box, years[1], step=step)
     site, copies = masks_lonlat(lon, lat, claim.lon, claim.lat, fp)
     ev = from_arrays(before, after, site, copies)
-    ev.details.update({"years": [year - 1, year], "step": step})
+    ev.details.update({"years": list(years), "step": step})
     return ev

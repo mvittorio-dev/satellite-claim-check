@@ -2,8 +2,16 @@
 
 Needs a free FIRMS MAP_KEY in the environment variable ``FIRMS_MAP_KEY``
 (stored as a GitHub Actions secret). The area API returns up to a few days
-per request, so the window is fetched in chunks; check ``MAX_DAYS`` against
-the FIRMS API documentation on the first run.
+per request, so the window is fetched in chunks.
+
+Two sensors (VIIRS on Suomi NPP, and MODIS) are counted for the claim window
+and for the same weeks in three earlier years. For each sensor and day the
+standard-processing archive (``_SP``) is used where it exists, otherwise the
+near-real-time product (``_NRT``), which covers the most recent months that
+the archive has not reached yet. Without this, a recent true fire would read
+as "no fires". Availability is read from the FIRMS data-availability service.
+Any non-CSV answer (a bad key, a rate limit) raises, so it is never read as
+zero fires.
 """
 
 from __future__ import annotations
@@ -11,6 +19,7 @@ from __future__ import annotations
 import io
 import math
 import os
+import time
 from datetime import date, timedelta
 
 import numpy as np
@@ -21,10 +30,33 @@ from ..geometry import bbox_lonlat, footprint
 from ..verdict import Evidence
 
 API = "https://firms.modaps.eosdis.nasa.gov/api/area/csv"
-# Standard-processing archives; near-real-time products cover recent weeks
-SOURCES = ("VIIRS_SNPP_SP", "MODIS_SP")
+AVAILABILITY = "https://firms.modaps.eosdis.nasa.gov/api/data_availability/csv"
+SENSORS = ("VIIRS_SNPP", "MODIS")
 MAX_DAYS = 5
 BASELINE_YEARS = 3
+PAUSE_S = 0.3          # keep well under 5,000 requests per 10 minutes
+
+
+class FirmsError(RuntimeError):
+    """FIRMS answered with something other than CSV (bad key, limit, outage)."""
+
+
+def parse_csv(text: str):
+    """Detections table from an area-API answer; raise on anything but CSV."""
+    import pandas as pd
+    head = text.lstrip().split("\n", 1)[0].lower()
+    if "latitude" not in head or "longitude" not in head:
+        raise FirmsError(text.strip()[:200] or "empty answer")
+    return pd.read_csv(io.StringIO(text))
+
+
+def product_for(sensor: str, day: date, availability: dict) -> str | None:
+    """Archive product if it covers ``day``, else near-real-time, else None."""
+    for suffix in ("_SP", "_NRT"):
+        rng = availability.get(sensor + suffix)
+        if rng and rng[0] <= day <= rng[1]:
+            return sensor + suffix
+    return None
 
 
 def poisson_z(count: int, baseline: list[int]) -> float:
@@ -42,27 +74,43 @@ def from_counts(count: int, baseline: list[int]) -> Evidence:
                     usable=True, details={"count": count, "baseline": baseline})
 
 
-def _count(lat, lon, site_km, box, start: date, end: date, key: str) -> int:  # pragma: no cover
+def _availability(key: str) -> dict:  # pragma: no cover - needs network
+    import requests
+    r = requests.get(f"{AVAILABILITY}/{key}/ALL", timeout=60)
+    r.raise_for_status()
     import pandas as pd
+    df = pd.read_csv(io.StringIO(r.text))
+    if "data_id" not in df.columns:
+        raise FirmsError(r.text.strip()[:200])
+    return {row.data_id: (date.fromisoformat(str(row.min_date)), date.fromisoformat(str(row.max_date)))
+            for row in df.itertuples()}
+
+
+def _count(lat, lon, site_km, box, start: date, end: date, key: str,
+           availability: dict) -> tuple[int, list[str]]:  # pragma: no cover
     import requests
 
     area = ",".join(f"{v:.4f}" for v in box)
-    total, seen = 0, set()
-    for src in SOURCES:
+    total, seen, used = 0, set(), set()
+    for sensor in SENSORS:
         d = start
         while d <= end:
             n = min(MAX_DAYS, (end - d).days + 1)
-            r = requests.get(f"{API}/{key}/{src}/{area}/{n}/{d.isoformat()}", timeout=60)
+            product = product_for(sensor, d, availability)
+            if product is None:
+                raise FirmsError(f"no {sensor} product covers {d}")
+            used.add(product)
+            r = requests.get(f"{API}/{key}/{product}/{area}/{n}/{d.isoformat()}", timeout=60)
             r.raise_for_status()
-            if r.text.strip() and not r.text.lower().startswith("invalid"):
-                df = pd.read_csv(io.StringIO(r.text))
-                for la, lo, dt in zip(df.latitude, df.longitude, df.acq_date):
-                    k = (round(la, 3), round(lo, 3), dt)
-                    if haversine_km(lat, lon, la, lo) <= site_km and k not in seen:
-                        seen.add(k)
-                        total += 1
+            df = parse_csv(r.text)
+            for la, lo, dt in zip(df.latitude, df.longitude, df.acq_date):
+                k = (sensor, round(la, 3), round(lo, 3), dt)
+                if haversine_km(lat, lon, la, lo) <= site_km and k not in seen:
+                    seen.add(k)
+                    total += 1
             d += timedelta(days=n)
-    return total
+            time.sleep(PAUSE_S)
+    return total, sorted(used)
 
 
 def _years_back(d: date, k: int) -> date:
@@ -76,12 +124,17 @@ def evidence(claim: Claim) -> Evidence:  # pragma: no cover - needs network
     key = os.environ.get("FIRMS_MAP_KEY")
     if not key:
         return Evidence("firms", usable=False, reason="no_map_key")
+    avail = _availability(key)
     fp = footprint(claim)
     box = bbox_lonlat(claim, fp)
     site_km = fp.site_m / 1000
-    count = _count(claim.lat, claim.lon, site_km, box, claim.start, claim.end, key)
+    count, used = _count(claim.lat, claim.lon, site_km, box, claim.start, claim.end, key, avail)
     base = []
     for k in range(1, BASELINE_YEARS + 1):
         s, e = _years_back(claim.start, k), _years_back(claim.end, k)
-        base.append(_count(claim.lat, claim.lon, site_km, box, s, e, key))
-    return from_counts(count, base)
+        c, u = _count(claim.lat, claim.lon, site_km, box, s, e, key, avail)
+        base.append(c)
+        used += u
+    ev = from_counts(count, base)
+    ev.details["products"] = sorted(set(used))
+    return ev

@@ -115,3 +115,34 @@ def test_sentinel1_flood_single_pass():
     assert e.usable and e.z > 3
     e2 = sentinel1.from_arrays([s1_stacks(rng, N, shift_site=-8, n_post=1)], ChangeType.DESTROYED, site, copies)
     assert not e2.usable   # other types still need two after-passes
+
+
+def test_alphaearth_years_for_late_events():
+    from datetime import date
+    from satcheck.claims import Claim
+    def c(d):
+        return Claim("x", "t", "destroyed", 47.1, 37.5, 0.1, d, d)
+    yrs = list(range(2017, 2026))
+    assert alphaearth.years_to_compare(c(date(2022, 3, 16)), yrs) == (2021, 2022)
+    assert alphaearth.years_to_compare(c(date(2022, 11, 5)), yrs) == (2021, 2023)
+    assert alphaearth.years_to_compare(c(date(2025, 11, 5)), yrs) == "late_in_year"
+    assert alphaearth.years_to_compare(c(date(2017, 3, 1)), yrs) == "year_not_available"
+
+
+def test_firms_rejects_non_csv_answers():
+    import pytest
+    with pytest.raises(firms.FirmsError):
+        firms.parse_csv("Invalid MAP_KEY.")
+    with pytest.raises(firms.FirmsError):
+        firms.parse_csv("")
+    df = firms.parse_csv("latitude,longitude,acq_date\n")
+    assert len(df) == 0
+
+
+def test_firms_uses_archive_then_near_real_time():
+    from datetime import date
+    avail = {"VIIRS_SNPP_SP": (date(2012, 1, 20), date(2026, 6, 30)),
+             "VIIRS_SNPP_NRT": (date(2026, 5, 1), date(2026, 12, 7))}
+    assert firms.product_for("VIIRS_SNPP", date(2023, 8, 1), avail) == "VIIRS_SNPP_SP"
+    assert firms.product_for("VIIRS_SNPP", date(2026, 11, 1), avail) == "VIIRS_SNPP_NRT"
+    assert firms.product_for("MODIS", date(2023, 8, 1), avail) is None

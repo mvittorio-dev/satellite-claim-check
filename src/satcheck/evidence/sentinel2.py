@@ -106,8 +106,10 @@ def _offset(catalogue: str, props: dict) -> float:
 
 
 def load_stack(lon: float, lat: float, half_width_m: float, start: date, end: date,
-               log=print) -> Stack | None:  # pragma: no cover - needs network
-    """Load all scenes over a square around (lon, lat) between two dates."""
+               log=print, catalogues: tuple[str, ...] | None = None
+               ) -> Stack | None:  # pragma: no cover - needs network
+    """Load all scenes over a square around (lon, lat) between two dates,
+    from the first catalogue (in ``catalogues`` order) that has any."""
     import odc.stac
     import pystac_client
     from pyproj import Transformer
@@ -119,7 +121,8 @@ def load_stack(lon: float, lat: float, half_width_m: float, start: date, end: da
     dlat = h / 111_320.0
     dlon = h / (111_320.0 * math.cos(math.radians(lat)))
     bbox = (lon - dlon, lat - dlat, lon + dlon, lat + dlat)
-    for name, cat in CATALOGUES.items():
+    for name in catalogues or tuple(CATALOGUES):
+        cat = CATALOGUES[name]
         modifier = None
         if name == "planetary-computer":
             import planetary_computer
@@ -155,18 +158,24 @@ def load_stack(lon: float, lat: float, half_width_m: float, start: date, end: da
 
 
 def evidence(claim: Claim) -> Evidence:  # pragma: no cover - needs network
+    """Before and after composites, both from the same catalogue (calibration and
+    processing differ between catalogues, so they are never mixed)."""
     fp = footprint(claim)
-    pre = load_stack(claim.lon, claim.lat, fp.half_width_m,
-                     claim.start - timedelta(days=PRE_DAYS), claim.start - timedelta(days=1))
-    post = load_stack(claim.lon, claim.lat, fp.half_width_m,
-                      claim.start, claim.end + timedelta(days=POST_DAYS_BY_TYPE[claim.change]))
-    if pre is None or post is None:
-        return Evidence("sentinel2", usable=False, reason="no_scenes")
-    before, after = composite(pre.bands, pre.clear), composite(post.bands, post.clear)
-    if before["red"].shape != after["red"].shape:
-        return Evidence("sentinel2", usable=False, reason="grid_mismatch")
-    site, copies = masks_xy(pre.x, pre.y, 0.0, 0.0, fp)
-    ev = from_arrays(before, after, claim.change, site, copies)
-    ev.details.update({"catalogue": pre.catalogue, "scenes_pre": len(pre.dates),
-                       "scenes_post": len(post.dates)})
-    return ev
+    windows = ((claim.start - timedelta(days=PRE_DAYS), claim.start - timedelta(days=1)),
+               (claim.start, claim.end + timedelta(days=POST_DAYS_BY_TYPE[claim.change])))
+    for name in CATALOGUES:
+        pre = load_stack(claim.lon, claim.lat, fp.half_width_m, *windows[0], catalogues=(name,))
+        if pre is None:
+            continue
+        post = load_stack(claim.lon, claim.lat, fp.half_width_m, *windows[1], catalogues=(name,))
+        if post is None:
+            continue
+        before, after = composite(pre.bands, pre.clear), composite(post.bands, post.clear)
+        if before["red"].shape != after["red"].shape:
+            return Evidence("sentinel2", usable=False, reason="grid_mismatch")
+        site, copies = masks_xy(pre.x, pre.y, 0.0, 0.0, fp)
+        ev = from_arrays(before, after, claim.change, site, copies)
+        ev.details.update({"catalogue": name, "scenes_pre": len(pre.dates),
+                           "scenes_post": len(post.dates)})
+        return ev
+    return Evidence("sentinel2", usable=False, reason="no_scenes")
