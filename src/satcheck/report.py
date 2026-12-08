@@ -35,6 +35,8 @@ SECTION = {
     Verdict.AREA_CHANGED: "The area changed; this site cannot be confirmed",
     Verdict.CANT_TELL: "Free satellite data cannot decide",
 }
+# Verdicts decided before any imagery is looked at: no source table
+NO_IMAGERY = ("below_resolution", "location_too_vague")
 CHANGE_WORD = {"destroyed": "destroyed", "burned": "burned", "flooded": "flooded",
                "built": "built", "untouched": "untouched"}
 
@@ -156,10 +158,11 @@ def write(claims: list[Claim], results: list[Result], out_dir: str | Path,
             if fig and Path(fig).exists():
                 rel = Path(fig).resolve().relative_to(out.resolve())
                 md += ["", f"![Evidence pictures for {_md_cell(c.claim_id)}]({rel.as_posix()})"]
-            md += ["", "| Source | Result | How unusual (z) | Raw change |",
-                   "|---|---|---|---|"]
-            for row in _source_rows(r, th):
-                md.append("| " + " | ".join(_md_cell(x) for x in row) + " |")
+            if r.reason not in NO_IMAGERY:
+                md += ["", "| Source | Result | How unusual (z) | Raw change |",
+                       "|---|---|---|---|"]
+                for row in _source_rows(r, th):
+                    md.append("| " + " | ".join(_md_cell(x) for x in row) + " |")
             md.append("")
     md += ["---", "", "How to read this: *z* says how far the site stands out from same-size "
            "patches around it (for fires: from the same weeks of earlier years); above 3 = "
@@ -219,11 +222,13 @@ img{max-width:100%;height:auto;margin:.6rem 0}.note{background:#f6f6f6;border-le
                 b64 = base64.b64encode(data).decode()
                 h.append(f"<img alt='Evidence pictures for {e(c.claim_id)}' "
                          f"src='data:{mime};base64,{b64}'>")
-            h.append("<table><tr><th>Source</th><th>Result</th><th>How unusual (z)</th>"
-                     "<th>Raw change</th></tr>")
-            for row in _source_rows(r, th):
-                h.append("<tr>" + "".join(f"<td>{e(x)}</td>" for x in row) + "</tr>")
-            h.append("</table></div>")
+            if r.reason not in NO_IMAGERY:
+                h.append("<table><tr><th>Source</th><th>Result</th><th>How unusual (z)</th>"
+                         "<th>Raw change</th></tr>")
+                for row in _source_rows(r, th):
+                    h.append("<tr>" + "".join(f"<td>{e(x)}</td>" for x in row) + "</tr>")
+                h.append("</table>")
+            h.append("</div>")
     h.append("<p class='muted'>z: how far the site stands out from same-size patches around it "
              "(for fires: from the same weeks of earlier years); above 3 = stands out. Raw change: size of the change on each source's own scale. "
              "Contains modified Copernicus Sentinel data; NASA FIRMS; AlphaEarth Foundations "

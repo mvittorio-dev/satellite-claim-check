@@ -67,3 +67,10 @@ def test_area_row_label():
     area = [r for r in res if r.claim_id == "area"][0]
     assert area.verdict is Verdict.AREA_CHANGED
     assert _source_rows(area, Thresholds())[0][1] == "large change in the area"
+
+
+def test_no_source_table_for_claims_rejected_before_imagery(tmp_path):
+    small = c("small", object_m2=15)
+    r = decide(small, [ev("sentinel1", 9, 9)])
+    md, htm = write([small], [r], tmp_path, today=date(2026, 12, 8))
+    assert "| Source |" not in md.read_text() and "<th>Source</th>" not in htm.read_text()

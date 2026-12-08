@@ -71,12 +71,6 @@
 
 47.0960, 37.5487 (within 0.05 km) · 2022-03-16 · claimed: destroyed
 
-| Source | Result | How unusual (z) | Raw change |
-|---|---|---|---|
-| radar (Sentinel-1) | large change in the area | 0.0 | 8.19 |
-| optical images (Sentinel-2) | quiet | 0.0 | 0.0447 |
-| yearly change (AlphaEarth) | site stands out | 3.1 | 0.0728 |
-
 ---
 
 How to read this: *z* says how far the site stands out from same-size patches around it (for fires: from the same weeks of earlier years); above 3 = stands out. *Raw change* is the size of the change on each source's own scale. Method: [protocol](https://github.com/mvittorio-dev/satellite-claim-check/blob/main/docs/protocol.md). Contains modified Copernicus Sentinel data; NASA FIRMS; AlphaEarth Foundations embeddings by Google and Google DeepMind (CC BY 4.0).
