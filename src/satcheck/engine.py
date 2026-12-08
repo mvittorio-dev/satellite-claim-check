@@ -15,7 +15,7 @@ from dataclasses import asdict
 from pathlib import Path
 
 from . import evidence as ev_mod
-from .claims import APPLICABLE, Claim
+from .claims import APPLICABLE, MAX_RADIUS_KM, MIN_OBJECT_M2, Claim
 from .verdict import Evidence, Result, Thresholds, decide
 
 
@@ -59,6 +59,12 @@ def gather(claim: Claim, root: Path, sources: tuple[str, ...] | None = None,
     ``log`` (e.g. ``print``) is called after each source with its outcome and
     time, so slow or failing sources show up in workflow logs."""
     import time
+    # Claims the verdict rules reject before looking at imagery need no downloads
+    if claim.radius_km > MAX_RADIUS_KM or (claim.object_m2 is not None
+                                          and claim.object_m2 < MIN_OBJECT_M2):
+        if log:
+            log(f"{claim.claim_id}: skipped (place too vague or object too small)")
+        return []
     out = []
     for name in APPLICABLE[claim.change]:
         if sources and name not in sources:

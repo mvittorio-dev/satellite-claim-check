@@ -17,6 +17,16 @@ It is a triage tool for fact-checkers, analysts and researchers. It ranks claims
 
 ---
 
+## For fact-checkers: the triage report
+
+Give the tool a list of claims and it writes a ranked report: claims the satellites **contradict** come first (the ones most worth checking), then supported, then "area changed", then "can't tell". Each claim gets its before/after pictures, a change map, a one-sentence reason and a table of what each source saw.
+
+**[See the example report](reports/demo/report.md)** (four claims: a destroyed theatre, a flooded town, a wildfire and an object too small to see). The same report as one self-contained file to download and share: [report.html](reports/demo/report.html).
+
+```bash
+satcheck report my_claims.jsonl --out reports/my-check --draw
+```
+
 ## A real case: the Mariupol Drama Theatre
 
 **The claim.** On 16 March 2022 an air strike destroyed the Donetsk Regional Academic Drama Theatre in Mariupol, Ukraine, where hundreds of civilians were sheltering. Amnesty International documented the attack ([report EUR 50/5713/2022](https://www.amnesty.org/en/documents/eur50/5713/2022/en/)). In the tool, the claim is one line: a point (47.0960 N, 37.5487 E, from Amnesty's satellite image caption), a date, the type *destroyed* and an approximate building size.
@@ -136,6 +146,7 @@ satcheck score  data/claims/examples.jsonl
 Sentinel-1 and Sentinel-2 come from public catalogues (Microsoft Planetary Computer and Element 84 Earth Search). FIRMS needs a free key in `FIRMS_MAP_KEY`. In this repository the GitHub Actions workflows do the downloading:
 
 - `evidence`: gathers evidence for a claims file and opens a pull request with the results;
+- `report`: gathers evidence for claims files, draws the pictures and writes a triage report;
 - `figures`: redraws the pictures on this page;
 - `probe`: checks that every data source answers.
 
@@ -145,6 +156,8 @@ src/satcheck/
   evidence/      sentinel1, sentinel2, firms, alphaearth
   stats.py       radar test, patch comparison, indices
   verdict.py     the fixed decision rules
+  report.py      ranked triage report (Markdown + self-contained HTML)
+  figures.py     before/after pictures and change maps
   scoring.py     benchmark rates with 95% intervals
   controls.py    shifted-place and shifted-date negative controls
 docs/protocol.md benchmark protocol (pre-registration style)

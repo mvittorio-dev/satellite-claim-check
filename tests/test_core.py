@@ -308,3 +308,10 @@ def test_after_window_starts_after_the_event():
     assert after_window(fire) == (d(2021, 8, 13), d(2021, 9, 12))
     flood = claim("flooded", start=d(2023, 6, 6), end=d(2023, 6, 10))
     assert after_window(flood) == (d(2023, 6, 6), d(2023, 6, 16))
+
+
+def test_gather_skips_claims_rejected_before_imagery(tmp_path, monkeypatch):
+    from satcheck import engine
+    monkeypatch.setattr(engine.ev_mod, "get", lambda name: (_ for _ in ()).throw(AssertionError))
+    assert engine.gather(claim(object_m2=15), tmp_path) == []
+    assert engine.gather(claim(radius_km=8), tmp_path) == []
