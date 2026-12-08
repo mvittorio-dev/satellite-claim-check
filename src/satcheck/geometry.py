@@ -53,6 +53,22 @@ class Footprint:
                 for i in range(k)]
 
 
+MAX_GRID_PX = 1000     # pixels across the loaded window, to bound memory and time
+
+
+def resolution_m(fp: Footprint, base_m: float = 10.0, max_px: int = MAX_GRID_PX) -> float:
+    """Pixel size for loading imagery: 10 m unless the window would be wider
+    than ``max_px`` pixels, then doubled until it fits (20 m, 40 m, ...).
+
+    A 5 km site with its comparison patches spans about 32 km: at 10 m that is
+    3,200 x 3,200 pixels per image, too much for a year of radar passes.
+    """
+    r = base_m
+    while 2 * fp.half_width_m / r > max_px:
+        r *= 2
+    return r
+
+
 def footprint(claim: Claim) -> Footprint:
     """Site radius = the larger of the geocoding uncertainty and the object's own size."""
     obj = math.sqrt(claim.object_m2 / math.pi) if claim.object_m2 else 0.0

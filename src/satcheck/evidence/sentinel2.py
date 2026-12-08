@@ -21,7 +21,7 @@ from datetime import date, timedelta
 import numpy as np
 
 from ..claims import POST_EXTRA_DAYS as POST_DAYS_BY_TYPE, ChangeType, Claim
-from ..geometry import footprint, masks_xy, utm_epsg
+from ..geometry import footprint, masks_xy, resolution_m, utm_epsg
 from ..stats import nbr, ndwi, site_z
 from ..verdict import Evidence
 
@@ -106,8 +106,8 @@ def _offset(catalogue: str, props: dict) -> float:
 
 
 def load_stack(lon: float, lat: float, half_width_m: float, start: date, end: date,
-               log=print, catalogues: tuple[str, ...] | None = None
-               ) -> Stack | None:  # pragma: no cover - needs network
+               log=print, catalogues: tuple[str, ...] | None = None,
+               resolution: float = 10.0) -> Stack | None:  # pragma: no cover - needs network
     """Load all scenes over a square around (lon, lat) between two dates,
     from the first catalogue (in ``catalogues`` order) that has any."""
     import odc.stac
@@ -139,7 +139,7 @@ def load_stack(lon: float, lat: float, half_width_m: float, start: date, end: da
             continue
         b = cat["bands"]
         ds = odc.stac.load(items, bands=list(b.values()), crs=f"EPSG:{epsg}",
-                           resolution=10, x=(cx - h, cx + h), y=(cy - h, cy + h),
+                           resolution=resolution, x=(cx - h, cx + h), y=(cy - h, cy + h),
                            groupby="solar_day")
         day_offset = {}
         for it in items:
@@ -164,10 +164,13 @@ def evidence(claim: Claim) -> Evidence:  # pragma: no cover - needs network
     windows = ((claim.start - timedelta(days=PRE_DAYS), claim.start - timedelta(days=1)),
                (claim.start, claim.end + timedelta(days=POST_DAYS_BY_TYPE[claim.change])))
     for name in CATALOGUES:
-        pre = load_stack(claim.lon, claim.lat, fp.half_width_m, *windows[0], catalogues=(name,))
+        res = resolution_m(fp)
+        pre = load_stack(claim.lon, claim.lat, fp.half_width_m, *windows[0],
+                         catalogues=(name,), resolution=res)
         if pre is None:
             continue
-        post = load_stack(claim.lon, claim.lat, fp.half_width_m, *windows[1], catalogues=(name,))
+        post = load_stack(claim.lon, claim.lat, fp.half_width_m, *windows[1],
+                          catalogues=(name,), resolution=res)
         if post is None:
             continue
         before, after = composite(pre.bands, pre.clear), composite(post.bands, post.clear)
@@ -176,6 +179,6 @@ def evidence(claim: Claim) -> Evidence:  # pragma: no cover - needs network
         site, copies = masks_xy(pre.x, pre.y, 0.0, 0.0, fp)
         ev = from_arrays(before, after, claim.change, site, copies)
         ev.details.update({"catalogue": name, "scenes_pre": len(pre.dates),
-                           "scenes_post": len(post.dates)})
+                           "scenes_post": len(post.dates), "resolution_m": res})
         return ev
     return Evidence("sentinel2", usable=False, reason="no_scenes")

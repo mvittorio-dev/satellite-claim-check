@@ -49,7 +49,8 @@ def main(argv: list[str] | None = None) -> None:
     if a.cmd == "gather":
         srcs = tuple(x for x in a.sources.split(",") if x) or None
         for cl in claims:
-            evs = gather(cl, Path(a.cache), srcs, a.refresh)
+            evs = gather(cl, Path(a.cache), srcs, a.refresh,
+                         log=lambda m: print(m, flush=True))
             print(cl.claim_id, " ".join(f"{e.source}:{'ok' if e.usable else e.reason}" for e in evs))
 
     elif a.cmd == "score":

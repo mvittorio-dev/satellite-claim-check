@@ -20,7 +20,7 @@ from .verdict import Evidence, Result, Thresholds, decide
 
 
 # Bump when a source's method changes, so cached evidence is refetched.
-METHOD_VERSION = "2026-12-08"
+METHOD_VERSION = "2026-12-08b"
 
 
 def fingerprint(claim: Claim, source: str) -> str:
@@ -53,8 +53,12 @@ def cache_path(root: Path, claim_id: str, source: str) -> Path:
 
 
 def gather(claim: Claim, root: Path, sources: tuple[str, ...] | None = None,
-           refresh: bool = False) -> list[Evidence]:
-    """Evidence for one claim from every applicable source, using the cache."""
+           refresh: bool = False, log=None) -> list[Evidence]:
+    """Evidence for one claim from every applicable source, using the cache.
+
+    ``log`` (e.g. ``print``) is called after each source with its outcome and
+    time, so slow or failing sources show up in workflow logs."""
+    import time
     out = []
     for name in APPLICABLE[claim.change]:
         if sources and name not in sources:
@@ -68,12 +72,16 @@ def gather(claim: Claim, root: Path, sources: tuple[str, ...] | None = None,
             if raw.get("fingerprint") == fp and not cached.reason.startswith("error:"):
                 out.append(cached)
                 continue
+        t0 = time.time()
         try:
             e = ev_mod.get(name).evidence(claim)
         except Exception as exc:  # record the failure as unusable evidence
             e = Evidence(name, usable=False, reason=f"error:{type(exc).__name__}",
                          details={"message": str(exc)[:500],
                                   "trace": traceback.format_exc(limit=3)[-1500:]})
+        if log:
+            state = f"z={e.z:.2f} raw={e.absolute:.3g}" if e.usable else e.reason
+            log(f"{claim.claim_id} {name}: {state} ({time.time() - t0:.0f} s)")
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(json.dumps(_ev_to_json(e, fp), indent=1, default=str))
         out.append(e)

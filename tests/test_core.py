@@ -282,3 +282,10 @@ def test_explain_lists_why_no_source_was_usable():
 def test_shipped_thresholds_file_loads():
     th = Thresholds.from_toml("config/thresholds.toml")
     assert th.abs_hi["sentinel1"] == 3.3 and th.abs_lo["sentinel1"] < th.abs_hi["sentinel1"]
+
+
+def test_resolution_coarsens_only_for_large_sites():
+    from satcheck.geometry import resolution_m
+    assert resolution_m(footprint(claim(radius_km=0.05))) == 10
+    assert resolution_m(footprint(claim(radius_km=1.5))) == 20
+    assert resolution_m(footprint(claim(radius_km=5.0))) == 40

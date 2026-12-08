@@ -17,7 +17,7 @@ from datetime import timedelta
 import numpy as np
 
 from ..claims import POST_EXTRA_DAYS as POST_DAYS_BY_TYPE, ChangeType, Claim
-from ..geometry import footprint, masks_xy, utm_epsg
+from ..geometry import footprint, masks_xy, resolution_m, utm_epsg
 from ..stats import anomaly_z, site_z, welch_t
 from ..verdict import Evidence
 
@@ -72,7 +72,8 @@ def from_arrays(by_orbit: list[tuple[dict, dict]], change: ChangeType,
         return Evidence("sentinel1", usable=False, reason="no_valid_pixels")
     return Evidence("sentinel1", z=site_z(t, site, copies),
                     absolute=float(np.percentile(s, 90)), usable=True,
-                    details={"orbits_used": len(stats), "counts": counts})
+                    details={"orbits_used": len(stats), "counts": counts,
+                             "site_pixels": int(s.size)})
 
 
 def _load(claim: Claim):  # pragma: no cover - needs network (runs in Actions)
@@ -103,8 +104,8 @@ def _load(claim: Claim):  # pragma: no cover - needs network (runs in Actions)
         # Load each relative orbit on its own so passes with different look
         # geometry are never merged; same grid for all orbits.
         ds = odc.stac.load(orbit_items, bands=["vv", "vh"], crs=f"EPSG:{epsg}",
-                           resolution=10, x=(cx - h, cx + h), y=(cy - h, cy + h),
-                           groupby="solar_day")
+                           resolution=resolution_m(fp), x=(cx - h, cx + h),
+                           y=(cy - h, cy + h), groupby="solar_day", dtype="float32")
         if site is None:
             site, copies = masks_xy(ds.x.values, ds.y.values, cx, cy, fp)
             grid = (ds.x.values - cx, ds.y.values - cy)

@@ -57,6 +57,8 @@ Labels are assigned by Michele Vittorio. A second annotator (to be named before 
 - **FIRMS:** count of VIIRS (Suomi NPP) and MODIS detections within the site in the window, compared with the same calendar window in the previous three years. For each sensor and day the standard-processing archive is used where it exists, otherwise the near-real-time product (recent months). An answer that is not a detections table (bad key, rate limit) is an error, never zero fires.
 - **AlphaEarth:** cosine distance between annual embeddings, standardised the same way. The year before the event is compared with the event year if the event falls in January–June, otherwise with the following year (an annual layer for a late event is mostly pre-event imagery). If that layer is not yet published, the source is unusable (`late_in_year`). Used only for `built` and `destroyed`.
 
+**Grid.** Imagery is loaded at 10 m, except where the site and its comparison patches span more than 10 km; the pixel size is then doubled until the window is at most 1,000 pixels wide (20 m for a 1.5 km site, 40 m for a 5 km site). This bounds memory and run time and affects site and patches alike.
+
 **Caching.** Evidence is cached per claim and source with a fingerprint of the claim (place, radius, window, type, object size) and a method version. Scoring treats any mismatch as unusable (`stale_cache`), so edited claims or changed methods never reuse old results.
 
 **Fusion.** For each claim type a source is *applicable* if it can carry that signal, and *usable* if its quality flag passes. Each usable source gives a z-score (how far the site stands out from its comparison patches) and a raw change on a fixed scale.
