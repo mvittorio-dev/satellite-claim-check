@@ -20,7 +20,7 @@ from datetime import date, timedelta
 
 import numpy as np
 
-from ..claims import POST_EXTRA_DAYS as POST_DAYS_BY_TYPE, ChangeType, Claim
+from ..claims import ChangeType, Claim, after_window
 from ..geometry import footprint, masks_xy, resolution_m, utm_epsg
 from ..stats import nbr, ndwi, site_z
 from ..verdict import Evidence
@@ -162,7 +162,7 @@ def evidence(claim: Claim) -> Evidence:  # pragma: no cover - needs network
     processing differ between catalogues, so they are never mixed)."""
     fp = footprint(claim)
     windows = ((claim.start - timedelta(days=PRE_DAYS), claim.start - timedelta(days=1)),
-               (claim.start, claim.end + timedelta(days=POST_DAYS_BY_TYPE[claim.change])))
+               after_window(claim))
     for name in CATALOGUES:
         res = resolution_m(fp)
         pre = load_stack(claim.lon, claim.lat, fp.half_width_m, *windows[0],

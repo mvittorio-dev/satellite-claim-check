@@ -7,7 +7,7 @@ on:
     inputs:
       claims:
         description: "Claims files, space-separated"
-        default: "data/claims/examples.jsonl data/claims/smoke.jsonl"
+        default: "data/claims/examples.jsonl"
       name:
         description: "Report folder name under reports/"
         default: "demo"

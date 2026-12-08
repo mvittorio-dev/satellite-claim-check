@@ -81,6 +81,22 @@ def _meta(c: Claim) -> str:
             f"claimed: {CHANGE_WORD[c.change.value]}")
 
 
+def _embeddable(png: Path, max_width: int = 1400) -> tuple[str, bytes]:
+    """JPEG copy of a figure for embedding (keeps the HTML small enough to email)."""
+    try:
+        import io
+
+        from PIL import Image
+        im = Image.open(png).convert("RGB")
+        if im.width > max_width:
+            im = im.resize((max_width, round(im.height * max_width / im.width)))
+        buf = io.BytesIO()
+        im.save(buf, "JPEG", quality=80, optimize=True)
+        return "image/jpeg", buf.getvalue()
+    except Exception:   # not a readable image (or no Pillow): embed as is
+        return "image/png", png.read_bytes()
+
+
 def _md_cell(s: str) -> str:
     return s.replace("|", "\\|").replace("\n", " ")
 
@@ -199,9 +215,10 @@ img{max-width:100%;height:auto;margin:.6rem 0}.note{background:#f6f6f6;border-le
             h.append("</p>")
             fig = figures.get(c.claim_id)
             if fig and Path(fig).exists():
-                b64 = base64.b64encode(Path(fig).read_bytes()).decode()
+                mime, data = _embeddable(Path(fig))
+                b64 = base64.b64encode(data).decode()
                 h.append(f"<img alt='Evidence pictures for {e(c.claim_id)}' "
-                         f"src='data:image/png;base64,{b64}'>")
+                         f"src='data:{mime};base64,{b64}'>")
             h.append("<table><tr><th>Source</th><th>Result</th><th>How unusual (z)</th>"
                      "<th>Raw change</th></tr>")
             for row in _source_rows(r, th):

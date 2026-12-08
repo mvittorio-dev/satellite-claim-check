@@ -60,9 +60,11 @@ def main(argv: list[str] | None = None) -> None:
         res = verdicts(claims, Path(a.cache), th)
         out = Path(a.out)
         figs = {}
+        no_imagery = {r.claim_id for r in res
+                      if r.reason in ("below_resolution", "location_too_vague")}
         for cl in claims:
             png = out / "figures" / f"{cl.claim_id}.png"
-            if a.draw and not png.exists():
+            if a.draw and not png.exists() and cl.claim_id not in no_imagery:
                 from .figures import case_figure
                 try:
                     case_figure(cl, png, log=lambda m, i=cl.claim_id: print(f"[{i}] {m}", flush=True))

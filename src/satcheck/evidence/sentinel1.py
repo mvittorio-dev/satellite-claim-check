@@ -16,7 +16,7 @@ from datetime import timedelta
 
 import numpy as np
 
-from ..claims import POST_EXTRA_DAYS as POST_DAYS_BY_TYPE, ChangeType, Claim
+from ..claims import ChangeType, Claim, after_window
 from ..geometry import footprint, masks_xy, resolution_m, utm_epsg
 from ..stats import anomaly_z, site_z, welch_t
 from ..verdict import Evidence
@@ -86,7 +86,7 @@ def _load(claim: Claim):  # pragma: no cover - needs network (runs in Actions)
 
     fp = footprint(claim)
     pre_start = claim.start - timedelta(days=PRE_DAYS)
-    post_end = claim.end + timedelta(days=POST_DAYS_BY_TYPE[claim.change])
+    post_start, post_end = after_window(claim)
     epsg = utm_epsg(claim.lon, claim.lat)
     cx, cy = Transformer.from_crs(4326, epsg, always_xy=True).transform(claim.lon, claim.lat)
     h = fp.half_width_m
@@ -111,7 +111,8 @@ def _load(claim: Claim):  # pragma: no cover - needs network (runs in Actions)
             grid = (ds.x.values - cx, ds.y.values - cy)
         when = ds.time.values.astype("datetime64[D]")
         pre = {p: to_db(ds[p].values[when < start]) for p in ("vv", "vh")}
-        post = {p: to_db(ds[p].values[when >= start]) for p in ("vv", "vh")}
+        after = (when >= np.datetime64(post_start)) & (when <= np.datetime64(post_end))
+        post = {p: to_db(ds[p].values[after]) for p in ("vv", "vh")}
         by_orbit.append((pre, post))
     return by_orbit, site, copies, grid
 

@@ -299,3 +299,12 @@ def test_explain_fire_compares_with_earlier_years():
     both = decide(claim("burned"), [ev("firms", 40, 433), ev("sentinel2", 4.0, 0.86)])
     assert explain(both).startswith("Supported. In optical images (Sentinel-2), the site changes")
     assert "earlier years (NASA FIRMS)." in explain(both)
+
+
+def test_after_window_starts_after_the_event():
+    from datetime import date as d
+    from satcheck.claims import after_window
+    fire = claim("burned", start=d(2021, 8, 3), end=d(2021, 8, 13))
+    assert after_window(fire) == (d(2021, 8, 13), d(2021, 9, 12))
+    flood = claim("flooded", start=d(2023, 6, 6), end=d(2023, 6, 10))
+    assert after_window(flood) == (d(2023, 6, 6), d(2023, 6, 16))

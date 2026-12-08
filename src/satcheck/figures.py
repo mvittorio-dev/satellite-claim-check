@@ -19,7 +19,7 @@ from pathlib import Path
 
 import numpy as np
 
-from .claims import ChangeType, Claim
+from .claims import ChangeType, Claim, after_window
 from .evidence import alphaearth, sentinel1, sentinel2
 from .geometry import Footprint, bbox_lonlat, footprint
 from .stats import cosine_distance, nbr
@@ -148,7 +148,8 @@ def case_figure(claim: Claim, out_path: str | Path, log=print) -> dict:
                                claim.start - timedelta(days=1), log, resolution=res)
     post = None
     if pre is not None:
-        post = sentinel2.load_stack(claim.lon, claim.lat, half, claim.start,
+        first, _ = after_window(claim)
+        post = sentinel2.load_stack(claim.lon, claim.lat, half, first,
                                     claim.end + timedelta(days=post_days), log,
                                     catalogues=(pre.catalogue,), resolution=res)
     panels = []
@@ -168,6 +169,8 @@ def case_figure(claim: Claim, out_path: str | Path, log=print) -> dict:
         if claim.change is ChangeType.BURNED:
             dnbr = (nbr(pre.bands["nir"][i], pre.bands["swir22"][i])
                     - nbr(post.bands["nir"][j], post.bands["swir22"][j]))
+            # The burn index means nothing over water: mask dark-NIR pixels
+            dnbr[(pre.bands["nir"][i] < 0.08) | (post.bands["nir"][j] < 0.08)] = np.nan
             panels.append(("dnbr", dnbr, (pre.x, pre.y), "Burn severity (dNBR), Sentinel-2"))
     try:
         rm = radar_map(claim, log)
@@ -203,6 +206,7 @@ def case_figure(claim: Claim, out_path: str | Path, log=print) -> dict:
             scalebar(ax, half)
             continue
         view = half if kind == "dnbr" else fp.ring_out_m * 1.05
+        blues.set_bad("#e6e6e6")   # masked (e.g. water in the burn map): light grey
         im = ax.imshow(np.clip(arr, 0, None), extent=extent(grid), cmap=blues, vmin=0,
                        vmax=vmax[kind], interpolation="nearest")
         style(ax, view, title)
@@ -215,12 +219,14 @@ def case_figure(claim: Claim, out_path: str | Path, log=print) -> dict:
     year = claim.start.year
     credit = ("Orange circle: claimed site. Dashed circles: same-size comparison patches. "
               f"Contains modified Copernicus Sentinel data {year - 1}-{year}.")
+    if any(p[0] == "dnbr" for p in panels):
+        credit += " Grey in the burn map: water, masked."
     if any(p[0] == "aef" for p in panels):
         credit += " AlphaEarth Foundations embeddings: Google and Google DeepMind (CC BY 4.0)."
     fig.text(0.0, -0.02, credit, fontsize=7, color=TEXT2, ha="left")
     out_path = Path(out_path)
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    fig.savefig(out_path, dpi=150, bbox_inches="tight", facecolor="white")
+    fig.savefig(out_path, dpi=110, bbox_inches="tight", facecolor="white")
     plt.close(fig)
     log(f"wrote {out_path}")
     return info

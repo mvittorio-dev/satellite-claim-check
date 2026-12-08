@@ -44,6 +44,18 @@ POST_EXTRA_DAYS: dict[ChangeType, int] = {
     ChangeType.BUILT: 30, ChangeType.UNTOUCHED: 30,
 }
 
+def after_window(claim: "Claim") -> tuple[date, date]:
+    """Dates whose images count as "after" the claimed event.
+
+    Floods: from the start of the window (the peak is during it). Everything
+    else: from the last day of the window, so images taken while a fire was
+    still spreading or before a strike are not counted as "after".
+    """
+    from datetime import timedelta
+    first = claim.start if claim.change is ChangeType.FLOODED else claim.end
+    return first, claim.end + timedelta(days=POST_EXTRA_DAYS[claim.change])
+
+
 MAX_RADIUS_KM = 5.0          # protocol: vaguer places are "can't tell"
 MAX_WINDOW_DAYS = 31         # protocol inclusion rule
 MIN_OBJECT_M2 = 400.0        # four Sentinel-2 pixels

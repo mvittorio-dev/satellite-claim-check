@@ -20,7 +20,7 @@ from .verdict import Evidence, Result, Thresholds, decide
 
 
 # Bump when a source's method changes, so cached evidence is refetched.
-METHOD_VERSION = "2026-12-08b"
+METHOD_VERSION = "2026-12-08c"
 
 
 def fingerprint(claim: Claim, source: str) -> str:
