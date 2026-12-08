@@ -19,17 +19,19 @@
       52,
       2
      ]
-    ]
+    ],
+    "site_pixels": 312
    },
    "sentinel2": {
-    "z": 0.19,
-    "absolute": 0.055,
+    "z": -0.01,
+    "absolute": 0.045,
     "usable": true,
     "reason": "",
     "site_missing_fraction": 0.0,
     "catalogue": "planetary-computer",
     "scenes_pre": 5,
-    "scenes_post": 1
+    "scenes_post": 4,
+    "resolution_m": 10.0
    },
    "alphaearth": {
     "z": 3.07,
@@ -56,8 +58,8 @@
   "explanation": "Area changed, site not confirmed. In radar (Sentinel-1), the wider area clearly changed, but the site does not stand out from its surroundings, so this specific place cannot be confirmed.",
   "evidence": {
    "sentinel1": {
-    "z": -0.42,
-    "absolute": 3.93,
+    "z": -0.83,
+    "absolute": 3.808,
     "usable": true,
     "reason": "",
     "orbits_used": 4,
@@ -78,7 +80,8 @@
       30,
       1
      ]
-    ]
+    ],
+    "site_pixels": 17656
    },
    "sentinel2": {
     "z": null,
@@ -88,7 +91,8 @@
     "site_missing_fraction": 0.413,
     "catalogue": "earth-search",
     "scenes_pre": 12,
-    "scenes_post": 2
+    "scenes_post": 2,
+    "resolution_m": 20.0
    }
   },
   "photos": {
@@ -117,17 +121,19 @@
       52,
       2
      ]
-    ]
+    ],
+    "site_pixels": 312
    },
    "sentinel2": {
-    "z": 0.19,
-    "absolute": 0.055,
+    "z": -0.01,
+    "absolute": 0.045,
     "usable": true,
     "reason": "",
     "site_missing_fraction": 0.0,
     "catalogue": "planetary-computer",
     "scenes_pre": 5,
-    "scenes_post": 1
+    "scenes_post": 4,
+    "resolution_m": 10.0
    },
    "alphaearth": {
     "z": 3.07,

@@ -46,7 +46,7 @@ It is a triage tool for fact-checkers, analysts and researchers. It ranks claims
 2. **After, 18 June 2023**, the first mostly cloud-free image: dark, waterlogged ground south of the town and across the plain. Clouds hid the peak of the flood from optical satellites.
 3. **Radar change** in the first days after the breach (one pass on each of four tracks), compared with each pixel's own history over the previous year. Change shows up across the whole plain and inside the town.
 
-**Verdict: area changed, site not confirmed.** The radar change is large (3.9 on the scale where 3.3 is the usual damage threshold), but the town changed about as much as the flooded land around it, and the optical view was 41% cloud. So the tool confirms a flood across the area without claiming it can single out the town.
+**Verdict: area changed, site not confirmed.** The radar change is large (3.8 on the scale where 3.3 is the usual damage threshold), but the town changed about as much as the flooded land around it, and the optical view was 41% cloud. So the tool confirms a flood across the area without claiming it can single out the town.
 
 **What this case teaches.**
 - *Floods look different in towns.* Open water darkens radar, but flooded streets often brighten it, because the signal bounces off the water and then off walls. The tool counts radar change in both directions for flood claims. A darkening-only test, tried first, saw nothing in the town.
@@ -92,6 +92,7 @@ Example output for a list of claims:
 
 ```
 mariupol-theatre: Supported. In yearly change (AlphaEarth), the site changes more than the area around it.
+evia-fire:        Supported. Far more fires were detected at the site than in the same weeks of earlier years (NASA FIRMS).
 single-vehicle:   Can't tell. The object is too small for free 10 m satellite images.
 ```
 

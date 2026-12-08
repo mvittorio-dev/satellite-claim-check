@@ -8,6 +8,8 @@
   "site_missing_fraction": 0.413,
   "catalogue": "earth-search",
   "scenes_pre": 12,
-  "scenes_post": 2
- }
+  "scenes_post": 2,
+  "resolution_m": 20.0
+ },
+ "fingerprint": "760eb40cfb4361e0"
 }
