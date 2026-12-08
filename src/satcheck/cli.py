@@ -11,6 +11,7 @@ from .claims import Truth, load_claims, save_claims
 from .controls import shift_date, shift_place
 from .engine import gather, verdicts
 from .scoring import cant_tell_reasons, score, score_by_pool, table
+from .report import write as write_report
 from .verdict import Thresholds, explain
 
 DEFAULT_THRESHOLDS = Path("config/thresholds.toml")
@@ -38,12 +39,40 @@ def main(argv: list[str] | None = None) -> None:
     s.add_argument("--only", default="", help="restrict sources, e.g. sentinel2")
     s.add_argument("--out", default="")
 
+    r = sub.add_parser("report", help="ranked triage report (Markdown + self-contained HTML)")
+    r.add_argument("claims", nargs="+", help="one or more claims files")
+    r.add_argument("--cache", default="data/evidence")
+    r.add_argument("--thresholds")
+    r.add_argument("--out", required=True, help="output folder, e.g. reports/demo")
+    r.add_argument("--title", default="Satellite claim check")
+    r.add_argument("--draw", action="store_true",
+                   help="draw evidence pictures (needs the eo extra and network)")
+
     c = sub.add_parser("controls", help="write shifted-place and shifted-date controls")
     c.add_argument("claims")
     c.add_argument("--out", required=True)
     c.add_argument("--seed", type=int, default=20261206)
 
     a = ap.parse_args(argv)
+    if a.cmd == "report":
+        claims = [c for f in a.claims for c in load_claims(f)]
+        th = _thresholds(a.thresholds)
+        res = verdicts(claims, Path(a.cache), th)
+        out = Path(a.out)
+        figs = {}
+        for cl in claims:
+            png = out / "figures" / f"{cl.claim_id}.png"
+            if a.draw and not png.exists():
+                from .figures import case_figure
+                try:
+                    case_figure(cl, png, log=lambda m, i=cl.claim_id: print(f"[{i}] {m}", flush=True))
+                except Exception as exc:  # pictures are a bonus; never lose the report
+                    print(f"[{cl.claim_id}] figure failed: {type(exc).__name__}: {exc}", flush=True)
+            if png.exists():
+                figs[cl.claim_id] = png
+        md, htm = write_report(claims, res, out, figs, a.title, th)
+        print(f"wrote {md} and {htm} ({len(figs)} of {len(claims)} claims with pictures)")
+        return
     claims = load_claims(a.claims)
 
     if a.cmd == "gather":

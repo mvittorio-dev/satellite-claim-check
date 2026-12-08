@@ -1,0 +1,52 @@
+name: report
+# Gather evidence for one or more claims files, draw the pictures and write a
+# ranked triage report (reports/<name>/report.md and report.html), then open
+# a pull request with it.
+on:
+  workflow_dispatch:
+    inputs:
+      claims:
+        description: "Claims files, space-separated"
+        default: "data/claims/examples.jsonl data/claims/smoke.jsonl"
+      name:
+        description: "Report folder name under reports/"
+        default: "demo"
+      title:
+        description: "Report title"
+        default: "Satellite claim check: demonstration"
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[eo]"
+      - name: Gather evidence
+        env:
+          FIRMS_MAP_KEY: ${{ secrets.FIRMS_MAP_KEY }}
+        run: for f in ${{ inputs.claims }}; do satcheck gather "$f"; done | tee gather.log
+      - name: Write report
+        run: |
+          rm -rf "reports/${{ inputs.name }}"
+          satcheck report ${{ inputs.claims }} --out "reports/${{ inputs.name }}" \
+            --title "${{ inputs.title }}" --draw | tee report.log
+      - name: Open pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          branch="report-${{ inputs.name }}-$(date +%Y%m%d-%H%M%S)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add "reports/${{ inputs.name }}" data/evidence
+          git diff --cached --quiet && { echo "nothing new"; exit 0; }
+          git commit -m "Triage report: ${{ inputs.name }}"
+          git push origin "$branch"
+          { echo '```'; tail -30 gather.log; tail -5 report.log; echo '```'; } > body.md
+          gh pr create --title "Triage report: ${{ inputs.name }}" --body-file body.md
