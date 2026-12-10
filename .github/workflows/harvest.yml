@@ -1,0 +1,43 @@
+name: harvest
+# Harvest candidate claims from public sources (raw answers kept for
+# provenance) and open a pull request with them.
+on:
+  workflow_dispatch:
+    inputs:
+      source:
+        description: "Which source"
+        type: choice
+        options: [ems]
+        default: ems
+      limit:
+        description: "Stop after N records (0 = all; use a small number to test)"
+        default: "0"
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  harvest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Harvest
+        run: python scripts/harvest_${{ inputs.source }}.py --limit ${{ inputs.limit }} | tee harvest.log
+      - name: Open pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          branch="harvest-${{ inputs.source }}-$(date +%Y%m%d-%H%M%S)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add data/raw data/screening
+          git diff --cached --quiet && { echo "nothing new"; exit 0; }
+          git commit -m "Harvest: ${{ inputs.source }}"
+          git push origin "$branch"
+          { echo '```'; tail -30 harvest.log; echo '```'; } > body.md
+          gh pr create --title "Harvest: ${{ inputs.source }}" --body-file body.md
