@@ -4,17 +4,17 @@
  "2_first_finished_delineation_with_polygons": 454,
  "3a_post_event_image_listed": 428,
  "3b_independent_of_sentinel_1_2": 269,
- "4_event_from_2023_03_01": 269,
- "5a_activations": 129,
- "5b_activations_with_an_area_that_fits": 84,
+ "4_event_2023_03_01_to_2026_10_31": 268,
+ "5a_activations": 128,
+ "5b_activations_with_an_area_that_fits": 83,
  "5_failed_download": [],
  "6_by_hazard_and_period": {
   "Flood/dev": 15,
-  "Flood/heldout": 11,
+  "Flood/heldout": 10,
   "Wildfire/dev": 27,
   "Wildfire/heldout": 31
  },
- "7_sampled_at_most_40_per_cell": 84,
+ "7_sampled_at_most_40_per_cell": 83,
  "final_dev": {
   "claims": 42,
   "by_hazard": {
@@ -24,12 +24,12 @@
   "sha256": "fc6fc8e97b9f6a0cd7be69da712f05682050ad337736686efc4b28fc5d003d44"
  },
  "final_heldout": {
-  "claims": 42,
+  "claims": 41,
   "by_hazard": {
-   "Flood": 11,
+   "Flood": 10,
    "Wildfire": 31
   },
-  "sha256": "14ff89e2fe08317566aaa5256b9e84b202a00ca457d5d5df04478df6a8896f98"
+  "sha256": "8b27a57f3d227ff14a0e6443532097f226a8f27b6bbc384b9f38212da393dc9e"
  },
  "seed": 20261209,
  "site_radius_m": 250.0,
