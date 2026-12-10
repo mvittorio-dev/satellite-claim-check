@@ -12,7 +12,8 @@ Rules, applied in this order (counts after each step go to the flow table):
 6. Period by event date: development before 1 January 2025, held-out after.
 7. At most 40 claims per hazard and period, chosen at random (same seed).
 8. The claimed site is a 500 m circle wholly inside the largest mapped
-   polygon: its centre is a point of that polygon shrunk inwards by 500 m.
+   polygon: its centre is a point of that polygon (simplified to 25 m)
+   shrunk inwards by 525 m.
    Areas whose largest polygon cannot hold such a circle are excluded.
 
 Claim window: from the event date to the first post-event image of the map
@@ -40,6 +41,7 @@ csv.field_size_limit(sys.maxsize)   # AOI outlines can be very long
 
 SEED = 20261209
 SITE_M = 500.0
+SIMPLIFY_M = 25.0
 PER_CELL = 40
 START = date(2023, 3, 1)
 SPLIT = date(2025, 1, 1)
@@ -107,9 +109,15 @@ def site_point_from_polygons(polys: list) -> tuple[float, float] | None:
         x, y = fwd.transform(coords[:, 0], coords[:, 1])
         return np.column_stack([x, y])
 
-    proj = [shp_transform(p, to_m).buffer(0) for p in polys]
+    # Flood outlines can have millions of vertices; buffering them exhausts
+    # memory. Simplify to 25 m first and shrink by 25 m more, so the circle
+    # still lies wholly inside the original outline.
+    proj = []
+    for p in polys:
+        q = shp_transform(p, to_m).simplify(SIMPLIFY_M, preserve_topology=True)
+        proj.append(q if q.is_valid else q.buffer(0))
     largest = max(proj, key=lambda p: p.area)
-    inner = largest.buffer(-SITE_M)
+    inner = largest.buffer(-(SITE_M + SIMPLIFY_M))
     if inner.is_empty:
         return None
     x, y = inner.representative_point().coords[0]
@@ -185,7 +193,9 @@ def main() -> None:
                 size = download(r["observed_event_json"], cache)
                 print(f"    downloaded {size / 1e6:.1f} MB", flush=True)
                 time.sleep(0.3)
+            t0 = time.time()
             pt = site_point_from_polygons(largest_polygons(cache))
+            print(f"    site in {time.time() - t0:.0f} s: {pt}", flush=True)
         except Exception as exc:
             failed.append(f"{r['code']} AOI{r['aoi_number']}: {type(exc).__name__}: {exc}")
             continue
