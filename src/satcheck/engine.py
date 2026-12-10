@@ -21,11 +21,13 @@ from .verdict import Evidence, Result, Thresholds, decide
 
 # Bump when a source's method changes, so cached evidence is refetched.
 METHOD_VERSION = "2026-12-08c"
+# Per-source overrides, so a change to one source refetches only that source
+SOURCE_VERSION = {"firms": "2026-12-10"}
 
 
 def fingerprint(claim: Claim, source: str) -> str:
     """Short hash of everything that determines a source's evidence for a claim."""
-    key = json.dumps([METHOD_VERSION, source, claim.change.value, round(claim.lat, 6),
+    key = json.dumps([SOURCE_VERSION.get(source, METHOD_VERSION), source, claim.change.value, round(claim.lat, 6),
                       round(claim.lon, 6), claim.radius_km, claim.object_m2,
                       claim.start.isoformat(), claim.end.isoformat()])
     return hashlib.sha256(key.encode()).hexdigest()[:16]

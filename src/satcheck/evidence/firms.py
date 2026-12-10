@@ -32,6 +32,10 @@ from ..verdict import Evidence
 API = "https://firms.modaps.eosdis.nasa.gov/api/area/csv"
 AVAILABILITY = "https://firms.modaps.eosdis.nasa.gov/api/data_availability/csv"
 SENSORS = ("VIIRS_SNPP", "MODIS")
+# A detection is the centre of a sensor pixel; a fire in the site can be
+# recorded up to about one pixel away. Count detections within the site
+# radius plus the pixel size (VIIRS 375 m, MODIS 1 km).
+PIXEL_KM = {"VIIRS_SNPP": 0.375, "MODIS": 1.0}
 MAX_DAYS = 5
 BASELINE_YEARS = 3
 PAUSE_S = 0.3          # keep well under 5,000 requests per 10 minutes
@@ -105,7 +109,7 @@ def _count(lat, lon, site_km, box, start: date, end: date, key: str,
             df = parse_csv(r.text)
             for la, lo, dt in zip(df.latitude, df.longitude, df.acq_date):
                 k = (sensor, round(la, 3), round(lo, 3), dt)
-                if haversine_km(lat, lon, la, lo) <= site_km and k not in seen:
+                if haversine_km(lat, lon, la, lo) <= site_km + PIXEL_KM[sensor] and k not in seen:
                     seen.add(k)
                     total += 1
             d += timedelta(days=n)
@@ -126,7 +130,7 @@ def evidence(claim: Claim) -> Evidence:  # pragma: no cover - needs network
         return Evidence("firms", usable=False, reason="no_map_key")
     avail = _availability(key)
     fp = footprint(claim)
-    box = bbox_lonlat(claim, fp)
+    box = bbox_lonlat(claim, fp)          # reaches > 1 km beyond the site edge
     site_km = fp.site_m / 1000
     count, used = _count(claim.lat, claim.lon, site_km, box, claim.start, claim.end, key, avail)
     base = []

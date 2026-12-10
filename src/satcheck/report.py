@@ -17,7 +17,7 @@ from datetime import date
 from pathlib import Path
 
 from .claims import Claim, Truth
-from .verdict import SOURCE_NAMES, Result, Thresholds, Verdict, explain
+from .verdict import SOURCE_NAMES, Result, Thresholds, Verdict, explain, limit
 
 ORDER = {Verdict.CONTRADICTED: 0, Verdict.SUPPORTED: 1, Verdict.AREA_CHANGED: 2,
          Verdict.CANT_TELL: 3}
@@ -55,7 +55,7 @@ def rank(claims: list[Claim], results: list[Result]) -> list[tuple[Claim, Result
     return sorted(pairs, key=lambda p: (ORDER[p[1].verdict], -_strength(p[1]), p[0].claim_id))
 
 
-def _source_rows(r: Result, th: Thresholds) -> list[tuple[str, str, str, str]]:
+def _source_rows(r: Result, th: Thresholds, change=None) -> list[tuple[str, str, str, str]]:
     rows = []
     for e in r.evidence:
         name = SOURCE_NAMES.get(e.source, e.source)
@@ -66,10 +66,10 @@ def _source_rows(r: Result, th: Thresholds) -> list[tuple[str, str, str, str]]:
         raw = f"{e.absolute:.3g}" if not math.isnan(e.absolute) else ""
         if not math.isnan(e.z) and e.z > th.t_hi:
             state = "site stands out"
-        elif not math.isnan(e.absolute) and e.absolute >= th.abs_hi.get(e.source, math.inf):
+        elif change is not None and not math.isnan(e.absolute) and e.absolute >= limit(th.abs_hi, e.source, change):
             state = "large change in the area"
-        elif (not math.isnan(e.z) and e.z < th.t_lo and not math.isnan(e.absolute)
-              and e.absolute < th.abs_lo.get(e.source, math.inf)):
+        elif (change is not None and not math.isnan(e.z) and e.z < th.t_lo
+              and not math.isnan(e.absolute) and e.absolute < limit(th.abs_lo, e.source, change)):
             state = "quiet"
         else:
             state = "some change"
@@ -161,7 +161,7 @@ def write(claims: list[Claim], results: list[Result], out_dir: str | Path,
             if r.reason not in NO_IMAGERY:
                 md += ["", "| Source | Result | How unusual (z) | Raw change |",
                        "|---|---|---|---|"]
-                for row in _source_rows(r, th):
+                for row in _source_rows(r, th, c.change):
                     md.append("| " + " | ".join(_md_cell(x) for x in row) + " |")
             md.append("")
     md += ["---", "", "How to read this: *z* says how far the site stands out from same-size "
@@ -225,7 +225,7 @@ img{max-width:100%;height:auto;margin:.6rem 0}.note{background:#f6f6f6;border-le
             if r.reason not in NO_IMAGERY:
                 h.append("<table><tr><th>Source</th><th>Result</th><th>How unusual (z)</th>"
                          "<th>Raw change</th></tr>")
-                for row in _source_rows(r, th):
+                for row in _source_rows(r, th, c.change):
                     h.append("<tr>" + "".join(f"<td>{e(x)}</td>" for x in row) + "</tr>")
                 h.append("</table>")
             h.append("</div>")

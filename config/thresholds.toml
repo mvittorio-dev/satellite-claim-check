@@ -1,19 +1,24 @@
-# Verdict thresholds (protocol section 4).
-# PROVISIONAL. Tuned on the development set only, then frozen with the
-# protocol-v1 tag. Never changed after the held-out set is scored.
+# Verdict thresholds (protocol section 4). Set on the development set only,
+# then frozen with the protocol-v1 tag. Never changed after the held-out set
+# is scored. A "source.claimtype" entry overrides the source entry for that
+# claim type (Sentinel-2 uses a different index per type).
 
 t_hi = 3.0          # z above this = the site stands out from its surroundings
 t_lo = 1.0          # z below this = the site does not stand out
 min_sources_to_contradict = 2
 
 [abs_lo]            # raw change below these = quiet (contradiction needs quiet in z AND raw)
-sentinel1 = 2.0     # 90th percentile |t| (or |anomaly z| with one after-pass)
-sentinel2 = 0.05    # 90th percentile of the change index
-firms = 0.5         # detections in the site (i.e. none)
-alphaearth = 0.10   # 90th percentile cosine distance between years
+sentinel1 = 2.0               # 90th percentile |t| (|anomaly z| with one after-pass)
+sentinel2 = 0.05              # general change index (destroyed, built, untouched)
+"sentinel2.burned" = 0.10     # dNBR: top of "unburned" (Key and Benson 2006, Table LA-2)
+"sentinel2.flooded" = 0.05    # NDWI change
+firms = 0.5                   # detections (i.e. none)
+alphaearth = 0.10             # cosine distance between years
 
-[abs_hi]            # raw change above these = the area clearly changed
-sentinel1 = 3.3     # PWTT default damage threshold (Ballinger 2024)
-sentinel2 = 0.10
-firms = 3.0
+[abs_hi]            # raw change at or above these = the area clearly changed
+sentinel1 = 3.3               # PWTT default damage threshold (Ballinger 2024)
+sentinel2 = 0.10              # general change index (provisional; no development data)
+"sentinel2.burned" = 0.27     # dNBR: start of "moderate-low" severity (Key and Benson 2006, Table LA-2)
+"sentinel2.flooded" = 0.25    # NDWI change: 90th percentile of development controls (10 Dec 2026)
+firms = 3.0                   # detections
 alphaearth = 0.20

@@ -66,7 +66,8 @@ def test_area_row_label():
     from satcheck.verdict import Thresholds
     area = [r for r in res if r.claim_id == "area"][0]
     assert area.verdict is Verdict.AREA_CHANGED
-    assert _source_rows(area, Thresholds())[0][1] == "large change in the area"
+    cl = [x for x in claims if x.claim_id == "area"][0]
+    assert _source_rows(area, Thresholds(), cl.change)[0][1] == "large change in the area"
 
 
 def test_no_source_table_for_claims_rejected_before_imagery(tmp_path):

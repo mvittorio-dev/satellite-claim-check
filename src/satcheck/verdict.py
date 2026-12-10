@@ -75,9 +75,15 @@ class Result:
     evidence: list[Evidence]
 
 
-def _quiet(e: Evidence, th: Thresholds) -> bool:
+def limit(table: dict, source: str, change: ChangeType) -> float:
+    """Threshold for a source, using a claim-type entry ("sentinel2.burned") if
+    there is one: Sentinel-2 uses a different index for each claim type."""
+    return table.get(f"{source}.{change.value}", table.get(source, math.inf))
+
+
+def _quiet(e: Evidence, th: Thresholds, change: ChangeType) -> bool:
     """No sign of change, relative to the comparison patches AND on the absolute scale."""
-    ceiling = th.abs_lo.get(e.source, math.inf)
+    ceiling = limit(th.abs_lo, e.source, change)
     return (not math.isnan(e.z) and e.z < th.t_lo
             and not math.isnan(e.absolute) and e.absolute < ceiling)
 
@@ -105,10 +111,10 @@ def decide(claim: Claim, evidence: list[Evidence],
     # than the surroundings (e.g. a flooded town inside an even wetter plain).
     opposite = [e for e in usable if e.z < -th.t_hi
                 and not math.isnan(e.absolute) and e.absolute < 0]
-    quiet = [e for e in usable if _quiet(e, th)]
+    quiet = [e for e in usable if _quiet(e, th, claim.change)]
     # Large raw change in the claimed direction, whether or not the site stands out
     area = [e for e in usable if not math.isnan(e.absolute)
-            and e.absolute >= th.abs_hi.get(e.source, math.inf)]
+            and e.absolute >= limit(th.abs_hi, e.source, claim.change)]
 
     names = lambda es: ",".join(e.source for e in es)  # noqa: E731
     if changed and not opposite:

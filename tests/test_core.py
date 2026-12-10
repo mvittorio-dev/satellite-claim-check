@@ -318,3 +318,16 @@ def test_gather_skips_claims_rejected_before_imagery(tmp_path, monkeypatch):
     monkeypatch.setattr(engine.ev_mod, "get", lambda name: (_ for _ in ()).throw(AssertionError))
     assert engine.gather(claim(object_m2=15), tmp_path) == []
     assert engine.gather(claim(radius_km=8), tmp_path) == []
+
+
+def test_claim_type_thresholds_for_sentinel2():
+    th = Thresholds.from_toml("config/thresholds.toml")
+    # dNBR 0.19: "low severity" in Key and Benson; not quiet, not a clear burn
+    r = decide(claim("burned"), [ev("sentinel2", 0.2, 0.19), ev("firms", 0.0, 0.0)], th)
+    assert r.verdict is Verdict.CANT_TELL
+    # dNBR 0.30: moderate-low severity -> area changed
+    r = decide(claim("burned"), [ev("sentinel2", 0.2, 0.30), ev("firms", 0.0, 0.0)], th)
+    assert r.verdict is Verdict.AREA_CHANGED
+    # destroyed claims keep the general-change thresholds
+    r = decide(claim("destroyed"), [ev("sentinel2", 0.2, 0.12)], th)
+    assert r.verdict is Verdict.AREA_CHANGED
