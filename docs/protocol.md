@@ -1,38 +1,44 @@
-# Benchmark protocol (draft v0.1, 6 December 2026)
+# Benchmark protocol (draft v0.2, 9 December 2026)
 
 This protocol is written so that it could serve as a pre-registration if the work becomes a paper. It is frozen by a tagged commit (`protocol-v1`) before any claim in the held-out set is scored. Changes after that date go in the deviations table at the end.
 
 ## 1. Questions
 
-- **Q1 (coverage).** For real, published claims about a physical change at a named place, what share can open satellite data (Sentinel-1, Sentinel-2, NASA FIRMS, AlphaEarth) decide at all?
-- **Q2 (harm).** Among claims that independent sources show to be true, how often does the engine wrongly return *contradicted*? This is the primary outcome.
-- **Q3 (accuracy).** Among decided claims, how often does the verdict agree with the independent truth label?
-- **Q4 (fusion).** Does combining sources lower the *can't tell* rate compared with Sentinel-2 alone, without raising the false-contradiction rate?
+The design is kept linear: one engine with fixed rules, one main claim set built by fixed rules, one primary outcome.
 
-The study is descriptive. It tests no causal hypothesis.
+- **Primary (harm).** Among true claims, how often does the engine return *contradicted*? (False-contradiction rate.)
+- **Secondary (coverage).** Among true claims, what share does open satellite data decide at site level (*supported* or *contradicted*), and why are the others *can't tell* or *area changed*?
+- **Descriptive.** On a small set of real published disinformation claims, what does the engine return? Reported case by case, not as rates.
 
-## 2. Unit and sources of claims
+The study is descriptive. It tests no causal hypothesis. Comparing sources (for example Sentinel-2 alone against all sources) is exploratory and labelled as such.
 
-The unit is one **claim**: a statement that a physical change did or did not happen at a place in a time window.
+## 2. Claims
 
-Claim types (fixed list):
+The unit is one **claim**: a statement that a physical change happened at a place in a time window. Claim types: `destroyed`, `burned`, `flooded`, `built`, `untouched`.
 
-| Type | Example | Expected signal |
-|---|---|---|
-| `destroyed` | "The bridge at X was destroyed on 3 May" | Sentinel-1 backscatter change at structures; Sentinel-2 change |
-| `burned` | "Fields near X were set on fire" | FIRMS detections; Sentinel-2 burn index (dNBR) |
-| `flooded` | "The dam breach flooded X" | Sentinel-1 backscatter drop; Sentinel-2 water index up |
-| `built` | "A new base was built at X" | Sentinel-1 increase; Sentinel-2 change; AlphaEarth year-on-year change |
-| `untouched` | "The plant at X was not hit" | Absence of all the above |
+### 2.1 Main set: mapped emergencies (true claims)
 
-Claims come from three pools, collected and labelled before any engine output is seen:
+Built automatically, with no hand choices, from the Copernicus Emergency Management Service (EMS) Rapid Mapping records (public API; raw answers archived with retrieval date and checksums). The API covers activations from March 2023. Rules, in order:
 
-1. **Disinformation pool:** EUvsDisinfo cases (2015 onwards) tagged with military, war-crime, chemical-attack, dam or similar keywords, screened by hand for a physical change at a named place and date. Expected yield: tens to low hundreds. The published research file (Leite et al. 2024) ends in July 2023, so held-out cases (events from 2025) are taken from the EUvsDisinfo database itself.
-2. **True-event pool:** Copernicus Emergency Management Service rapid-mapping activations and UNOSAT damage assessments, rewritten as claims ("X was flooded between d1 and d2"). These carry mapped outlines and dates.
-3. **Fact-check pool:** professional fact-checks whose verdict rests on evidence independent of satellite change detection (for example ground photos, official statements, later reporting).
+1. Floods and wildfires (claim types `flooded`, `burned`).
+2. The first delineation map of each mapped area (product DEL, monitoring number 0), finished (status F), with its observed-event polygons published.
+3. Independent of this tool's evidence: at least one post-event image listed (by acquisition time) and no Sentinel-1 or Sentinel-2 image used for the map.
+4. Event on or after 1 March 2023.
+5. One mapped area per activation, chosen at random (seed 20261209), so one large event cannot dominate.
+6. Period by event date: development before 1 January 2025, held-out from 1 January 2025.
+7. At most 40 claims per hazard and period, chosen at random (same seed).
+8. The claimed site is a 500 m circle wholly inside the largest mapped polygon (centre: a point of that polygon shrunk inwards by 500 m). Areas too small for such a circle are excluded.
 
-**Inclusion:** a named place that can be geocoded to within 5 km; a date or window no longer than 31 days; one of the five claim types; an independent truth label.
-**Exclusion:** claims about people, intentions or numbers of casualties; claims whose only evidence is the satellite imagery under test; events before Sentinel-1 coverage (October 2014).
+Window: from the event date to the map's first post-event image (at most 31 days). Truth: true. The number of records left after each rule is reported as a flow diagram (`data/claims/ems_flow.json`).
+
+This set contains only true claims, which is what the primary outcome needs. Its claims are *mapped events written as claims*, not statements found in the media; the results describe how the engine treats real, independently confirmed changes of these two kinds.
+
+### 2.2 Case series: published disinformation claims
+
+EUvsDisinfo cases whose claim includes a physical change at a named place and date (any of the five types), screened by hand from the keyword list in `data/screening/`. Only the physical part of each claim is labelled (section 3). This set is small, chosen by hand and mixes true and false physical claims, so it is reported claim by claim, not pooled into rates.
+
+**Inclusion (both sets):** a place located to within 5 km; a window of at most 31 days; one of the five claim types; a truth label from a source independent of Sentinel-1/2 change detection.
+**Exclusion:** claims about people, intentions or numbers of casualties; events before Sentinel-1 coverage (October 2014).
 
 ## 3. Truth labels
 
@@ -82,39 +88,32 @@ Claims are hand-structured (place, window, type) for the main analysis. This kee
 
 ## 5. Split and replication
 
-- **Development set:** claims about events before 1 January 2025.
-- **Held-out set:** claims about events from 1 January 2025 onwards. These are collected and labelled with the rest, checksummed, and scored **once**, after the development results are written up and audited. The held-out run is never repeated.
+- **Development set:** main-set claims about events before 1 January 2025. Thresholds are tuned here (section 4).
+- **Held-out set:** main-set claims about events from 1 January 2025. Built by the same rules at the same time, checksummed (`ems_flow.json`), and scored **once**, after the development results are written up and audited. The held-out run is never repeated.
 
 ## 6. Outcomes and analysis
 
-For each set, with Wilson 95% intervals:
+For the main set, development and held-out reported separately, each with Wilson 95% intervals, overall and by hazard:
 
-- coverage: share of claims decided at site level (*supported* or *contradicted*);
-- share of claims at *area changed, site not confirmed*, and how many of those are false claims;
-- **false-contradiction rate:** P(contradicted | true) (primary);
-- false-support rate: P(supported | false);
-- accuracy on decided claims;
-- *can't tell* reasons, by claim type;
-- all of the above by pool (disinformation, true-event, fact-check), because mapped emergencies are likely easier cases than claims from disinformation, and a pooled rate could hide that.
+- **false-contradiction rate:** claims marked *contradicted* out of all true claims (primary);
+- site-level coverage: claims marked *supported* or *contradicted* out of all claims;
+- share marked *area changed, site not confirmed*, and share *can't tell*, with the reasons.
 
-Q4 compares two engine settings on the same claims: Sentinel-2 alone vs all sources.
+**Negative controls** (main set): each claim moved to a random point 5–20 km away, and each claim's window moved back one year. Expected: almost never *supported*. The rate of *supported* among controls is reported as an estimate of false support.
 
-**Negative controls.**
-- *Shifted place:* each true claim moved to a random point 5–20 km away on similar land cover. Expected: almost never *supported*.
-- *Shifted date:* each true claim's window moved back one year. Expected: almost never *supported*.
+**Precision.** With about 60–80 held-out claims, a 95% interval around an observed 5% rate spans roughly 2% to 12–14%. Results are reported with that uncertainty.
 
-**Precision.** With about 60 true claims in the held-out set, a 95% interval around an observed 5% rate spans roughly 2% to 14%. The results are reported with that uncertainty and are not described as precise.
+## 7. Not in this study
 
-## 7. Secondary analysis: automatic claim extraction
-
-A language model extracts place, window and type from the raw claim text. Reported: geocoding error in km, date-window overlap, type accuracy, and the end-to-end verdicts compared with the hand-structured run. All secondary results are labelled as such.
+Automatic extraction of claims from text by a language model, and source-by-source comparisons, are left out to keep the design simple. The software keeps them for practical use.
 
 ## 8. What the design cannot show
 
 - That a claim is false for reasons not visible from space (intent, casualties, who did it).
 - Small or short-lived changes (single vehicles, a room in a building, damage repaired within the window).
 - Anything under persistent cloud for Sentinel-2-only runs.
-- That the claims studied represent all disinformation; they are the subset about physical change at named places.
+- That the claims studied represent all disinformation; the main set is mapped emergencies (fires and floods), and the disinformation case series is small and hand-picked.
+- Anything about `destroyed`, `built` or `untouched` claims beyond the case series: the main set has only fires and floods.
 
 ## 9. Data and licences
 

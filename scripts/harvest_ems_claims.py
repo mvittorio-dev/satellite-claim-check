@@ -56,11 +56,18 @@ def _date(s: str) -> date | None:
         return None
 
 
-def site_point(geojson: dict) -> tuple[float, float] | None:
-    """Centre of a 500 m circle wholly inside the largest observed polygon."""
+def site_point(geojson: dict, top: int = 5) -> tuple[float, float] | None:
+    """Centre of a 500 m circle wholly inside the largest observed polygon.
+
+    Flood maps can hold tens of thousands of small polygons, so areas are first
+    estimated cheaply in degrees (scaled by latitude); only the few largest are
+    projected to metres and checked. Memory stays small.
+    """
+    import math
+
     from pyproj import Transformer
+    from shapely import transform as shp_transform
     from shapely.geometry import shape
-    from shapely.ops import transform
 
     polys = []
     for f in geojson.get("features", []):
@@ -68,21 +75,29 @@ def site_point(geojson: dict) -> tuple[float, float] | None:
             g = shape(f["geometry"])
         except Exception:
             continue
-        polys += list(getattr(g, "geoms", [g]))
-    polys = [p for p in polys if p.geom_type == "Polygon" and not p.is_empty]
+        polys += [p for p in getattr(g, "geoms", [g])
+                  if p.geom_type == "Polygon" and not p.is_empty]
     if not polys:
         return None
+    lat_c = polys[0].representative_point().y
+    k = math.cos(math.radians(lat_c))
+    polys = sorted(polys, key=lambda p: p.area * k, reverse=True)[:top]
     lon0, lat0 = polys[0].representative_point().coords[0]
     epsg = (32600 if lat0 >= 0 else 32700) + int((lon0 + 180) // 6) + 1
-    fwd = Transformer.from_crs(4326, epsg, always_xy=True).transform
-    back = Transformer.from_crs(epsg, 4326, always_xy=True).transform
-    proj = [transform(fwd, p).buffer(0) for p in polys]
+    fwd = Transformer.from_crs(4326, epsg, always_xy=True)
+    back = Transformer.from_crs(epsg, 4326, always_xy=True)
+
+    def to_m(coords):
+        x, y = fwd.transform(coords[:, 0], coords[:, 1])
+        return __import__("numpy").column_stack([x, y])
+
+    proj = [shp_transform(p, to_m).buffer(0) for p in polys]
     largest = max(proj, key=lambda p: p.area)
     inner = largest.buffer(-SITE_M)
     if inner.is_empty:
         return None
     x, y = inner.representative_point().coords[0]
-    lon, lat = back(x, y)
+    lon, lat = back.transform(x, y)
     return round(lat, 6), round(lon, 6)
 
 
@@ -124,7 +139,9 @@ def main() -> None:
     RAW.mkdir(parents=True, exist_ok=True)
     claims = {"dev": [], "heldout": []}
     too_small, failed = 0, []
-    for period, r in sampled:
+    for n, (period, r) in enumerate(sampled, 1):
+        print(f"[{n}/{len(sampled)}] {r['code']} AOI{r['aoi_number']} ({r['hazard']}, {period})",
+              flush=True)
         cache = RAW / f"{r['code']}_AOI{int(r['aoi_number']):02d}.geojson"
         try:
             if not cache.exists():
