@@ -7,7 +7,7 @@ on:
       source:
         description: "Which source"
         type: choice
-        options: [ems, ems_claims]
+        options: [ems, ems_claims, unosat]
         default: ems
       limit:
         description: "Stop after N records (0 = all; use a small number to test)"
