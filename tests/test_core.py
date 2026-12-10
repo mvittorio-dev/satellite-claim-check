@@ -328,6 +328,11 @@ def test_claim_type_thresholds_for_sentinel2():
     # dNBR 0.30: moderate-low severity -> area changed
     r = decide(claim("burned"), [ev("sentinel2", 0.2, 0.30), ev("firms", 0.0, 0.0)], th)
     assert r.verdict is Verdict.AREA_CHANGED
-    # destroyed claims keep the general-change thresholds
+    # destroyed claims have their own ceiling (development controls, 10 Dec 2026)
     r = decide(claim("destroyed"), [ev("sentinel2", 0.2, 0.12)], th)
+    assert r.verdict is Verdict.CANT_TELL
+    r = decide(claim("destroyed"), [ev("sentinel2", 0.2, 0.45)], th)
+    assert r.verdict is Verdict.AREA_CHANGED
+    # built claims keep the general-change ceiling
+    r = decide(claim("built"), [ev("sentinel2", 0.2, 0.12)], th)
     assert r.verdict is Verdict.AREA_CHANGED

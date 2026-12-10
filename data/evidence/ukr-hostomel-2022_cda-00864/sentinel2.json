@@ -1,0 +1,12 @@
+{
+ "source": "sentinel2",
+ "z": null,
+ "absolute": null,
+ "usable": false,
+ "reason": "error:APIError",
+ "details": {
+  "message": "upstream request timeout",
+  "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/satellite-claim-check/satellite-claim-check/src/satcheck/engine.py\", line 85, in gather\n    e = ev_mod.get(name).evidence(claim)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/satellite-claim-check/satellite-claim-check/src/satcheck/evidence/sentinel2.py\", line 172, in evidence\n    post = load_stack(claim.lon, claim.lat, fp.half_width_m, *windows[1],\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/satellite-claim-check/satellite-claim-check/src/satcheck/evidence/sentinel2.py\", line 131, in load_stack\n    items = list(client.search(collections=[cat[\"collection\"]], bbox=bbox,\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\npystac_client.exceptions.APIError: upstream request timeout\n"
+ },
+ "fingerprint": "ee66c18c2880ee94"
+}

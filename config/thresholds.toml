@@ -16,7 +16,9 @@ firms = 0.5                   # detections (i.e. none)
 alphaearth = 0.10             # cosine distance between years
 
 [abs_hi]            # raw change at or above these = the area clearly changed
-sentinel1 = 3.3               # PWTT default damage threshold (Ballinger 2024)
+sentinel1 = 3.3
+"sentinel1.destroyed" = 5.7   # 90th percentile of development controls (Ukraine, 10 Dec 2026)
+"sentinel2.destroyed" = 0.40   # 90th percentile of development controls (Ukraine, 10 Dec 2026)
 sentinel2 = 0.10              # general change index (provisional; no development data)
 "sentinel2.burned" = 0.27     # dNBR: start of "moderate-low" severity (Key and Benson 2006, Table LA-2)
 "sentinel2.flooded" = 0.25    # NDWI change: 90th percentile of development controls (10 Dec 2026)
