@@ -1,0 +1,15 @@
+{
+ "source": "sentinel2",
+ "z": 0.025068349265139147,
+ "absolute": 0.15030499771237385,
+ "usable": true,
+ "reason": "",
+ "details": {
+  "site_missing_fraction": 0.0,
+  "catalogue": "earth-search",
+  "scenes_pre": 9,
+  "scenes_post": 6,
+  "resolution_m": 10.0
+ },
+ "fingerprint": "52f4e70dbfd154e4"
+}

@@ -1,0 +1,12 @@
+{
+ "source": "sentinel1",
+ "z": null,
+ "absolute": null,
+ "usable": false,
+ "reason": "error:RasterioIOError",
+ "details": {
+  "message": "Read failed. See previous exception for details.",
+  "trace": "rasterio._err.CPLE_AppDefinedError: _TIFFPartialReadStripArray:Cannot read offset/size for strile around ~1635\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"rasterio/_io.pyx\", line 898, in rasterio._io.DatasetReaderBase._read\n  File \"rasterio/_io.pyx\", line 173, in rasterio._io.io_multi_band\n  File \"rasterio/_io.pyx\", line 179, in rasterio._io.io_multi_band\nrasterio._err.CPLE_AppDefinedError: wbHniO7z7FvHE%3D, band 1: IReadBlock failed at X offset 11, Y offset 28: _TIFFPartialReadStripArray:Cannot read offset/size for strile around ~1635\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/satellite-claim-check/satellite-claim-check/src/satcheck/engine.py\", line 85, in gather\n    e = ev_mod.get(name).evidence(claim)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/satellite-claim-check/satellite-claim-check/src/satcheck/evidence/sentinel1.py\", line 121, in evidence\n    by_orbit, site, copies, _ = _load(claim)\n                                ^^^^^^^^^^^^\n  File \"/home/runner/work/satellite-claim-check/satellite-claim-check/src/satcheck/evidence/sentinel1.py\", line 106, in _load\n    ds = odc.stac.load(orbit_items, bands=[\"vv\", \"vh\"], crs=f\"EPSG:{epsg}\",\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nrasterio.errors.RasterioIOError: Read failed. See previous exception for details.\n"
+ },
+ "fingerprint": "ca5dc5bc10d5ff11"
+}
