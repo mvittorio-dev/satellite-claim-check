@@ -98,7 +98,7 @@ For the main set, development and held-out reported separately, each with Wilson
 - site-level coverage: claims marked *supported* or *contradicted* out of all claims;
 - share marked *area changed, site not confirmed*, and share *can't tell*, with the reasons.
 
-**Negative controls** (main set): each claim moved to a random point 5–20 km away, and each claim's window moved back one year. Expected: almost never *supported*. The rate of *supported* among controls is reported as an estimate of false support.
+**Negative control** (main set): each claim's window moved back one year, at the same place, where no event is expected. The share of controls marked *supported* estimates how often the engine supports a change that did not happen (false support). A control moved 5–20 km away was considered and dropped: large fires and floods often cover the moved point too.
 
 **Precision.** With about 60–80 held-out claims, a 95% interval around an observed 5% rate spans roughly 2% to 12–14%. Results are reported with that uncertainty.
 

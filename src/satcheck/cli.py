@@ -52,6 +52,8 @@ def main(argv: list[str] | None = None) -> None:
     c.add_argument("claims")
     c.add_argument("--out", required=True)
     c.add_argument("--seed", type=int, default=20261206)
+    c.add_argument("--kind", choices=["date", "place", "both"], default="date",
+                   help="date: same place one year earlier (registered); place: moved 5-20 km")
 
     a = ap.parse_args(argv)
     if a.cmd == "report":
@@ -108,7 +110,11 @@ def main(argv: list[str] | None = None) -> None:
     elif a.cmd == "controls":
         rng = np.random.default_rng(a.seed)
         true_claims = [cl for cl in claims if cl.truth is Truth.TRUE]
-        ctrl = [shift_place(cl, rng) for cl in true_claims] + [shift_date(cl) for cl in true_claims]
+        ctrl = []
+        if a.kind in ("place", "both"):
+            ctrl += [shift_place(cl, rng) for cl in true_claims]
+        if a.kind in ("date", "both"):
+            ctrl += [shift_date(cl) for cl in true_claims]
         save_claims(ctrl, a.out)
         print(f"wrote {len(ctrl)} control claims to {a.out}")
 
