@@ -1,0 +1,39 @@
+{
+ "products_harvested": 2624,
+ "1_flood_or_wildfire": 2069,
+ "2_first_finished_delineation_with_polygons": 454,
+ "3a_post_event_image_listed": 428,
+ "3b_independent_of_sentinel_1_2": 269,
+ "4_event_from_2023_03_01": 269,
+ "5_one_area_per_activation": 129,
+ "6_by_hazard_and_period": {
+  "Flood/dev": 29,
+  "Flood/heldout": 20,
+  "Wildfire/dev": 30,
+  "Wildfire/heldout": 50
+ },
+ "7_sampled_at_most_40_per_cell": 119,
+ "8_excluded_polygon_too_small_for_500m_site": 78,
+ "8_failed_download": [],
+ "final_dev": {
+  "claims": 24,
+  "by_hazard": {
+   "Flood": 3,
+   "Wildfire": 21
+  },
+  "sha256": "c2fcbb711ff2037f8931719a077951414c973ccc3e6ae898a4193b4b864e43b8"
+ },
+ "final_heldout": {
+  "claims": 17,
+  "by_hazard": {
+   "Flood": 2,
+   "Wildfire": 15
+  },
+  "sha256": "287b71acac39cc83e93b79707ee3d38ef2e2f7f6e9717c858baad79573eb31ac"
+ },
+ "seed": 20261209,
+ "site_radius_m": 500.0,
+ "per_cell_cap": 40,
+ "split_date": "2025-01-01",
+ "built": "2026-12-10"
+}
