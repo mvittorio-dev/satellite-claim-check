@@ -102,6 +102,9 @@ def main() -> None:
     for name in DATASETS:
         pkg = resolve(name)
         folder = fetch(pkg)
+        domains.append(f"# {pkg['name']}\n{pkg.get('notes', '')}\n" + "\n".join(
+            f"- {r.get('name')}: {r.get('description', '')[:300]} ({r.get('url', '').split('/')[-1]})"
+            for r in pkg.get("resources") or []))
         read_ok = False
         sources = sorted(folder.rglob("*.gdb"))
         sources += sorted(folder.rglob("*.shp"))
@@ -110,9 +113,16 @@ def main() -> None:
                 continue
             if gdb.suffix.lower() == ".gdb":
               try:
-                txt = subprocess.run(["ogrinfo", "-ro", "-so", "-listfielddomains", str(gdb)],
-                                     capture_output=True, text=True, timeout=120).stdout
-                names = re.findall(r"^\s*(\S+):", txt, re.M) or []
+                ver = subprocess.run(["ogrinfo", "--version"], capture_output=True, text=True).stdout
+                txt = subprocess.run(["ogrinfo", "-ro", "-so", "-json", str(gdb)],
+                                     capture_output=True, text=True, timeout=300).stdout
+                try:
+                    import json as _json
+                    doms = _json.loads(txt).get("domains", {})
+                    txt = ver + _json.dumps(doms, indent=1)
+                except Exception:
+                    txt = ver + txt[:20000]
+                names = []
                 domains.append(f"## {pkg['name']} / {gdb.name}\n{txt}")
                 for dn in [n for n in names if re.search(r"sensor|damage|conf", n, re.I)]:
                     d = subprocess.run(["ogrinfo", "-ro", "-so", "-fielddomain", dn, str(gdb)],
