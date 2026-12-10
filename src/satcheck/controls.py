@@ -11,7 +11,7 @@ from datetime import date
 
 import numpy as np
 
-from .claims import Claim
+from .claims import Claim, Truth
 
 EARTH_RADIUS_KM = 6371.0088
 
@@ -44,6 +44,8 @@ def shift_place(claim: Claim, rng: np.random.Generator,
     dist = float(rng.uniform(min_km, max_km))
     lat, lon = offset_point(claim.lat, claim.lon, dist, float(rng.uniform(0, 360)))
     return replace(claim, claim_id=f"{claim.claim_id}__place", lat=lat, lon=lon,
+                   truth=Truth.UNRESOLVED, pool="control",
+                   truth_source="negative control (moved place); no event expected",
                    tags=[*claim.tags, "control:shifted_place"])
 
 
@@ -58,4 +60,6 @@ def shift_date(claim: Claim) -> Claim:
     """Move the claim window back one year."""
     return replace(claim, claim_id=f"{claim.claim_id}__date",
                    start=_minus_one_year(claim.start), end=_minus_one_year(claim.end),
+                   truth=Truth.UNRESOLVED, pool="control",
+                   truth_source="negative control (one year earlier); no event expected",
                    tags=[*claim.tags, "control:shifted_date"])

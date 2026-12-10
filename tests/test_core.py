@@ -183,6 +183,9 @@ def test_controls():
     assert 5 <= d <= 20.001 and moved.claim_id == "c1__place"
     back = shift_date(claim(start=date(2024, 2, 29), end=date(2024, 3, 2)))
     assert back.start == date(2023, 2, 28) and back.end == date(2023, 3, 2)
+    # controls never count as true claims in the scores
+    assert back.truth is Truth.UNRESOLVED and back.pool == "control"
+    assert moved.truth is Truth.UNRESOLVED and moved.pool == "control"
 
 
 # --- scoring --------------------------------------------------------------
