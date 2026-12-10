@@ -1,0 +1,1148 @@
+# UNOSAT dataset probe
+
+## UNOSAT Gaza Strip Comprehensive Damage Assessment - 11 October 2025
+
+`unosat-gaza-strip-comprehensive-damage-assessment-11-october-2025`
+
+> **UNOSAT code: CE20231007PSE** This map illustrates a satellite imagery based comprehensive assessment of damage and destruction to structures within the area of interest in the Gaza Strip, Occupied Palestinian Territory. The analysis is based on images collected on 11 October 2025 when compared to images collected on 01 May 2023, 10 May 2023, 18 September 2023, 15 October 2023, 07 November 2023, 26 November 2023, 06-07 January 2024, 29 February 2024, 31 March-01 April 2024, 03 May 2024, 06 July 2024, 03-06 September 2024, 01 December 2024, 25 February 2025, 04 April 2025, and 08 July 2025. According to satellite imagery analysis, as of 11 October 2025, approximately 81% of all structures in the Gaza Strip are damaged. Among the damaged structures, UNOSAT identified 123,464 destroyed struc
+
+- downloaded `OCHA-CBPF-OPT-031_UNOSAT_Gaza_Strip_CDA_11October2025_GDB.zip` (5.4 MB)
+### `OCHA-CBPF-OPT-031_UNOSAT_Gaza_Strip_CDA_11October2025_GDB/UNOSAT_GazaStrip_CDA_11October2025.gdb`
+- layer `Damage_Sites_GazaStrip_20251011` (Point Z): 198308 features
+  - fields: SiteID, SensorDate, SensorID, ConfidenceID, Main_Damage_Site_Class, SensorDate_2, SensorID_2, ConfidenceID_2, Main_Damage_Site_Class_2, Damage_Status_2, SensorDate_3, SensorID_3, ConfidenceID_3, Main_Damage_Site_Class_3, Damage_Status_3, SensorDate_4, SensorID_4, ConfidenceID_4, Main_Damage_Site_Class_4, Damage_Status_4, SensorDate_5, SensorID_5, ConfidenceID_5, Main_Damage_Site_Class_5, Damage_Status_5, SensorDate_6, SensorID_6, ConfidenceID_6, Main_Damage_Site_Class_6, Damage_Status_6, SensorDate_7, SensorID_7, ConfidenceID_7, Main_Damage_Site_Class_7, Damage_Status_7, SensorDate_8, SensorID_8, ConfidenceID_8, Main_Damage_Site_Class_8, Damage_Status_8, SensorDate_9, SensorID_9, ConfidenceID_9, Main_Damage_Site_Class_9, Damage_Status_9, SensorDate_10, SensorID_10, ConfidenceID_10, Main_Damage_Site_Class_10, Damage_Status_10, SensorDate_11, SensorID_11, ConfidenceID_11, Main_Damage_Site_Class_11, Damage_Status_11, SensorDate_12, SensorID_12, ConfidenceID_12, Main_Damage_Site_Class_12, Damage_Status_12, SensorDate_13, SensorID_13, ConfidenceID_13, Main_Damage_Site_Class_13, Damage_Status_13, SensorDate_14, SensorID_14, ConfidenceID_14, Main_Damage_Site_Class_14, Damage_Status_14, Grouped_Damage_Classes, FieldValidation, Notes, Territory, Governorate, Municipality, Neighborhood, EventCode
+  - `SensorDate`: 2023-10-15 00:00:00 .. 2023-10-15 00:00:00 (1 distinct)
+  - `SensorID`: 2.0 .. 2.0 (1 distinct)
+  - `Main_Damage_Site_Class` values: {'3.0': 6355, '4.0': 5184, '2.0': 2125, '1.0': 1937}
+  - `SensorDate_2`: 2023-11-07 00:00:00 .. 2023-11-07 00:00:00 (1 distinct)
+  - `SensorID_2`: 2.0 .. 8.0 (2 distinct)
+  - `Main_Damage_Site_Class_2` values: {'3.0': 15545, '4.0': 15019, '1.0': 6921, '2.0': 5913}
+  - `Damage_Status_2` values: {'3.0': 27797, '0.0': 14279, '1.0': 1322}
+  - `SensorDate_3`: 2023-11-26 00:00:00 .. 2023-11-26 00:00:00 (1 distinct)
+  - `SensorID_3`: 2.0 .. 8.0 (3 distinct)
+  - `Main_Damage_Site_Class_3` values: {'3.0': 21819, '4.0': 19303, '1.0': 10266, '2.0': 7609}
+  - `Damage_Status_3` values: {'0.0': 39580, '3.0': 15599, '1.0': 3818}
+  - `SensorDate_4`: 2024-01-06 00:00:00 .. 2024-01-07 00:00:00 (2 distinct)
+  - `SensorID_4`: 64.0 .. 8.0 (2 distinct)
+  - `Main_Damage_Site_Class_4` values: {'3.0': 41717, '4.0': 25727, '1.0': 23968, '2.0': 13160}
+  - `Damage_Status_4` values: {'0.0': 48748, '3.0': 45575, '1.0': 10249}
+  - `SensorDate_5`: 2024-02-29 00:00:00 .. 2024-02-29 00:00:00 (1 distinct)
+  - `SensorID_5`: 2.0 .. 8.0 (2 distinct)
+  - `Main_Damage_Site_Class_5` values: {'3.0': 49299, '1.0': 33216, '4.0': 27664, '2.0': 15871, '6.0': 2}
+  - `Damage_Status_5` values: {'0.0': 97881, '3.0': 21480, '1.0': 6689, '6.0': 2}
+  - `SensorDate_6`: 2024-03-31 00:00:00 .. 2024-04-01 00:00:00 (2 distinct)
+  - `SensorID_6`: 8.0 .. 8.0 (1 distinct)
+  - `Main_Damage_Site_Class_6` values: {'3.0': 50709, '1.0': 36018, '4.0': 27676, '2.0': 16142, '6.0': 5}
+  - `Damage_Status_6` values: {'0.0': 123499, '3.0': 4498, '1.0': 2550, '6.0': 3}
+  - `SensorDate_7`: 2024-05-03 00:00:00 .. 2024-05-03 00:00:00 (1 distinct)
+  - `SensorID_7`: 2.0 .. 8.0 (2 distinct)
+  - `Main_Damage_Site_Class_7` values: {'3.0': 51265, '1.0': 37937, '4.0': 27890, '2.0': 16352, '11.0': 2168, '6.0': 7}
+  - `Damage_Status_7` values: {'0.0': 128753, '3.0': 5069, '1.0': 1795, '6.0': 2}
+  - `SensorDate_8`: 2024-07-06 00:00:00 .. 2024-07-06 00:00:00 (1 distinct)
+  - `SensorID_8`: 2.0 .. 8.0 (3 distinct)
+  - `Main_Damage_Site_Class_8` values: {'3.0': 57872, '1.0': 47734, '4.0': 28846, '2.0': 18498, '11.0': 2168, '6.0': 11}
+  - `Damage_Status_8` values: {'0.0': 129820, '3.0': 19510, '1.0': 5794, '6.0': 4, '5.0': 1}
+  - `SensorDate_9`: 2024-09-03 00:00:00 .. 2024-09-06 00:00:00 (2 distinct)
+  - `SensorID_9`: 2.0 .. 8.0 (3 distinct)
+  - `Main_Damage_Site_Class_9` values: {'3.0': 58392, '1.0': 54042, '4.0': 28097, '2.0': 18851, '11.0': 2168, '6.0': 16}
+  - `Damage_Status_9` values: {'0.0': 149487, '3.0': 6437, '1.0': 5637, '6.0': 5}
+  - `SensorDate_10`: 2024-12-01 00:00:00 .. 2024-12-01 00:00:00 (1 distinct)
+  - `SensorID_10`: 2.0 .. 8.0 (2 distinct)
+  - `Main_Damage_Site_Class_10` values: {'1.0': 62439, '3.0': 57226, '4.0': 26093, '2.0': 19815, '11.0': 2168, '6.0': 25}
+  - `Damage_Status_10` values: {'0.0': 151086, '1.0': 10476, '3.0': 6195, '6.0': 10}
+  - `SensorDate_11`: 2025-02-25 00:00:00 .. 2025-02-25 00:00:00 (1 distinct)
+  - `SensorID_11`: 8.0 .. 8.0 (1 distinct)
+  - `Main_Damage_Site_Class_11` values: {'1.0': 70754, '3.0': 52825, '4.0': 25559, '2.0': 18629, '11.0': 2167, '6.0': 39}
+  - `Damage_Status_11` values: {'0.0': 158997, '1.0': 8755, '3.0': 2206, '6.0': 15}
+  - `SensorDate_12`: 2025-04-04 00:00:00 .. 2025-04-04 00:00:00 (1 distinct)
+  - `SensorID_12`: 2.0 .. 8.0 (2 distinct)
+  - `Main_Damage_Site_Class_12` values: {'1.0': 72265, '3.0': 52715, '4.0': 25670, '2.0': 18465, '11.0': 2167, '6.0': 40}
+  - `Damage_Status_12` values: {'0.0': 168620, '1.0': 1353, '3.0': 1348, '6.0': 1}
+  - `SensorDate_13`: 2024-07-08 00:00:00 .. 2025-07-08 00:00:00 (2 distinct)
+  - `SensorID_13`: 8.0 .. 8.0 (1 distinct)
+  - `Main_Damage_Site_Class_13` values: {'1.0': 104533, '3.0': 42409, '4.0': 24171, '2.0': 17260, '11.0': 2167, '6.0': 37}
+  - `Damage_Status_13` values: {'0.0': 148311, '1.0': 23034, '3.0': 19230, '6.0': 2}
+  - `SensorDate_14`: 2025-09-22 00:00:00 .. 2025-10-11 00:00:00 (2 distinct)
+  - `SensorID_14`: 1 .. 8 (2 distinct)
+  - `Main_Damage_Site_Class_14` values: {'1': 123464, '3': 33857, '4': 21669, '2': 17116, '11': 2167, '6': 35}
+  - `Damage_Status_14` values: {'0': 170040, '1': 20538, '3': 7730}
+  - `Grouped_Damage_Classes` values: {'1': 198308}
+- layer `fras_aux_IDP_Sites_Template_FC` (None): 0 features
+  - fields: rasterband_id, type, object
+- layer `fras_blk_IDP_Sites_Template_FC` (None): 0 features
+  - fields: rasterband_id, rrd_factor, row_nbr, col_nbr, block_data, block_key
+- layer `fras_bnd_IDP_Sites_Template_FC` (None): 0 features
+  - fields: sequence_nbr, raster_id, name, band_flags, band_width, band_height, band_types, block_width, block_height, block_origin_x, block_origin_y, eminx, eminy, emaxx, emaxy, cdate, mdate, srid
+- layer `fras_ras_IDP_Sites_Template_FC` (None): 0 features
+  - fields: raster_flags, description
+
+## UNOSAT Damage Assessment Overview Map - Livoberezhnyi and Zhovtnevyi Districts, Mariupol City, Ukraine
+
+`unosat-damage-assessment-overview-map-livoberezhnyi-district-mariupol-city-ukraine`
+
+> **UNOSAT code: CE20220223UKR** This map illustrates a satellite imagery based damage analysis within an area of interest (AOI) in the residential area of Mariupol City, Ukraine. Based on imagery collected on 14 March 2022 and 21 June 2021, analysts found that 773 out of 17,594 structures sustained visible damage in the AOI. This represents approximately 4% of the structures. Out of these, 62 are destroyed, 315 severely damaged, 321 moderately damaged and 75 possibly damaged. This includes 8 schools and 4 health facilities. This analysis is based on structures visibly damaged as of 14 March 2022 as seen in marginally degraded satellite imagery. This is a preliminary analysis and has not yet been validated in the field. Please send ground feedback to the United Nations Satellite Centre (UNOS
+
+- downloaded `CE20220223UKR_UNOSAT_Damage_shp.zip` (0.2 MB)
+- downloaded `CE20220223UKR_UNOSAT_Damage_gdb.zip` (1.9 MB)
+### `CE20220223UKR_UNOSAT_Damage_gdb/CE20220223UKR_UNOSAT_Damage.gdb`
+- layer `Sumy_22March2022_RDA` (MultiPolygon): 1111 features
+  - fields: Shape_Length, Shape_Area, SensorDate, SensorID, ConfidenceID, Main_Damage_Site_Class, SensorDate_2, SensorID_2, ConfidenceID_2, Main_Damage_Site_Class_2, Damage_Status_2, SensorDate_3, SensorID_3, ConfidenceID_3, Main_Damage_Site_Clas3, Damage_Status_3, SensorDate_4, SensorID_4, ConfidenceID_4, Main_Damage_Site_Class_4, Damage_Status_4, SensorDate_5, SensorID_5, ConfidenceID_5, Main_Damage_Site_Class_5, Damage_Status_5, SensorDate_6, SensorID_6, ConfidenceID_6, Main_Damage_Site_Class_6, Damage_Status_6, Grouped_Damage_Classes, FieldValidation, Notes, Settlement_Name, Neighborhood, EventCode, Analyst
+  - `SensorDate`: 2022-03-20 00:00:00 .. 2022-03-22 00:00:00 (2 distinct)
+  - `SensorID`: 2 .. 2 (1 distinct)
+  - `Main_Damage_Site_Class` values: {'6': 1106, '14': 5}
+  - `Main_Damage_Site_Class_2` values: {}
+  - `Damage_Status_2` values: {}
+  - `Main_Damage_Site_Clas3` values: {}
+  - `Damage_Status_3` values: {}
+  - `Main_Damage_Site_Class_4` values: {}
+  - `Damage_Status_4` values: {}
+  - `Main_Damage_Site_Class_5` values: {}
+  - `Damage_Status_5` values: {}
+  - `Main_Damage_Site_Class_6` values: {}
+  - `Damage_Status_6` values: {}
+  - `Grouped_Damage_Classes` values: {'1.0': 5}
+- layer `Areas_of_Interest` (MultiPolygon): 4 features
+  - fields: Shape_Length, Shape_Area, Settlement, Dsitrict
+- layer `Kharkiv_23March2022_RDA` (MultiPolygon): 3601 features
+  - fields: SensorDate, ConfidenceID_3, Main_Damage_Site_Clas3, Damage_Status_3, SensorDate_4, SensorID_4, ConfidenceID_4, Main_Damage_Site_Class_4, Damage_Status_4, SensorDate_5, SensorID_5, ConfidenceID_5, Main_Damage_Site_Class_5, Damage_Status_5, SensorDate_6, SensorID_6, ConfidenceID_6, Main_Damage_Site_Class_6, Damage_Status_6, Grouped_Damage_Classes, FieldValidation, Notes, Settlement_Name, Neighborhood, EventCode, Analyst, SensorID, ConfidenceID, Main_Damage_Site_Class, SensorDate_2, SensorID_2, ConfidenceID_2, Main_Damage_Site_Class_2, Shape_Length, Shape_Area
+  - `SensorDate`: 2022-03-21 00:00:00 .. 2022-03-23 00:00:00 (3 distinct)
+  - `Main_Damage_Site_Clas3` values: {}
+  - `Damage_Status_3` values: {}
+  - `Main_Damage_Site_Class_4` values: {}
+  - `Damage_Status_4` values: {}
+  - `Main_Damage_Site_Class_5` values: {}
+  - `Damage_Status_5` values: {}
+  - `Main_Damage_Site_Class_6` values: {}
+  - `Damage_Status_6` values: {}
+  - `Grouped_Damage_Classes` values: {'1.0': 72}
+  - `SensorID`: 1.0 .. 2.0 (2 distinct)
+  - `Main_Damage_Site_Class` values: {'6.0': 1795, '14.0': 72}
+  - `Main_Damage_Site_Class_2` values: {}
+- layer `Mariupol_14March2021_CDA_All_No_Military_V2` (Point): 783 features
+  - fields: SiteID, SensorDate, SensorID, ConfidenceID, Main_Damage_Site_Class, SensorDate_2, SensorID_2, ConfidenceID_2, Main_Damage_Site_Class_2, Damage_Status_2, SensorDate_3, SensorID_3, ConfidenceID_3, Damage_Status_3, SensorDate_4, SensorID_4, ConfidenceID_4, Main_Damage_Site_Class_4, Damage_Status_4, SensorDate_5, SensorID_5, ConfidenceID_5, Main_Damage_Site_Class_5, Damage_Status_5, SensorDate_6, SensorID_6, ConfidenceID_6, Main_Damage_Site_Class_6, Damage_Status_6, FieldValidation, Notes, Settlement_Name, Neighborhood, EventCode, Analyst, Main_Damage_Site_Clas3
+  - `SensorDate`: 2022-03-14 00:00:00 .. 2022-03-14 00:00:00 (1 distinct)
+  - `SensorID`: 2 .. 2 (1 distinct)
+  - `Main_Damage_Site_Class` values: {'3': 321, '2': 315, '4': 75, '1': 62, '5': 5, '7': 5}
+  - `Main_Damage_Site_Class_2` values: {}
+  - `Damage_Status_2` values: {}
+  - `Damage_Status_3` values: {}
+  - `Main_Damage_Site_Class_4` values: {}
+  - `Damage_Status_4` values: {}
+  - `Main_Damage_Site_Class_5` values: {}
+  - `Damage_Status_5` values: {}
+  - `Main_Damage_Site_Class_6` values: {}
+  - `Damage_Status_6` values: {}
+  - `Main_Damage_Site_Clas3` values: {}
+- layer `Mariupol_26March2022_RDA` (MultiPolygon): 3456 features
+  - fields: SensorDate, SensorID, ConfidenceID, Main_Damage_Site_Class, SensorDate_2, SensorID_2, ConfidenceID_2, Main_Damage_Site_Class_2, FieldValidation, Notes, Settlement_Name, Neighborhood, EventCode, Analyst, Grouped_Damage_Classes, Shape_Length, Shape_Area
+  - `SensorDate`: 2022-03-26 00:00:00 .. 2022-03-26 00:00:00 (1 distinct)
+  - `SensorID`: 1 .. 1 (1 distinct)
+  - `Main_Damage_Site_Class` values: {'6': 2900, '14': 556}
+  - `Main_Damage_Site_Class_2` values: {}
+  - `Grouped_Damage_Classes` values: {'1': 3456}
+- layer `Chernihiv_22March2022_RDA` (MultiPolygon): 901 features
+  - fields: SensorDate, SensorID, ConfidenceID, Main_Damage_Site_Class, SensorDate_2, SensorID_2, ConfidenceID_2, Main_Damage_Site_Class_2, Damage_Status_2, SensorDate_3, SensorID_3, ConfidenceID_3, Main_Damage_Site_Clas3, Damage_Status_3, SensorDate_4, SensorID_4, ConfidenceID_4, Main_Damage_Site_Class_4, Damage_Status_4, SensorDate_5, SensorID_5, ConfidenceID_5, Main_Damage_Site_Class_5, Damage_Status_5, SensorDate_6, SensorID_6, ConfidenceID_6, Main_Damage_Site_Class_6, Damage_Status_6, Grouped_Damage_Classes, FieldValidation, Notes, Settlement_Name, Neighborhood, EventCode, Analyst, Shape_Length, Shape_Area
+  - `SensorDate`: 2022-03-22 00:00:00 .. 2022-03-22 00:00:00 (1 distinct)
+  - `SensorID`: 2 .. 2 (1 distinct)
+  - `Main_Damage_Site_Class` values: {'6': 710, '14': 191}
+  - `Main_Damage_Site_Class_2` values: {}
+  - `Damage_Status_2` values: {}
+  - `Main_Damage_Site_Clas3` values: {}
+  - `Damage_Status_3` values: {}
+  - `Main_Damage_Site_Class_4` values: {}
+  - `Damage_Status_4` values: {}
+  - `Main_Damage_Site_Class_5` values: {}
+  - `Damage_Status_5` values: {}
+  - `Main_Damage_Site_Class_6` values: {}
+  - `Damage_Status_6` values: {}
+  - `Grouped_Damage_Classes` values: {'1': 901}
+- layer `MariupolDonesk_26March2022_RDA` (MultiPolygon): 2869 features
+  - fields: SensorDate, SensorID, ConfidenceID, Main_Damage_Site_Class, SensorDate_2, SensorID_2, ConfidenceID_2, Main_Damage_Site_Class_2, Damage_Status_2, SensorDate_3, SensorID_3, ConfidenceID_3, Main_Damage_Site_Clas3, Damage_Status_3, SensorDate_4, SensorID_4, ConfidenceID_4, Main_Damage_Site_Class_4, Damage_Status_4, SensorDate_5, SensorID_5, ConfidenceID_5, Main_Damage_Site_Class_5, Damage_Status_5, SensorDate_6, SensorID_6, ConfidenceID_6, Main_Damage_Site_Class_6, Damage_Status_6, Grouped_Damage_Classes, FieldValidation, Notes, Settlement_Name, Neighborhood, EventCode, Analyst, Shape_Length, Shape_Area
+  - `SensorDate`: 2022-03-23 00:00:00 .. 2022-03-26 00:00:00 (2 distinct)
+  - `SensorID`: 1 .. 2 (2 distinct)
+  - `Main_Damage_Site_Class` values: {'6': 2800, '14': 69}
+  - `Main_Damage_Site_Class_2` values: {}
+  - `Damage_Status_2` values: {}
+  - `Main_Damage_Site_Clas3` values: {}
+  - `Damage_Status_3` values: {}
+  - `Main_Damage_Site_Class_4` values: {}
+  - `Damage_Status_4` values: {}
+  - `Main_Damage_Site_Class_5` values: {}
+  - `Damage_Status_5` values: {}
+  - `Main_Damage_Site_Class_6` values: {}
+  - `Damage_Status_6` values: {}
+  - `Grouped_Damage_Classes` values: {'1.0': 56, '6.0': 17, '4.0': 5, '5.0': 4, '0.0': 1}
+- layer `Mariupol_3April2022_RDA` (MultiPolygon): 3459 features
+  - fields: SensorDate, SensorID, ConfidenceID, Main_Damage_Site_Class, SensorDate_2, SensorID_2, ConfidenceID_2, Main_Damage_Site_Class_2, FieldValidation, Notes, Settlement_Name, Neighborhood, EventCode, Analyst, Grouped_Damage_Classes, Shape_Length, Shape_Area
+  - `SensorDate`: 2022-03-26 00:00:00 .. 2022-03-26 00:00:00 (1 distinct)
+  - `SensorID`: 1 .. 1 (1 distinct)
+  - `Main_Damage_Site_Class` values: {'6': 2903, '14': 556}
+  - `SensorDate_2`: 2022-04-03 00:00:00 .. 2022-04-03 00:00:00 (1 distinct)
+  - `SensorID_2`: 5 .. 5 (1 distinct)
+  - `Main_Damage_Site_Class_2` values: {'6': 2692, '14': 767}
+  - `Grouped_Damage_Classes` values: {'1': 3459}
+- layer `Donetsk_26March2022_RDA` (MultiPolygon): 6069 features
+  - fields: PageName, PageNumber, SensorDate, SensorID, ConfidenceID, Main_Damage_Site_Class, SensorDate_2, SensorID_2, ConfidenceID_2, Main_Damage_Site_Class_2, Damage_Status_2, SensorDate_3, SensorID_3, ConfidenceID_3, Main_Damage_Site_Clas3, Damage_Status_3, SensorDate_4, SensorID_4, ConfidenceID_4, Main_Damage_Site_Class_4, Damage_Status_4, SensorDate_5, SensorID_5, ConfidenceID_5, Main_Damage_Site_Class_5, Damage_Status_5, SensorDate_6, SensorID_6, ConfidenceID_6, Main_Damage_Site_Class_6, Damage_Status_6, Grouped_Damage_Classes, FieldValidation, Notes, Settlement_Name, Neighborhood, EventCode, Analyst, Shape_Length, Shape_Area
+  - `SensorDate`: 2022-03-18 00:00:00 .. 2022-03-26 00:00:00 (2 distinct)
+  - `SensorID`: 2.0 .. 2.0 (1 distinct)
+  - `Main_Damage_Site_Class` values: {'6.0': 3501, '14.0': 6}
+  - `Main_Damage_Site_Class_2` values: {}
+  - `Damage_Status_2` values: {}
+  - `Main_Damage_Site_Clas3` values: {}
+  - `Damage_Status_3` values: {}
+  - `Main_Damage_Site_Class_4` values: {}
+  - `Damage_Status_4` values: {}
+  - `Main_Damage_Site_Class_5` values: {}
+  - `Damage_Status_5` values: {}
+  - `Main_Damage_Site_Class_6` values: {}
+  - `Damage_Status_6` values: {}
+  - `Grouped_Damage_Classes` values: {}
+- layer `Hostomel_31March2022_RDA` (MultiPolygon): 217 features
+  - fields: SensorDate, SensorID, ConfidenceID, Main_Damage_Site_Class, SensorDate_2, SensorID_2, ConfidenceID_2, Main_Damage_Site_Class_2, Damage_Status_2, SensorDate_3, SensorID_3, ConfidenceID_3, Main_Damage_Site_Clas3, Damage_Status_3, SensorDate_4, SensorID_4, ConfidenceID_4, Main_Damage_Site_Class_4, Damage_Status_4, SensorDate_5, SensorID_5, ConfidenceID_5, Main_Damage_Site_Class_5, Damage_Status_5, SensorDate_6, SensorID_6, ConfidenceID_6, Main_Damage_Site_Class_6, Damage_Status_6, Grouped_Damage_Classes, FieldValidation, Notes, Settlement_Name, Neighborhood, EventCode, Analyst, Shape_Length, Shape_Area
+  - `SensorDate`: 2022-03-31 00:00:00 .. 2022-03-31 00:00:00 (1 distinct)
+  - `SensorID`: 28 .. 28 (1 distinct)
+  - `Main_Damage_Site_Class` values: {'14': 125, '6': 92}
+  - `Main_Damage_Site_Class_2` values: {}
+  - `Damage_Status_2` values: {}
+  - `Main_Damage_Site_Clas3` values: {}
+  - `Damage_Status_3` values: {}
+  - `Main_Damage_Site_Class_4` values: {}
+  - `Damage_Status_4` values: {}
+  - `Main_Damage_Site_Class_5` values: {}
+  - `Damage_Status_5` values: {}
+  - `Main_Damage_Site_Class_6` values: {}
+  - `Damage_Status_6` values: {}
+  - `Grouped_Damage_Classes` values: {'1': 217}
+- layer `Irpin_31March2022_RDA` (MultiPolygon): 246 features
+  - fields: SensorDate, SensorID, ConfidenceID, Main_Damage_Site_Class, SensorDate_2, SensorID_2, ConfidenceID_2, Main_Damage_Site_Class_2, Damage_Status_2, SensorDate_3, SensorID_3, ConfidenceID_3, Main_Damage_Site_Clas3, Damage_Status_3, SensorDate_4, SensorID_4, ConfidenceID_4, Main_Damage_Site_Class_4, Damage_Status_4, SensorDate_5, SensorID_5, ConfidenceID_5, Main_Damage_Site_Class_5, Damage_Status_5, SensorDate_6, SensorID_6, ConfidenceID_6, Main_Damage_Site_Class_6, Damage_Status_6, Grouped_Damage_Classes, FieldValidation, Notes, Settlement_Name, Neighborhood, EventCode, Analyst, Shape_Length, Shape_Area
+  - `SensorDate`: 2022-03-31 00:00:00 .. 2022-03-31 00:00:00 (1 distinct)
+  - `SensorID`: 28.0 .. 28.0 (1 distinct)
+  - `Main_Damage_Site_Class` values: {'14': 176, '6': 69, '15': 1}
+  - `Main_Damage_Site_Class_2` values: {}
+  - `Damage_Status_2` values: {}
+  - `Main_Damage_Site_Clas3` values: {}
+  - `Damage_Status_3` values: {}
+  - `Main_Damage_Site_Class_4` values: {}
+  - `Damage_Status_4` values: {}
+  - `Main_Damage_Site_Class_5` values: {}
+  - `Damage_Status_5` values: {}
+  - `Main_Damage_Site_Class_6` values: {}
+  - `Damage_Status_6` values: {}
+  - `Grouped_Damage_Classes` values: {'1.0': 245}
+- layer `Bucha_31March2022_RDA` (MultiPolygon): 304 features
+  - fields: PageName, PageNumber, SensorDate, SensorID, ConfidenceID, Main_Damage_Site_Class, SensorDate_2, SensorID_2, ConfidenceID_2, Main_Damage_Site_Class_2, Damage_Status_2, SensorDate_3, SensorID_3, ConfidenceID_3, Main_Damage_Site_Clas3, Damage_Status_3, SensorDate_4, SensorID_4, ConfidenceID_4, Main_Damage_Site_Class_4, Damage_Status_4, SensorDate_5, SensorID_5, ConfidenceID_5, Main_Damage_Site_Class_5, Damage_Status_5, SensorDate_6, SensorID_6, ConfidenceID_6, Main_Damage_Site_Class_6, Damage_Status_6, Grouped_Damage_Classes, FieldValidation, Notes, Settlement_Name, Neighborhood, EventCode, Analyst, Shape_Length, Shape_Area
+  - `SensorDate`: 2022-03-31 00:00:00 .. 2022-03-31 00:00:00 (1 distinct)
+  - `SensorID`: 28 .. 28 (1 distinct)
+  - `Main_Damage_Site_Class` values: {'6': 226, '14': 78}
+  - `Main_Damage_Site_Class_2` values: {}
+  - `Damage_Status_2` values: {}
+  - `Main_Damage_Site_Clas3` values: {}
+  - `Damage_Status_3` values: {}
+  - `Main_Damage_Site_Class_4` values: {}
+  - `Damage_Status_4` values: {}
+  - `Main_Damage_Site_Class_5` values: {}
+  - `Damage_Status_5` values: {}
+  - `Main_Damage_Site_Class_6` values: {}
+  - `Damage_Status_6` values: {}
+  - `Grouped_Damage_Classes` values: {'1.0': 218, '4.0': 12}
+- layer `Bucha_31March2022_CDA` (Point): 147 features
+  - fields: SiteID, SensorDate, SensorID, ConfidenceID, Main_Damage_Site_Class, SensorDate_2, SensorID_2, ConfidenceID_2, Main_Damage_Site_Class_2, Damage_Status_2, SensorDate_3, SensorID_3, ConfidenceID_3, Damage_Status_3, SensorDate_4, SensorID_4, ConfidenceID_4, Main_Damage_Site_Class_4, Damage_Status_4, SensorDate_5, SensorID_5, ConfidenceID_5, Main_Damage_Site_Class_5, Damage_Status_5, SensorDate_6, SensorID_6, ConfidenceID_6, Main_Damage_Site_Class_6, Damage_Status_6, Grouped_Damage_Classes, FieldValidation, Notes, Settlement_Name, Neighborhood, EventCode, Analyst, Main_Damage_Site_Clas3
+  - `SensorDate`: 2022-03-31 00:00:00 .. 2022-03-31 00:00:00 (1 distinct)
+  - `SensorID`: 28 .. 28 (1 distinct)
+  - `Main_Damage_Site_Class` values: {'2': 72, '4': 29, '3': 27, '1': 19}
+  - `Main_Damage_Site_Class_2` values: {}
+  - `Damage_Status_2` values: {}
+  - `Damage_Status_3` values: {}
+  - `Main_Damage_Site_Class_4` values: {}
+  - `Damage_Status_4` values: {}
+  - `Main_Damage_Site_Class_5` values: {}
+  - `Damage_Status_5` values: {}
+  - `Main_Damage_Site_Class_6` values: {}
+  - `Damage_Status_6` values: {}
+  - `Grouped_Damage_Classes` values: {'1.0': 144}
+  - `Main_Damage_Site_Clas3` values: {}
+- layer `Horenka_31March2022_RDA` (MultiPolygon): 66 features
+  - fields: PageName, PageNumber, SensorDate, SensorID, ConfidenceID, Main_Damage_Site_Class, SensorDate_2, SensorID_2, ConfidenceID_2, Main_Damage_Site_Class_2, Damage_Status_2, SensorDate_3, SensorID_3, ConfidenceID_3, Main_Damage_Site_Clas3, Damage_Status_3, SensorDate_4, SensorID_4, ConfidenceID_4, Main_Damage_Site_Class_4, Damage_Status_4, SensorDate_5, SensorID_5, ConfidenceID_5, Main_Damage_Site_Class_5, Damage_Status_5, SensorDate_6, SensorID_6, ConfidenceID_6, Main_Damage_Site_Class_6, Damage_Status_6, Grouped_Damage_Classes, FieldValidation, Notes, Settlement_Name, Neighborhood, EventCode, Analyst, Shape_Length, Shape_Area
+  - `SensorDate`: 2022-03-31 00:00:00 .. 2022-03-31 00:00:00 (1 distinct)
+  - `SensorID`: 28 .. 28 (1 distinct)
+  - `Main_Damage_Site_Class` values: {'14': 51, '6': 15}
+  - `Main_Damage_Site_Class_2` values: {}
+  - `Damage_Status_2` values: {}
+  - `Main_Damage_Site_Clas3` values: {}
+  - `Damage_Status_3` values: {}
+  - `Main_Damage_Site_Class_4` values: {}
+  - `Damage_Status_4` values: {}
+  - `Main_Damage_Site_Class_5` values: {}
+  - `Damage_Status_5` values: {}
+  - `Main_Damage_Site_Class_6` values: {}
+  - `Damage_Status_6` values: {}
+  - `Grouped_Damage_Classes` values: {'1': 66}
+- layer `WestKyiv_31March2022_RDA` (MultiPolygon): 4672 features
+  - fields: PageName, PageNumber, SensorDate, SensorID, ConfidenceID, Main_Damage_Site_Class, SensorDate_2, SensorID_2, ConfidenceID_2, Main_Damage_Site_Class_2, Damage_Status_2, SensorDate_3, SensorID_3, ConfidenceID_3, Main_Damage_Site_Clas3, Damage_Status_3, SensorDate_4, SensorID_4, ConfidenceID_4, Main_Damage_Site_Class_4, Damage_Status_4, SensorDate_5, SensorID_5, ConfidenceID_5, Main_Damage_Site_Class_5, Damage_Status_5, SensorDate_6, SensorID_6, ConfidenceID_6, Main_Damage_Site_Class_6, Damage_Status_6, Grouped_Damage_Classes, FieldValidation, Notes, Settlement_Name, Neighborhood, EventCode, Analyst, Shape_Length, Shape_Area
+  - `SensorDate`: 2022-03-25 00:00:00 .. 2022-03-31 00:00:00 (2 distinct)
+  - `SensorID`: 2 .. 28 (2 distinct)
+  - `Main_Damage_Site_Class` values: {'6': 4606, '14': 66}
+  - `Main_Damage_Site_Class_2` values: {}
+  - `Damage_Status_2` values: {}
+  - `Main_Damage_Site_Clas3` values: {}
+  - `Damage_Status_3` values: {}
+  - `Main_Damage_Site_Class_4` values: {}
+  - `Damage_Status_4` values: {}
+  - `Main_Damage_Site_Class_5` values: {}
+  - `Damage_Status_5` values: {}
+  - `Main_Damage_Site_Class_6` values: {}
+  - `Damage_Status_6` values: {}
+  - `Grouped_Damage_Classes` values: {'1': 4672}
+- layer `Irpin_31March2022_CDA` (Point): 1062 features
+  - fields: SiteID, SensorDate, SensorID, ConfidenceID, Main_Damage_Site_Class, SensorDate_2, SensorID_2, ConfidenceID_2, Main_Damage_Site_Class_2, Damage_Status_2, SensorDate_3, SensorID_3, ConfidenceID_3, Damage_Status_3, SensorDate_4, SensorID_4, ConfidenceID_4, Main_Damage_Site_Class_4, Damage_Status_4, SensorDate_5, SensorID_5, ConfidenceID_5, Main_Damage_Site_Class_5, Damage_Status_5, SensorDate_6, SensorID_6, ConfidenceID_6, Main_Damage_Site_Class_6, Damage_Status_6, Grouped_Damage_Classes, FieldValidation, Notes, Settlement_Name, Neighborhood, EventCode, Analyst, Main_Damage_Site_Clas3
+  - `SensorDate`: 2022-03-31 00:00:00 .. 2022-03-31 00:00:00 (1 distinct)
+  - `SensorID`: 28 .. 28 (1 distinct)
+  - `Main_Damage_Site_Class` values: {'2': 698, '3': 187, '1': 115, '4': 60, '5': 2}
+  - `Main_Damage_Site_Class_2` values: {}
+  - `Damage_Status_2` values: {}
+  - `Damage_Status_3` values: {}
+  - `Main_Damage_Site_Class_4` values: {}
+  - `Damage_Status_4` values: {}
+  - `Main_Damage_Site_Class_5` values: {}
+  - `Damage_Status_5` values: {}
+  - `Main_Damage_Site_Class_6` values: {}
+  - `Damage_Status_6` values: {}
+  - `Grouped_Damage_Classes` values: {'1': 1060, '3': 2}
+  - `Main_Damage_Site_Clas3` values: {}
+- layer `Hostomel_31March2022_CDA` (Point): 865 features
+  - fields: SiteID, SensorDate, SensorID, ConfidenceID, Main_Damage_Site_Class, SensorDate_2, SensorID_2, ConfidenceID_2, Main_Damage_Site_Class_2, Damage_Status_2, SensorDate_3, SensorID_3, ConfidenceID_3, Damage_Status_3, SensorDate_4, SensorID_4, ConfidenceID_4, Main_Damage_Site_Class_4, Damage_Status_4, SensorDate_5, SensorID_5, ConfidenceID_5, Main_Damage_Site_Class_5, Damage_Status_5, SensorDate_6, SensorID_6, ConfidenceID_6, Main_Damage_Site_Class_6, Damage_Status_6, Grouped_Damage_Classes, FieldValidation, Notes, Settlement_Name, Neighborhood, EventCode, Analyst, Main_Damage_Site_Clas3
+  - `SensorDate`: 2022-03-31 00:00:00 .. 2022-03-31 00:00:00 (1 distinct)
+  - `SensorID`: 28 .. 28 (1 distinct)
+  - `Main_Damage_Site_Class` values: {'3': 397, '1': 260, '2': 138, '4': 70}
+  - `Main_Damage_Site_Class_2` values: {}
+  - `Damage_Status_2` values: {}
+  - `Damage_Status_3` values: {}
+  - `Main_Damage_Site_Class_4` values: {}
+  - `Damage_Status_4` values: {}
+  - `Main_Damage_Site_Class_5` values: {}
+  - `Damage_Status_5` values: {}
+  - `Main_Damage_Site_Class_6` values: {}
+  - `Damage_Status_6` values: {}
+  - `Grouped_Damage_Classes` values: {}
+  - `Main_Damage_Site_Clas3` values: {}
+- layer `Azovstal_25April2022_CDA` (Point): 434 features
+  - fields: SiteID, SensorDate, SensorID, ConfidenceID, Main_Damage_Site_Class, SensorDate_2, SensorID_2, ConfidenceID_2, Main_Damage_Site_Class_2, Damage_Status_2, SensorDate_3, SensorID_3, ConfidenceID_3, Damage_Status_3, SensorDate_4, SensorID_4, ConfidenceID_4, Main_Damage_Site_Class_4, Damage_Status_4, SensorDate_5, SensorID_5, ConfidenceID_5, Main_Damage_Site_Class_5, Damage_Status_5, SensorDate_6, SensorID_6, ConfidenceID_6, Main_Damage_Site_Class_6, Damage_Status_6, FieldValidation, Notes, Settlement_Name, Neighborhood, EventCode, Analyst, Main_Damage_Site_Clas3
+  - `SensorDate`: 2022-04-25 00:00:00 .. 2022-04-25 00:00:00 (1 distinct)
+  - `SensorID`: 2 .. 2 (1 distinct)
+  - `Main_Damage_Site_Class` values: {'7': 193, '3': 101, '2': 54, '1': 50, '5': 21, '4': 15}
+  - `Main_Damage_Site_Class_2` values: {}
+  - `Damage_Status_2` values: {}
+  - `Damage_Status_3` values: {}
+  - `Main_Damage_Site_Class_4` values: {}
+  - `Damage_Status_4` values: {}
+  - `Main_Damage_Site_Class_5` values: {}
+  - `Damage_Status_5` values: {}
+  - `Main_Damage_Site_Class_6` values: {}
+  - `Damage_Status_6` values: {}
+  - `Main_Damage_Site_Clas3` values: {}
+- layer `Kharkiv_CDA_20220424` (Point): 520 features
+  - fields: SiteID, SensorDate, SensorID, ConfidenceID, FieldValidation, Settlement_Name, Notes, Main_Damage_Site_Class, Grouped_Damage_Classes, StaffID, EventCode, ImageID_Num
+  - `SensorDate`: 2022-04-24 00:00:00 .. 2022-04-24 00:00:00 (1 distinct)
+  - `SensorID`: 2 .. 2 (1 distinct)
+  - `Main_Damage_Site_Class` values: {'3': 236, '2': 149, '4': 59, '1': 45, '7': 29, '5': 2}
+  - `Grouped_Damage_Classes` values: {'1': 489, '4': 29, '3': 2}
+- layer `Vorzel_20220331_CDA` (Point): 18 features
+  - fields: SiteID, SensorDate, SensorID, ConfidenceID, FieldValidation, Settlement_Name, Notes, Main_Damage_Site_Class, Grouped_Damage_Classes, StaffID, EventCode, ImageID_Num
+  - `SensorDate`: 2022-03-31 00:00:00 .. 2022-03-31 00:00:00 (1 distinct)
+  - `SensorID`: 8.0 .. 8.0 (1 distinct)
+  - `Main_Damage_Site_Class` values: {'2': 8, '3': 5, '4': 3, '1': 2}
+  - `Grouped_Damage_Classes` values: {'1.0': 16}
+- layer `Borodyanka_CDA_20220502` (Point): 173 features
+  - fields: SiteID, SensorDate, SensorID, ConfidenceID, Main_Damage_Site_Class, SensorDate_2, SensorID_2, ConfidenceID_2, Main_Damage_Site_Class_2, Damage_Status_2, SensorDate_3, SensorID_3, ConfidenceID_3, Damage_Status_3, SensorDate_4, SensorID_4, ConfidenceID_4, Main_Damage_Site_Class_4, Damage_Status_4, SensorDate_5, SensorID_5, ConfidenceID_5, Main_Damage_Site_Class_5, Damage_Status_5, SensorDate_6, SensorID_6, ConfidenceID_6, Main_Damage_Site_Class_6, Damage_Status_6, Grouped_Damage_Classes, FieldValidation, Notes, Settlement_Name, Neighborhood, EventCode, Analyst, Main_Damage_Site_Clas3
+  - `SensorDate`: 2022-05-02 00:00:00 .. 2022-05-02 00:00:00 (1 distinct)
+  - `SensorID`: 28 .. 28 (1 distinct)
+  - `Main_Damage_Site_Class` values: {'3': 61, '2': 57, '1': 44, '4': 10, '7': 1}
+  - `Main_Damage_Site_Class_2` values: {}
+  - `Damage_Status_2` values: {}
+  - `Damage_Status_3` values: {}
+  - `Main_Damage_Site_Class_4` values: {}
+  - `Damage_Status_4` values: {}
+  - `Main_Damage_Site_Class_5` values: {}
+  - `Damage_Status_5` values: {}
+  - `Main_Damage_Site_Class_6` values: {}
+  - `Damage_Status_6` values: {}
+  - `Grouped_Damage_Classes` values: {'1': 172, '3': 1}
+  - `Main_Damage_Site_Clas3` values: {}
+- layer `Chernihiv_28April2022_CDA` (Point): 1032 features
+  - fields: SiteID, SensorDate, SensorID, ConfidenceID, Main_Damage_Site_Class, SensorDate_2, SensorID_2, ConfidenceID_2, Main_Damage_Site_Class_2, Damage_Status_2, SensorDate_3, SensorID_3, ConfidenceID_3, Damage_Status_3, SensorDate_4, SensorID_4, ConfidenceID_4, Main_Damage_Site_Class_4, Damage_Status_4, SensorDate_5, SensorID_5, ConfidenceID_5, Main_Damage_Site_Class_5, Damage_Status_5, SensorDate_6, SensorID_6, ConfidenceID_6, Main_Damage_Site_Class_6, Damage_Status_6, Grouped_Damage_Classes, FieldValidation, Notes, Settlement_Name, Neighborhood, EventCode, Analyst, Main_Damage_Site_Clas3
+  - `SensorDate`: 2022-04-28 00:00:00 .. 2022-04-28 00:00:00 (1 distinct)
+  - `SensorID`: 2 .. 2 (1 distinct)
+  - `Main_Damage_Site_Class` values: {'2': 374, '1': 266, '3': 256, '4': 102, '7': 27, '5': 7}
+  - `Main_Damage_Site_Class_2` values: {}
+  - `Damage_Status_2` values: {}
+  - `Damage_Status_3` values: {}
+  - `Main_Damage_Site_Class_4` values: {}
+  - `Damage_Status_4` values: {}
+  - `Main_Damage_Site_Class_5` values: {}
+  - `Damage_Status_5` values: {}
+  - `Main_Damage_Site_Class_6` values: {}
+  - `Damage_Status_6` values: {}
+  - `Grouped_Damage_Classes` values: {'1': 998, '4': 26, '3': 8}
+  - `Main_Damage_Site_Clas3` values: {}
+### `CE20220223UKR_UNOSAT_Damage_shp/Damage_Point_All_No_Military_V2.shp`
+- layer `Damage_Point_All_No_Military_V2` (Point): 783 features
+  - fields: SiteID, SensorDate, SensorID, Confidence, Main_Damag, SensorDa_1, SensorID_2, Confiden_1, Main_Dam_1, Damage_Sta, SensorDa_2, SensorID_3, Confiden_2, Damage_S_1, SensorDa_3, SensorID_4, Confiden_3, Main_Dam_2, Damage_S_2, SensorDa_4, SensorID_5, Confiden_4, Main_Dam_3, Damage_S_3, SensorDa_5, SensorID_6, Confiden_5, Main_Dam_4, Damage_S_4, FieldValid, Notes, Settlement, Neighborho, EventCode, Analyst, Main_Dam_5
+  - `SensorDate`: 2022-03-14 .. 2022-03-14 (1 distinct)
+  - `SensorID`: 2 .. 2 (1 distinct)
+  - `Main_Damag` values: {'3': 321, '2': 315, '4': 75, '1': 62, '5': 5, '7': 5}
+  - `SensorID_2`: 0 .. 0 (1 distinct)
+  - `Main_Dam_1` values: {'0': 783}
+  - `Damage_Sta` values: {'0': 783}
+  - `SensorID_3`: 0 .. 0 (1 distinct)
+  - `Damage_S_1` values: {'0': 783}
+  - `SensorID_4`: 0 .. 0 (1 distinct)
+  - `Main_Dam_2` values: {'0': 783}
+  - `Damage_S_2` values: {'0': 783}
+  - `SensorID_5`: 0 .. 0 (1 distinct)
+  - `Main_Dam_3` values: {'0': 783}
+  - `Damage_S_3` values: {'0': 783}
+  - `SensorID_6`: 0 .. 0 (1 distinct)
+  - `Main_Dam_4` values: {'0': 783}
+  - `Damage_S_4` values: {'0': 783}
+  - `Main_Dam_5` values: {'0': 783}
+### `CE20220223UKR_UNOSAT_Damage_shp/Kharkiv_23March2022_RDA.shp`
+- layer `Kharkiv_23March2022_RDA` (Polygon): 3601 features
+  - fields: SensorDate, Confidence, Main_Damag, Damage_Sta, SensorDa_1, SensorID_4, Confiden_1, Main_Dam_1, Damage_S_1, SensorDa_2, SensorID_5, Confiden_2, Main_Dam_2, Damage_S_2, SensorDa_3, SensorID_6, Confiden_3, Main_Dam_3, Damage_S_3, Grouped_Da, FieldValid, Notes, Settlement, Neighborho, EventCode, Analyst, SensorID, Confiden_4, Main_Dam_4, SensorDa_4, SensorID_2, Confiden_5, Main_Dam_5, Shape_Leng, Shape_Area
+  - `SensorDate`: 2022-03-21 .. 2022-03-23 (3 distinct)
+  - `Main_Damag` values: {'0': 3601}
+  - `Damage_Sta` values: {'0': 3601}
+  - `SensorID_4`: 0 .. 0 (1 distinct)
+  - `Main_Dam_1` values: {'0': 3601}
+  - `Damage_S_1` values: {'0': 3601}
+  - `SensorID_5`: 0 .. 0 (1 distinct)
+  - `Main_Dam_2` values: {'0': 3601}
+  - `Damage_S_2` values: {'0': 3601}
+  - `SensorID_6`: 0 .. 0 (1 distinct)
+  - `Main_Dam_3` values: {'0': 3601}
+  - `Damage_S_3` values: {'0': 3601}
+  - `SensorID`: 0 .. 2 (3 distinct)
+  - `Main_Dam_4` values: {'6': 1795, '0': 1734, '14': 72}
+  - `SensorID_2`: 0 .. 0 (1 distinct)
+  - `Main_Dam_5` values: {'0': 3601}
+### `CE20220223UKR_UNOSAT_Damage_shp/Sumy_22March2022_RDA.shp`
+- layer `Sumy_22March2022_RDA` (Polygon): 1111 features
+  - fields: SensorDate, SensorID, Confidence, Main_Damag, SensorDa_1, SensorID_2, Confiden_1, Main_Dam_1, Damage_Sta, SensorDa_2, SensorID_3, Confiden_2, Main_Dam_2, Damage_S_1, SensorDa_3, SensorID_4, Confiden_3, Main_Dam_3, Damage_S_2, SensorDa_4, SensorID_5, Confiden_4, Main_Dam_4, Damage_S_3, SensorDa_5, SensorID_6, Confiden_5, Main_Dam_5, Damage_S_4, Grouped_Da, FieldValid, Notes, Settlement, Neighborho, EventCode, Analyst, Shape_Leng, Shape_Area
+  - `SensorDate`: 2022-03-20 .. 2022-03-22 (2 distinct)
+  - `SensorID`: 2 .. 2 (1 distinct)
+  - `Main_Damag` values: {'6': 1106, '14': 5}
+  - `SensorID_2`: 0 .. 0 (1 distinct)
+  - `Main_Dam_1` values: {'0': 1111}
+  - `Damage_Sta` values: {'0': 1111}
+  - `SensorID_3`: 0 .. 0 (1 distinct)
+  - `Main_Dam_2` values: {'0': 1111}
+  - `Damage_S_1` values: {'0': 1111}
+  - `SensorID_4`: 0 .. 0 (1 distinct)
+  - `Main_Dam_3` values: {'0': 1111}
+  - `Damage_S_2` values: {'0': 1111}
+  - `SensorID_5`: 0 .. 0 (1 distinct)
+  - `Main_Dam_4` values: {'0': 1111}
+  - `Damage_S_3` values: {'0': 1111}
+  - `SensorID_6`: 0 .. 0 (1 distinct)
+  - `Main_Dam_5` values: {'0': 1111}
+  - `Damage_S_4` values: {'0': 1111}
+
+## Damage assessment over Kherson City, Khersonskyi Region, Kehersonska Oblast, Ukraine as of 07 June 2023; 08:19 UTC
+
+`damage-assessment-over-kherson-city-khersonskyi-region-kehersonska-oblast-ukraine-as-of-07`
+
+> **UNOSAT code FL20230606UKR** This map illustrates satellite-detected flood waters and affected structures over Kherson City, Khersonskyi Region, Kehersonska Oblast (Ukraine) as observed from WorldView-3 image acquired on 7 June 2023 at 08:19 UTC; and ICEYE image acquired on 7 June 2023. Within the analysed area of 64 km², about 19% (12 km²) of Kherson City area appear to be flooded. 4,302 structures and 76 harbours are affected. This is a preliminary analysis and has not yet been validated in the field. Please send ground feedback to United Nations Satellite Centre (UNOSAT).
+
+- downloaded `FL20230606UKR_gdb.zip` (14.7 MB)
+- downloaded `FL20230606UKR_SHP.zip` (45.7 MB)
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/ICEYE_20230607_AffectedUrbanArea_KhersonskaOblast_UKR.shp`
+- layer `ICEYE_20230607_AffectedUrbanArea_KhersonskaOblast_UKR` (Polygon): 1 features
+  - fields: SensorDate, Settlement, Notes, Main_Damag, Grouped_Da, StaffID, EventCode, Area_m2, Area_ha, ImageID_Nu, Shape_Leng, Shape_Area, d_SiteID, d_SensorID, d_Confiden, d_FieldVal, d_Main_Dam, d_Grouped_, d_StaffID
+  - `SensorDate`: 2023-06-07 .. 2023-06-07 (1 distinct)
+  - `Main_Damag` values: {'13': 1}
+  - `d_SensorID`: ICEYE .. ICEYE (1 distinct)
+  - `d_Main_Dam` values: {'Damage': 1}
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/ICEYE_20230607_AnalysedUrbanArea_KhersonskaOblast_UKR.shp`
+- layer `ICEYE_20230607_AnalysedUrbanArea_KhersonskaOblast_UKR` (Polygon): 1 features
+  - fields: SiteID, SensorDate, Settlement, Notes, Main_Damag, StaffID, EventCode, Area_m2, Area_ha, ImageID_Nu, Shape_Leng, Shape_Area, d_SiteID, d_SensorID, d_Confiden, d_FieldVal, d_Main_Dam, d_Grouped_, d_StaffID
+  - `SensorDate`: 2023-06-07 .. 2023-06-07 (1 distinct)
+  - `Main_Damag` values: {'0': 1}
+  - `d_SensorID`: ICEYE .. ICEYE (1 distinct)
+  - `d_Main_Dam` values: {}
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/ICEYE_20230607_AnalysisExtent_KhersonskaOblast_UKR.shp`
+- layer `ICEYE_20230607_AnalysisExtent_KhersonskaOblast_UKR` (Polygon): 1 features
+  - fields: SensorDate, Notes, Area_m2, GlobalID, StaffID, EventCode, Area_ha, SHAPE_Leng, SHAPE_Area, d_SensorID, d_StaffID
+  - `SensorDate`: 2023-06-07 .. 2023-06-07 (1 distinct)
+  - `d_SensorID`: ICEYE .. ICEYE (1 distinct)
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/ICEYE_20230607_FloodExtent_KhersonskaOblast_UKR.shp`
+- layer `ICEYE_20230607_FloodExtent_KhersonskaOblast_UKR` (Polygon): 1 features
+  - fields: Sensor_Dat, Notes, Area_m2, Area_ha, SenorID_ol, StaffID, EventCode, SHAPE_Leng, SHAPE_Area, d_Water_Cl, d_Sensor_I, d_Confiden, d_Field_Va, d_Water_St, d_SenorID_, d_StaffID
+  - `Sensor_Dat`: 2023-06-07 .. 2023-06-07 (1 distinct)
+  - `d_Sensor_I`: ICEYE .. ICEYE (1 distinct)
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/ICEYE_20230607_WaterExtentOutsideRiverBed_KhersonskaOblast_UKR.shp`
+- layer `ICEYE_20230607_WaterExtentOutsideRiverBed_KhersonskaOblast_UKR` (Polygon): 1 features
+  - fields: Sensor_Dat, Notes, Area_m2, Area_ha, SenorID_ol, StaffID, EventCode, SHAPE_Leng, SHAPE_Area, d_Water_Cl, d_Sensor_I, d_Confiden, d_Field_Va, d_Water_St, d_SenorID_, d_StaffID
+  - `Sensor_Dat`: 2023-06-07 .. 2023-06-07 (1 distinct)
+  - `d_Sensor_I`: ICEYE .. ICEYE (1 distinct)
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/ICEYE_20230607_WaterExtent_KhersonskaOblast_UKR.shp`
+- layer `ICEYE_20230607_WaterExtent_KhersonskaOblast_UKR` (Polygon): 1 features
+  - fields: Sensor_Dat, Notes, Area_m2, Area_ha, StaffID, EventCode, SHAPE_Leng, SHAPE_Area, d_Water_Cl, d_Sensor_I, d_Confiden, d_Field_Va, d_Water_St, d_SenorID_, d_StaffID
+  - `Sensor_Dat`: 2023-06-07 .. 2023-06-07 (1 distinct)
+  - `d_Sensor_I`: ICEYE .. ICEYE (1 distinct)
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/L9_20230609_WaterExtent_KhersonskaOblast_UKR.shp`
+- layer `L9_20230609_WaterExtent_KhersonskaOblast_UKR` (Polygon): 1 features
+  - fields: Sensor_Dat, Notes, Area_m2, Area_ha, SenorID_ol, EventCode, SHAPE_Leng, SHAPE_Area, d_Water_Cl, d_Sensor_I, d_Confiden, d_Field_Va, d_Water_St, d_SenorID_, d_StaffID
+  - `Sensor_Dat`: 2023-06-09 .. 2023-06-09 (1 distinct)
+  - `d_Sensor_I`: Landsat-9 .. Landsat-9 (1 distinct)
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/MODIS_AquaTerra_20230607_FloodExtent_NK_Dam.shp`
+- layer `MODIS_AquaTerra_20230607_FloodExtent_NK_Dam` (Polygon): 1 features
+  - fields: Sensor_Dat, Notes, Area_m2, Area_ha, SenorID_ol, EventCode, SHAPE_Leng, SHAPE_Area, d_Water_Cl, d_Sensor_I, d_Confiden, d_Field_Va, d_Water_St, d_SenorID_, d_StaffID
+  - `Sensor_Dat`: 2023-06-07 .. 2023-06-07 (1 distinct)
+  - `d_Sensor_I`: MODIS-Terra .. MODIS-Terra (1 distinct)
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/POI_DamagedDam_ZaporizhzhiaNuclearPowerPlant.shp`
+- layer `POI_DamagedDam_ZaporizhzhiaNuclearPowerPlant` (Point): 2 features
+  - fields: Site_ID, AgencyID, SiteName, Lat, Lon, Notes, EventCode
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/ST1_20230609_AnalysisExtent_KhersonskarOblast_UKR.shp`
+- layer `ST1_20230609_AnalysisExtent_KhersonskarOblast_UKR` (Polygon): 1 features
+  - fields: Site_ID, AgencyID, SiteName, Notes, Area_m2, Area_ha, EventCode, Sensor_ID, StaffID, SHAPE_Leng, SHAPE_Area, d_Site_ID
+  - `Sensor_ID`: Sentinel-1 .. Sentinel-1 (1 distinct)
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/ST1_20230609_WaterExtent_KhersonskarOblast_UKR.shp`
+- layer `ST1_20230609_WaterExtent_KhersonskarOblast_UKR` (Polygon): 1 features
+  - fields: Sensor_Dat, SenorID_ol, Water_Cl_1, Sensor_ID, Sensor_D_1, Confiden_1, Field_Va_1, Water_St_1, Notes, Area_m2, Area_ha, SenorID__1, EventCode, SHAPE_Leng, SHAPE_Area, d_Water_Cl, d_Confiden, d_Field_Va, d_Water_St, d_SenorID_
+  - `Sensor_Dat`: 2023-06-09 .. 2023-06-09 (1 distinct)
+  - `Sensor_ID`: Sentinel-1 .. Sentinel-1 (1 distinct)
+  - `Sensor_D_1`: 2023-05-09 .. 2023-05-09 (1 distinct)
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/ST1_20230621_AnalysisExtent_KhersonskarOblast_UKR.shp`
+- layer `ST1_20230621_AnalysisExtent_KhersonskarOblast_UKR` (Polygon): 1 features
+  - fields: Site_ID, AgencyID, SiteName, Notes, Area_m2, Area_ha, EventCode, Sensor_ID, SHAPE_Leng, SHAPE_Area, StaffID
+  - `Sensor_ID`: Sentinel-1 .. Sentinel-1 (1 distinct)
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/ST1_20230621_FloodExtent_KhersonskarOblast_UKR.shp`
+- layer `ST1_20230621_FloodExtent_KhersonskarOblast_UKR` (Polygon): 1 features
+  - fields: Water_Cl_1, Sensor_D_1, Confiden_1, Field_Va_1, Water_St_1, SenorID__1, SHAPE_Leng, SHAPE_Area, Water_Clas, Sensor_ID, Sensor_Dat, Confidence, Field_Vali, Water_Stat, Notes, Area_m2, Area_ha, SenorID_ol, StaffID, EventCode
+  - `Sensor_ID`: Sentinel-1 .. Sentinel-1 (1 distinct)
+  - `Sensor_Dat`: 2023-06-21 .. 2023-06-21 (1 distinct)
+  - `Water_Stat` values: {'New Water / Water Increase': 1}
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/ST1_20230621_WaterExtent_KhersonskarOblast_UKR.shp`
+- layer `ST1_20230621_WaterExtent_KhersonskarOblast_UKR` (Polygon): 1 features
+  - fields: Water_Cl_1, Sensor_D_1, Confiden_1, Field_Va_1, Water_St_1, SenorID__1, SHAPE_Leng, SHAPE_Area, Water_Clas, Sensor_ID, Sensor_Dat, Confidence, Field_Vali, Water_Stat, Notes, Area_m2, Area_ha, SenorID_ol, StaffID, EventCode
+  - `Sensor_ID`: Sentinel-1 .. Sentinel-1 (1 distinct)
+  - `Sensor_Dat`: 2023-06-21 .. 2023-06-21 (1 distinct)
+  - `Water_Stat` values: {'New Water / Water Increase': 1}
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/ST2_20230603_20230605_RiverBanks_DniproRiver.shp`
+- layer `ST2_20230603_20230605_RiverBanks_DniproRiver` (Polygon): 1 features
+  - fields: SHAPE_Leng, SHAPE_Area, Water_Clas, Sensor_ID, Sensor_Dat, Confidence, Field_Vali, Water_Stat, Notes, Area_m2, Area_ha, SenorID_ol, StaffID, EventCode
+  - `Sensor_ID`: Sentinel-2 .. Sentinel-2 (1 distinct)
+  - `Sensor_Dat`: 2023-05-06 .. 2023-05-06 (1 distinct)
+  - `Water_Stat` values: {'Null': 1}
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/ST2_20230603_20230605_WaterExtent_KhersonskaOblast_UKR.shp`
+- layer `ST2_20230603_20230605_WaterExtent_KhersonskaOblast_UKR` (Polygon): 1 features
+  - fields: SHAPE_Leng, SHAPE_Area, Water_Clas, Sensor_ID, Sensor_Dat, Confidence, Field_Vali, Water_Stat, Notes, Area_m2, Area_ha, SenorID_ol, StaffID, EventCode
+  - `Sensor_ID`: Sentinel-2 .. Sentinel-2 (1 distinct)
+  - `Sensor_Dat`: 2023-05-06 .. 2023-05-06 (1 distinct)
+  - `Water_Stat` values: {'No water change / Static Level': 1}
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/ST2_20230608_FloodExtent_KhersonskarOblast_UKR.shp`
+- layer `ST2_20230608_FloodExtent_KhersonskarOblast_UKR` (Polygon): 1 features
+  - fields: SHAPE_Leng, SHAPE_Area, Water_Clas, Sensor_ID, Sensor_Dat, Confidence, Field_Vali, Water_Stat, Notes, Area_m2, Area_ha, SenorID_ol, StaffID, EventCode
+  - `Sensor_ID`: Sentinel-2 .. Sentinel-2 (1 distinct)
+  - `Sensor_Dat`: 2023-08-06 .. 2023-08-06 (1 distinct)
+  - `Water_Stat` values: {'New Water / Water Increase': 1}
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/ST2_20230608_WaterExtent_KhersonskarOblast_UKR.shp`
+- layer `ST2_20230608_WaterExtent_KhersonskarOblast_UKR` (Polygon): 1 features
+  - fields: SHAPE_Leng, SHAPE_Area, Water_Clas, Sensor_ID, Sensor_Dat, Confidence, Field_Vali, Water_Stat, Notes, Area_m2, Area_ha, SenorID_ol, StaffID, EventCode
+  - `Sensor_ID`: Sentinel-1 .. Sentinel-1 (1 distinct)
+  - `Sensor_Dat`: 2023-09-06 .. 2023-09-06 (1 distinct)
+  - `Water_Stat` values: {'New Water / Water Increase': 1}
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/ST2_20230613_AnalysisExtent_KhersonskaOblast_UKR.shp`
+- layer `ST2_20230613_AnalysisExtent_KhersonskaOblast_UKR` (Polygon): 1 features
+  - fields: SensorDate, Notes, Area_m2, GlobalID, EventCode, Area_ha, SHAPE_Leng, SHAPE_Area, d_SensorID, d_StaffID
+  - `SensorDate`: 2023-06-13 .. 2023-06-13 (1 distinct)
+  - `d_SensorID`: Sentinel-2 .. Sentinel-2 (1 distinct)
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/ST2_20230613_CloudObstruction_KhersonskaOblast_UKR.shp`
+- layer `ST2_20230613_CloudObstruction_KhersonskaOblast_UKR` (Polygon): 1 features
+  - fields: SensorDate, Notes, Area_m2, GlobalID, EventCode, Area_ha, Staff_ID, Shape_Leng, Shape_Area, d_Confiden, d_SensorID, d_FieldVal, d_StaffID
+  - `SensorDate`: 2023-06-13 .. 2023-06-13 (1 distinct)
+  - `d_SensorID`: Sentinel-2 .. Sentinel-2 (1 distinct)
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/ST2_20230613_FloodExtent_KhersonskaOblast_UKR.shp`
+- layer `ST2_20230613_FloodExtent_KhersonskaOblast_UKR` (Polygon): 1 features
+  - fields: Sensor_Dat, Notes, Area_m2, Area_ha, SenorID_ol, EventCode, SHAPE_Leng, SHAPE_Area, d_Water_Cl, d_Sensor_I, d_Confiden, d_Field_Va, d_Water_St, d_SenorID_, d_StaffID
+  - `Sensor_Dat`: 2023-06-13 .. 2023-06-13 (1 distinct)
+  - `d_Sensor_I`: Sentinel-2 .. Sentinel-2 (1 distinct)
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/ST2_20230613_WaterExtent_KhersonskaOblast_UKR.shp`
+- layer `ST2_20230613_WaterExtent_KhersonskaOblast_UKR` (Polygon): 1 features
+  - fields: Water_Clas, Sensor_Dat, Notes, Area_m2, Area_ha, SenorID_ol, EventCode, SHAPE_Leng, SHAPE_Area, d_Water_Cl, d_Sensor_I, d_Confiden, d_Field_Va, d_Water_St, d_SenorID_, d_StaffID
+  - `Sensor_Dat`: 2023-06-13 .. 2023-06-13 (1 distinct)
+  - `d_Sensor_I`: Sentinel-2 .. Sentinel-2 (1 distinct)
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/ST3_20230605_WaterExtent_KhersonskaOblast_UKR.shp`
+- layer `ST3_20230605_WaterExtent_KhersonskaOblast_UKR` (Polygon): 1 features
+  - fields: SHAPE_Leng, SHAPE_Area, Water_Clas, Sensor_ID, Sensor_Dat, Confidence, Field_Vali, Water_Stat, Notes, Area_m2, Area_ha, SenorID_ol, StaffID, EventCode
+  - `Sensor_ID`: Sentinel-3 .. Sentinel-3 (1 distinct)
+  - `Sensor_Dat`: 2023-06-06 .. 2023-06-06 (1 distinct)
+  - `Water_Stat` values: {'No water change / Static Level': 1}
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/ST3_20230606_20230607_20230609_ST2_20230608_ICEYE_20230607_FloodExtent_KhersonskaOblast.shp`
+- layer `ST3_20230606_20230607_20230609_ST2_20230608_ICEYE_20230607_FloodExtent_KhersonskaOblast` (Polygon): 1 features
+  - fields: SHAPE_Leng, SHAPE_Area, Water_Clas, Sensor_ID, Sensor_Dat, Confidence, Field_Vali, Water_Stat, Notes, Area_m2, Area_ha, SenorID_ol, StaffID, EventCode
+  - `Sensor_ID`: multi sensors .. multi sensors (1 distinct)
+  - `Sensor_Dat`: 2023-06-09 .. 2023-06-09 (1 distinct)
+  - `Water_Stat` values: {'New Water / Water Increase': 1}
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/ST3_20230606_AnalysisExtent_KhersonskaOblast_UKR.shp`
+- layer `ST3_20230606_AnalysisExtent_KhersonskaOblast_UKR` (Polygon): 1 features
+  - fields: SensorDate, Notes, Area_m2, GlobalID, EventCode, SHAPE_Leng, SHAPE_Area, Area_ha, Sensor_ID, StaffID
+  - `SensorDate`: 2023-06-06 .. 2023-06-06 (1 distinct)
+  - `Sensor_ID`: Sentinel-3 .. Sentinel-3 (1 distinct)
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/ST3_20230606_CloudObstructionKhersonskaOblast_UKR.shp`
+- layer `ST3_20230606_CloudObstructionKhersonskaOblast_UKR` (Polygon): 1 features
+  - fields: Notes, GlobalID, Shape_Leng, Shape_Area, Staff_ID, Confidence, SensorDate, SensorID, FieldValid, Area_m2, StaffID, EventCod, Area_ha
+  - `SensorDate`: 2023-06-06 .. 2023-06-06 (1 distinct)
+  - `SensorID`: Sentinel-3 .. Sentinel-3 (1 distinct)
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/ST3_20230606_FloodExtent_KhersonskaOblast_UKR.shp`
+- layer `ST3_20230606_FloodExtent_KhersonskaOblast_UKR` (Polygon): 1 features
+  - fields: SHAPE_Leng, SHAPE_Area, Water_Clas, Sensor_ID, Sensor_Dat, Confidence, Field_Vali, Water_Stat, Notes, Area_m2, Area_ha, SenorID_ol, StaffID, EventCode
+  - `Sensor_ID`: Sentinel-3 .. Sentinel-3 (1 distinct)
+  - `Sensor_Dat`: 2023-06-06 .. 2023-06-06 (1 distinct)
+  - `Water_Stat` values: {'New Water / Water Increase': 1}
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/ST3_20230606_WaterExtent_KhersonskaOblast_UKR.shp`
+- layer `ST3_20230606_WaterExtent_KhersonskaOblast_UKR` (Polygon): 1 features
+  - fields: SHAPE_Leng, SHAPE_Area, Water_Clas, Sensor_ID, Sensor_Dat, Confidence, Field_Vali, Water_Stat, Notes, Area_m2, Area_ha, SenorID_ol, StaffID, EventCode
+  - `Sensor_ID`: Sentinel-3 .. Sentinel-3 (1 distinct)
+  - `Sensor_Dat`: 2023-06-06 .. 2023-06-06 (1 distinct)
+  - `Water_Stat` values: {'New Water / Water Increase': 1}
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/ST3_20230609_FloodExtent_KhersonskaOblast_UKR.shp`
+- layer `ST3_20230609_FloodExtent_KhersonskaOblast_UKR` (Polygon): 1 features
+  - fields: Water_Clas, Sensor_ID, Sensor_Dat, Confidence, Field_Vali, Water_Stat, Notes, Area_m2, Area_ha, SenorID_ol, StaffID, EventCode, SHAPE_Leng, SHAPE_Area
+  - `Sensor_ID`: 44 .. 44 (1 distinct)
+  - `Sensor_Dat`: 2023-06-09 .. 2023-06-09 (1 distinct)
+  - `Water_Stat` values: {'1': 1}
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/ST3_20230609_ST2_20230608_AnalysisExtent_KhersonskaOblast_UKR.shp`
+- layer `ST3_20230609_ST2_20230608_AnalysisExtent_KhersonskaOblast_UKR` (Polygon): 1 features
+  - fields: SensorDate, SensorID, Notes, Area_m2, GlobalID, StaffID, EventCode, Area_ha, SHAPE_Leng, SHAPE_Area
+  - `SensorDate`: 2023-06-09 .. 2023-06-09 (1 distinct)
+  - `SensorID`: 45 .. 45 (1 distinct)
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/ST3_20230609_WaterExtent_KhersonskaOblast_UKR.shp`
+- layer `ST3_20230609_WaterExtent_KhersonskaOblast_UKR` (Polygon): 1 features
+  - fields: SHAPE_Leng, SHAPE_Area, Water_Clas, Sensor_ID, Sensor_Dat, Confidence, Field_Vali, Water_Stat, Notes, Area_m2, Area_ha, SenorID_ol, StaffID, EventCode
+  - `Sensor_ID`: Sentinel-3 .. Sentinel-3 (1 distinct)
+  - `Sensor_Dat`: 2023-09-06 .. 2023-09-06 (1 distinct)
+  - `Water_Stat` values: {'New Water / Water Increase': 1}
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/SkySat_20230606_AffectedRoad_NK_Dam.shp`
+- layer `SkySat_20230606_AffectedRoad_NK_Dam` (LineString): 64 features
+  - fields: SourceID, Exs, Notes, RoadID, ONme, RteNme, FClass, SrfTpe, SrfCond, SrfPrep, IsSeasonal, CurntPrac, GdWthrPrac, BdWthrPrac, CurntSpeed, IsUndrCstr, CstWrkETC, Sec, OpStatus, StaffID, EventCode, SHAPE_Leng, d_Exs, d_FClass, d_SrfTpe, d_SrfCond, d_SrfPrep, d_IsSeason, d_CurntPra, d_GdWthrPr, d_BdWthrPr, d_IsUndrCs, d_Sec, d_OpStatus, d_StaffID
+  - `FClass` values: {'0': 64}
+  - `OpStatus` values: {'0': 64}
+  - `d_FClass` values: {'Unspecified': 64}
+  - `d_OpStatus` values: {'Unspecified': 64}
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/SkySat_20230606_AnalysisExtent.shp`
+- layer `SkySat_20230606_AnalysisExtent` (Polygon): 1 features
+  - fields: Site_ID, AgencyID, SiteName, Notes, Area_m2, Area_ha, EventCode, SHAPE_Leng, SHAPE_Area, Sensor_ID, StaffID
+  - `Sensor_ID`: SkySat .. SkySat (1 distinct)
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/SkySat_20230606_DamageStructure_NK_Dam.shp`
+- layer `SkySat_20230606_DamageStructure_NK_Dam` (Point): 346 features
+  - fields: SiteID, SensorDate, Settlement, Notes, EventCode, ImageID_Nu, d_SiteID, d_SensorID, d_Confiden, d_FieldVal, d_Main_Dam, d_Grouped_, d_StaffID
+  - `SensorDate`: 2023-06-06 .. 2023-06-06 (1 distinct)
+  - `d_SensorID`: SkySat .. SkySat (1 distinct)
+  - `d_Main_Dam` values: {'Damage': 270, 'Possible Damage': 76}
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/SkySat_20230606_DamagedHarbour_NK_Dam.shp`
+- layer `SkySat_20230606_DamagedHarbour_NK_Dam` (Point): 7 features
+  - fields: SiteID, SensorDate, Settlement, Notes, EventCode, d_SiteID, d_SensorID, d_Confiden, d_FieldVal, d_Main_Dam, d_Grouped_, d_StaffID
+  - `SensorDate`: 2023-06-06 .. 2023-06-06 (1 distinct)
+  - `d_SensorID`: SkySat .. SkySat (1 distinct)
+  - `d_Main_Dam` values: {'Damage': 7}
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/SkySat_20230606_FloodExtent_NK_Dam.shp`
+- layer `SkySat_20230606_FloodExtent_NK_Dam` (Polygon): 1 features
+  - fields: SHAPE_Leng, SHAPE_Area, Water_Clas, Sensor_ID, Sensor_Dat, Confidence, Field_Vali, Water_Stat, Notes, Area_m2, Area_ha, SenorID_ol, StaffID, EventCode
+  - `Sensor_ID`: SkySat .. SkySat (1 distinct)
+  - `Sensor_Dat`: 2023-06-06 .. 2023-06-06 (1 distinct)
+  - `Water_Stat` values: {'New Water / Water Increase': 1}
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/SkySat_20230606_WaterExtent_NK_Dam.shp`
+- layer `SkySat_20230606_WaterExtent_NK_Dam` (Polygon): 1 features
+  - fields: SHAPE_Leng, SHAPE_Area, Water_Clas, Sensor_ID, Sensor_Dat, Confidence, Field_Vali, Water_Stat, Notes, Area_m2, Area_ha, SenorID_ol, StaffID, EventCode
+  - `Sensor_ID`: SkySat .. SkySat (1 distinct)
+  - `Sensor_Dat`: 2023-06-06 .. 2023-06-06 (1 distinct)
+  - `Water_Stat` values: {'New Water / Water Increase': 1}
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/WV03_20230608_AnalysisExtent_HolaPrystanCity_UKR.shp`
+- layer `WV03_20230608_AnalysisExtent_HolaPrystanCity_UKR` (Polygon): 1 features
+  - fields: SensorDate, SensorID, Notes, Area_m2, GlobalID, StaffID, EventCode, Area_ha, SHAPE_Leng, SHAPE_Area, d_SensorID, d_StaffID
+  - `SensorDate`: 2023-06-08 .. 2023-06-08 (1 distinct)
+  - `SensorID`: 8 .. 8 (1 distinct)
+  - `d_SensorID`: WorldView-3 .. WorldView-3 (1 distinct)
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/WV03_20230608_FloodExtent_HolaPrystanCity_UKR.shp`
+- layer `WV03_20230608_FloodExtent_HolaPrystanCity_UKR` (Polygon): 1 features
+  - fields: Water_Clas, Sensor_ID, Sensor_Dat, Confidence, Field_Vali, Water_Stat, Notes, Area_m2, Area_ha, SenorID_ol, StaffID, EventCode, SHAPE_Leng, SHAPE_Area, d_Water_Cl, d_Sensor_I, d_Confiden, d_Field_Va, d_Water_St, d_SenorID_, d_StaffID
+  - `Sensor_ID`: 8 .. 8 (1 distinct)
+  - `Sensor_Dat`: 2023-06-08 .. 2023-06-08 (1 distinct)
+  - `Water_Stat` values: {'1': 1}
+  - `d_Sensor_I`: WorldView-3 .. WorldView-3 (1 distinct)
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/WV3_20230607_AffectedHarbour_AntonivkaCity_Dachicity.shp`
+- layer `WV3_20230607_AffectedHarbour_AntonivkaCity_Dachicity` (Point): 95 features
+  - fields: SiteID, SensorDate, Settlement, Notes, StaffID, EventCode, ImageID_Nu, d_SiteID, d_SensorID, d_Confiden, d_FieldVal, d_Main_Dam, d_Grouped_, d_StaffID
+  - `SensorDate`: 2023-06-07 .. 2023-06-07 (1 distinct)
+  - `d_SensorID`: WorldView-3 .. WorldView-3 (1 distinct)
+  - `d_Main_Dam` values: {}
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/WV3_20230607_AffectedHarbour_Kardashynka_Kokhany.shp`
+- layer `WV3_20230607_AffectedHarbour_Kardashynka_Kokhany` (Point): 39 features
+  - fields: SensorDate, Settlement, Notes, EventCode, SiteID, SensorID, Confidence, FieldValid, Main_Dmg, Grouped_Da, StaffID, ImageID_Nu
+  - `SensorDate`: 2023-06-07 .. 2023-06-07 (1 distinct)
+  - `SensorID`: WorldView-3 .. WorldView-3 (1 distinct)
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/WV3_20230607_AffectedHarbour_Kherson.shp`
+- layer `WV3_20230607_AffectedHarbour_Kherson` (Point): 76 features
+  - fields: SiteID, SensorDate, Settlement, Notes, StaffID, EventCode, ImageID_Nu, d_SiteID, d_SensorID, d_Confiden, d_FieldVal, d_Main_Dam, d_Grouped_, d_StaffID
+  - `SensorDate`: 2023-06-07 .. 2023-06-07 (1 distinct)
+  - `d_SensorID`: WorldView-3 .. WorldView-3 (1 distinct)
+  - `d_Main_Dam` values: {'Damage': 76}
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/WV3_20230607_AffectedHarbour_OleshkyCity_Boundary.shp`
+- layer `WV3_20230607_AffectedHarbour_OleshkyCity_Boundary` (Point): 3 features
+  - fields: SensorDate, Settlement, Notes, StaffID, EventCode, ImageID_Nu, d_SiteID, d_SensorID, d_Confiden, d_FieldVal, d_Main_Dam, d_Grouped_, d_StaffID
+  - `SensorDate`: 2023-06-07 .. 2023-06-07 (1 distinct)
+  - `d_SensorID`: WorldView-3 .. WorldView-3 (1 distinct)
+  - `d_Main_Dam` values: {'Possible Damage': 3}
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/WV3_20230607_AreaOfInterest_Antonivka_DachiCity_Boundary.shp`
+- layer `WV3_20230607_AreaOfInterest_Antonivka_DachiCity_Boundary` (Polygon): 2 features
+  - fields: Site_ID, AgencyID, SiteName, Notes, Area_m2, Area_ha, EventCode, SHAPE_Leng, SHAPE_Area, d_Site_ID
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/WV3_20230607_AreaOfInterest_Kardashynka_Kokhany.shp`
+- layer `WV3_20230607_AreaOfInterest_Kardashynka_Kokhany` (Polygon): 1 features
+  - fields: Site_ID, AgencyID, SiteName, Notes, Area_m2, Area_ha, EventCode, SHAPE_Leng, SHAPE_Area, Sensor_ID, StaffID
+  - `Sensor_ID`: WorldView-3 .. WorldView-3 (1 distinct)
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/WV3_20230607_AreaOfInterest_KhersonCityBoundary.shp`
+- layer `WV3_20230607_AreaOfInterest_KhersonCityBoundary` (Polygon): 1 features
+  - fields: Site_ID, AgencyID, SiteName, Notes, Area_m2, Area_ha, EventCode, SHAPE_Leng, SHAPE_Area, d_Site_ID
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/WV3_20230607_AreaOfInterest_OleshkyCity_Boundary.shp`
+- layer `WV3_20230607_AreaOfInterest_OleshkyCity_Boundary` (Polygon): 1 features
+  - fields: Site_ID, AgencyID, SiteName, Notes, Area_m2, Area_ha, EventCode, SHAPE_Leng, SHAPE_Area, d_Site_ID
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/WV3_20230607_AreaOfInterest_Solontsi_PidlisneVillages.shp`
+- layer `WV3_20230607_AreaOfInterest_Solontsi_PidlisneVillages` (Polygon): 3 features
+  - fields: Site_ID, AgencyID, SiteName, Notes, Area_m2, Area_ha, EventCode, SHAPE_Leng, SHAPE_Area, d_Site_ID
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/WV3_20230607_DamageStructure_AntonivkaCity_Dachicity.shp`
+- layer `WV3_20230607_DamageStructure_AntonivkaCity_Dachicity` (Point): 2025 features
+  - fields: SiteID, SensorDate, Settlement, Notes, EventCode, ImageID_Nu, d_SiteID, d_SensorID, d_Confiden, d_FieldVal, d_Main_Dam, d_Grouped_, d_StaffID
+  - `SensorDate`: 2023-06-07 .. 2023-06-07 (1 distinct)
+  - `d_SensorID`: WorldView-3 .. WorldView-3 (1 distinct)
+  - `d_Main_Dam` values: {'Damage': 1836, 'Possible Damage': 189}
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/WV3_20230607_DamageStructure_Kardashynka_Kokhany.shp`
+- layer `WV3_20230607_DamageStructure_Kardashynka_Kokhany` (Point): 8728 features
+  - fields: SensorDate, Settlement, Notes, EventCode, SiteID, SensorID, Confidence, FieldValid, Main_Dmg, Grouped_Da, StaffID, ImageID_Nu
+  - `SensorDate`: 2023-06-07 .. 2023-06-07 (1 distinct)
+  - `SensorID`: WorldView-3 .. WorldView-3 (1 distinct)
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/WV3_20230607_DamageStructure_Kherson.shp`
+- layer `WV3_20230607_DamageStructure_Kherson` (Point): 4302 features
+  - fields: SiteID, SensorDate, Settlement, Notes, StaffID, EventCode, ImageID_Nu, d_SiteID, d_SensorID, d_Confiden, d_FieldVal, d_Main_Dam, d_Grouped_, d_StaffID
+  - `SensorDate`: 2023-06-07 .. 2023-06-07 (1 distinct)
+  - `d_SensorID`: WorldView-3 .. WorldView-3 (1 distinct)
+  - `d_Main_Dam` values: {'Damage': 4164, 'Possible Damage': 138}
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/WV3_20230607_DamageStructure_OleshkyCity_Boundary.shp`
+- layer `WV3_20230607_DamageStructure_OleshkyCity_Boundary` (Point): 8016 features
+  - fields: SensorDate, Settlement, Notes, StaffID, EventCode, ImageID_Nu, d_SiteID, d_SensorID, d_Confiden, d_FieldVal, d_Main_Dam, d_Grouped_, d_StaffID
+  - `SensorDate`: 2023-06-07 .. 2023-06-27 (2 distinct)
+  - `d_SensorID`: WorldView-3 .. WorldView-3 (1 distinct)
+  - `d_Main_Dam` values: {'Damage': 7979, 'Possible Damage': 37}
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/WV3_20230607_DamageStructure_Solontsi_PidlisneVillages.shp`
+- layer `WV3_20230607_DamageStructure_Solontsi_PidlisneVillages` (Point): 1083 features
+  - fields: SiteID, SensorDate, Settlement, Notes, EventCode, ImageID_Nu, d_SiteID, d_SensorID, d_Confiden, d_FieldVal, d_Main_Dam, d_Grouped_, d_StaffID
+  - `SensorDate`: 2023-06-07 .. 2023-06-07 (1 distinct)
+  - `d_SensorID`: WorldView-3 .. WorldView-3 (1 distinct)
+  - `d_Main_Dam` values: {'Damage': 1070, 'Possible Damage': 13}
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/WV3_20230608_AffectedHarbour_HolaPrystan.shp`
+- layer `WV3_20230608_AffectedHarbour_HolaPrystan` (Point): 3 features
+  - fields: SensorDate, Settlement, Notes, EventCode, SiteID, SensorID, Confidence, FieldValid, Main_Dmg, Grouped_Da, StaffID, ImageID_Nu
+  - `SensorDate`: 2023-06-08 .. 2023-06-08 (1 distinct)
+  - `SensorID`: WorldView-3 .. WorldView-3 (1 distinct)
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/WV3_20230608_AreaOfInterest_HolaPrystan.shp`
+- layer `WV3_20230608_AreaOfInterest_HolaPrystan` (Polygon): 1 features
+  - fields: Site_ID, AgencyID, SiteName, Notes, Area_m2, Area_ha, EventCode, SHAPE_Leng, SHAPE_Area, Sensor_ID, StaffID
+  - `Sensor_ID`: WorldView-3 .. WorldView-3 (1 distinct)
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/WV3_20230608_DamageStructure_HolaPrystan.shp`
+- layer `WV3_20230608_DamageStructure_HolaPrystan` (Point): 7503 features
+  - fields: SensorDate, Settlement, Notes, EventCode, SiteID, SensorID, Confidence, FieldValid, Main_Dmg, Grouped_Da, StaffID, ImageID_Nu
+  - `SensorDate`: 2023-06-08 .. 2023-06-08 (1 distinct)
+  - `SensorID`: WorldView-3 .. WorldView-3 (1 distinct)
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/WV3_20230617_DamageStructure_HolaPrystan.shp`
+- layer `WV3_20230617_DamageStructure_HolaPrystan` (Point): 1698 features
+  - fields: SensorDate, Settlement, Notes, EventCode, SiteID, SensorID, Confidence, FieldValid, Main_Dmg, Grouped_Da, StaffID, ImageID_Nu
+  - `SensorDate`: 2023-06-17 .. 2023-06-17 (1 distinct)
+  - `SensorID`: WorldView-3 .. WorldView-3 (1 distinct)
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/WV3_20230617_DamageStructure_Kherson.shp`
+- layer `WV3_20230617_DamageStructure_Kherson` (Point): 861 features
+  - fields: SensorDate, Settlement, Notes, EventCode, SiteID, SensorID, Confidence, FieldValid, Main_Dmg, Grouped_Da, StaffID, ImageID_Nu
+  - `SensorDate`: 2023-06-17 .. 2023-06-17 (1 distinct)
+  - `SensorID`: WorldView-3 .. WorldView-3 (1 distinct)
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/WV3_20230617_DamageStructure_Oleshky.shp`
+- layer `WV3_20230617_DamageStructure_Oleshky` (Point): 1463 features
+  - fields: SensorDate, Settlement, Notes, EventCode, SiteID, SensorID, Confidence, FieldValid, Main_Dmg, Grouped_Da, StaffID, ImageID_Nu
+  - `SensorDate`: 2023-06-17 .. 2023-06-17 (1 distinct)
+  - `SensorID`: WorldView-3 .. WorldView-3 (1 distinct)
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/WV3_20230617_FloodExtent_HolaPrystan.shp`
+- layer `WV3_20230617_FloodExtent_HolaPrystan` (Polygon): 1 features
+  - fields: SHAPE_Leng, SHAPE_Area, Water_Clas, Sensor_ID, Sensor_Dat, Confidence, Field_Vali, Water_Stat, Notes, Area_m2, Area_ha, SenorID_ol, StaffID, EventCode
+  - `Sensor_ID`: Worldview-3 .. Worldview-3 (1 distinct)
+  - `Sensor_Dat`: 2023-06-21 .. 2023-06-21 (1 distinct)
+  - `Water_Stat` values: {'New Water / Water Increase': 1}
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/WV3_20230617_FloodExtent_Kherson.shp`
+- layer `WV3_20230617_FloodExtent_Kherson` (Polygon): 1 features
+  - fields: SHAPE_Leng, SHAPE_Area, Water_Clas, Sensor_ID, Sensor_Dat, Confidence, Field_Vali, Water_Stat, Notes, Area_m2, Area_ha, SenorID_ol, StaffID, EventCode
+  - `Sensor_ID`: WorldView-3 .. WorldView-3 (1 distinct)
+  - `Sensor_Dat`: 2023-06-17 .. 2023-06-17 (1 distinct)
+  - `Water_Stat` values: {'New Water / Water Increase': 1}
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/WV3_20230617_FloodExtent_Oleshky.shp`
+- layer `WV3_20230617_FloodExtent_Oleshky` (Polygon): 1 features
+  - fields: SHAPE_Leng, SHAPE_Area, Water_Clas, Sensor_ID, Sensor_Dat, Confidence, Field_Vali, Water_Stat, Notes, Area_m2, Area_ha, SenorID_ol, StaffID, EventCode
+  - `Sensor_ID`: WorldView-3 .. WorldView-3 (1 distinct)
+  - `Sensor_Dat`: 2023-06-17 .. 2023-06-17 (1 distinct)
+  - `Water_Stat` values: {'New Water / Water Increase': 1}
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/WV3_20230617_WaterExtent_Kherson.shp`
+- layer `WV3_20230617_WaterExtent_Kherson` (Polygon): 1 features
+  - fields: SHAPE_Leng, SHAPE_Area, Water_Clas, Sensor_ID, Sensor_Dat, Confidence, Field_Vali, Water_Stat, Notes, Area_m2, Area_ha, SenorID_ol, StaffID, EventCode
+  - `Sensor_ID`: WorldView-3 .. WorldView-3 (1 distinct)
+  - `Sensor_Dat`: 2023-06-17 .. 2023-06-17 (1 distinct)
+  - `Water_Stat` values: {'New Water / Water Increase': 1}
+### `FL20230606UKR_SHP/FL20230606UKR_SHP/WV3_20230617_WaterExtent_Oleshky.shp`
+- layer `WV3_20230617_WaterExtent_Oleshky` (Polygon): 1 features
+  - fields: SHAPE_Leng, SHAPE_Area, Water_Clas, Sensor_ID, Sensor_Dat, Confidence, Field_Vali, Water_Stat, Notes, Area_m2, Area_ha, SenorID_ol, StaffID, EventCode
+  - `Sensor_ID`: WorldView-3 .. WorldView-3 (1 distinct)
+  - `Sensor_Dat`: 2023-06-17 .. 2023-06-17 (1 distinct)
+  - `Water_Stat` values: {'New Water / Water Increase': 1}
+### `FL20230606UKR_gdb/FL20230606UKR.gdb`
+- layer `ST3_20230606_CloudObstructionKhersonskaOblast_UKR` (MultiPolygon): 1 features
+  - fields: ConfidenceID, SensorDate, SensorID, FieldValidation, Notes, Area_m2, GlobalID, StaffID, EventCode, Shape_Length, Shape_Area, Area_ha, Staff_ID
+  - `SensorDate`: 2023-06-06 00:00:00 .. 2023-06-06 00:00:00 (1 distinct)
+  - `SensorID`: 45 .. 45 (1 distinct)
+- layer `Confidence_ID` (None): 4 features
+  - fields: Confidence_ID_code, Confidence_ID_txt
+- layer `Water_StatusID` (None): 3 features
+  - fields: Water_StatusID_code, Water_StatusID_txt
+  - `Water_StatusID_code` values: {'1': 1, '2': 1, '3': 1}
+  - `Water_StatusID_txt` values: {'New Water / Water Increase': 1, 'No water change / Static Level': 1, 'No water / Water levels decreased': 1}
+- layer `Water_Class` (None): 8 features
+  - fields: Water_Class_code, Water_Class_txt
+  - `Water_Class_code` values: {'0': 1, '1': 1, '2': 1, '3': 1, '9': 1, '6': 1, '14': 1, '99': 1}
+  - `Water_Class_txt` values: {'Preflood Water': 1, 'Flood Water': 1, 'Flood-Affected Land / Possible Flood water': 1, 'Probable Flash Flood-Affected Land': 1, 'Aquaculture (Wet Rice)': 1, 'Possible Saturated, wet Soil/ possible Flood Water': 1, 'Tsunami-Affected Land': 1, 'Maximum Flood Water Extent (Cumulative)': 1}
+- layer `Field_Validation` (None): 4 features
+  - fields: Field_Validation_code, Field_Validation_txt
+- layer `ST3_20230606_AnalysisExtent_KhersonskaOblast_UKR` (MultiPolygon): 1 features
+  - fields: SensorDate, SensorID, Notes, Area_m2, GlobalID, StaffID, EventCode, SHAPE_Length, SHAPE_Area, Area_ha
+  - `SensorDate`: 2023-06-06 00:00:00 .. 2023-06-06 00:00:00 (1 distinct)
+  - `SensorID`: 45 .. 45 (1 distinct)
+- layer `ST3_20230606_WaterExtent_KhersonskaOblast_UKR` (MultiPolygon): 1 features
+  - fields: Water_Class, Sensor_ID, Sensor_Date, Confidence_ID, Field_Validation, Water_StatusID, Notes, Area_m2, Area_ha, SenorID_old, StaffID, EventCode, SHAPE_Length, SHAPE_Area
+  - `Water_Class` values: {'7': 1}
+  - `Sensor_ID`: 45 .. 45 (1 distinct)
+  - `Sensor_Date`: 2023-06-06 00:00:00 .. 2023-06-06 00:00:00 (1 distinct)
+  - `Water_StatusID` values: {'1': 1}
+- layer `ST3_20230605_WaterExtent_KhersonskaOblast_UKR` (MultiPolygon): 1 features
+  - fields: Water_Class, Sensor_ID, Sensor_Date, Confidence_ID, Field_Validation, Water_StatusID, Notes, Area_m2, Area_ha, SenorID_old, StaffID, EventCode, SHAPE_Length, SHAPE_Area
+  - `Water_Class` values: {'0': 1}
+  - `Sensor_ID`: 45 .. 45 (1 distinct)
+  - `Sensor_Date`: 2023-06-05 00:00:00 .. 2023-06-05 00:00:00 (1 distinct)
+  - `Water_StatusID` values: {'2': 1}
+- layer `ST3_20230606_FloodExtent_KhersonskaOblast_UKR` (MultiPolygon): 1 features
+  - fields: Water_Class, Sensor_ID, Sensor_Date, Confidence_ID, Field_Validation, Water_StatusID, Notes, Area_m2, Area_ha, SenorID_old, StaffID, EventCode, SHAPE_Length, SHAPE_Area
+  - `Water_Class` values: {'1': 1}
+  - `Sensor_ID`: 45 .. 45 (1 distinct)
+  - `Sensor_Date`: 2023-06-06 00:00:00 .. 2023-06-06 00:00:00 (1 distinct)
+  - `Water_StatusID` values: {'1': 1}
+- layer `POI_DamagedDam_ZaporizhzhiaNuclearPowerPlant` (Point): 2 features
+  - fields: Site_ID, AgencyID, SiteName, Lat, Lon, Notes, EventCode
+- layer `SkySat_20230606_DamageStructure_NK_Dam` (Point): 346 features
+  - fields: SiteID, SensorDate, SensorID, ConfidenceID, FieldValidation, Settlement_Name, Notes, Main_Damage_Site_Class, Grouped_Damage_Classes, StaffID, EventCode, ImageID_Num
+  - `SensorDate`: 2023-06-06 00:00:00 .. 2023-06-06 00:00:00 (1 distinct)
+  - `SensorID`: 55 .. 55 (1 distinct)
+  - `Main_Damage_Site_Class` values: {'13': 270, '4': 76}
+  - `Grouped_Damage_Classes` values: {'1': 346}
+- layer `SkySat_20230606_DamagedHarbour_NK_Dam` (Point): 7 features
+  - fields: SiteID, SensorDate, SensorID, ConfidenceID, FieldValidation, Settlement_Name, Notes, Main_Damage_Site_Class, Grouped_Damage_Classes, StaffID, EventCode, ImageID_Num
+  - `SensorDate`: 2023-06-06 00:00:00 .. 2023-06-06 00:00:00 (1 distinct)
+  - `SensorID`: 55 .. 55 (1 distinct)
+  - `Main_Damage_Site_Class` values: {'13': 7}
+  - `Grouped_Damage_Classes` values: {'1': 7}
+- layer `SkySat_20230606_AffectedRoad_NK_Dam` (MultiLineString): 64 features
+  - fields: SourceID, Picture, Exs, Notes, RoadID, ONme, RteNme, FClass, SrfTpe, SrfCond, SrfPrep, IsSeasonal, CurntPrac, GdWthrPrac, BdWthrPrac, CurntSpeed, IsUndrCstr, CstWrkETC, Sec, OpStatus, StaffID, EventCode, SHAPE_Length
+  - `FClass` values: {'0': 64}
+  - `OpStatus` values: {'0': 64}
+- layer `SkySat_20230606_AnalysisExtent_NK_Dam` (MultiPolygon): 1 features
+  - fields: Site_ID, AgencyID, SiteName, Notes, Area_m2, Area_ha, EventCode, SHAPE_Length, SHAPE_Area
+- layer `SkySat_20230606_FloodExtent_NK_Dam` (MultiPolygon): 1 features
+  - fields: Water_Class, Sensor_ID, Sensor_Date, Confidence_ID, Field_Validation, Water_StatusID, Notes, Area_m2, Area_ha, SenorID_old, StaffID, EventCode, SHAPE_Length, SHAPE_Area
+  - `Water_Class` values: {'1': 1}
+  - `Sensor_ID`: 55 .. 55 (1 distinct)
+  - `Sensor_Date`: 2023-06-06 08:07:01 .. 2023-06-06 08:07:01 (1 distinct)
+  - `Water_StatusID` values: {'1': 1}
+- layer `SkySat_20230606_WaterExtent_NK_Dam` (MultiPolygon): 1 features
+  - fields: Water_Class, Sensor_ID, Sensor_Date, Confidence_ID, Field_Validation, Water_StatusID, Notes, Area_m2, Area_ha, SenorID_old, StaffID, EventCode, SHAPE_Length, SHAPE_Area
+  - `Water_Class` values: {'2': 1}
+  - `Sensor_ID`: 55 .. 55 (1 distinct)
+  - `Sensor_Date`: 2023-06-06 08:07:00 .. 2023-06-06 08:07:00 (1 distinct)
+  - `Water_StatusID` values: {'1': 1}
+- layer `MODIS_AquaTerra_20230607_FloodExtent_NK_Dam` (MultiPolygon): 1 features
+  - fields: Water_Class, Sensor_ID, Sensor_Date, Confidence_ID, Field_Validation, Water_StatusID, Notes, Area_m2, Area_ha, SenorID_old, StaffID, EventCode, SHAPE_Length, SHAPE_Area
+  - `Water_Class` values: {'1': 1}
+  - `Sensor_ID`: 10 .. 10 (1 distinct)
+  - `Sensor_Date`: 2023-06-07 12:43:00 .. 2023-06-07 12:43:00 (1 distinct)
+  - `Water_StatusID` values: {'1': 1}
+- layer `ST2_20230603_20230605_WaterExtent_KhersonskaOblast_UKR` (MultiPolygon): 1 features
+  - fields: Water_Class, Sensor_ID, Sensor_Date, Confidence_ID, Field_Validation, Water_StatusID, Notes, Area_m2, Area_ha, SenorID_old, StaffID, EventCode, SHAPE_Length, SHAPE_Area
+  - `Water_Class` values: {'2': 1}
+  - `Sensor_ID`: 44 .. 44 (1 distinct)
+  - `Sensor_Date`: 2023-06-05 00:00:00 .. 2023-06-05 00:00:00 (1 distinct)
+  - `Water_StatusID` values: {'2': 1}
+- layer `ICEYE_20230607_AnalysedUrbanArea_KhersonskaOblast_UKR` (MultiPolygon): 1 features
+  - fields: SiteID, SensorDate, SensorID, ConfidenceID, FieldValidation, Settlement_Name, Notes, Main_Damage_Site_Class, Grouped_Damage_Classes, StaffID, EventCode, Area_m2, Area_ha, ImageID_Num, Shape_Length, Shape_Area
+  - `SensorDate`: 2023-06-07 13:01:00 .. 2023-06-07 13:01:00 (1 distinct)
+  - `SensorID`: 56 .. 56 (1 distinct)
+  - `Main_Damage_Site_Class` values: {}
+  - `Grouped_Damage_Classes` values: {}
+- layer `ICEYE_20230607_AffectedUrbanArea_KhersonskaOblast_UKR` (MultiPolygon): 1 features
+  - fields: SiteID, SensorDate, SensorID, ConfidenceID, FieldValidation, Settlement_Name, Notes, Main_Damage_Site_Class, Grouped_Damage_Classes, StaffID, EventCode, Area_m2, Area_ha, ImageID_Num, Shape_Length, Shape_Area
+  - `SensorDate`: 2023-06-07 13:01:00 .. 2023-06-07 13:01:00 (1 distinct)
+  - `SensorID`: 56 .. 56 (1 distinct)
+  - `Main_Damage_Site_Class` values: {'13': 1}
+  - `Grouped_Damage_Classes` values: {}
+- layer `ICEYE_20230607_AnalysisExtent_KhersonskaOblast_UKR` (MultiPolygon): 1 features
+  - fields: SensorDate, SensorID, Notes, Area_m2, GlobalID, StaffID, EventCode, Area_ha, SHAPE_Length, SHAPE_Area
+  - `SensorDate`: 2023-06-07 13:01:00 .. 2023-06-07 13:01:00 (1 distinct)
+  - `SensorID`: 56 .. 56 (1 distinct)
+- layer `ICEYE_20230607_FloodExtent_KhersonskaOblast_UKR` (MultiPolygon): 1 features
+  - fields: Water_Class, Sensor_ID, Sensor_Date, Confidence_ID, Field_Validation, Water_StatusID, Notes, Area_m2, Area_ha, SenorID_old, StaffID, EventCode, SHAPE_Length, SHAPE_Area
+  - `Water_Class` values: {'1': 1}
+  - `Sensor_ID`: 56 .. 56 (1 distinct)
+  - `Sensor_Date`: 2023-06-07 13:01:00 .. 2023-06-07 13:01:00 (1 distinct)
+  - `Water_StatusID` values: {'1': 1}
+- layer `ICEYE_20230607_WaterExtent_KhersonskaOblast_UKR` (MultiPolygon): 1 features
+  - fields: Water_Class, Sensor_ID, Sensor_Date, Confidence_ID, Field_Validation, Water_StatusID, Notes, Area_m2, Area_ha, SenorID_old, StaffID, EventCode, SHAPE_Length, SHAPE_Area
+  - `Water_Class` values: {'7': 1}
+  - `Sensor_ID`: 56 .. 56 (1 distinct)
+  - `Sensor_Date`: 2023-06-07 13:01:00 .. 2023-06-07 13:01:00 (1 distinct)
+  - `Water_StatusID` values: {'1': 1}
+- layer `ICEYE_20230607_WaterExtentOutsideRiverBed_KhersonskaOblast_UKR` (MultiPolygon): 1 features
+  - fields: Water_Class, Sensor_ID, Sensor_Date, Confidence_ID, Field_Validation, Water_StatusID, Notes, Area_m2, Area_ha, SenorID_old, StaffID, EventCode, SHAPE_Length, SHAPE_Area
+  - `Water_Class` values: {'2': 1}
+  - `Sensor_ID`: 56 .. 56 (1 distinct)
+  - `Sensor_Date`: 2023-06-07 13:01:00 .. 2023-06-07 13:01:00 (1 distinct)
+  - `Water_StatusID` values: {'1': 1}
+- layer `WV03_20230608_AnalysisExtent_HolaPrystanCity_UKR` (MultiPolygon): 1 features
+  - fields: SensorDate, SensorID, Notes, Area_m2, GlobalID, StaffID, EventCode, Area_ha, SHAPE_Length, SHAPE_Area
+  - `SensorDate`: 2023-06-08 08:35:00 .. 2023-06-08 08:35:00 (1 distinct)
+  - `SensorID`: 8 .. 8 (1 distinct)
+- layer `WV03_20230608_FloodExtent_HolaPrystanCity_UKR` (MultiPolygon): 1 features
+  - fields: Water_Class, Sensor_ID, Sensor_Date, Confidence_ID, Field_Validation, Water_StatusID, Notes, Area_m2, Area_ha, SenorID_old, StaffID, EventCode, SHAPE_Length, SHAPE_Area
+  - `Water_Class` values: {'1': 1}
+  - `Sensor_ID`: 8 .. 8 (1 distinct)
+  - `Sensor_Date`: 2023-06-08 08:35:00 .. 2023-06-08 08:35:00 (1 distinct)
+  - `Water_StatusID` values: {'1': 1}
+- layer `ST3_20230609_FloodExtent_KhersonskaOblast_UKR` (MultiPolygon): 1 features
+  - fields: Water_Class, Sensor_ID, Sensor_Date, Confidence_ID, Field_Validation, Water_StatusID, Notes, Area_m2, Area_ha, SenorID_old, StaffID, EventCode, SHAPE_Length, SHAPE_Area
+  - `Water_Class` values: {'2': 1}
+  - `Sensor_ID`: 44 .. 44 (1 distinct)
+  - `Sensor_Date`: 2023-06-09 00:00:00 .. 2023-06-09 00:00:00 (1 distinct)
+  - `Water_StatusID` values: {'1': 1}
+- layer `ST3_20230609_WaterExtent_KhersonskaOblast_UKR` (MultiPolygon): 1 features
+  - fields: Water_Class, Sensor_ID, Sensor_Date, Confidence_ID, Field_Validation, Water_StatusID, Notes, Area_m2, Area_ha, SenorID_old, StaffID, EventCode, SHAPE_Length, SHAPE_Area
+  - `Water_Class` values: {'2': 1}
+  - `Sensor_ID`: 45 .. 45 (1 distinct)
+  - `Sensor_Date`: 2023-06-09 00:00:00 .. 2023-06-09 00:00:00 (1 distinct)
+  - `Water_StatusID` values: {'1': 1}
+- layer `ST2_20230608_FloodExtent_KhersonskarOblast_UKR` (MultiPolygon): 1 features
+  - fields: Water_Class, Sensor_ID, Sensor_Date, Confidence_ID, Field_Validation, Water_StatusID, Notes, Area_m2, Area_ha, SenorID_old, StaffID, EventCode, SHAPE_Length, SHAPE_Area
+  - `Water_Class` values: {'1': 1}
+  - `Sensor_ID`: 44 .. 44 (1 distinct)
+  - `Sensor_Date`: 2023-06-09 00:00:00 .. 2023-06-09 00:00:00 (1 distinct)
+  - `Water_StatusID` values: {'1': 1}
+- layer `ST2_20230608_WaterExtent_KhersonskarOblast_UKR` (MultiPolygon): 1 features
+  - fields: Water_Class, Sensor_ID, Sensor_Date, Confidence_ID, Field_Validation, Water_StatusID, Notes, Area_m2, Area_ha, SenorID_old, StaffID, EventCode, SHAPE_Length, SHAPE_Area
+  - `Water_Class` values: {'2': 1}
+  - `Sensor_ID`: 44 .. 44 (1 distinct)
+  - `Sensor_Date`: 2023-06-08 00:00:00 .. 2023-06-08 00:00:00 (1 distinct)
+  - `Water_StatusID` values: {'1': 1}
+- layer `ST3_20230609_ST2_20230608_AnalysisExtent_KhersonskaOblast_UKR` (MultiPolygon): 1 features
+  - fields: SensorDate, SensorID, Notes, Area_m2, GlobalID, StaffID, EventCode, Area_ha, SHAPE_Length, SHAPE_Area
+  - `SensorDate`: 2023-06-09 00:00:00 .. 2023-06-09 00:00:00 (1 distinct)
+  - `SensorID`: 45 .. 45 (1 distinct)
+- layer `ST2_20230603_20230605_RiverBanks_DniproRiver` (MultiPolygon): 1 features
+  - fields: Water_Class, Sensor_ID, Sensor_Date, Confidence_ID, Field_Validation, Water_StatusID, Notes, Area_m2, Area_ha, SenorID_old, StaffID, EventCode, SHAPE_Length, SHAPE_Area
+  - `Water_Class` values: {}
+  - `Sensor_ID`: 44 .. 44 (1 distinct)
+  - `Sensor_Date`: 2023-06-05 00:00:00 .. 2023-06-05 00:00:00 (1 distinct)
+  - `Water_StatusID` values: {}
+- layer `ST3_20230606_20230607_20230609_ST2_20230608_ICEYE_20230607_FloodExtent_KhersonskaOblast` (MultiPolygon): 1 features
+  - fields: Water_Class, Sensor_ID, Sensor_Date, Confidence_ID, Field_Validation, Water_StatusID, Notes, Area_m2, Area_ha, SenorID_old, StaffID, EventCode, SHAPE_Length, SHAPE_Area
+  - `Water_Class` values: {'1': 1}
+  - `Water_StatusID` values: {}
+- layer `ST1_20230609_AnalysisExtent_KhersonskarOblast_UKR` (MultiPolygon): 1 features
+  - fields: Site_ID, AgencyID, SiteName, Notes, Area_m2, Area_ha, EventCode, Sensor_ID, StaffID, SHAPE_Length, SHAPE_Area
+  - `Sensor_ID`: Sentinel-1 .. Sentinel-1 (1 distinct)
+- layer `ST1_20230609_WaterExtent_KhersonskarOblast_UKR` (MultiPolygon): 1 features
+  - fields: Water_Class, Sensor_Date, Confidence_ID, Field_Validation, Water_StatusID, SenorID_old, Water_Clas, Sensor_ID, Sensor_Dat, Confidence, Field_Vali, Water_Stat, Notes, Area_m2, Area_ha, SenorID_ol, StaffID, EventCode, SHAPE_Length, SHAPE_Area
+  - `Water_Class` values: {'1': 1}
+  - `Sensor_Date`: 2023-06-09 00:00:00 .. 2023-06-09 00:00:00 (1 distinct)
+  - `Water_StatusID` values: {}
+  - `Sensor_ID`: Sentinel-1 .. Sentinel-1 (1 distinct)
+  - `Sensor_Dat`: 2023-05-09 00:00:00 .. 2023-05-09 00:00:00 (1 distinct)
+  - `Water_Stat` values: {'': 1}
+- layer `L9_20230609_WaterExtent_KhersonskaOblast_UKR` (MultiPolygon): 1 features
+  - fields: Water_Class, Sensor_ID, Sensor_Date, Confidence_ID, Field_Validation, Water_StatusID, Notes, Area_m2, Area_ha, SenorID_old, StaffID, EventCode, SHAPE_Length, SHAPE_Area
+  - `Water_Class` values: {'7': 1}
+  - `Sensor_ID`: 57 .. 57 (1 distinct)
+  - `Sensor_Date`: 2023-06-09 00:00:00 .. 2023-06-09 00:00:00 (1 distinct)
+  - `Water_StatusID` values: {'3': 1}
+- layer `WV3_20230607_AreaOfInterest_KhersonCityBoundary` (MultiPolygon): 1 features
+  - fields: Site_ID, AgencyID, SiteName, Notes, Area_m2, Area_ha, EventCode, SHAPE_Length, SHAPE_Area
+- layer `WV3_20230607_AffectedHarbour_Kherson` (Point): 76 features
+  - fields: SiteID, SensorDate, SensorID, ConfidenceID, FieldValidation, Settlement_Name, Notes, Main_Damage_Site_Class, Grouped_Damage_Classes, StaffID, EventCode, ImageID_Num
+  - `SensorDate`: 2023-06-07 00:00:00 .. 2023-06-07 00:00:00 (1 distinct)
+  - `SensorID`: 8 .. 8 (1 distinct)
+  - `Main_Damage_Site_Class` values: {'13': 76}
+  - `Grouped_Damage_Classes` values: {}
+- layer `WV3_20230607_DamageStructure_Kherson` (Point): 4302 features
+  - fields: SiteID, SensorDate, SensorID, ConfidenceID, FieldValidation, Settlement_Name, Notes, Main_Damage_Site_Class, Grouped_Damage_Classes, StaffID, EventCode, ImageID_Num
+  - `SensorDate`: 2023-06-07 00:00:00 .. 2023-06-07 00:00:00 (1 distinct)
+  - `SensorID`: 8.0 .. 8.0 (1 distinct)
+  - `Main_Damage_Site_Class` values: {'13': 4164, '4': 138}
+  - `Grouped_Damage_Classes` values: {'1': 4302}
+- layer `WV3_20230607_AffectedHarbour_AntonivkaCity_Dachicity` (Point): 95 features
+  - fields: SiteID, SensorDate, SensorID, ConfidenceID, FieldValidation, Settlement_Name, Notes, Main_Damage_Site_Class, Grouped_Damage_Classes, StaffID, EventCode, ImageID_Num
+  - `SensorDate`: 2023-06-07 00:00:00 .. 2023-06-07 00:00:00 (1 distinct)
+  - `SensorID`: 8 .. 8 (1 distinct)
+  - `Main_Damage_Site_Class` values: {}
+  - `Grouped_Damage_Classes` values: {}
+- layer `WV3_20230607_DamageStructure_AntonivkaCity_Dachicity` (Point): 2025 features
+  - fields: SiteID, SensorDate, SensorID, ConfidenceID, FieldValidation, Settlement_Name, Notes, Main_Damage_Site_Class, Grouped_Damage_Classes, StaffID, EventCode, ImageID_Num
+  - `SensorDate`: 2023-06-07 00:00:00 .. 2023-06-07 00:00:00 (1 distinct)
+  - `SensorID`: 8.0 .. 8.0 (1 distinct)
+  - `Main_Damage_Site_Class` values: {'13': 1836, '4': 189}
+  - `Grouped_Damage_Classes` values: {'1': 2025}
+- layer `WV3_20230607_AreaOfInterest_Antonivka_DachiCity_Boundary` (MultiPolygon): 2 features
+  - fields: Site_ID, AgencyID, SiteName, Notes, Area_m2, Area_ha, EventCode, SHAPE_Length, SHAPE_Area
+- layer `ST2_20230613_AnalysisExtent_KhersonskaOblast_UKR` (MultiPolygon): 1 features
+  - fields: SensorDate, SensorID, Notes, Area_m2, GlobalID, StaffID, EventCode, Area_ha, SHAPE_Length, SHAPE_Area
+  - `SensorDate`: 2023-06-13 00:00:00 .. 2023-06-13 00:00:00 (1 distinct)
+  - `SensorID`: 44 .. 44 (1 distinct)
+- layer `ST2_20230613_CloudObstruction_KhersonskaOblast_UKR` (MultiPolygon): 1 features
+  - fields: ConfidenceID, SensorDate, SensorID, FieldValidation, Notes, Area_m2, GlobalID, StaffID, EventCode, Area_ha, Staff_ID, Shape_Length, Shape_Area
+  - `SensorDate`: 2023-06-13 00:00:00 .. 2023-06-13 00:00:00 (1 distinct)
+  - `SensorID`: 44 .. 44 (1 distinct)
+- layer `ST2_20230613_WaterExtent_KhersonskaOblast_UKR` (MultiPolygon): 1 features
+  - fields: Water_Class, Sensor_ID, Sensor_Date, Confidence_ID, Field_Validation, Water_StatusID, Notes, Area_m2, Area_ha, SenorID_old, StaffID, EventCode, SHAPE_Length, SHAPE_Area
+  - `Water_Class` values: {'7': 1}
+  - `Sensor_ID`: 44 .. 44 (1 distinct)
+  - `Sensor_Date`: 2023-06-13 00:00:00 .. 2023-06-13 00:00:00 (1 distinct)
+  - `Water_StatusID` values: {'1': 1}
+- layer `ST2_20230613_FloodExtent_KhersonskaOblast_UKR` (MultiPolygon): 1 features
+  - fields: Water_Class, Sensor_ID, Sensor_Date, Confidence_ID, Field_Validation, Water_StatusID, Notes, Area_m2, Area_ha, SenorID_old, StaffID, EventCode, SHAPE_Length, SHAPE_Area
+  - `Water_Class` values: {'1': 1}
+  - `Sensor_ID`: 44 .. 44 (1 distinct)
+  - `Sensor_Date`: 2023-06-13 00:00:00 .. 2023-06-13 00:00:00 (1 distinct)
+  - `Water_StatusID` values: {'1': 1}
+- layer `WV3_20230607_AreaOfInterest_OleshkyCity_Boundary` (MultiPolygon): 1 features
+  - fields: Site_ID, AgencyID, SiteName, Notes, Area_m2, Area_ha, EventCode, SHAPE_Length, SHAPE_Area
+- layer `WV3_20230607_AffectedHarbour_OleshkyCity_Boundary` (Point): 3 features
+  - fields: SiteID, SensorDate, SensorID, ConfidenceID, FieldValidation, Settlement_Name, Notes, Main_Damage_Site_Class, Grouped_Damage_Classes, StaffID, EventCode, ImageID_Num
+  - `SensorDate`: 2023-06-07 00:00:00 .. 2023-06-07 00:00:00 (1 distinct)
+  - `SensorID`: 8 .. 8 (1 distinct)
+  - `Main_Damage_Site_Class` values: {'4': 3}
+  - `Grouped_Damage_Classes` values: {'1': 3}
+- layer `WV3_20230607_DamageStructure_OleshkyCity_Boundary` (Point): 8016 features
+  - fields: SiteID, SensorDate, SensorID, ConfidenceID, FieldValidation, Settlement_Name, Notes, Main_Damage_Site_Class, Grouped_Damage_Classes, StaffID, EventCode, ImageID_Num
+  - `SensorDate`: 2023-06-07 00:00:00 .. 2023-06-27 00:00:00 (2 distinct)
+  - `SensorID`: 8 .. 8 (1 distinct)
+  - `Main_Damage_Site_Class` values: {'13': 7979, '4': 37}
+  - `Grouped_Damage_Classes` values: {'1': 8016}
+- layer `WV3_20230607_DamageStructure_Solontsi_PidlisneVillages` (Point): 1083 features
+  - fields: SiteID, SensorDate, SensorID, ConfidenceID, FieldValidation, Settlement_Name, Notes, Main_Damage_Site_Class, Grouped_Damage_Classes, StaffID, EventCode, ImageID_Num
+  - `SensorDate`: 2023-06-07 00:00:00 .. 2023-06-07 00:00:00 (1 distinct)
+  - `SensorID`: 8 .. 8 (1 distinct)
+  - `Main_Damage_Site_Class` values: {'13': 1070, '4': 13}
+  - `Grouped_Damage_Classes` values: {'1': 1083}
+- layer `WV3_20230607_AreaOfInterest_Solontsi_PidlisneVillages` (MultiPolygon): 3 features
+  - fields: Site_ID, AgencyID, SiteName, Notes, Area_m2, Area_ha, EventCode, SHAPE_Length, SHAPE_Area
+- layer `WV3_20230607_AreaOfInterest_Kardashynka_Kokhany` (MultiPolygon): 1 features
+  - fields: Site_ID, AgencyID, SiteName, Notes, Area_m2, Area_ha, EventCode, SHAPE_Length, SHAPE_Area
+- layer `WV3_20230608_AreaOfInterest_HolaPrystan` (MultiPolygon): 1 features
+  - fields: Site_ID, AgencyID, SiteName, Notes, Area_m2, Area_ha, EventCode, SHAPE_Length, SHAPE_Area
+- layer `WV3_20230607_AffectedHarbour_Kardashynka_Kokhany` (Point): 39 features
+  - fields: SiteID, SensorDate, SensorID, ConfidenceID, FieldValidation, Settlement_Name, Notes, Main_Damage_Site_Class, Grouped_Damage_Classes, StaffID, EventCode, ImageID_Num
+  - `SensorDate`: 2023-06-07 00:00:00 .. 2023-06-07 00:00:00 (1 distinct)
+  - `SensorID`: 8 .. 8 (1 distinct)
+  - `Main_Damage_Site_Class` values: {'13': 39}
+  - `Grouped_Damage_Classes` values: {}
+- layer `WV3_20230607_DamageStructure_Kardashynka_Kokhany` (Point): 8728 features
+  - fields: SiteID, SensorDate, SensorID, ConfidenceID, FieldValidation, Settlement_Name, Notes, Main_Damage_Site_Class, Grouped_Damage_Classes, StaffID, EventCode, ImageID_Num
+  - `SensorDate`: 2023-06-07 00:00:00 .. 2023-06-07 00:00:00 (1 distinct)
+  - `SensorID`: 8 .. 8 (1 distinct)
+  - `Main_Damage_Site_Class` values: {'13.0': 5144}
+  - `Grouped_Damage_Classes` values: {'1': 8728}
+- layer `WV3_20230608_AffectedHarbour_HolaPrystan` (Point): 3 features
+  - fields: SiteID, SensorDate, SensorID, ConfidenceID, FieldValidation, Settlement_Name, Notes, Main_Damage_Site_Class, Grouped_Damage_Classes, StaffID, EventCode, ImageID_Num
+  - `SensorDate`: 2023-06-08 00:00:00 .. 2023-06-08 00:00:00 (1 distinct)
+  - `SensorID`: 8 .. 8 (1 distinct)
+  - `Main_Damage_Site_Class` values: {'13': 3}
+  - `Grouped_Damage_Classes` values: {}
+- layer `WV3_20230608_DamageStructure_HolaPrystan` (Point): 7503 features
+  - fields: SiteID, SensorDate, SensorID, ConfidenceID, FieldValidation, Settlement_Name, Notes, Main_Damage_Site_Class, Grouped_Damage_Classes, StaffID, EventCode, ImageID_Num
+  - `SensorDate`: 2023-06-07 00:00:00 .. 2023-06-07 00:00:00 (1 distinct)
+  - `SensorID`: 8.0 .. 8.0 (1 distinct)
+  - `Main_Damage_Site_Class` values: {'13': 7503}
+  - `Grouped_Damage_Classes` values: {'1': 7503}
+- layer `ST1_20230621_AnalysisExtent_KhersonskarOblast_UKR` (MultiPolygon): 1 features
+  - fields: Site_ID, AgencyID, SiteName, Notes, Area_m2, Area_ha, EventCode, Sensor_ID, StaffID, SHAPE_Length, SHAPE_Area
+- layer `ST1_20230621_FloodExtent_KhersonskarOblast_UKR` (MultiPolygon): 1 features
+  - fields: Water_Class, Sensor_Date, Confidence_ID, Field_Validation, Water_StatusID, SenorID_old, Water_Clas, Sensor_ID, Sensor_Dat, Confidence, Field_Vali, Water_Stat, Notes, Area_m2, Area_ha, SenorID_ol, StaffID, EventCode, SHAPE_Length, SHAPE_Area
+  - `Water_Class` values: {'1': 1}
+  - `Sensor_Date`: 2023-06-21 00:00:00 .. 2023-06-21 00:00:00 (1 distinct)
+  - `Water_StatusID` values: {'1': 1}
+  - `Sensor_ID`: 44 .. 44 (1 distinct)
+  - `Water_Stat` values: {}
+- layer `ST1_20230621_WaterExtent_KhersonskarOblast_UKR` (MultiPolygon): 1 features
+  - fields: Water_Class, Sensor_Date, Confidence_ID, Field_Validation, Water_StatusID, SenorID_old, Water_Clas, Sensor_ID, Sensor_Dat, Confidence, Field_Vali, Water_Stat, Notes, Area_m2, Area_ha, SenorID_ol, StaffID, EventCode, SHAPE_Length, SHAPE_Area
+  - `Water_Class` values: {'1': 1}
+  - `Sensor_Date`: 2023-06-21 00:00:00 .. 2023-06-21 00:00:00 (1 distinct)
+  - `Water_StatusID` values: {}
+  - `Sensor_ID`: 44 .. 44 (1 distinct)
+  - `Water_Stat` values: {}
+- layer `WV3_20230617_FloodExtent_HolaPrystan` (MultiPolygon): 1 features
+  - fields: Water_Class, Sensor_ID, Sensor_Date, Confidence_ID, Field_Validation, Water_StatusID, Notes, Area_m2, Area_ha, SenorID_old, StaffID, EventCode, SHAPE_Length, SHAPE_Area
+  - `Water_Class` values: {'1': 1}
+  - `Sensor_ID`: 8 .. 8 (1 distinct)
+  - `Sensor_Date`: 2023-06-17 09:13:00 .. 2023-06-17 09:13:00 (1 distinct)
+  - `Water_StatusID` values: {'2': 1}
+- layer `WV3_20230617_FloodExtent_Kherson` (MultiPolygon): 1 features
+  - fields: Water_Class, Sensor_ID, Sensor_Date, Confidence_ID, Field_Validation, Water_StatusID, Notes, Area_m2, Area_ha, SenorID_old, StaffID, EventCode, SHAPE_Length, SHAPE_Area
+  - `Water_Class` values: {'1': 1}
+  - `Sensor_Date`: 2023-06-17 00:00:00 .. 2023-06-17 00:00:00 (1 distinct)
+  - `Water_StatusID` values: {}
+- layer `WV3_20230617_FloodExtent_Oleshky` (MultiPolygon): 1 features
+  - fields: Water_Class, Sensor_ID, Sensor_Date, Confidence_ID, Field_Validation, Water_StatusID, Notes, Area_m2, Area_ha, SenorID_old, StaffID, EventCode, SHAPE_Length, SHAPE_Area
+  - `Water_Class` values: {'1': 1}
+  - `Sensor_ID`: 8 .. 8 (1 distinct)
+  - `Sensor_Date`: 2023-06-17 00:00:00 .. 2023-06-17 00:00:00 (1 distinct)
+  - `Water_StatusID` values: {}
+- layer `WV3_20230617_WaterExtent_Kherson` (MultiPolygon): 1 features
+  - fields: Water_Class, Sensor_ID, Sensor_Date, Confidence_ID, Field_Validation, Water_StatusID, Notes, Area_m2, Area_ha, SenorID_old, StaffID, EventCode, SHAPE_Length, SHAPE_Area
+  - `Water_Class` values: {'1': 1}
+  - `Sensor_Date`: 2023-06-17 00:00:00 .. 2023-06-17 00:00:00 (1 distinct)
+  - `Water_StatusID` values: {}
+- layer `WV3_20230617_WaterExtent_Oleshky` (MultiPolygon): 1 features
+  - fields: Water_Class, Sensor_ID, Sensor_Date, Confidence_ID, Field_Validation, Water_StatusID, Notes, Area_m2, Area_ha, SenorID_old, StaffID, EventCode, SHAPE_Length, SHAPE_Area
+  - `Water_Class` values: {'1': 1}
+  - `Sensor_ID`: 8 .. 8 (1 distinct)
+  - `Sensor_Date`: 2023-06-17 00:00:00 .. 2023-06-17 00:00:00 (1 distinct)
+  - `Water_StatusID` values: {}
+- layer `WV3_20230617_DamageStructure_HolaPrystan` (Point): 1698 features
+  - fields: SiteID, SensorDate, SensorID, ConfidenceID, FieldValidation, Settlement_Name, Notes, Main_Damage_Site_Class, Grouped_Damage_Classes, StaffID, EventCode, ImageID_Num
+  - `SensorDate`: 2023-06-17 00:00:00 .. 2023-06-17 00:00:00 (1 distinct)
+  - `SensorID`: 0 .. 8 (2 distinct)
+  - `Main_Damage_Site_Class` values: {'13': 1698}
+  - `Grouped_Damage_Classes` values: {'1': 1698}
+- layer `WV3_20230617_DamageStructure_Kherson` (Point): 861 features
+  - fields: SiteID, SensorDate, SensorID, ConfidenceID, FieldValidation, Settlement_Name, Notes, Main_Damage_Site_Class, Grouped_Damage_Classes, StaffID, EventCode, ImageID_Num
+  - `SensorDate`: 2023-06-17 00:00:00 .. 2023-06-17 00:00:00 (1 distinct)
+  - `SensorID`: 8.0 .. 8.0 (1 distinct)
+  - `Main_Damage_Site_Class` values: {'13': 861}
+  - `Grouped_Damage_Classes` values: {'1.0': 796}
+- layer `WV3_20230617_DamageStructure_Oleshky` (Point): 1463 features
+  - fields: SiteID, SensorDate, SensorID, ConfidenceID, FieldValidation, Settlement_Name, Notes, Main_Damage_Site_Class, Grouped_Damage_Classes, StaffID, EventCode, ImageID_Num
+  - `SensorDate`: 2023-06-17 00:00:00 .. 2023-06-17 00:00:00 (1 distinct)
+  - `SensorID`: 8 .. 8 (1 distinct)
+  - `Main_Damage_Site_Class` values: {'13': 1463}
+  - `Grouped_Damage_Classes` values: {'1': 1463}
+- layer `fras_aux_IDP_Sites_Template_FC` (None): 0 features
+  - fields: rasterband_id, type, object
+- layer `fras_blk_IDP_Sites_Template_FC` (None): 0 features
+  - fields: rasterband_id, rrd_factor, row_nbr, col_nbr, block_data, block_key
+- layer `fras_bnd_IDP_Sites_Template_FC` (None): 0 features
+  - fields: sequence_nbr, raster_id, name, band_flags, band_width, band_height, band_types, block_width, block_height, block_origin_x, block_origin_y, eminx, eminy, emaxx, emaxy, cdate, mdate, srid
+- layer `fras_ras_IDP_Sites_Template_FC` (None): 0 features
+  - fields: raster_flags, description
