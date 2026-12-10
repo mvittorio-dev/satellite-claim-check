@@ -47,7 +47,7 @@ EUvsDisinfo cases whose claim includes a physical change at a named place and da
 
 Each claim gets, before scoring: `truth` (true / false / unresolved), the source of that label, and a short note. Unresolved claims are reported but excluded from Q2 and Q3.
 
-Labels are assigned by Michele Vittorio. A second annotator (to be named before the protocol is frozen) labels a random 20% sample; agreement (Cohen's kappa) is reported. Annotators do not see engine output.
+In the main set (2.1) every label comes from the EMS map by the fixed rules, with no hand judgement. In the case series (2.2) labels are assigned by Michele Vittorio and checked by a second annotator on all cases (the series is small); disagreements and their resolution are listed. Annotators do not see engine output.
 
 ## 4. Engine (registered settings)
 
