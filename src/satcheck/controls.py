@@ -63,3 +63,19 @@ def shift_date(claim: Claim) -> Claim:
                    truth=Truth.UNRESOLVED, pool="control",
                    truth_source="negative control (one year earlier); no event expected",
                    tags=[*claim.tags, "control:shifted_date"])
+
+
+def shift_abroad(claim: Claim, town: str, lon: float, lat: float, rng: np.random.Generator,
+                 max_km: float = 1.0) -> Claim:
+    """Same dates, moved to a town outside the war zone (within ``max_km`` of its centre).
+
+    Keeps the season, the year and the satellite coverage of that year, which a
+    one-year-earlier control cannot (e.g. Sentinel-1B stopped in December 2021).
+    """
+    lat2, lon2 = offset_point(lat, lon, float(max_km * math.sqrt(rng.uniform())),
+                              float(rng.uniform(0, 360)))
+    return replace(claim, claim_id=f"{claim.claim_id}__abroad", lat=lat2, lon=lon2,
+                   truth=Truth.UNRESOLVED, pool="control",
+                   truth_source=f"negative control (same dates, {town}, outside the war zone); "
+                                "no event expected",
+                   tags=[*claim.tags, "control:abroad"])
