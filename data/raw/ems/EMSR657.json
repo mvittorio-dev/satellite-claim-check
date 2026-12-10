@@ -1,0 +1,1169 @@
+{
+ "code": "EMSR657",
+ "name": "Flood in Daugava River valley, Latvia",
+ "reason": "As of 30 March 2023 a flood due to melted snow and ice, as well as precipitation has been observed in the Daugava river valley, Latvia.\r\nIt is forecasted that in the upcoming days due to the precipitation water level in the Daugava river and its tributaries will keep rising flooding larger areas. The evacuation of the area in proximity to the to the river is foreseen.\r\nCopernicus EMS Rapid Mapping is requested to provide the flood extent with daily update until the end of the event and a final damage assessment.",
+ "category": "Flood",
+ "subCategory": "Coastal flood",
+ "sensitive": false,
+ "reportLink": null,
+ "activator": "Latvia|Latvian State Fire and Rescue Service",
+ "eventTime": "2023-03-30T00:00:00",
+ "activationTime": "2023-03-31T11:49:00",
+ "closed": true,
+ "gdacsId": "FL1101921",
+ "continent": "Europe",
+ "countries": [
+  {
+   "name": "Latvia"
+  }
+ ],
+ "aois": [
+  {
+   "name": "DaugavaRiver",
+   "extent": "POLYGON ((26.674573 55.960449, 26.747735 55.920423, 26.752503 55.851762, 26.49609 55.801541, 26.328843 55.868959, 26.136789 55.993968, 25.932677 56.299141, 26.282228 56.305864, 26.463162 56.195833, 26.489807 56.02868, 26.557606 55.948918, 26.674573 55.960449))",
+   "number": 1,
+   "activationCode": "EMSR657",
+   "products": [
+    {
+     "id": 47,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 2,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "a4f38786-3998-42c2-a103-8e46e8f5ac38",
+       "new": true,
+       "sensorType": "sar",
+       "sensorName": "Sentinel-1",
+       "resolutionClass": "HR+",
+       "acquisitionTime": "2023-04-03T04:35:00",
+       "fileName": "EMSR657_AOI01_DEL_MONIT02_SENTINEL1_20230403_0435_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Cemetery": {
+        "unit": "ha",
+        "total": 161.3,
+        "affected": 3.1
+       },
+       "Industrial buildings": {
+        "unit": "ha",
+        "total": 333.6,
+        "affected": 0.7
+       },
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 1132.5,
+        "affected": 2.7
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 8839.7,
+        "affected": 162.0
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 41957.2,
+        "affected": 102.4
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 17766.0,
+        "affected": 2826.9
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 23251.6,
+        "affected": 2936.7
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 4108.0,
+        "affected": 4.2
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 22315.0,
+        "affected": 867.7
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 19213.0,
+        "affected": 320.5
+       }
+      },
+      "Facilities": {
+       "Local pipelines and cables": {
+        "unit": "km",
+        "total": 566.0,
+        "affected": 35.1
+       },
+       "Sport and recreation constructions": {
+        "unit": "ha",
+        "total": 114.6,
+        "affected": 0.3
+       },
+       "Constructions for mining or extraction": {
+        "unit": "ha",
+        "total": 385.9,
+        "affected": 89.4
+       },
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 300.9,
+        "affected": 8.5
+       }
+      },
+      "Flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": 7220.5
+       }
+      },
+      "Transportation": {
+       "Highways": {
+        "unit": "km",
+        "total": 134.5,
+        "affected": 3.5
+       },
+       "Cart Track": {
+        "unit": "km",
+        "total": 1455.8,
+        "affected": 41.0
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 835.4,
+        "affected": 6.8
+       },
+       "Primary Road": {
+        "unit": "km",
+        "total": 101.5,
+        "affected": 0.3
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 207.7,
+        "affected": 19.1
+       },
+       "Airfield runways": {
+        "unit": "km",
+        "total": 12.4,
+        "affected": 0.9
+       },
+       "Long-distance railways": {
+        "unit": "km",
+        "total": 316.6,
+        "affected": 1.0
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 83000,
+        "affected": 450
+       }
+      },
+      "Previous flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": 5481.2
+       }
+      }
+     },
+     "mapsCount": 2,
+     "activationCode": "EMSR657",
+     "aoiName": "DaugavaRiver",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((26.136789 55.993968, 26.328843 55.868959, 26.49609 55.801541, 26.752503 55.851762, 26.747735 55.920423, 26.674573 55.960449, 26.557606 55.948918, 26.489807 56.02868, 26.463162 56.195833, 26.282228 56.305864, 25.932677 56.299141, 26.136789 55.993968))",
+     "expectedDelivery": "2023-04-03T15:20:00",
+     "layers": [
+      {
+       "name": "EMSR657/AOI01/DEL_MONIT02/EMSR657_AOI01_DEL_MONIT02_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR657/AOI01/DEL_MONIT02/EMSR657_AOI01_DEL_MONIT02_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR657/AOI01/DEL_MONIT02/EMSR657_AOI01_DEL_MONIT02_observedEventA_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR657/AOI01/DEL_MONIT02/EMSR657_AOI01_DEL_MONIT02_v1.zip",
+     "version": {
+      "uuid": "ab698f3c-76f1-4af3-acec-66ac68bef71d",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2023-04-03T16:23:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 48,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 3,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "adb766e2-1bad-4690-9725-763c1b66dcc5",
+       "new": true,
+       "sensorType": "sar",
+       "sensorName": "PAZ",
+       "resolutionClass": "HR+",
+       "acquisitionTime": "2023-04-04T04:15:00",
+       "fileName": "EMSR657_AOI01_DEL_MONIT03_PAZ_20230404_0415_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Cemetery": {
+        "unit": "ha",
+        "total": 161.3,
+        "affected": 1.2
+       },
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 1132.5,
+        "affected": 1.1
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 8839.7,
+        "affected": 77.8
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 41957.2,
+        "affected": 49.1
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 17766.0,
+        "affected": 2057.5
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 23251.6,
+        "affected": 2328.9
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 4108.0,
+        "affected": 1.9
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 22315.0,
+        "affected": 527.4
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 19213.0,
+        "affected": 197.9
+       }
+      },
+      "Facilities": {
+       "Power plant constructions": {
+        "unit": "ha",
+        "total": 17.1,
+        "affected": 0.1
+       },
+       "Local pipelines and cables": {
+        "unit": "km",
+        "total": 566.0,
+        "affected": 18.1
+       },
+       "Sport and recreation constructions": {
+        "unit": "ha",
+        "total": 114.6,
+        "affected": 1.0
+       },
+       "Constructions for mining or extraction": {
+        "unit": "ha",
+        "total": 385.9,
+        "affected": 21.4
+       },
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 300.9,
+        "affected": 3.4
+       }
+      },
+      "Flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": 5240.5
+       }
+      },
+      "Transportation": {
+       "Highways": {
+        "unit": "km",
+        "total": 134.5,
+        "affected": 0.2
+       },
+       "Cart Track": {
+        "unit": "km",
+        "total": 1455.8,
+        "affected": 23.9
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 835.4,
+        "affected": 4.2
+       },
+       "Primary Road": {
+        "unit": "km",
+        "total": 101.5,
+        "affected": 0.4
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 207.7,
+        "affected": 10.3
+       },
+       "Airfield runways": {
+        "unit": "km",
+        "total": 12.4,
+        "affected": 0.1
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 83000,
+        "affected": 300
+       }
+      },
+      "Previous flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": 7220.5
+       }
+      }
+     },
+     "mapsCount": 2,
+     "activationCode": "EMSR657",
+     "aoiName": "DaugavaRiver",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((26.489807 56.02868, 26.463162 56.195833, 26.282228 56.305864, 25.932677 56.299141, 26.136789 55.993968, 26.328843 55.868959, 26.49609 55.801541, 26.752503 55.851762, 26.747735 55.920423, 26.674573 55.960449, 26.557606 55.948918, 26.489807 56.02868))",
+     "expectedDelivery": "2023-04-04T16:10:00",
+     "layers": [
+      {
+       "name": "EMSR657/AOI01/DEL_MONIT03/EMSR657_AOI01_DEL_MONIT03_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR657/AOI01/DEL_MONIT03/EMSR657_AOI01_DEL_MONIT03_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR657/AOI01/DEL_MONIT03/EMSR657_AOI01_DEL_MONIT03_observedEventA_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR657/AOI01/DEL_MONIT03/EMSR657_AOI01_DEL_MONIT03_v1.zip",
+     "version": {
+      "uuid": "1fc02369-e01a-47c1-8ee0-1c3269e9d8f3",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2023-04-04T13:40:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 45,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "91a7a13d-7675-4ce2-972b-65b055ad583b",
+       "new": true,
+       "sensorType": "sar",
+       "sensorName": "Sentinel-1",
+       "resolutionClass": "HR+",
+       "acquisitionTime": "2023-04-01T16:04:00",
+       "fileName": "EMSR657_AOI01_DEL_PRODUCT_SENTINEL1_20230401_1604_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Cemetery": {
+        "unit": "ha",
+        "total": 161.3,
+        "affected": 1.5
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 8839.7,
+        "affected": 82.6
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 41957.2,
+        "affected": 29.1
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 17766.0,
+        "affected": 2151.7
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 23251.6,
+        "affected": 2497.8
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 4108.0,
+        "affected": 1.3
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 22315.0,
+        "affected": 446.4
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 19213.0,
+        "affected": 206.6
+       }
+      },
+      "Facilities": {
+       "Local pipelines and cables": {
+        "unit": "km",
+        "total": 566.0,
+        "affected": 18.2
+       },
+       "Constructions for mining or extraction": {
+        "unit": "ha",
+        "total": 385.9,
+        "affected": 72.8
+       },
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 300.9,
+        "affected": 5.1
+       }
+      },
+      "Transportation": {
+       "Highways": {
+        "unit": "km",
+        "total": 134.5,
+        "affected": 0.4
+       },
+       "Cart Track": {
+        "unit": "km",
+        "total": 1455.8,
+        "affected": 23.6
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 835.4,
+        "affected": 1.7
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 207.7,
+        "affected": 6.9
+       },
+       "Airfield runways": {
+        "unit": "km",
+        "total": 12.4,
+        "affected": 0.1
+       }
+      },
+      "Flooded area(src=2)": {
+       "None": {
+        "unit": "ha",
+        "total": 5415.5
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 83000,
+        "affected": 100
+       }
+      }
+     },
+     "mapsCount": 2,
+     "activationCode": "EMSR657",
+     "aoiName": "DaugavaRiver",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((26.136789 55.993968, 26.328843 55.868959, 26.49609 55.801541, 26.752503 55.851762, 26.747735 55.920423, 26.674573 55.960449, 26.557606 55.948918, 26.489807 56.02868, 26.463162 56.195833, 26.282228 56.305864, 25.932677 56.299141, 26.136789 55.993968))",
+     "expectedDelivery": "2023-04-02T03:22:00",
+     "layers": [
+      {
+       "name": "EMSR657/AOI01/DEL_PRODUCT/EMSR657_AOI01_DEL_PRODUCT_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR657/AOI01/DEL_PRODUCT/EMSR657_AOI01_DEL_PRODUCT_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR657/AOI01/DEL_PRODUCT/EMSR657_AOI01_DEL_PRODUCT_observedEventA_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR657/AOI01/DEL_PRODUCT/EMSR657_AOI01_DEL_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "cbea9db1-e8c5-420f-a4eb-9e9b32402e1c",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2023-04-02T06:33:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 46,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "4d60611e-deb4-4631-b58f-a3e6f0897093",
+       "new": true,
+       "sensorType": "sar",
+       "sensorName": "RADARSAT-2",
+       "resolutionClass": "HR+",
+       "acquisitionTime": "2023-04-02T15:59:00",
+       "fileName": "EMSR657_AOI01_DEL_MONIT01_RADARSAT2_20230402_1559_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Cemetery": {
+        "unit": "ha",
+        "total": 161.3,
+        "affected": 1.5
+       },
+       "Military": {
+        "unit": "ha",
+        "total": 30.5,
+        "affected": 7.2
+       },
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 1132.5,
+        "affected": 0.1
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 8839.7,
+        "affected": 148.2
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 41957.2,
+        "affected": 64.5
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 17766.0,
+        "affected": 2441.1
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 23251.6,
+        "affected": 2781.5
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 4108.0,
+        "affected": 1.3
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 22315.0,
+        "affected": 619.2
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 19213.0,
+        "affected": 251.9
+       }
+      },
+      "Facilities": {
+       "Local pipelines and cables": {
+        "unit": "km",
+        "total": 566.0,
+        "affected": 22.3
+       },
+       "Constructions for mining or extraction": {
+        "unit": "ha",
+        "total": 385.9,
+        "affected": 72.8
+       },
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 300.9,
+        "affected": 7.2
+       }
+      },
+      "Flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": 5481.2
+       }
+      },
+      "Transportation": {
+       "Highways": {
+        "unit": "km",
+        "total": 134.5,
+        "affected": 0.9
+       },
+       "Cart Track": {
+        "unit": "km",
+        "total": 1455.8,
+        "affected": 29.3
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 835.4,
+        "affected": 3.8
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 207.7,
+        "affected": 7.8
+       },
+       "Airfield runways": {
+        "unit": "km",
+        "total": 12.4,
+        "affected": 0.3
+       },
+       "Long-distance railways": {
+        "unit": "km",
+        "total": 316.6,
+        "affected": 0.1
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 83000,
+        "affected": 100
+       }
+      },
+      "Previous flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": 5415.5
+       }
+      }
+     },
+     "mapsCount": 2,
+     "activationCode": "EMSR657",
+     "aoiName": "DaugavaRiver",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((26.136789 55.993968, 26.328843 55.868959, 26.49609 55.801541, 26.752503 55.851762, 26.747735 55.920423, 26.674573 55.960449, 26.557606 55.948918, 26.489807 56.02868, 26.463162 56.195833, 26.282228 56.305864, 25.932677 56.299141, 26.136789 55.993968))",
+     "expectedDelivery": "2023-04-03T01:36:00",
+     "layers": [
+      {
+       "name": "EMSR657/AOI01/DEL_MONIT01/EMSR657_AOI01_DEL_MONIT01_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR657/AOI01/DEL_MONIT01/EMSR657_AOI01_DEL_MONIT01_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR657/AOI01/DEL_MONIT01/EMSR657_AOI01_DEL_MONIT01_observedEventA_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR657/AOI01/DEL_MONIT01/EMSR657_AOI01_DEL_MONIT01_v1.zip",
+     "version": {
+      "uuid": "0cd7a61a-9c06-46af-848d-af09d37cef26",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2023-04-03T01:21:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 51,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 6,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "682e5bf9-caaa-45f1-811a-1b7a33309640",
+       "new": true,
+       "sensorType": "sar",
+       "sensorName": "COSMO-SkyMed",
+       "resolutionClass": "HR+",
+       "acquisitionTime": "2023-04-08T16:22:00",
+       "fileName": "EMSR657_AOI01_DEL_MONIT06_COSMO_20230408_1622_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Cemetery": {
+        "unit": "ha",
+        "total": 161.3,
+        "affected": 1.8
+       },
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 1132.5,
+        "affected": 0.2
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 8839.7,
+        "affected": 127.0
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 41957.2,
+        "affected": 68.0
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 17766.0,
+        "affected": 2842.4
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 23251.6,
+        "affected": 3183.9
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 4108.0,
+        "affected": 1.4
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 22315.0,
+        "affected": 831.8
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 19213.0,
+        "affected": 252.8
+       }
+      },
+      "Facilities": {
+       "Local pipelines and cables": {
+        "unit": "km",
+        "total": 566.0,
+        "affected": 30.3
+       },
+       "Constructions for mining or extraction": {
+        "unit": "ha",
+        "total": 385.9,
+        "affected": 72.5
+       },
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 300.9,
+        "affected": 7.9
+       }
+      },
+      "Flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": 7307.3
+       }
+      },
+      "Transportation": {
+       "Highways": {
+        "unit": "km",
+        "total": 134.5,
+        "affected": 1.9
+       },
+       "Cart Track": {
+        "unit": "km",
+        "total": 1455.8,
+        "affected": 42.3
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 835.4,
+        "affected": 4.2
+       },
+       "Primary Road": {
+        "unit": "km",
+        "total": 101.5,
+        "affected": 0.2
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 207.7,
+        "affected": 14.0
+       },
+       "Airfield runways": {
+        "unit": "km",
+        "total": 12.4,
+        "affected": 0.9
+       },
+       "Long-distance railways": {
+        "unit": "km",
+        "total": 316.6,
+        "affected": 0.9
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 83000,
+        "affected": 400
+       }
+      },
+      "Previous flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": 6265.6
+       }
+      }
+     },
+     "mapsCount": 2,
+     "activationCode": "EMSR657",
+     "aoiName": "DaugavaRiver",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((26.136789 55.993968, 26.328843 55.868959, 26.49609 55.801541, 26.752503 55.851762, 26.747735 55.920423, 26.674573 55.960449, 26.557606 55.948918, 26.489807 56.02868, 26.463162 56.195833, 26.282228 56.305864, 25.932677 56.299141, 26.136789 55.993968))",
+     "expectedDelivery": "2023-04-09T00:50:00",
+     "layers": [
+      {
+       "name": "EMSR657/AOI01/DEL_MONIT06/EMSR657_AOI01_DEL_MONIT06_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR657/AOI01/DEL_MONIT06/EMSR657_AOI01_DEL_MONIT06_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR657/AOI01/DEL_MONIT06/EMSR657_AOI01_DEL_MONIT06_observedEventA_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR657/AOI01/DEL_MONIT06/EMSR657_AOI01_DEL_MONIT06_v1.zip",
+     "version": {
+      "uuid": "b8129f56-48b5-409c-95c8-f1b59d4c2e4c",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2023-04-08T23:45:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 49,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 4,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "2c0ec335-11ac-433f-bbb7-ea1ab6925c14",
+       "new": true,
+       "sensorType": "sar",
+       "sensorName": "RADARSAT-2",
+       "resolutionClass": "HR+",
+       "acquisitionTime": "2023-04-05T04:46:00",
+       "fileName": "EMSR657_AOI01_DEL_MONIT04_RADARSAT2_20230405_0446_ORTHO.TIF"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Cemetery": {
+        "unit": "ha",
+        "total": 161.3,
+        "affected": 1.0
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 8839.7,
+        "affected": 70.7
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 41957.2,
+        "affected": 28.9
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 17766.0,
+        "affected": 2251.0
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 23251.6,
+        "affected": 2466.5
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 4108.0,
+        "affected": 1.3
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 22315.0,
+        "affected": 463.3
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 19213.0,
+        "affected": 203.4
+       }
+      },
+      "Facilities": {
+       "Local pipelines and cables": {
+        "unit": "km",
+        "total": 566.0,
+        "affected": 18.5
+       },
+       "Constructions for mining or extraction": {
+        "unit": "ha",
+        "total": 385.9,
+        "affected": 32.5
+       },
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 300.9,
+        "affected": 4.9
+       }
+      },
+      "Flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": 5485.1
+       }
+      },
+      "Transportation": {
+       "Highways": {
+        "unit": "km",
+        "total": 134.5,
+        "affected": 0.2
+       },
+       "Cart Track": {
+        "unit": "km",
+        "total": 1455.8,
+        "affected": 23.8
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 835.4,
+        "affected": 2.5
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 207.7,
+        "affected": 5.6
+       },
+       "Airfield runways": {
+        "unit": "km",
+        "total": 12.4,
+        "affected": 0.4
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 83000,
+        "affected": 150
+       }
+      },
+      "Previous flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": 5240.5
+       }
+      }
+     },
+     "mapsCount": 2,
+     "activationCode": "EMSR657",
+     "aoiName": "DaugavaRiver",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((26.489807 56.02868, 26.463162 56.195833, 26.282228 56.305864, 25.932677 56.299141, 26.136789 55.993968, 26.328843 55.868959, 26.49609 55.801541, 26.752503 55.851762, 26.747735 55.920423, 26.674573 55.960449, 26.557606 55.948918, 26.489807 56.02868))",
+     "expectedDelivery": "2023-04-05T19:45:00",
+     "layers": [
+      {
+       "name": "EMSR657/AOI01/DEL_MONIT04/EMSR657_AOI01_DEL_MONIT04_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR657/AOI01/DEL_MONIT04/EMSR657_AOI01_DEL_MONIT04_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR657/AOI01/DEL_MONIT04/EMSR657_AOI01_DEL_MONIT04_observedEventA_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR657/AOI01/DEL_MONIT04/EMSR657_AOI01_DEL_MONIT04_v1.zip",
+     "version": {
+      "uuid": "ebf09b28-b4a9-4d45-819c-e9582f98c2ee",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2023-04-05T15:59:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 50,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 5,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "754312d7-a1eb-4a82-83b4-70dfe5524311",
+       "new": true,
+       "sensorType": "sar",
+       "sensorName": "RADARSAT-2",
+       "resolutionClass": "HR+",
+       "acquisitionTime": "2023-04-06T15:43:00",
+       "fileName": "EMSR657_AOI01_DEL_MONIT05_RADARSAT2_20230406_1543_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Cemetery": {
+        "unit": "ha",
+        "total": 161.3,
+        "affected": 0.8
+       },
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 1132.5,
+        "affected": 0.1
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 8839.7,
+        "affected": 101.5
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 41957.2,
+        "affected": 42.3
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 17766.0,
+        "affected": 2513.7
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 23251.6,
+        "affected": 2747.4
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 4108.0,
+        "affected": 1.9
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 22315.0,
+        "affected": 619.4
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 19213.0,
+        "affected": 239.4
+       }
+      },
+      "Facilities": {
+       "Local pipelines and cables": {
+        "unit": "km",
+        "total": 566.0,
+        "affected": 21.0
+       },
+       "Constructions for mining or extraction": {
+        "unit": "ha",
+        "total": 385.9,
+        "affected": 49.8
+       },
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 300.9,
+        "affected": 6.4
+       }
+      },
+      "Flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": 6265.6
+       }
+      },
+      "Transportation": {
+       "Highways": {
+        "unit": "km",
+        "total": 134.5,
+        "affected": 0.9
+       },
+       "Cart Track": {
+        "unit": "km",
+        "total": 1455.8,
+        "affected": 30.5
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 835.4,
+        "affected": 4.1
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 207.7,
+        "affected": 8.0
+       },
+       "Airfield runways": {
+        "unit": "km",
+        "total": 12.4,
+        "affected": 0.9
+       },
+       "Long-distance railways": {
+        "unit": "km",
+        "total": 316.6,
+        "affected": 0.5
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 83000,
+        "affected": 300
+       }
+      },
+      "Previous flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": 5485.1
+       }
+      }
+     },
+     "mapsCount": 2,
+     "activationCode": "EMSR657",
+     "aoiName": "DaugavaRiver",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((26.136789 55.993968, 26.328843 55.868959, 26.49609 55.801541, 26.752503 55.851762, 26.747735 55.920423, 26.674573 55.960449, 26.557606 55.948918, 26.489807 56.02868, 26.463162 56.195833, 26.282228 56.305864, 25.932677 56.299141, 26.136789 55.993968))",
+     "expectedDelivery": "2023-04-07T00:10:00",
+     "layers": [
+      {
+       "name": "EMSR657/AOI01/DEL_MONIT05/EMSR657_AOI01_DEL_MONIT05_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR657/AOI01/DEL_MONIT05/EMSR657_AOI01_DEL_MONIT05_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR657/AOI01/DEL_MONIT05/EMSR657_AOI01_DEL_MONIT05_observedEventA_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR657/AOI01/DEL_MONIT05/EMSR657_AOI01_DEL_MONIT05_v1.zip",
+     "version": {
+      "uuid": "989787d1-c65b-4353-9c4a-c28c77fca0f9",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2023-04-06T18:59:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    }
+   ],
+   "blpPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR657/AOI01/EMSR657_AOI01_BLP.zip"
+  }
+ ],
+ "centroid": "POINT (26.361694 56.011946)",
+ "infobulletins": [],
+ "stats": null,
+ "charterNumber": null,
+ "charterUrl": null,
+ "extent": "POLYGON ((25.932677 55.801541, 25.932677 56.305864, 26.752503 56.305864, 26.752503 55.801541, 25.932677 55.801541))",
+ "aws_bucket": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com",
+ "productsPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR657/EMSR657_products.zip",
+ "relatedevents": []
+}

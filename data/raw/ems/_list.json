@@ -1,0 +1,4358 @@
+[
+ {
+  "code": "EMSR939",
+  "countries": [
+   "Ecuador"
+  ],
+  "eventTime": "2026-12-04T22:00:00",
+  "name": "Flood in Manabi, Ecuador",
+  "centroid": "POINT (-80.408174 -0.585691)",
+  "activationTime": "2026-12-07T14:15:00",
+  "category": "Flood",
+  "lastUpdate": "2026-12-09T17:44:24.244455",
+  "closed": false,
+  "gdacsId": "FL1104167",
+  "n_aois": 1,
+  "n_products": 1
+ },
+ {
+  "code": "EMSR937",
+  "countries": [
+   "Portugal"
+  ],
+  "eventTime": "2026-11-18T00:00:00",
+  "name": "Mass Movement in Manteigas, Portugal",
+  "centroid": "POINT (-7.544756649903161 40.40721481681957)",
+  "activationTime": "2026-11-20T14:51:00",
+  "category": "Mass movement",
+  "lastUpdate": "2026-11-24T18:17:19.306484",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 1
+ },
+ {
+  "code": "EMSR936",
+  "countries": [
+   "Ecuador"
+  ],
+  "eventTime": "2026-11-12T23:00:00",
+  "name": "Flood in Ecuador",
+  "centroid": "POINT (-79.62462476667793 -2.119817476419881)",
+  "activationTime": "2026-11-16T17:02:00",
+  "category": "Flood",
+  "lastUpdate": "2026-11-24T09:32:34.723316",
+  "closed": true,
+  "gdacsId": "FL1104167",
+  "n_aois": 1,
+  "n_products": 3
+ },
+ {
+  "code": "EMSR935",
+  "countries": [
+   "Spain"
+  ],
+  "eventTime": "2026-10-19T03:10:00",
+  "name": "Flood in Alicante-Valencia Regions, Spain",
+  "centroid": "POINT (0.022993090259437 38.81628901353977)",
+  "activationTime": "2026-10-19T16:03:00",
+  "category": "Flood",
+  "lastUpdate": "2026-10-28T08:51:30.454061",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 2,
+  "n_products": 2
+ },
+ {
+  "code": "EMSR934",
+  "countries": [
+   "Panama"
+  ],
+  "eventTime": "2026-10-09T17:56:00",
+  "name": "Earthquake in Los Santos, Panama",
+  "centroid": "POINT (-80.67084785156302 8.006692455305457)",
+  "activationTime": "2026-10-09T23:19:00",
+  "category": "Earthquake",
+  "lastUpdate": "2026-10-29T09:46:29",
+  "closed": true,
+  "gdacsId": "EQ1570339",
+  "n_aois": 9,
+  "n_products": 13
+ },
+ {
+  "code": "EMSR933",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2026-10-01T07:00:00",
+  "name": "Flood in Crete, Greece",
+  "centroid": "POINT (24.978601792058495 35.22506250241993)",
+  "activationTime": "2026-10-04T11:02:00",
+  "category": "Flood",
+  "lastUpdate": "2026-10-13T07:56:53.539027",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 8,
+  "n_products": 18
+ },
+ {
+  "code": "EMSR932",
+  "countries": [
+   "Spain"
+  ],
+  "eventTime": "2026-09-15T13:00:00",
+  "name": "Wildfire in Huelva Province, Spain",
+  "centroid": "POINT (-7.213497 37.789542)",
+  "activationTime": "2026-09-15T16:58:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-09-17T12:50:19.784825",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 1
+ },
+ {
+  "code": "EMSR931",
+  "countries": [
+   "Croatia"
+  ],
+  "eventTime": "2026-09-10T20:15:00",
+  "name": "Wildfire in Island of Brac, Croatia",
+  "centroid": "POINT (16.511327265522922 43.32315366146852)",
+  "activationTime": "2026-09-12T07:01:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-09-16T16:15:31.791614",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 3
+ },
+ {
+  "code": "EMSR930",
+  "countries": [
+   "Italy"
+  ],
+  "eventTime": "2026-09-02T13:00:00",
+  "name": "Storm in Basilicata, Italy.",
+  "centroid": "POINT (16.688524454669405 40.230673340667245)",
+  "activationTime": "2026-09-07T14:44:00",
+  "category": "Storm",
+  "lastUpdate": "2026-09-15T14:01:14.382140",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 2,
+  "n_products": 3
+ },
+ {
+  "code": "EMSR929",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2026-08-31T13:00:00",
+  "name": "Wildfire in Trapezitsa Mountain, Greece",
+  "centroid": "POINT (20.79827997211353 40.03369482320166)",
+  "activationTime": "2026-09-06T09:07:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-09-22T13:48:27",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 9
+ },
+ {
+  "code": "EMSR928",
+  "countries": [
+   "Italy"
+  ],
+  "eventTime": "2026-08-28T15:00:00",
+  "name": "Storm in Lombardy, Italy",
+  "centroid": "POINT (10.08183610452019 45.164037169774694)",
+  "activationTime": "2026-09-02T08:00:00",
+  "category": "Storm",
+  "lastUpdate": "2026-09-14T08:13:55.900279",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 4,
+  "n_products": 8
+ },
+ {
+  "code": "EMSR927",
+  "countries": [
+   "Nepal"
+  ],
+  "eventTime": "2026-08-25T22:00:00",
+  "name": "Flood in Nepal",
+  "centroid": "POINT (85.35376299877846 28.212231792029492)",
+  "activationTime": "2026-08-26T09:53:00",
+  "category": "Flood",
+  "lastUpdate": "2026-09-14T07:16:09.150534",
+  "closed": true,
+  "gdacsId": "FL1104124",
+  "n_aois": 6,
+  "n_products": 6
+ },
+ {
+  "code": "EMSR926",
+  "countries": [
+   "Latvia",
+   "Lithuania"
+  ],
+  "eventTime": "2026-08-21T21:00:00",
+  "name": "Flood in Latvia and Lithuania",
+  "centroid": "POINT (22.205348517547684 56.87281291182868)",
+  "activationTime": "2026-08-22T15:45:00",
+  "category": "Flood",
+  "lastUpdate": "2026-08-28T07:27:36.345506",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 4,
+  "n_products": 9
+ },
+ {
+  "code": "EMSR925",
+  "countries": [
+   "Spain"
+  ],
+  "eventTime": "2026-08-20T10:08:00",
+  "name": "Wildfire in Segorbe, Spain",
+  "centroid": "POINT (-0.501254009851049 39.77763469360275)",
+  "activationTime": "2026-08-21T19:57:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-08-24T13:03:44.621486",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 1
+ },
+ {
+  "code": "EMSR924",
+  "countries": [
+   "Italy"
+  ],
+  "eventTime": "2026-08-13T22:00:00",
+  "name": "Wildfire in Friuli, Italy",
+  "centroid": "POINT (13.030094533170308 46.40913427141007)",
+  "activationTime": "2026-08-16T08:46:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-08-27T11:18:13.300153",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 4
+ },
+ {
+  "code": "EMSR923",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2026-08-15T10:50:00",
+  "name": "Wildfire In Skyros, Greece",
+  "centroid": "POINT (24.47342371890205 38.88160034017423)",
+  "activationTime": "2026-08-15T17:57:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-09-22T12:16:36",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 3
+ },
+ {
+  "code": "EMSR922",
+  "countries": [
+   "Bosnia and Herzegovina",
+   "Montenegro"
+  ],
+  "eventTime": "2026-08-14T22:00:00",
+  "name": "Wildfire in Montenegro and Bosnia and Herzegovina",
+  "centroid": "POINT (18.90526453608507 42.53850346175422)",
+  "activationTime": "2026-08-15T15:36:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-09-18T08:34:57.039536",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 5,
+  "n_products": 66
+ },
+ {
+  "code": "EMSR921",
+  "countries": [
+   "Spain"
+  ],
+  "eventTime": "2026-08-10T10:08:00",
+  "name": "Wildfire in Aragon, Spain",
+  "centroid": "POINT (-0.693036057514768 42.47825244999649)",
+  "activationTime": "2026-08-15T08:52:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-08-19T16:24:29.595456",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 4
+ },
+ {
+  "code": "EMSR920",
+  "countries": [
+   "Germany",
+   "Belgium"
+  ],
+  "eventTime": "2026-08-13T12:55:00",
+  "name": "Wildfire in Huertgen Forest, Germany and Belgium",
+  "centroid": "POINT (6.376188560649222 50.75359532631122)",
+  "activationTime": "2026-08-14T09:37:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-09-11T09:07:00.292325",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 3,
+  "n_products": 11
+ },
+ {
+  "code": "EMSR918",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2026-08-13T09:00:00",
+  "name": "Wildfire in Central Macedonia, Greece",
+  "centroid": "POINT (23.439132100669074 40.01889964976502)",
+  "activationTime": "2026-08-13T15:53:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-08-17T10:22:33.836103",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 2
+ },
+ {
+  "code": "EMSR917",
+  "countries": [
+   "Albania"
+  ],
+  "eventTime": "2026-08-11T12:00:00",
+  "name": "Wildfire in Lura National Park, Albania",
+  "centroid": "POINT (20.076490164518113 41.67240457910263)",
+  "activationTime": "2026-08-12T11:51:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-08-21T12:47:20.092499",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 2,
+  "n_products": 9
+ },
+ {
+  "code": "EMSR916",
+  "countries": [
+   "Colombia"
+  ],
+  "eventTime": "2026-08-10T12:30:00",
+  "name": "Earthquake in Colombia",
+  "centroid": "POINT (-76.25745949698948 3.873912990109663)",
+  "activationTime": "2026-08-10T17:13:00",
+  "category": "Earthquake",
+  "lastUpdate": "2026-08-17T09:59:55.234251",
+  "closed": true,
+  "gdacsId": "EQ1557236",
+  "n_aois": 7,
+  "n_products": 8
+ },
+ {
+  "code": "EMSR915",
+  "countries": [
+   "Albania"
+  ],
+  "eventTime": "2026-08-05T06:00:00",
+  "name": "Wildfire in Mallakaster municipality, Albania",
+  "centroid": "POINT (20.175944339073325 40.92481764445288)",
+  "activationTime": "2026-08-10T07:38:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-08-18T07:52:52.650900",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 6
+ },
+ {
+  "code": "EMSR914",
+  "countries": [
+   "Serbia"
+  ],
+  "eventTime": "2026-08-02T10:00:00",
+  "name": "Wildfire in Serbia",
+  "centroid": "POINT (21.16667230811224 44.737865616308824)",
+  "activationTime": "2026-08-08T20:22:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-09-07T13:27:46.259757",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 4,
+  "n_products": 41
+ },
+ {
+  "code": "EMSR913",
+  "countries": [
+   "Spain"
+  ],
+  "eventTime": "2026-08-06T10:00:00",
+  "name": "Wildfire in Huelva, Spain",
+  "centroid": "POINT (-6.692874380324164 37.47971065538817)",
+  "activationTime": "2026-08-07T19:47:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-08-18T09:16:36.078493",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 9
+ },
+ {
+  "code": "EMSR912",
+  "countries": [
+   "Guatemala"
+  ],
+  "eventTime": "2026-08-02T23:00:00",
+  "name": "Volcano eruption in Guatemala",
+  "centroid": "POINT (-90.90488258150785 14.467714085412526)",
+  "activationTime": "2026-08-05T08:36:00",
+  "category": "Volcanic activity",
+  "lastUpdate": "2026-08-17T15:43:51.377130",
+  "closed": true,
+  "gdacsId": "VO1000145",
+  "n_aois": 2,
+  "n_products": 3
+ },
+ {
+  "code": "EMSR910",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2026-07-31T14:05:00",
+  "name": "Wildfire in Achaia, Greece",
+  "centroid": "POINT (21.958470699810395 38.26311997185178)",
+  "activationTime": "2026-08-01T17:02:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-08-06T08:44:25.768470",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 2
+ },
+ {
+  "code": "EMSR909",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2026-07-31T03:35:00",
+  "name": "Wildfires in Viotia, Greece",
+  "centroid": "POINT (23.159833654764686 38.20481424356466)",
+  "activationTime": "2026-07-31T13:25:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-08-27T12:09:26.630863",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 7
+ },
+ {
+  "code": "EMSR908",
+  "countries": [
+   "Spain",
+   "Portugal"
+  ],
+  "eventTime": "2026-07-28T23:07:00",
+  "name": "Wildfires in Castilla y Leon, Spain and Norte, Portugal",
+  "centroid": "POINT (-6.29 41.375)",
+  "activationTime": "2026-07-30T10:51:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-08-04T15:25:26.757111",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 2
+ },
+ {
+  "code": "EMSR907",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2026-07-29T10:25:00",
+  "name": "Wildfires in Crete Island, Greece",
+  "centroid": "POINT (24.609232916421227 35.16898034979032)",
+  "activationTime": "2026-07-30T08:05:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-08-27T11:43:15.121475",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 2
+ },
+ {
+  "code": "EMSR906",
+  "countries": [
+   "Spain"
+  ],
+  "eventTime": "2026-07-22T03:00:00",
+  "name": "Wildfires in Province of Leon, Spain",
+  "centroid": "POINT (-6.192692307692316 42.664615384615374)",
+  "activationTime": "2026-07-27T13:28:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-07-31T07:56:44.423595",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 2,
+  "n_products": 2
+ },
+ {
+  "code": "EMSR905",
+  "countries": [
+   "Spain"
+  ],
+  "eventTime": "2026-07-25T10:07:00",
+  "name": "Wildfires in Plana Baixa, Spain",
+  "centroid": "POINT (-0.296232827511763 39.90811806367238)",
+  "activationTime": "2026-07-26T00:05:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-08-04T13:54:50",
+  "closed": true,
+  "gdacsId": "WF1029794",
+  "n_aois": 1,
+  "n_products": 6
+ },
+ {
+  "code": "EMSR904",
+  "countries": [
+   "United Kingdom"
+  ],
+  "eventTime": "2026-07-24T17:06:00",
+  "name": "Wildfire in Aviemore, United Kingdom",
+  "centroid": "POINT (-3.433390314103714 57.08335605705591)",
+  "activationTime": "2026-07-24T20:55:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-08-12T07:34:39.200956",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 3
+ },
+ {
+  "code": "EMSR903",
+  "countries": [
+   "Tunisia"
+  ],
+  "eventTime": "2026-07-24T14:15:00",
+  "name": "Wildfire in Le Kef and Beja Governorates, Tunisia",
+  "centroid": "POINT (8.484220889267773 36.260994941859906)",
+  "activationTime": "2026-07-24T15:15:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-08-21T09:54:16.830897",
+  "closed": true,
+  "gdacsId": "WF1029649",
+  "n_aois": 1,
+  "n_products": 2
+ },
+ {
+  "code": "EMSR902",
+  "countries": [
+   "France"
+  ],
+  "eventTime": "2026-07-23T14:00:00",
+  "name": "Wildfire in Biscarrosse, France",
+  "centroid": "POINT (-1.124132 44.409217)",
+  "activationTime": "2026-07-24T02:42:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-07-31T08:38:08.859176",
+  "closed": true,
+  "gdacsId": "WF1029730",
+  "n_aois": 1,
+  "n_products": 3
+ },
+ {
+  "code": "EMSR901",
+  "countries": [
+   "Germany"
+  ],
+  "eventTime": "2026-07-23T15:30:00",
+  "name": "Wildfire in Primstal, Germany",
+  "centroid": "POINT (6.948453277542661 49.54527245112298)",
+  "activationTime": "2026-07-23T19:16:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-07-28T09:10:56.952459",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 1
+ },
+ {
+  "code": "EMSR900",
+  "countries": [
+   "Spain"
+  ],
+  "eventTime": "2026-07-20T01:07:00",
+  "name": "Wildfire in Central Spain",
+  "centroid": "POINT (-3.988098825546593 41.06426265912402)",
+  "activationTime": "2026-07-23T09:48:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-08-27T11:42:19.965718",
+  "closed": true,
+  "gdacsId": "WF1029643",
+  "n_aois": 7,
+  "n_products": 19
+ },
+ {
+  "code": "EMSR899",
+  "countries": [
+   "France"
+  ],
+  "eventTime": "2026-07-22T18:00:00",
+  "name": "Wildfire in Saumos, France",
+  "centroid": "POINT (-1.031652 44.895835)",
+  "activationTime": "2026-07-22T18:54:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-08-12T08:15:58.521607",
+  "closed": true,
+  "gdacsId": "WF1029628",
+  "n_aois": 1,
+  "n_products": 5
+ },
+ {
+  "code": "EMSR898",
+  "countries": [
+   "Spain"
+  ],
+  "eventTime": "2026-07-19T22:00:00",
+  "name": "Wildfire in La Mierla, Spain",
+  "centroid": "POINT (-3.017758737992368 41.228732509866255)",
+  "activationTime": "2026-07-20T13:26:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-07-30T14:57:35.000072",
+  "closed": true,
+  "gdacsId": "WF1029540",
+  "n_aois": 2,
+  "n_products": 8
+ },
+ {
+  "code": "EMSR897",
+  "countries": [
+   "United Kingdom"
+  ],
+  "eventTime": "2026-07-16T23:00:00",
+  "name": "Wildfire in Tintwistle, United Kingdom",
+  "centroid": "POINT (-1.941467888874516 53.51017111839306)",
+  "activationTime": "2026-07-17T14:51:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-07-22T17:08:03.092584",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 2
+ },
+ {
+  "code": "EMSR896",
+  "countries": [
+   "Spain"
+  ],
+  "eventTime": "2026-07-15T13:25:00",
+  "name": "Wildfire in Aragon, Spain",
+  "centroid": "POINT (-1.051718116961308 42.30663951333529)",
+  "activationTime": "2026-07-16T16:13:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-08-27T11:41:27.718643",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 5
+ },
+ {
+  "code": "EMSR895",
+  "countries": [
+   "United Kingdom"
+  ],
+  "eventTime": "2026-07-15T11:00:00",
+  "name": "Wildfire in Glenmore, United Kingdom",
+  "centroid": "POINT (-3.675288 57.142632)",
+  "activationTime": "2026-07-15T11:00:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-07-21T14:16:53.385231",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 1
+ },
+ {
+  "code": "EMSR894",
+  "countries": [
+   "France"
+  ],
+  "eventTime": "2026-07-12T15:00:00",
+  "name": "Wildfire in Fontainebleau, France",
+  "centroid": "POINT (2.588891694482279 48.38944183034708)",
+  "activationTime": "2026-07-13T13:22:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-08-27T11:40:42.224688",
+  "closed": true,
+  "gdacsId": "WF1029489",
+  "n_aois": 1,
+  "n_products": 5
+ },
+ {
+  "code": "EMSR893",
+  "countries": [
+   "Croatia"
+  ],
+  "eventTime": "2026-07-11T18:30:00",
+  "name": "Wildfire in Island of Korcula, Croatia",
+  "centroid": "POINT (16.84044873040292 42.93185783418306)",
+  "activationTime": "2026-07-11T19:23:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-08-03T09:20:04",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 1
+ },
+ {
+  "code": "EMSR892",
+  "countries": [
+   "Spain"
+  ],
+  "eventTime": "2026-07-09T14:25:00",
+  "name": "Wildfire in Andalusia, Spain",
+  "centroid": "POINT (-1.960596 37.17526)",
+  "activationTime": "2026-07-10T10:25:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-07-14T09:05:04.837612",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 3
+ },
+ {
+  "code": "EMSR890",
+  "countries": [
+   "France"
+  ],
+  "eventTime": "2026-07-07T09:00:00",
+  "name": "Wildfire in Diois, France",
+  "centroid": "POINT (5.338182141082767 44.7019978646399)",
+  "activationTime": "2026-07-07T09:23:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-08-27T11:40:11.627951",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 6
+ },
+ {
+  "code": "EMSR889",
+  "countries": [
+   "France"
+  ],
+  "eventTime": "2026-07-05T08:25:00",
+  "name": "Wildfire in Pyrenees Regional Park, France",
+  "centroid": "POINT (2.571680685496551 42.66001373333111)",
+  "activationTime": "2026-07-07T08:51:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-07-13T07:35:56.596232",
+  "closed": true,
+  "gdacsId": "WF1029331",
+  "n_aois": 1,
+  "n_products": 2
+ },
+ {
+  "code": "EMSR888",
+  "countries": [
+   "Spain"
+  ],
+  "eventTime": "2026-07-03T07:16:00",
+  "name": "Wildfires in Les Gavarres, Spain",
+  "centroid": "POINT (3.02689832031625 41.85008701143381)",
+  "activationTime": "2026-07-03T16:38:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-07-08T20:15:56.831788",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 4
+ },
+ {
+  "code": "EMSR887",
+  "countries": [
+   "Spain"
+  ],
+  "eventTime": "2026-06-24T19:17:00",
+  "name": "Wildfire in Congosto, Spain",
+  "centroid": "POINT (-6.494080932059824 42.64167229370756)",
+  "activationTime": "2026-07-03T11:17:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-08-27T11:37:44.362398",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 2
+ },
+ {
+  "code": "EMSR886",
+  "countries": [
+   "Germany"
+  ],
+  "eventTime": "2026-06-27T15:00:00",
+  "name": "Wildfire in Rhineland-Palatinate, Germany",
+  "centroid": "POINT (7.826469502837607 49.829754729741964)",
+  "activationTime": "2026-06-27T15:51:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-07-01T13:13:44.879338",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 2
+ },
+ {
+  "code": "EMSR885",
+  "countries": [
+   "Spain"
+  ],
+  "eventTime": "2026-06-25T13:10:00",
+  "name": "Wildfire in Aragon, Spain",
+  "centroid": "POINT (0.326735391845018 41.96833064771739)",
+  "activationTime": "2026-06-25T22:29:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-07-17T07:27:45.392558",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 1
+ },
+ {
+  "code": "EMSR884",
+  "countries": [
+   "Venezuela"
+  ],
+  "eventTime": "2026-06-24T16:04:00",
+  "name": "Earthquake in Venezuela",
+  "centroid": "POINT (-67.80859040143667 10.277062692317687)",
+  "activationTime": "2026-06-25T03:51:00",
+  "category": "Earthquake",
+  "lastUpdate": "2026-07-10T10:16:32.408229",
+  "closed": true,
+  "gdacsId": "EQ1548377",
+  "n_aois": 13,
+  "n_products": 21
+ },
+ {
+  "code": "EMSR883",
+  "countries": [
+   "Greenland",
+   "Denmark"
+  ],
+  "eventTime": "2026-06-15T22:00:00",
+  "name": "Wildfire in Greenland",
+  "centroid": "POINT (-53.405181229110894 67.12146752394848)",
+  "activationTime": "2026-06-16T09:08:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-06-30T09:44:15",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 2
+ },
+ {
+  "code": "EMSR882",
+  "countries": [
+   "Philippines"
+  ],
+  "eventTime": "2026-06-06T22:00:00",
+  "name": "Earthquake in the southern Philippines",
+  "centroid": "POINT (125.06572282904199 6.018410631258506)",
+  "activationTime": "2026-06-11T09:34:00",
+  "category": "Earthquake",
+  "lastUpdate": "2026-06-19T14:07:50.933000",
+  "closed": true,
+  "gdacsId": "EQ1545533",
+  "n_aois": 4,
+  "n_products": 4
+ },
+ {
+  "code": "EMSR881",
+  "countries": [
+   "Spain"
+  ],
+  "eventTime": "2026-06-08T11:30:00",
+  "name": "Forest fire in Huelva, Spain",
+  "centroid": "POINT (-7.039483327844973 37.46153506272564)",
+  "activationTime": "2026-06-10T12:32:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-06-22T12:10:26.379350",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 3
+ },
+ {
+  "code": "EMSR878",
+  "countries": [
+   "Poland"
+  ],
+  "eventTime": "2026-05-27T22:00:00",
+  "name": "Wildfire in Mazovia, Poland",
+  "centroid": "POINT (20.690457191974083 53.14217770427738)",
+  "activationTime": "2026-05-28T19:29:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-06-08T10:13:27.904826",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 1
+ },
+ {
+  "code": "EMSR877",
+  "countries": [
+   "Austria"
+  ],
+  "eventTime": "2026-06-11T12:00:00",
+  "name": "Public Event in Burgenland, Austria",
+  "centroid": "POINT (17.093001327819394 47.91828989150362)",
+  "activationTime": "2026-05-26T14:32:00",
+  "category": "Other",
+  "lastUpdate": "2026-06-16T13:40:32.152008",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 6
+ },
+ {
+  "code": "EMSR875",
+  "countries": [
+   "Germany"
+  ],
+  "eventTime": "2026-05-03T10:00:00",
+  "name": "Wildfire in Bavaria, Germany",
+  "centroid": "POINT (12.654802 47.691686)",
+  "activationTime": "2026-05-05T13:57:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-05-12T09:26:12.980601",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 2
+ },
+ {
+  "code": "EMSR874",
+  "countries": [
+   "Germany"
+  ],
+  "eventTime": "2026-05-01T14:45:00",
+  "name": "Wildfire in Rhineland-Palatinate, Germany",
+  "centroid": "POINT (7.7622 50.8811)",
+  "activationTime": "2026-05-02T07:55:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-05-04T16:36:52.552579",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 1
+ },
+ {
+  "code": "EMSR873",
+  "countries": [
+   "Italy"
+  ],
+  "eventTime": "2026-04-28T22:00:00",
+  "name": "Wildfire in Tuscany, Italy",
+  "centroid": "POINT (10.486995751526113 43.76988485902923)",
+  "activationTime": "2026-05-01T07:59:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-05-05T13:50:30.098672",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 2
+ },
+ {
+  "code": "EMSR872",
+  "countries": [
+   "Micronesia"
+  ],
+  "eventTime": "2026-04-08T22:00:00",
+  "name": "Tropical Cyclone Sinlaku in Micronesia",
+  "centroid": "POINT (151.75069008400766 7.375840981096835)",
+  "activationTime": "2026-04-21T14:34:00",
+  "category": "Storm",
+  "lastUpdate": "2026-05-19T10:47:37.650194",
+  "closed": true,
+  "gdacsId": "TC1001270",
+  "n_aois": 19,
+  "n_products": 18
+ },
+ {
+  "code": "EMSR871",
+  "countries": [
+   "Italy"
+  ],
+  "eventTime": "2026-03-31T15:00:00",
+  "name": "Flood in Abruzzo, Molise and Basilicata regions, Italy",
+  "centroid": "POINT (14.938764359319357 41.899617109537935)",
+  "activationTime": "2026-04-01T15:16:00",
+  "category": "Flood",
+  "lastUpdate": "2026-04-14T07:32:28.491219",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 6,
+  "n_products": 15
+ },
+ {
+  "code": "EMSR870",
+  "countries": [
+   "Ecuador"
+  ],
+  "eventTime": "2026-03-02T23:00:00",
+  "name": "Flood in Ecuador",
+  "centroid": "POINT (-79.66847125800416 -1.2906793770767635)",
+  "activationTime": "2026-03-11T16:51:00",
+  "category": "Flood",
+  "lastUpdate": "2026-03-23T08:31:32",
+  "closed": true,
+  "gdacsId": "FL1103761",
+  "n_aois": 13,
+  "n_products": 16
+ },
+ {
+  "code": "EMSR868",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2026-02-18T22:00:00",
+  "name": "Flood in Evros River basin, Greece",
+  "centroid": "POINT (26.301135962077815 41.152672298024065)",
+  "activationTime": "2026-02-20T08:51:00",
+  "category": "Flood",
+  "lastUpdate": "2026-08-27T11:36:33.124670",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 2,
+  "n_products": 9
+ },
+ {
+  "code": "EMSR867",
+  "countries": [
+   "Madagascar"
+  ],
+  "eventTime": "2026-02-10T15:00:00",
+  "name": "Tropical Cyclone GEZANI-26 in Madagascar",
+  "centroid": "POINT (48.917476749539304 -17.97381508555093)",
+  "activationTime": "2026-02-11T11:51:00",
+  "category": "Storm",
+  "lastUpdate": "2026-03-02T08:39:33.244311",
+  "closed": true,
+  "gdacsId": "TC1001256",
+  "n_aois": 8,
+  "n_products": 11
+ },
+ {
+  "code": "EMSR866",
+  "countries": [
+   "France"
+  ],
+  "eventTime": "2026-02-12T11:00:00",
+  "name": "Flood in New Aquitaine, France",
+  "centroid": "POINT (-0.674064 45.265463)",
+  "activationTime": "2026-02-11T11:50:00",
+  "category": "Flood",
+  "lastUpdate": "2026-02-23T16:31:47.115546",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 7,
+  "n_products": 14
+ },
+ {
+  "code": "EMSR865",
+  "countries": [
+   "Colombia"
+  ],
+  "eventTime": "2026-01-26T05:30:00",
+  "name": "Flood in Cordoba, Colombia",
+  "centroid": "POINT (-75.91788189882986 8.806678771226656)",
+  "activationTime": "2026-02-11T03:54:00",
+  "category": "Flood",
+  "lastUpdate": "2026-03-05T11:54:14.876322",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 3
+ },
+ {
+  "code": "EMSR864",
+  "countries": [
+   "Portugal"
+  ],
+  "eventTime": "2026-02-03T00:00:00",
+  "name": "Flood in Portugal and Spain",
+  "centroid": "POINT (-8.589836954173517 39.48797459582639)",
+  "activationTime": "2026-02-03T20:22:00",
+  "category": "Flood",
+  "lastUpdate": "2026-03-09T12:42:43.514863",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 25,
+  "n_products": 54
+ },
+ {
+  "code": "EMSR863",
+  "countries": [
+   "Madagascar"
+  ],
+  "eventTime": "2026-01-30T23:00:00",
+  "name": "Tropical Cyclone FYTIA in  Madagascar",
+  "centroid": "POINT (47.6527927993267 -18.128721562177223)",
+  "activationTime": "2026-02-02T19:25:00",
+  "category": "Storm",
+  "lastUpdate": "2026-03-16T12:19:24",
+  "closed": true,
+  "gdacsId": "TC1001254",
+  "n_aois": 6,
+  "n_products": 6
+ },
+ {
+  "code": "EMSR862",
+  "countries": [
+   "Italy"
+  ],
+  "eventTime": "2026-02-06T07:00:00",
+  "name": "Olympic Winter Games in Italy",
+  "centroid": "POINT (10.363488999999998 46.465973999999996)",
+  "activationTime": "2026-01-29T11:29:00",
+  "category": "Other",
+  "lastUpdate": "2026-02-10T14:21:41",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 4,
+  "n_products": 4
+ },
+ {
+  "code": "EMSR861",
+  "countries": [
+   "Spain",
+   "Portugal"
+  ],
+  "eventTime": "2026-01-28T04:00:00",
+  "name": "Storm Kristin and Flooding in Central Portugal, Galicia and Andalusia, Spain",
+  "centroid": "POINT (-4.3387 37.518985)",
+  "activationTime": "2026-01-28T09:41:00",
+  "category": "Flood",
+  "lastUpdate": "2026-08-27T11:35:32.146464",
+  "closed": true,
+  "gdacsId": "FL1103727",
+  "n_aois": 33,
+  "n_products": 82
+ },
+ {
+  "code": "EMSR860",
+  "countries": [
+   "Ireland"
+  ],
+  "eventTime": "2026-01-27T00:00:00",
+  "name": "Storm in Leinster Province, Ireland",
+  "centroid": "POINT (-6.519952 52.456219)",
+  "activationTime": "2026-01-27T10:22:00",
+  "category": "Storm",
+  "lastUpdate": "2026-02-12T15:04:22.714759",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 2,
+  "n_products": 6
+ },
+ {
+  "code": "EMSR859",
+  "countries": [
+   "Chile"
+  ],
+  "eventTime": "2026-01-16T19:00:00",
+  "name": "Wildfires in the Biobio and Nuble Regions, Chile",
+  "centroid": "POINT (-72.65780628504181 -37.42899636551011)",
+  "activationTime": "2026-01-21T03:02:00",
+  "category": "Wildfire",
+  "lastUpdate": "2026-02-10T13:16:47.069139",
+  "closed": true,
+  "gdacsId": "WF1027016",
+  "n_aois": 4,
+  "n_products": 14
+ },
+ {
+  "code": "EMSR858",
+  "countries": [
+   "Italy"
+  ],
+  "eventTime": "2026-01-20T00:00:00",
+  "name": "Flood in  Southern Italy",
+  "centroid": "POINT (13.360408116455249 38.36763697419224)",
+  "activationTime": "2026-01-19T10:40:00",
+  "category": "Flood",
+  "lastUpdate": "2026-02-02T15:44:20.731288",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 14,
+  "n_products": 21
+ },
+ {
+  "code": "EMSR857",
+  "countries": [
+   "Mozambique",
+   "South Africa"
+  ],
+  "eventTime": "2026-01-10T23:00:00",
+  "name": "Flood in  Mozambique and South Africa",
+  "centroid": "POINT (32.53003500164464 -25.667568720287758)",
+  "activationTime": "2026-01-17T07:38:00",
+  "category": "Flood",
+  "lastUpdate": "2026-08-27T11:34:54.423958",
+  "closed": true,
+  "gdacsId": "FL1103694",
+  "n_aois": 17,
+  "n_products": 43
+ },
+ {
+  "code": "EMSR856",
+  "countries": [
+   "Albania",
+   "Montenegro"
+  ],
+  "eventTime": "2026-01-06T19:00:00",
+  "name": "Flood in  Albania and Montenegro",
+  "centroid": "POINT (19.478280624734882 41.552760834713624)",
+  "activationTime": "2026-01-09T08:05:00",
+  "category": "Flood",
+  "lastUpdate": "2026-01-22T15:31:19.117749",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 13,
+  "n_products": 19
+ },
+ {
+  "code": "EMSR855",
+  "countries": [
+   "Italy"
+  ],
+  "eventTime": "2026-01-06T12:00:00",
+  "name": "Flood in  Italy",
+  "centroid": "POINT (12.666284214141033 41.93216757830378)",
+  "activationTime": "2026-01-06T16:21:00",
+  "category": "Flood",
+  "lastUpdate": "2026-01-08T14:57:34.011115",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 2
+ },
+ {
+  "code": "EMSR854",
+  "countries": [
+   "Bosnia and Herzegovina"
+  ],
+  "eventTime": "2026-01-06T15:45:00",
+  "name": "Flood in Bosnia and Herzegovina",
+  "centroid": "POINT (18.174347944207835 43.52970267075619)",
+  "activationTime": "2026-01-05T16:05:00",
+  "category": "Flood",
+  "lastUpdate": "2026-01-13T07:53:20.805090",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 2,
+  "n_products": 3
+ },
+ {
+  "code": "EMSR853",
+  "countries": [
+   "Bolivia"
+  ],
+  "eventTime": "2025-12-13T23:00:00",
+  "name": "Flood in  Bolivia",
+  "centroid": "POINT (-63.52064950342081 -17.257081016484737)",
+  "activationTime": "2025-12-16T02:29:00",
+  "category": "Flood",
+  "lastUpdate": "2026-01-16T12:27:47.748864",
+  "closed": true,
+  "gdacsId": "FL1103664",
+  "n_aois": 8,
+  "n_products": 16
+ },
+ {
+  "code": "EMSR852",
+  "countries": [
+   "France",
+   "New Caledonia"
+  ],
+  "eventTime": "2025-11-30T23:00:00",
+  "name": "Wildfire in New Caledonia",
+  "centroid": "POINT (167.47479667732875 -22.619006142424645)",
+  "activationTime": "2025-12-07T15:40:00",
+  "category": "Wildfire",
+  "lastUpdate": "2025-12-12T09:52:31.747830",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 3
+ },
+ {
+  "code": "EMSR851",
+  "countries": [
+   "Sri Lanka"
+  ],
+  "eventTime": "2025-11-30T23:00:00",
+  "name": "Flood in  Sri Lanka",
+  "centroid": "POINT (80.43738514897932 7.522611903404527)",
+  "activationTime": "2025-12-01T14:23:00",
+  "category": "Flood",
+  "lastUpdate": "2026-01-07T13:54:09.409396",
+  "closed": true,
+  "gdacsId": "FL1103640",
+  "n_aois": 21,
+  "n_products": 28
+ },
+ {
+  "code": "EMSR850",
+  "countries": [
+   "Albania"
+  ],
+  "eventTime": "2025-11-18T23:00:00",
+  "name": "Flood in  Albania",
+  "centroid": "POINT (20.1228445207708 40.13805517868506)",
+  "activationTime": "2025-11-19T16:49:00",
+  "category": "Flood",
+  "lastUpdate": "2025-12-02T17:46:55.885439",
+  "closed": true,
+  "gdacsId": "FL1103616",
+  "n_aois": 8,
+  "n_products": 10
+ },
+ {
+  "code": "EMSR849",
+  "countries": [
+   "Ireland"
+  ],
+  "eventTime": "2025-11-14T12:00:00",
+  "name": "Storm Claudia in Ireland",
+  "centroid": "POINT (-6.62 53.21)",
+  "activationTime": "2025-11-14T12:15:00",
+  "category": "Storm",
+  "lastUpdate": "2025-11-26T09:41:38.513985",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 4,
+  "n_products": 15
+ },
+ {
+  "code": "EMSR848",
+  "countries": [
+   "Viet Nam"
+  ],
+  "eventTime": "2025-10-29T13:00:00",
+  "name": "Flood in central Viet Nam",
+  "centroid": "POINT (108.17753345218755 15.652811597427009)",
+  "activationTime": "2025-10-30T04:48:00",
+  "category": "Flood",
+  "lastUpdate": "2025-12-02T17:51:22.319558",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 19,
+  "n_products": 41
+ },
+ {
+  "code": "EMSR847",
+  "countries": [
+   "Haiti",
+   "Cuba",
+   "Jamaica"
+  ],
+  "eventTime": "2025-10-26T12:00:00",
+  "name": "Tropical Cyclone Melissa in the Caribbean",
+  "centroid": "POINT (-76.73031441425942 17.98150514565106)",
+  "activationTime": "2025-10-26T02:43:00",
+  "category": "Storm",
+  "lastUpdate": "2025-12-02T17:39:03.668045",
+  "closed": true,
+  "gdacsId": "TC1001230",
+  "n_aois": 39,
+  "n_products": 67
+ },
+ {
+  "code": "EMSR846",
+  "countries": [
+   "Panama"
+  ],
+  "eventTime": "2025-10-14T22:00:00",
+  "name": "Flood in  Panama",
+  "centroid": "POINT (-82.46018564939551 8.703691099706878)",
+  "activationTime": "2025-10-16T12:18:00",
+  "category": "Flood",
+  "lastUpdate": "2025-10-24T12:26:26.190101",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 1
+ },
+ {
+  "code": "EMSR845",
+  "countries": [
+   "Mexico"
+  ],
+  "eventTime": "2025-10-12T16:00:00",
+  "name": "Flood in Mexico",
+  "centroid": "POINT (-97.56255039707294 20.65388145999167)",
+  "activationTime": "2025-10-13T22:53:00",
+  "category": "Flood",
+  "lastUpdate": "2025-10-21T15:30:04.479899",
+  "closed": true,
+  "gdacsId": "FL1103425",
+  "n_aois": 6,
+  "n_products": 9
+ },
+ {
+  "code": "EMSR844",
+  "countries": [
+   "Viet Nam"
+  ],
+  "eventTime": "2025-10-08T03:00:00",
+  "name": "Flood in Viet Nam",
+  "centroid": "POINT (106.12861870892584 21.199903384287122)",
+  "activationTime": "2025-10-11T03:40:00",
+  "category": "Flood",
+  "lastUpdate": "2025-11-12T15:55:55.405532",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 4
+ },
+ {
+  "code": "EMSR843",
+  "countries": [
+   "Italy"
+  ],
+  "eventTime": "2025-09-22T05:00:00",
+  "name": "Flood in Italy",
+  "centroid": "POINT (9.14224262916911 45.62562627809529)",
+  "activationTime": "2025-09-22T14:42:00",
+  "category": "Flood",
+  "lastUpdate": "2025-09-30T08:59:12.438151",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 2,
+  "n_products": 3
+ },
+ {
+  "code": "EMSR842",
+  "countries": [
+   "Spain"
+  ],
+  "eventTime": "2025-09-08T19:00:00",
+  "name": "Wildfire in Spain and Portugal",
+  "centroid": "POINT (-6.972019 41.975269)",
+  "activationTime": "2025-09-19T09:53:00",
+  "category": "Wildfire",
+  "lastUpdate": "2025-09-29T08:01:04.144689",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 2,
+  "n_products": 2
+ },
+ {
+  "code": "EMSR841",
+  "countries": [
+   "Sweden"
+  ],
+  "eventTime": "2025-09-06T18:00:00",
+  "name": "Flood in Vasternorrland County, Sweden",
+  "centroid": "POINT (17.93 63.47)",
+  "activationTime": "2025-09-11T13:16:00",
+  "category": "Flood",
+  "lastUpdate": "2025-09-16T07:48:50.936728",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 2,
+  "n_products": 5
+ },
+ {
+  "code": "EMSR839",
+  "countries": [
+   "Afghanistan"
+  ],
+  "eventTime": "2025-08-31T19:17:00",
+  "name": "Earthquake in Afghanistan",
+  "centroid": "POINT (70.59 34.57)",
+  "activationTime": "2025-09-01T10:00:00",
+  "category": "Earthquake",
+  "lastUpdate": "2025-10-07T09:20:31.839982",
+  "closed": true,
+  "gdacsId": "EQ1498339",
+  "n_aois": 13,
+  "n_products": 27
+ },
+ {
+  "code": "EMSR838",
+  "countries": [
+   "Pakistan"
+  ],
+  "eventTime": "2025-08-29T12:00:00",
+  "name": "Flood in Pakistan",
+  "centroid": "POINT (70.609131 28.931247)",
+  "activationTime": "2025-08-29T11:45:00",
+  "category": "Flood",
+  "lastUpdate": "2025-09-17T07:34:25.882894",
+  "closed": true,
+  "gdacsId": "FL1103435",
+  "n_aois": 11,
+  "n_products": 25
+ },
+ {
+  "code": "EMSR837",
+  "countries": [
+   "Spain"
+  ],
+  "eventTime": "2025-08-15T12:30:00",
+  "name": "Wildfires in West Spain",
+  "centroid": "POINT (-6.409571 42.551839)",
+  "activationTime": "2025-08-15T13:04:00",
+  "category": "Wildfire",
+  "lastUpdate": "2025-09-25T08:02:09.479162",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 17,
+  "n_products": 70
+ },
+ {
+  "code": "EMSR836",
+  "countries": [
+   "Montenegro"
+  ],
+  "eventTime": "2025-08-10T00:00:00",
+  "name": "Wildfires in Montenegro",
+  "centroid": "POINT (19.305531 42.491188)",
+  "activationTime": "2025-08-15T07:20:00",
+  "category": "Wildfire",
+  "lastUpdate": "2025-09-03T09:19:56.211689",
+  "closed": true,
+  "gdacsId": "WF1024555",
+  "n_aois": 6,
+  "n_products": 19
+ },
+ {
+  "code": "EMSR835",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2025-08-12T06:59:00",
+  "name": "Wildfire in Ipeiros, Greece",
+  "centroid": "POINT (20.914864 39.266658)",
+  "activationTime": "2025-08-12T20:26:00",
+  "category": "Wildfire",
+  "lastUpdate": "2025-08-22T05:08:21.757203",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 4
+ },
+ {
+  "code": "EMSR834",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2025-08-12T11:17:00",
+  "name": "Wildfire in Chios, Greece",
+  "centroid": "POINT (25.90782 38.48951)",
+  "activationTime": "2025-08-12T14:00:00",
+  "category": "Wildfire",
+  "lastUpdate": "2025-09-03T09:17:31.249352",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 3
+ },
+ {
+  "code": "EMSR833",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2025-08-12T09:40:00",
+  "name": "Wildfires in Western Greece region, Greece",
+  "centroid": "POINT (21.644298 38.105661)",
+  "activationTime": "2025-08-12T13:56:00",
+  "category": "Wildfire",
+  "lastUpdate": "2025-08-21T22:59:46.853012",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 2,
+  "n_products": 2
+ },
+ {
+  "code": "EMSR832",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2025-08-12T04:00:00",
+  "name": "Wildfires in Zakynthos island, Greece.",
+  "centroid": "POINT (20.790618 37.72749499999999)",
+  "activationTime": "2025-08-12T12:24:00",
+  "category": "Wildfire",
+  "lastUpdate": "2025-09-02T10:21:10",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 2
+ },
+ {
+  "code": "EMSR831",
+  "countries": [
+   "Portugal"
+  ],
+  "eventTime": "2025-08-09T16:21:00",
+  "name": "Wildfire in Beiras e Serra da Estrela, Portugal",
+  "centroid": "POINT (-7.36469 40.77632)",
+  "activationTime": "2025-08-11T06:13:00",
+  "category": "Wildfire",
+  "lastUpdate": "2025-08-27T17:54:17.674166",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 2,
+  "n_products": 20
+ },
+ {
+  "code": "EMSR830",
+  "countries": [
+   "Italy"
+  ],
+  "eventTime": "2025-08-09T07:00:00",
+  "name": "Wildfire in Campania, Italy",
+  "centroid": "POINT (14.469047 40.815184)",
+  "activationTime": "2025-08-09T17:45:00",
+  "category": "Wildfire",
+  "lastUpdate": "2025-08-20T23:08:46.495348",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 5
+ },
+ {
+  "code": "EMSR829",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2025-08-08T15:22:00",
+  "name": "Wildfire in Western Greece, Greece",
+  "centroid": "POINT (21.52069 37.694767)",
+  "activationTime": "2025-08-09T11:32:00",
+  "category": "Wildfire",
+  "lastUpdate": "2025-08-12T15:33:11",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 1
+ },
+ {
+  "code": "EMSR828",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2025-08-08T11:04:00",
+  "name": "Wildfire in Attica, Greece",
+  "centroid": "POINT (24.022022 37.711363)",
+  "activationTime": "2025-08-08T14:23:00",
+  "category": "Wildfire",
+  "lastUpdate": "2025-09-30T11:54:13.620135",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 3
+ },
+ {
+  "code": "EMSR827",
+  "countries": [
+   "Germany"
+  ],
+  "eventTime": "2025-08-11T12:00:00",
+  "name": "Public Event in Bavaria, Germany",
+  "centroid": "POINT (10.412389 49.066077)",
+  "activationTime": "2025-08-08T13:17:00",
+  "category": "Other",
+  "lastUpdate": "2025-09-01T14:07:13.131830",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 6
+ },
+ {
+  "code": "EMSR826",
+  "countries": [
+   "Spain"
+  ],
+  "eventTime": "2025-07-28T23:10:00",
+  "name": "Wildfire in Spain",
+  "centroid": "POINT (-2.7343359999999994 39.89175999999999)",
+  "activationTime": "2025-08-08T08:57:00",
+  "category": "Wildfire",
+  "lastUpdate": "2025-08-11T12:48:38",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 1
+ },
+ {
+  "code": "EMSR825",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2025-07-29T14:00:00",
+  "name": "Wildfire in Central Macedonia, Greece",
+  "centroid": "POINT (23.120728 40.643136)",
+  "activationTime": "2025-07-30T08:50:00",
+  "category": "Wildfire",
+  "lastUpdate": "2025-08-04T14:26:09.741567",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 1
+ },
+ {
+  "code": "EMSR824",
+  "countries": [
+   "Portugal"
+  ],
+  "eventTime": "2025-07-26T15:16:00",
+  "name": "Wildfire in Portugal",
+  "centroid": "POINT (-8.30275 41.456108)",
+  "activationTime": "2025-07-29T18:42:00",
+  "category": "Wildfire",
+  "lastUpdate": "2025-08-08T08:53:05.311616",
+  "closed": true,
+  "gdacsId": "WF1024363",
+  "n_aois": 3,
+  "n_products": 14
+ },
+ {
+  "code": "EMSR823",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2025-07-26T12:29:00",
+  "name": "Wildfire in Crete Island, Greece",
+  "centroid": "POINT (23.738022 35.278698)",
+  "activationTime": "2025-07-27T10:23:00",
+  "category": "Wildfire",
+  "lastUpdate": "2025-07-29T12:58:16.102440",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 1
+ },
+ {
+  "code": "EMSR822",
+  "countries": [
+   "Bulgaria"
+  ],
+  "eventTime": "2025-07-26T08:00:00",
+  "name": "Wildfire in Bulgaria and Republic of Serbia",
+  "centroid": "POINT (23.416672 41.721618)",
+  "activationTime": "2025-07-26T20:04:00",
+  "category": "Wildfire",
+  "lastUpdate": "2025-08-05T15:29:32.927998",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 3,
+  "n_products": 10
+ },
+ {
+  "code": "EMSR821",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2025-07-26T13:08:00",
+  "name": "Wildfire in Peloponnese, Greece",
+  "centroid": "POINT (21.790352 37.231148)",
+  "activationTime": "2025-07-26T19:02:00",
+  "category": "Wildfire",
+  "lastUpdate": "2025-07-29T12:57:17.117403",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 2
+ },
+ {
+  "code": "EMSR820",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2025-07-26T16:24:00",
+  "name": "Wildfire in East Attica, Greece",
+  "centroid": "POINT (23.802395 38.169519)",
+  "activationTime": "2025-07-26T19:02:00",
+  "category": "Wildfire",
+  "lastUpdate": "2025-07-29T12:55:16.434697",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 1
+ },
+ {
+  "code": "EMSR819",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2025-07-26T14:41:00",
+  "name": "Wildfire in Evia Island, Greece",
+  "centroid": "POINT (23.695278 38.50855)",
+  "activationTime": "2025-07-26T17:55:00",
+  "category": "Wildfire",
+  "lastUpdate": "2025-07-29T09:17:46.229532",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 1
+ },
+ {
+  "code": "EMSR818",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2025-07-26T12:26:00",
+  "name": "Wildfire in Kythira Island, Greece",
+  "centroid": "POINT (22.97 36.2218)",
+  "activationTime": "2025-07-26T17:19:00",
+  "category": "Wildfire",
+  "lastUpdate": "2025-08-01T11:26:45.882806",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 3
+ },
+ {
+  "code": "EMSR817",
+  "countries": [
+   "Spain"
+  ],
+  "eventTime": "2025-07-18T14:10:00",
+  "name": "Wildfires in Castilla y Leon Spain",
+  "centroid": "POINT (-4.723278 40.425212)",
+  "activationTime": "2025-07-24T13:45:00",
+  "category": "Wildfire",
+  "lastUpdate": "2025-07-28T09:13:29.338162",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 1
+ },
+ {
+  "code": "EMSR816",
+  "countries": [
+   "Albania"
+  ],
+  "eventTime": "2025-07-23T00:00:00",
+  "name": "Wildfire in Albania",
+  "centroid": "POINT (19.911667000000005 40.923333)",
+  "activationTime": "2025-07-23T09:26:00",
+  "category": "Wildfire",
+  "lastUpdate": "2025-08-07T14:19:40",
+  "closed": true,
+  "gdacsId": "WF1024313",
+  "n_aois": 2,
+  "n_products": 11
+ },
+ {
+  "code": "EMSR815",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2025-07-22T13:20:00",
+  "name": "Wildfire in Peloponnese, Greece",
+  "centroid": "POINT (22.500687 37.819259)",
+  "activationTime": "2025-07-22T23:01:00",
+  "category": "Wildfire",
+  "lastUpdate": "2025-07-29T09:22:04.406843",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 3
+ },
+ {
+  "code": "EMSR814",
+  "countries": [
+   "Guatemala"
+  ],
+  "eventTime": "2025-07-08T21:41:00",
+  "name": "Earthquake in Guatemala",
+  "centroid": "POINT (-90.73338 14.548640000000002)",
+  "activationTime": "2025-07-09T04:10:00",
+  "category": "Earthquake",
+  "lastUpdate": "2025-07-19T17:28:54",
+  "closed": true,
+  "gdacsId": "EQ1489306",
+  "n_aois": 15,
+  "n_products": 29
+ },
+ {
+  "code": "EMSR813",
+  "countries": [
+   "Ecuador"
+  ],
+  "eventTime": "2025-07-03T02:00:00",
+  "name": "Flood in Ecuador",
+  "centroid": "POINT (-78.867302 -3.997158)",
+  "activationTime": "2025-07-08T19:25:00",
+  "category": "Flood",
+  "lastUpdate": "2025-07-25T12:43:51.706716",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 2,
+  "n_products": 1
+ },
+ {
+  "code": "EMSR812",
+  "countries": [
+   "Spain"
+  ],
+  "eventTime": "2025-07-07T12:40:00",
+  "name": "Wildfire in Pauls, Spain",
+  "centroid": "POINT (0.517468 40.87613)",
+  "activationTime": "2025-07-08T08:53:00",
+  "category": "Wildfire",
+  "lastUpdate": "2025-07-17T09:24:10.362086",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 1
+ },
+ {
+  "code": "EMSR811",
+  "countries": [
+   "Syria"
+  ],
+  "eventTime": "2025-07-03T12:00:00",
+  "name": "Wildfire in Latakia, Syria",
+  "centroid": "POINT (36.002155 35.789371)",
+  "activationTime": "2025-07-07T16:28:00",
+  "category": "Wildfire",
+  "lastUpdate": "2025-07-29T09:16:39.602518",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 9
+ },
+ {
+  "code": "EMSR810",
+  "countries": [
+   "Germany"
+  ],
+  "eventTime": "2025-07-02T14:30:00",
+  "name": "Wildfire in Saxony, Germany",
+  "centroid": "POINT (13.28557 51.43984)",
+  "activationTime": "2025-07-03T23:22:00",
+  "category": "Wildfire",
+  "lastUpdate": "2025-07-14T10:58:40.705463",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 2,
+  "n_products": 5
+ },
+ {
+  "code": "EMSR809",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2025-07-02T13:12:00",
+  "name": "Wildfire in Crete, Greece",
+  "centroid": "POINT (25.907211 35.045063)",
+  "activationTime": "2025-07-03T06:42:00",
+  "category": "Wildfire",
+  "lastUpdate": "2025-07-07T09:00:11.382521",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 1
+ },
+ {
+  "code": "EMSR808",
+  "countries": [
+   "France"
+  ],
+  "eventTime": "2025-06-24T22:00:00",
+  "name": "Storm in Gironde Coast, France",
+  "centroid": "POINT (-1.177782 44.356824)",
+  "activationTime": "2025-06-27T10:39:00",
+  "category": "Storm",
+  "lastUpdate": "2025-07-04T10:19:11.384407",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 10,
+  "n_products": 10
+ },
+ {
+  "code": "EMSR807",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2025-06-26T09:35:00",
+  "name": "Wildfire in Greece",
+  "centroid": "POINT (23.96 37.69)",
+  "activationTime": "2025-06-26T18:18:00",
+  "category": "Wildfire",
+  "lastUpdate": "2025-07-03T08:25:25.447095",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 2
+ },
+ {
+  "code": "EMSR806",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2025-06-22T11:00:00",
+  "name": "Wildfires on Chios Island Greece",
+  "centroid": "POINT (26.1 38.37)",
+  "activationTime": "2025-06-22T15:00:00",
+  "category": "Wildfire",
+  "lastUpdate": "2025-06-30T09:32:54.220964",
+  "closed": true,
+  "gdacsId": "WF1024111",
+  "n_aois": 2,
+  "n_products": 6
+ },
+ {
+  "code": "EMSR805",
+  "countries": [
+   "Mexico"
+  ],
+  "eventTime": "2025-06-19T12:00:00",
+  "name": "Tropical Cyclone ERICK-25 in Mexico",
+  "centroid": "POINT (-99.118337 16.681004)",
+  "activationTime": "2025-06-19T15:08:00",
+  "category": "Storm",
+  "lastUpdate": "2025-06-27T07:30:21.915357",
+  "closed": true,
+  "gdacsId": "TC1001168",
+  "n_aois": 7,
+  "n_products": 7
+ },
+ {
+  "code": "EMSR804",
+  "countries": [
+   "Germany"
+  ],
+  "eventTime": "2025-06-14T14:45:00",
+  "name": "Wildfires in western Germany",
+  "centroid": "POINT (7.851641 49.812989)",
+  "activationTime": "2025-06-14T16:22:00",
+  "category": "Wildfire",
+  "lastUpdate": "2025-06-23T08:30:25.271690",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 1
+ },
+ {
+  "code": "EMSR803",
+  "countries": [
+   "Austria"
+  ],
+  "eventTime": "2025-06-11T12:00:00",
+  "name": "Public event in Austria",
+  "centroid": "POINT (17.074398 47.924773)",
+  "activationTime": "2025-06-06T16:39:00",
+  "category": "Other",
+  "lastUpdate": "2025-06-17T07:27:21.363144",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 4
+ },
+ {
+  "code": "EMSR802",
+  "countries": [
+   "Romania"
+  ],
+  "eventTime": "2025-05-26T10:00:00",
+  "name": "Flood in Romania",
+  "centroid": "POINT (25.929407 45.768595)",
+  "activationTime": "2025-05-28T17:20:00",
+  "category": "Flood",
+  "lastUpdate": "2025-06-05T08:33:33.137076",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 3,
+  "n_products": 3
+ },
+ {
+  "code": "EMSR801",
+  "countries": [
+   "Poland"
+  ],
+  "eventTime": "2025-04-20T12:30:00",
+  "name": "Wildfire in Poland",
+  "centroid": "POINT (23.154626999999998 53.85468699999999)",
+  "activationTime": "2025-04-20T21:17:00",
+  "category": "Wildfire",
+  "lastUpdate": "2025-05-06T11:55:32",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 3
+ },
+ {
+  "code": "EMSR800",
+  "countries": [
+   "Italy"
+  ],
+  "eventTime": "2025-04-17T00:00:00",
+  "name": "Flood in Lombardy - Italy",
+  "centroid": "POINT (9.135158 45.117662)",
+  "activationTime": "2025-04-18T11:00:00",
+  "category": "Flood",
+  "lastUpdate": "2025-04-22T12:10:35.352972",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 2,
+  "n_products": 2
+ },
+ {
+  "code": "EMSR799",
+  "countries": [
+   "Bolivia"
+  ],
+  "eventTime": "2025-04-04T00:00:00",
+  "name": "Flood in Bolivia",
+  "centroid": "POINT (-66.677651 -18.331144)",
+  "activationTime": "2025-04-11T11:17:00",
+  "category": "Flood",
+  "lastUpdate": "2025-05-07T08:38:49.699151",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 4,
+  "n_products": 8
+ },
+ {
+  "code": "EMSR798",
+  "countries": [
+   "Myanmar"
+  ],
+  "eventTime": "2025-03-28T08:00:00",
+  "name": "Earthquakes in Myanmar",
+  "centroid": "POINT (95.91938799999997 21.608314999999994)",
+  "activationTime": "2025-03-28T09:42:00",
+  "category": "Earthquake",
+  "lastUpdate": "2025-05-23T07:54:30",
+  "closed": true,
+  "gdacsId": "EQ1474477",
+  "n_aois": 57,
+  "n_products": 93
+ },
+ {
+  "code": "EMSR797",
+  "countries": [
+   "Bosnia and Herzegovina"
+  ],
+  "eventTime": "2025-03-27T18:00:00",
+  "name": "Flood in northern Bosnia-Herzegovina",
+  "centroid": "POINT (17.590969 44.62482)",
+  "activationTime": "2025-03-27T14:57:00",
+  "category": "Flood",
+  "lastUpdate": "2025-04-03T07:52:50.073100",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 3,
+  "n_products": 6
+ },
+ {
+  "code": "EMSR796",
+  "countries": [
+   "Ecuador"
+  ],
+  "eventTime": "2025-02-26T13:58:00",
+  "name": "Flood In Ecuador",
+  "centroid": "POINT (-79.572528 -0.365379)",
+  "activationTime": "2025-03-18T16:28:00",
+  "category": "Flood",
+  "lastUpdate": "2025-05-06T11:09:49.180129",
+  "closed": true,
+  "gdacsId": "TC1001154",
+  "n_aois": 7,
+  "n_products": 17
+ },
+ {
+  "code": "EMSR795",
+  "countries": [
+   "Italy"
+  ],
+  "eventTime": "2025-03-14T12:00:00",
+  "name": "Flood in Italy",
+  "centroid": "POINT (12.121307 42.465698)",
+  "activationTime": "2025-03-14T16:07:00",
+  "category": "Flood",
+  "lastUpdate": "2025-03-21T14:10:22.971255",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 8,
+  "n_products": 7
+ },
+ {
+  "code": "EMSR794",
+  "countries": [
+   "Spain"
+  ],
+  "eventTime": "2025-03-08T12:00:00",
+  "name": "Flood in Madrid, Toledo and Guadalajara Provinces, Spain",
+  "centroid": "POINT (-4.068836 40.425141)",
+  "activationTime": "2025-03-12T16:11:00",
+  "category": "Flood",
+  "lastUpdate": "2025-03-18T09:03:08.604208",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 3,
+  "n_products": 6
+ },
+ {
+  "code": "EMSR793",
+  "countries": [
+   "Mozambique"
+  ],
+  "eventTime": "2025-03-10T01:00:00",
+  "name": "Tropical Cyclone JUDE in Mozambique",
+  "centroid": "POINT (40.371439 -15.10315)",
+  "activationTime": "2025-03-10T10:13:00",
+  "category": "Storm",
+  "lastUpdate": "2025-03-24T14:37:07.038186",
+  "closed": true,
+  "gdacsId": "TC1001154",
+  "n_aois": 2,
+  "n_products": 4
+ },
+ {
+  "code": "EMSR792",
+  "countries": [
+   "Spain"
+  ],
+  "eventTime": "2025-03-05T12:00:00",
+  "name": "Flood in Valencia, Spain",
+  "centroid": "POINT (-0.507192 39.714865)",
+  "activationTime": "2025-03-05T17:58:00",
+  "category": "Flood",
+  "lastUpdate": "2025-03-11T13:20:02.789946",
+  "closed": true,
+  "gdacsId": "FL1103145",
+  "n_aois": 2,
+  "n_products": 7
+ },
+ {
+  "code": "EMSR791",
+  "countries": [
+   "Georgia"
+  ],
+  "eventTime": "2025-02-20T00:00:00",
+  "name": "Snowfall impact in Guria, Georgia",
+  "centroid": "POINT (41.966316 41.969295)",
+  "activationTime": "2025-02-27T15:37:00",
+  "category": "Other",
+  "lastUpdate": "2025-03-11T13:19:23.414818",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 6,
+  "n_products": 6
+ },
+ {
+  "code": "EMSR790",
+  "countries": [
+   "France"
+  ],
+  "eventTime": "2025-02-27T19:00:00",
+  "name": "Storm in La Reunion, France",
+  "centroid": "POINT (55.517952 -21.128103)",
+  "activationTime": "2025-02-27T13:00:00",
+  "category": "Storm",
+  "lastUpdate": "2025-03-19T08:49:26.246243",
+  "closed": true,
+  "gdacsId": "TC1001151",
+  "n_aois": 3,
+  "n_products": 3
+ },
+ {
+  "code": "EMSR789",
+  "countries": [
+   "Ecuador"
+  ],
+  "eventTime": "2025-02-26T15:58:00",
+  "name": "Flood in Ecuador",
+  "centroid": "POINT (-80.20604 -1.085772)",
+  "activationTime": "2025-02-26T15:58:00",
+  "category": "Flood",
+  "lastUpdate": "2025-03-24T19:20:37.910199",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 5,
+  "n_products": 16
+ },
+ {
+  "code": "EMSR788",
+  "countries": [
+   "France"
+  ],
+  "eventTime": "2025-01-30T00:00:00",
+  "name": "Flood in Ille-et-Vilaine, France",
+  "centroid": "POINT (-1.758573 47.961667)",
+  "activationTime": "2025-01-29T17:28:00",
+  "category": "Flood",
+  "lastUpdate": "2025-02-11T13:52:50.703088",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 6,
+  "n_products": 24
+ },
+ {
+  "code": "EMSR787",
+  "countries": [
+   "United Kingdom"
+  ],
+  "eventTime": "2025-01-24T10:00:00",
+  "name": "Storm in United Kingdom",
+  "centroid": "POINT (-4.631209 55.462659)",
+  "activationTime": "2025-01-23T15:24:00",
+  "category": "Storm",
+  "lastUpdate": "2025-01-29T15:07:34.964305",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 2,
+  "n_products": 2
+ },
+ {
+  "code": "EMSR786",
+  "countries": [
+   "Ireland"
+  ],
+  "eventTime": "2025-01-24T01:00:00",
+  "name": "Storm in Ireland",
+  "centroid": "POINT (-8.806098 53.257318)",
+  "activationTime": "2025-01-23T16:31:00",
+  "category": "Storm",
+  "lastUpdate": "2025-01-28T13:16:09.071024",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 8,
+  "n_products": 8
+ },
+ {
+  "code": "EMSR785",
+  "countries": [
+   "France"
+  ],
+  "eventTime": "2025-01-16T00:00:00",
+  "name": "Wildfire in Amsterdam Island, France",
+  "centroid": "POINT (77.571583 -37.797381)",
+  "activationTime": "2025-01-16T13:18:00",
+  "category": "Wildfire",
+  "lastUpdate": "2025-03-18T09:03:54.935628",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 9
+ },
+ {
+  "code": "EMSR784",
+  "countries": [
+   "France"
+  ],
+  "eventTime": "2025-01-08T12:00:00",
+  "name": "Wildfire in New Caledonia, France",
+  "centroid": "POINT (166.78 -22.29)",
+  "activationTime": "2025-01-08T12:48:00",
+  "category": "Wildfire",
+  "lastUpdate": "2025-01-13T16:12:05.666779",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 3
+ },
+ {
+  "code": "EMSR783",
+  "countries": [
+   "United Kingdom"
+  ],
+  "eventTime": "2024-12-30T18:18:00",
+  "name": "Flood in Scotland, United Kingdom",
+  "centroid": "POINT (-3.922462 57.133575)",
+  "activationTime": "2024-12-30T22:07:00",
+  "category": "Flood",
+  "lastUpdate": "2025-01-13T11:46:03.637595",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 4,
+  "n_products": 6
+ },
+ {
+  "code": "EMSR782",
+  "countries": [
+   "Vanuatu"
+  ],
+  "eventTime": "2024-12-17T02:00:00",
+  "name": "Earthquake in Vanuatu",
+  "centroid": "POINT (168.316918 -17.739913)",
+  "activationTime": "2024-12-17T16:57:00",
+  "category": "Earthquake",
+  "lastUpdate": "2025-01-09T20:16:30.510910",
+  "closed": true,
+  "gdacsId": "EQ1458084",
+  "n_aois": 5,
+  "n_products": 3
+ },
+ {
+  "code": "EMSR781",
+  "countries": [
+   "Mozambique"
+  ],
+  "eventTime": "2024-12-15T02:00:00",
+  "name": "Tropical Cyclone CHIDO in Mozambique",
+  "centroid": "POINT (40.1275 -13.3324)",
+  "activationTime": "2024-12-15T08:49:00",
+  "category": "Storm",
+  "lastUpdate": "2025-01-07T14:26:59.413590",
+  "closed": true,
+  "gdacsId": "TC1001131",
+  "n_aois": 9,
+  "n_products": 9
+ },
+ {
+  "code": "EMSR780",
+  "countries": [
+   "France"
+  ],
+  "eventTime": "2024-12-14T02:00:00",
+  "name": "Tropical Cyclone CHIDO in Mayotte, France",
+  "centroid": "POINT (45.143568 -12.786592000000004)",
+  "activationTime": "2024-12-13T16:40:00",
+  "category": "Storm",
+  "lastUpdate": "2025-07-10T08:23:08",
+  "closed": true,
+  "gdacsId": "TC1001131",
+  "n_aois": 8,
+  "n_products": 8
+ },
+ {
+  "code": "EMSR779",
+  "countries": [
+   "Cameroon"
+  ],
+  "eventTime": "2024-11-21T00:00:00",
+  "name": "Flood in Cameroon",
+  "centroid": "POINT (14.567421 10.794199000000004)",
+  "activationTime": "2024-11-21T15:18:00",
+  "category": "Flood",
+  "lastUpdate": "2025-01-07T10:20:33",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 4,
+  "n_products": 4
+ },
+ {
+  "code": "EMSR778",
+  "countries": [
+   "Honduras"
+  ],
+  "eventTime": "2024-11-16T23:30:00",
+  "name": "Tropical Storm Sara in Honduras",
+  "centroid": "POINT (-86.6663 15.7352)",
+  "activationTime": "2024-11-16T23:16:00",
+  "category": "Storm",
+  "lastUpdate": "2024-12-03T11:00:54.425154",
+  "closed": true,
+  "gdacsId": "TC1001127",
+  "n_aois": 12,
+  "n_products": 12
+ },
+ {
+  "code": "EMSR777",
+  "countries": [
+   "Belize"
+  ],
+  "eventTime": "2024-11-15T03:00:00",
+  "name": "Tropical Storm Sara in Belize",
+  "centroid": "POINT (-88.519927 17.567056)",
+  "activationTime": "2024-11-15T16:34:00",
+  "category": "Storm",
+  "lastUpdate": "2024-12-09T12:59:10.268775",
+  "closed": true,
+  "gdacsId": "TC1001127",
+  "n_aois": 5,
+  "n_products": 7
+ },
+ {
+  "code": "EMSR776",
+  "countries": [
+   "Panama"
+  ],
+  "eventTime": "2024-11-04T05:30:00",
+  "name": "Flood in Panama",
+  "centroid": "POINT (-80.62 7.736739999999999)",
+  "activationTime": "2024-11-05T03:55:00",
+  "category": "Flood",
+  "lastUpdate": "2024-11-11T10:03:31",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 8,
+  "n_products": 9
+ },
+ {
+  "code": "EMSR775",
+  "countries": [
+   "Norway"
+  ],
+  "eventTime": "2024-10-31T23:00:00",
+  "name": "Flood in Norway",
+  "centroid": "POINT (6.3678 60.8549)",
+  "activationTime": "2024-10-30T19:04:00",
+  "category": "Flood",
+  "lastUpdate": "2025-01-31T17:23:08.445462",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 14,
+  "n_products": 13
+ },
+ {
+  "code": "EMSR774",
+  "countries": [
+   "Mexico"
+  ],
+  "eventTime": "2024-10-28T06:00:00",
+  "name": "Floods in Veracruz, Mexico",
+  "centroid": "POINT (-95.09576799999999 18.450716999999994)",
+  "activationTime": "2024-10-29T18:17:00",
+  "category": "Flood",
+  "lastUpdate": "2024-11-08T18:54:14",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 2,
+  "n_products": 9
+ },
+ {
+  "code": "EMSR773",
+  "countries": [
+   "Spain"
+  ],
+  "eventTime": "2024-10-29T14:30:00",
+  "name": "Flood in Valencia Region, Spain",
+  "centroid": "POINT (-0.4359 39.28916)",
+  "activationTime": "2024-10-29T16:40:00",
+  "category": "Flood",
+  "lastUpdate": "2025-01-31T09:49:45",
+  "closed": true,
+  "gdacsId": "FL1102983",
+  "n_aois": 36,
+  "n_products": 44
+ },
+ {
+  "code": "EMSR772",
+  "countries": [
+   "Cameroon"
+  ],
+  "eventTime": "2024-10-25T12:00:00",
+  "name": "Flood in Cameroon",
+  "centroid": "POINT (14.840332 11.78267)",
+  "activationTime": "2024-10-25T15:23:00",
+  "category": "Flood",
+  "lastUpdate": "2024-10-29T00:05:59.438639",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 3,
+  "n_products": 3
+ },
+ {
+  "code": "EMSR771",
+  "countries": [
+   "Italy"
+  ],
+  "eventTime": "2024-10-20T12:00:00",
+  "name": "Flood in Emilia- Romagna, Italy",
+  "centroid": "POINT (11.314544999999999 44.52650499999999)",
+  "activationTime": "2024-10-20T08:24:00",
+  "category": "Flood",
+  "lastUpdate": "2024-11-13T10:49:19",
+  "closed": true,
+  "gdacsId": "FL1102961",
+  "n_aois": 8,
+  "n_products": 17
+ },
+ {
+  "code": "EMSR770",
+  "countries": [
+   "Bosnia and Herzegovina"
+  ],
+  "eventTime": "2024-10-04T00:00:00",
+  "name": "Flood in Bosnia and Herzegovina",
+  "centroid": "POINT (17.694091 43.450288)",
+  "activationTime": "2024-10-04T15:59:00",
+  "category": "Flood",
+  "lastUpdate": "2025-01-31T10:10:38.257132",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 3,
+  "n_products": 7
+ },
+ {
+  "code": "EMSR769",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2024-10-04T13:49:00",
+  "name": "Wildfire in Geraki, Greece",
+  "centroid": "POINT (21.4163 37.83)",
+  "activationTime": "2024-10-04T15:52:00",
+  "category": "Wildfire",
+  "lastUpdate": "2024-10-14T09:45:03.129767",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 2
+ },
+ {
+  "code": "EMSR768",
+  "countries": [
+   "Slovenia",
+   "Croatia"
+  ],
+  "eventTime": "2024-10-04T14:00:00",
+  "name": "Flood in Croatia and Slovenia",
+  "centroid": "POINT (15.548094999999998 45.471714999999996)",
+  "activationTime": "2024-10-04T09:35:00",
+  "category": "Flood",
+  "lastUpdate": "2024-10-10T14:35:36",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 2,
+  "n_products": 8
+ },
+ {
+  "code": "EMSR767",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2024-09-29T08:00:00",
+  "name": "Wildfire in Corinthia, Greece",
+  "centroid": "POINT (22.441836 38.11056)",
+  "activationTime": "2024-09-29T16:22:00",
+  "category": "Wildfire",
+  "lastUpdate": "2024-10-09T03:35:03.827384",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 5
+ },
+ {
+  "code": "EMSR766",
+  "countries": [
+   "Croatia"
+  ],
+  "eventTime": "2024-09-25T12:00:00",
+  "name": "Flood in Croatia",
+  "centroid": "POINT (18.957527 45.673449)",
+  "activationTime": "2024-09-24T11:53:00",
+  "category": "Flood",
+  "lastUpdate": "2024-09-30T19:08:05",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 2,
+  "n_products": 6
+ },
+ {
+  "code": "EMSR765",
+  "countries": [
+   "Bolivia"
+  ],
+  "eventTime": "2024-08-04T12:00:00",
+  "name": "Wildfire in Bolivia",
+  "centroid": "POINT (-61.153604 -15.600961)",
+  "activationTime": "2024-09-23T09:50:00",
+  "category": "Wildfire",
+  "lastUpdate": "2025-01-14T09:14:33.653301",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 14,
+  "n_products": 40
+ },
+ {
+  "code": "EMSR764",
+  "countries": [
+   "Austria"
+  ],
+  "eventTime": "2024-09-14T12:00:00",
+  "name": "Flood in Lower Austria, Austria",
+  "centroid": "POINT (16.376631 48.18506099999998)",
+  "activationTime": "2024-09-22T08:19:00",
+  "category": "Flood",
+  "lastUpdate": "2024-10-07T09:18:49",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 5,
+  "n_products": 7
+ },
+ {
+  "code": "EMSR763",
+  "countries": [
+   "Germany"
+  ],
+  "eventTime": "2024-09-22T12:00:00",
+  "name": "Flood in Germany",
+  "centroid": "POINT (14.735793999999997 52.075383)",
+  "activationTime": "2024-09-20T13:01:00",
+  "category": "Flood",
+  "lastUpdate": "2024-10-14T16:09:49",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 9
+ },
+ {
+  "code": "EMSR762",
+  "countries": [
+   "Italy"
+  ],
+  "eventTime": "2024-09-18T06:00:00",
+  "name": "Flood in Emilia-Romagna, Italy",
+  "centroid": "POINT (11.891452 44.281576)",
+  "activationTime": "2024-09-18T14:58:00",
+  "category": "Flood",
+  "lastUpdate": "2024-10-31T14:28:59",
+  "closed": true,
+  "gdacsId": "FL1102833",
+  "n_aois": 7,
+  "n_products": 9
+ },
+ {
+  "code": "EMSR761",
+  "countries": [
+   "Germany"
+  ],
+  "eventTime": "2024-09-18T12:00:00",
+  "name": "Flood in Dresden, Germany",
+  "centroid": "POINT (13.729819999999998 51.051891)",
+  "activationTime": "2024-09-18T13:00:00",
+  "category": "Flood",
+  "lastUpdate": "2024-10-08T09:10:56",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 3
+ },
+ {
+  "code": "EMSR760",
+  "countries": [
+   "Portugal"
+  ],
+  "eventTime": "2024-09-15T11:00:00",
+  "name": "Wildfire in Portugal",
+  "centroid": "POINT (-8.508224 40.684092)",
+  "activationTime": "2024-09-16T17:35:00",
+  "category": "Wildfire",
+  "lastUpdate": "2024-10-07T09:19:12.064694",
+  "closed": true,
+  "gdacsId": "WF1022227",
+  "n_aois": 4,
+  "n_products": 11
+ },
+ {
+  "code": "EMSR759",
+  "countries": [
+   "Hungary",
+   "Austria",
+   "Slovakia"
+  ],
+  "eventTime": "2024-09-13T06:00:00",
+  "name": "Flood on the Danube in Hungary, Austria, and Slovakia",
+  "centroid": "POINT (17.974131999999997 47.750803000000005)",
+  "activationTime": "2024-09-14T15:59:00",
+  "category": "Flood",
+  "lastUpdate": "2024-09-22T12:55:36",
+  "closed": true,
+  "gdacsId": "FL1102899",
+  "n_aois": 2,
+  "n_products": 4
+ },
+ {
+  "code": "EMSR758",
+  "countries": [
+   "Romania"
+  ],
+  "eventTime": "2024-09-14T05:00:00",
+  "name": "Flood in Galati and Vaslui counties, Romania",
+  "centroid": "POINT (27.668568 45.78855099999999)",
+  "activationTime": "2024-09-14T13:44:00",
+  "category": "Flood",
+  "lastUpdate": "2024-10-02T22:20:06",
+  "closed": true,
+  "gdacsId": "FL1102899",
+  "n_aois": 4,
+  "n_products": 8
+ },
+ {
+  "code": "EMSR757",
+  "countries": [
+   "Slovakia"
+  ],
+  "eventTime": "2024-09-13T15:00:00",
+  "name": "Flood in March, Morava Basins, Slovakia",
+  "centroid": "POINT (16.913951 48.394821)",
+  "activationTime": "2024-09-13T15:59:00",
+  "category": "Flood",
+  "lastUpdate": "2024-09-23T14:51:32.149806",
+  "closed": true,
+  "gdacsId": "FL1102899",
+  "n_aois": 2,
+  "n_products": 6
+ },
+ {
+  "code": "EMSR756",
+  "countries": [
+   "Poland",
+   "Czechia"
+  ],
+  "eventTime": "2024-09-14T00:00:00",
+  "name": "Flood in South West Poland",
+  "centroid": "POINT (16.667259 50.603763)",
+  "activationTime": "2024-09-13T12:50:00",
+  "category": "Flood",
+  "lastUpdate": "2024-10-28T10:31:02.268890",
+  "closed": true,
+  "gdacsId": "FL1102899",
+  "n_aois": 20,
+  "n_products": 35
+ },
+ {
+  "code": "EMSR755",
+  "countries": [
+   "Germany"
+  ],
+  "eventTime": "2024-09-14T12:00:00",
+  "name": "Flood in Brandenbourg, Germany",
+  "centroid": "POINT (14.700622999999997 51.948906)",
+  "activationTime": "2024-09-13T10:04:00",
+  "category": "Flood",
+  "lastUpdate": "2024-09-20T05:55:22",
+  "closed": true,
+  "gdacsId": "FL1102899",
+  "n_aois": 1,
+  "n_products": 2
+ },
+ {
+  "code": "EMSR754",
+  "countries": [
+   "Viet Nam"
+  ],
+  "eventTime": "2024-09-09T06:00:00",
+  "name": "Flood in Viet Nam",
+  "centroid": "POINT (105.814819 21.049898999999996)",
+  "activationTime": "2024-09-11T16:00:00",
+  "category": "Flood",
+  "lastUpdate": "2024-10-28T10:30:31",
+  "closed": true,
+  "gdacsId": "TC1001090",
+  "n_aois": 11,
+  "n_products": 11
+ },
+ {
+  "code": "EMSR753",
+  "countries": [
+   "Nigeria"
+  ],
+  "eventTime": "2024-09-10T00:00:00",
+  "name": "Flood in Borno, Nigeria",
+  "centroid": "POINT (13.278606000000002 11.722374999999998)",
+  "activationTime": "2024-09-10T15:04:00",
+  "category": "Flood",
+  "lastUpdate": "2024-09-26T09:50:25",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 2
+ },
+ {
+  "code": "EMSR752",
+  "countries": [
+   "Germany"
+  ],
+  "eventTime": "2024-09-06T00:00:00",
+  "name": "Wildfires in Saxony-Anhalt, Germany",
+  "centroid": "POINT (12.40477 51.778454)",
+  "activationTime": "2024-09-07T20:58:00",
+  "category": "Wildfire",
+  "lastUpdate": "2024-09-09T18:39:33.007404",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 2,
+  "n_products": 4
+ },
+ {
+  "code": "EMSR751",
+  "countries": [
+   "Italy"
+  ],
+  "eventTime": "2024-08-27T12:00:00",
+  "name": "Mass movement in Campania Region, Italy",
+  "centroid": "POINT (14.524994 40.964583)",
+  "activationTime": "2024-09-01T11:24:00",
+  "category": "Mass movement",
+  "lastUpdate": "2024-09-06T08:09:20.958052",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 2
+ },
+ {
+  "code": "EMSR750",
+  "countries": [
+   "Sudan"
+  ],
+  "eventTime": "2024-08-25T12:00:00",
+  "name": "Flood in Sudan",
+  "centroid": "POINT (37.102661 19.790116999999995)",
+  "activationTime": "2024-08-27T09:50:00",
+  "category": "Flood",
+  "lastUpdate": "2024-09-01T21:49:22",
+  "closed": true,
+  "gdacsId": "FL1102854",
+  "n_aois": 5,
+  "n_products": 8
+ },
+ {
+  "code": "EMSR749",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2024-08-22T09:34:00",
+  "name": "Wildfire in Kavala, Greece",
+  "centroid": "POINT (24.358886 41.00187399999999)",
+  "activationTime": "2024-08-24T07:34:00",
+  "category": "Wildfire",
+  "lastUpdate": "2024-09-04T13:48:03",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 4
+ },
+ {
+  "code": "EMSR748",
+  "countries": [
+   "Portugal"
+  ],
+  "eventTime": "2024-08-14T12:00:00",
+  "name": "Wildfire in Central Madeira, Portugal",
+  "centroid": "POINT (-17.006264 32.726012)",
+  "activationTime": "2024-08-18T13:59:00",
+  "category": "Wildfire",
+  "lastUpdate": "2024-08-26T20:18:48.203841",
+  "closed": true,
+  "gdacsId": "WF1021445",
+  "n_aois": 1,
+  "n_products": 6
+ },
+ {
+  "code": "EMSR747",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2024-08-09T15:30:00",
+  "name": "Wildfire in Central Macedonia region, Greece",
+  "centroid": "POINT (23.704681 41.18474799999999)",
+  "activationTime": "2024-08-14T08:35:00",
+  "category": "Wildfire",
+  "lastUpdate": "2024-08-18T11:48:58",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 2
+ },
+ {
+  "code": "EMSR746",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2024-08-11T12:00:00",
+  "name": "Wildfire in Attica region, Greece",
+  "centroid": "POINT (23.945885 38.171965)",
+  "activationTime": "2024-08-12T06:56:00",
+  "category": "Wildfire",
+  "lastUpdate": "2024-08-20T08:36:58.986511",
+  "closed": true,
+  "gdacsId": "WF1021078",
+  "n_aois": 1,
+  "n_products": 4
+ },
+ {
+  "code": "EMSR745",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2024-08-07T13:42:00",
+  "name": "Wildfire in Crete, Greece",
+  "centroid": "POINT (24.707011 35.154364)",
+  "activationTime": "2024-08-08T11:32:00",
+  "category": "Wildfire",
+  "lastUpdate": "2024-08-09T17:48:20.351899",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 1
+ },
+ {
+  "code": "EMSR744",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2024-07-31T13:00:00",
+  "name": "Wildfire in Evia Island, Central Greece, Greece",
+  "centroid": "POINT (23.72756 38.467892)",
+  "activationTime": "2024-08-01T14:08:00",
+  "category": "Wildfire",
+  "lastUpdate": "2024-08-05T15:13:32.280223",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 1
+ },
+ {
+  "code": "EMSR743",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2024-07-29T12:00:00",
+  "name": "Wildfire in Central Greece, Greece",
+  "centroid": "POINT (24.164333 38.387588)",
+  "activationTime": "2024-07-30T08:14:00",
+  "category": "Wildfire",
+  "lastUpdate": "2024-08-02T08:46:18.181296",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 1
+ },
+ {
+  "code": "EMSR742",
+  "countries": [
+   "Latvia"
+  ],
+  "eventTime": "2024-07-28T15:00:00",
+  "name": "Storm in Latvia",
+  "centroid": "POINT (23.715229 56.644158999999995)",
+  "activationTime": "2024-07-29T12:16:00",
+  "category": "Storm",
+  "lastUpdate": "2024-08-14T09:36:28",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 3,
+  "n_products": 6
+ },
+ {
+  "code": "EMSR741",
+  "countries": [
+   "Philippines"
+  ],
+  "eventTime": "2024-07-25T09:00:00",
+  "name": "Oil Spill in Manila Bay, Philippines",
+  "centroid": "POINT (120.722 14.494)",
+  "activationTime": "2024-07-25T11:00:00",
+  "category": "Other",
+  "lastUpdate": "2024-09-05T15:07:49.038497",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 9
+ },
+ {
+  "code": "EMSR740",
+  "countries": [
+   "Bulgaria"
+  ],
+  "eventTime": "2024-07-24T15:00:00",
+  "name": "Wildfire in the Slavyanka Mountain, Bulgaria and Greece",
+  "centroid": "POINT (23.363525 41.353722)",
+  "activationTime": "2024-07-24T20:14:00",
+  "category": "Wildfire",
+  "lastUpdate": "2024-08-20T14:08:31.234895",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 2,
+  "n_products": 21
+ },
+ {
+  "code": "EMSR739",
+  "countries": [
+   "Slovenia"
+  ],
+  "eventTime": "2024-07-18T06:00:00",
+  "name": "Wildfires in Slovenia",
+  "centroid": "POINT (13.685759999999997 45.82414399999998)",
+  "activationTime": "2024-07-18T14:17:00",
+  "category": "Wildfire",
+  "lastUpdate": "2024-07-19T19:07:31",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 3
+ },
+ {
+  "code": "EMSR738",
+  "countries": [
+   "Bulgaria"
+  ],
+  "eventTime": "2024-07-18T12:00:00",
+  "name": "Wildfire in Bulgaria",
+  "centroid": "POINT (27.794037 42.024048)",
+  "activationTime": "2024-07-18T12:35:00",
+  "category": "Wildfire",
+  "lastUpdate": "2024-07-29T18:18:08.352196",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 4
+ },
+ {
+  "code": "EMSR737",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2024-07-11T10:30:00",
+  "name": "Wildfire in Korinthia, Greece",
+  "centroid": "POINT (22.67 37.87)",
+  "activationTime": "2024-07-13T09:36:00",
+  "category": "Wildfire",
+  "lastUpdate": "2024-07-23T06:57:55.313037",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 2
+ },
+ {
+  "code": "EMSR736",
+  "countries": [
+   "Albania"
+  ],
+  "eventTime": "2024-07-09T09:25:00",
+  "name": "Wildfire in Gjirokastra and Vlora, Albania",
+  "centroid": "POINT (20.174821 39.949626)",
+  "activationTime": "2024-07-10T09:34:00",
+  "category": "Wildfire",
+  "lastUpdate": "2024-07-17T07:59:46.845027",
+  "closed": true,
+  "gdacsId": "WF1020161",
+  "n_aois": 1,
+  "n_products": 4
+ },
+ {
+  "code": "EMSR735",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2024-07-01T09:00:00",
+  "name": "Wildfire in Kos, Greece",
+  "centroid": "POINT (27.135201 36.821172)",
+  "activationTime": "2024-07-02T09:37:00",
+  "category": "Wildfire",
+  "lastUpdate": "2024-07-08T15:01:03.798900",
+  "closed": true,
+  "gdacsId": "WF1020030",
+  "n_aois": 1,
+  "n_products": 1
+ },
+ {
+  "code": "EMSR734",
+  "countries": [
+   "Mexico",
+   "Saint Vincent and the Grenadines",
+   "Grenada",
+   "Barbados",
+   "Jamaica"
+  ],
+  "eventTime": "2024-07-01T06:00:00",
+  "name": "Tropical Cyclone BERYL-24, Caribbean and Central America.",
+  "centroid": "POINT (-61.428223 12.495242)",
+  "activationTime": "2024-07-01T16:42:00",
+  "category": "Storm",
+  "lastUpdate": "2024-08-26T07:35:13.242095",
+  "closed": true,
+  "gdacsId": "TC1001067",
+  "n_aois": 19,
+  "n_products": 19
+ },
+ {
+  "code": "EMSR733",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2024-06-29T11:50:00",
+  "name": "Wildfire in Attica, Greece",
+  "centroid": "POINT (23.895049 38.118071)",
+  "activationTime": "2024-07-01T08:44:00",
+  "category": "Wildfire",
+  "lastUpdate": "2024-07-09T09:05:59.101569",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 3,
+  "n_products": 3
+ },
+ {
+  "code": "EMSR732",
+  "countries": [
+   "France"
+  ],
+  "eventTime": "2024-06-29T15:00:00",
+  "name": "Windstorm in Lorraine, France",
+  "centroid": "POINT (6.194527 48.679149)",
+  "activationTime": "2024-06-29T10:26:00",
+  "category": "Storm",
+  "lastUpdate": "2024-06-30T09:37:15.264077",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 0
+ },
+ {
+  "code": "EMSR731",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2024-06-21T14:00:00",
+  "name": "Wildfire in Alpochori, Greece",
+  "centroid": "POINT (21.3726 37.7336)",
+  "activationTime": "2024-06-23T08:34:00",
+  "category": "Wildfire",
+  "lastUpdate": "2024-06-26T09:48:53.763521",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 2
+ },
+ {
+  "code": "EMSR730",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2024-06-21T10:46:00",
+  "name": "Wildfire in Latas, Greece",
+  "centroid": "POINT (21.6025 37.902)",
+  "activationTime": "2024-06-22T08:59:00",
+  "category": "Wildfire",
+  "lastUpdate": "2024-06-25T13:33:43.036460",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 1
+ },
+ {
+  "code": "EMSR729",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2024-06-19T10:14:00",
+  "name": "Wildfire in Greece",
+  "centroid": "POINT (23.85 37.85)",
+  "activationTime": "2024-06-19T17:29:00",
+  "category": "Wildfire",
+  "lastUpdate": "2024-06-24T09:20:53.231367",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 1
+ },
+ {
+  "code": "EMSR728",
+  "countries": [
+   "Germany"
+  ],
+  "eventTime": "2024-05-31T12:00:00",
+  "name": "Flood in Germany",
+  "centroid": "POINT (10.890198 48.973487)",
+  "activationTime": "2024-05-30T20:09:00",
+  "category": "Flood",
+  "lastUpdate": "2024-09-04T15:58:13.172773",
+  "closed": true,
+  "gdacsId": "FL1102602",
+  "n_aois": 10,
+  "n_products": 37
+ },
+ {
+  "code": "EMSR727",
+  "countries": [
+   "Guatemala"
+  ],
+  "eventTime": "2024-05-24T00:00:00",
+  "name": "Wildfires in Guatemala",
+  "centroid": "POINT (-90.054932 16.572935)",
+  "activationTime": "2024-05-24T16:35:00",
+  "category": "Wildfire",
+  "lastUpdate": "2024-06-28T10:53:08.077362",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 10,
+  "n_products": 34
+ },
+ {
+  "code": "EMSR726",
+  "countries": [
+   "Belize"
+  ],
+  "eventTime": "2024-05-23T01:00:00",
+  "name": "Forest Fires in Toledo District, Belize",
+  "centroid": "POINT (-88.978271 17.019473)",
+  "activationTime": "2024-05-23T23:51:00",
+  "category": "Wildfire",
+  "lastUpdate": "2024-06-27T16:05:04.372004",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 4,
+  "n_products": 10
+ },
+ {
+  "code": "EMSR725",
+  "countries": [
+   "Sweden"
+  ],
+  "eventTime": "2024-05-20T18:00:00",
+  "name": "Flood in Sweden",
+  "centroid": "POINT (24.123043 65.844548)",
+  "activationTime": "2024-05-20T15:08:00",
+  "category": "Flood",
+  "lastUpdate": "2024-09-03T14:50:01.528842",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 4,
+  "n_products": 9
+ },
+ {
+  "code": "EMSR722",
+  "countries": [
+   "Germany"
+  ],
+  "eventTime": "2024-05-17T08:00:00",
+  "name": "Flood in Saarland region, Germany",
+  "centroid": "POINT (7.089958 49.292609)",
+  "activationTime": "2024-05-17T16:37:00",
+  "category": "Flood",
+  "lastUpdate": "2024-08-30T09:07:02.536385",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 2,
+  "n_products": 9
+ },
+ {
+  "code": "EMSR721",
+  "countries": [
+   "Italy"
+  ],
+  "eventTime": "2024-05-14T14:00:00",
+  "name": "Flood in Lombardy, Italy",
+  "centroid": "POINT (9.396557 45.596479)",
+  "activationTime": "2024-05-16T15:29:00",
+  "category": "Flood",
+  "lastUpdate": "2024-05-24T08:48:28.688460",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 1
+ },
+ {
+  "code": "EMSR720",
+  "countries": [
+   "Brazil"
+  ],
+  "eventTime": "2024-05-02T00:00:00",
+  "name": "Flood in Rio Grande Do Sul State, Brazil",
+  "centroid": "POINT (-51.972654 -28.982522000000003)",
+  "activationTime": "2024-05-03T09:04:00",
+  "category": "Flood",
+  "lastUpdate": "2024-08-30T08:13:50",
+  "closed": true,
+  "gdacsId": "FL1102592",
+  "n_aois": 5,
+  "n_products": 16
+ },
+ {
+  "code": "EMSR719",
+  "countries": [
+   "Spain"
+  ],
+  "eventTime": "2024-04-14T12:18:00",
+  "name": "Wildfire in Tàrbena, Alicante, Spain",
+  "centroid": "POINT (-0.096774 38.69491399999999)",
+  "activationTime": "2024-04-16T11:43:00",
+  "category": "Wildfire",
+  "lastUpdate": "2024-04-22T13:03:45",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 2
+ },
+ {
+  "code": "EMSR718",
+  "countries": [
+   "Ireland"
+  ],
+  "eventTime": "2024-04-11T18:00:00",
+  "name": "Flood in Ireland",
+  "centroid": "POINT (-8.123789 53.523466)",
+  "activationTime": "2024-04-12T17:34:00",
+  "category": "Flood",
+  "lastUpdate": "2024-04-18T15:07:34.337136",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 2,
+  "n_products": 3
+ },
+ {
+  "code": "EMSR717",
+  "countries": [
+   "Mexico"
+  ],
+  "eventTime": "2024-03-28T09:00:00",
+  "name": "Wildfires in Mexico",
+  "centroid": "POINT (-94.340286 16.637617)",
+  "activationTime": "2024-04-06T05:05:00",
+  "category": "Wildfire",
+  "lastUpdate": "2024-06-28T07:54:27.614357",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 2,
+  "n_products": 24
+ },
+ {
+  "code": "EMSR716",
+  "countries": [
+   "Trinidad and Tobago",
+   "Aruba"
+  ],
+  "eventTime": "2024-03-02T00:00:00",
+  "name": "Cargo Ship Oil Spill in Aruba",
+  "centroid": "POINT (-69.518738 12.417129999999991)",
+  "activationTime": "2024-03-02T16:10:00",
+  "category": "Transport accident",
+  "lastUpdate": "2024-03-19T19:09:19",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 2
+ },
+ {
+  "code": "EMSR715",
+  "countries": [
+   "Chile"
+  ],
+  "eventTime": "2024-02-03T06:00:00",
+  "name": "Wildfire in Valparaiso region, Chile",
+  "centroid": "POINT (-71.526947 -33.043937)",
+  "activationTime": "2024-02-04T11:42:00",
+  "category": "Wildfire",
+  "lastUpdate": "2024-03-11T16:43:15.755560",
+  "closed": true,
+  "gdacsId": "WF1019173",
+  "n_aois": 3,
+  "n_products": 8
+ },
+ {
+  "code": "EMSR714",
+  "countries": [
+   "France"
+  ],
+  "eventTime": "2024-01-15T22:00:00",
+  "name": "Tropical Cyclone BELAL-24 in Réunion Island",
+  "centroid": "POINT (55.467911 -20.971218)",
+  "activationTime": "2024-01-15T14:28:00",
+  "category": "Storm",
+  "lastUpdate": "2024-01-18T07:14:26",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 5,
+  "n_products": 0
+ },
+ {
+  "code": "EMSR713",
+  "countries": [
+   "Germany"
+  ],
+  "eventTime": "2024-01-02T18:00:00",
+  "name": "Flood in Saarland region,  Germany",
+  "centroid": "POINT (6.853409 49.431374)",
+  "activationTime": "2024-01-03T16:10:00",
+  "category": "Flood",
+  "lastUpdate": "2024-02-15T11:34:54.428798",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 1
+ },
+ {
+  "code": "EMSR712",
+  "countries": [
+   "Germany"
+  ],
+  "eventTime": "2023-12-24T08:00:00",
+  "name": "Flood in Lower Saxony region, Germany",
+  "centroid": "POINT (9.596558 52.814659999999996)",
+  "activationTime": "2023-12-22T17:45:00",
+  "category": "Flood",
+  "lastUpdate": "2024-02-15T11:34:46",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 10,
+  "n_products": 71
+ },
+ {
+  "code": "EMSR711",
+  "countries": [
+   "France"
+  ],
+  "eventTime": "2023-12-14T12:00:00",
+  "name": "Flood in southwestern France",
+  "centroid": "POINT (-0.995293 45.933184)",
+  "activationTime": "2023-12-14T11:19:00",
+  "category": "Flood",
+  "lastUpdate": "2023-12-20T16:37:12",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 3,
+  "n_products": 6
+ },
+ {
+  "code": "EMSR710",
+  "countries": [
+   "Romania"
+  ],
+  "eventTime": "2023-12-01T06:00:00",
+  "name": "Flood in Romania",
+  "centroid": "POINT (22.227783 47.059257)",
+  "activationTime": "2023-11-30T16:25:00",
+  "category": "Flood",
+  "lastUpdate": "2023-12-22T10:43:16",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 2,
+  "n_products": 0
+ },
+ {
+  "code": "EMSR709",
+  "countries": [
+   "Bolivia"
+  ],
+  "eventTime": "2023-11-20T06:00:00",
+  "name": "Wildfires in Bolivia",
+  "centroid": "POINT (-64.674378 -12.323921)",
+  "activationTime": "2023-11-21T17:03:00",
+  "category": "Wildfire",
+  "lastUpdate": "2023-12-02T12:50:01.300299",
+  "closed": true,
+  "gdacsId": "WF1018546",
+  "n_aois": 2,
+  "n_products": 1
+ },
+ {
+  "code": "EMSR708",
+  "countries": [
+   "Belgium"
+  ],
+  "eventTime": "2023-11-10T06:00:00",
+  "name": "Flood in Belgium",
+  "centroid": "POINT (2.851868 51.04965199999998)",
+  "activationTime": "2023-11-10T11:03:00",
+  "category": "Flood",
+  "lastUpdate": "2024-02-15T11:34:44",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 3,
+  "n_products": 10
+ },
+ {
+  "code": "EMSR707",
+  "countries": [
+   "Germany"
+  ],
+  "eventTime": "2023-11-11T10:00:00",
+  "name": "Cologne Festival, Germany",
+  "centroid": "POINT (6.9559999999999995 50.93199999999999)",
+  "activationTime": "2023-11-09T16:00:00",
+  "category": "Other",
+  "lastUpdate": "2023-11-28T20:32:31",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 0
+ },
+ {
+  "code": "EMSR706",
+  "countries": [
+   "France"
+  ],
+  "eventTime": "2023-11-07T00:00:00",
+  "name": "Flood in northern France",
+  "centroid": "POINT (1.812744 50.745841)",
+  "activationTime": "2023-11-07T14:48:00",
+  "category": "Flood",
+  "lastUpdate": "2024-02-15T11:34:43.164998",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 7,
+  "n_products": 18
+ },
+ {
+  "code": "EMSR705",
+  "countries": [
+   "Italy"
+  ],
+  "eventTime": "2023-11-02T22:00:00",
+  "name": "Flood in Tuscany region, Italy",
+  "centroid": "POINT (10.773193 43.700247)",
+  "activationTime": "2023-11-03T03:21:00",
+  "category": "Flood",
+  "lastUpdate": "2024-02-15T11:34:41.296587",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 8,
+  "n_products": 10
+ },
+ {
+  "code": "EMSR704",
+  "countries": [
+   "Spain"
+  ],
+  "eventTime": "2023-11-02T13:30:00",
+  "name": "Wildfire in Valencia region, Spain",
+  "centroid": "POINT (0.019913 38.77656999999999)",
+  "activationTime": "2023-11-02T19:36:00",
+  "category": "Wildfire",
+  "lastUpdate": "2023-11-28T20:32:29",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 2
+ },
+ {
+  "code": "EMSR703",
+  "countries": [
+   "Mexico"
+  ],
+  "eventTime": "2023-10-25T06:25:00",
+  "name": "Tropical cyclone OTIS-23 in Acapulco, Mexico",
+  "centroid": "POINT (-99.852295 16.860793)",
+  "activationTime": "2023-10-26T23:20:00",
+  "category": "Storm",
+  "lastUpdate": "2023-12-04T18:42:06",
+  "closed": true,
+  "gdacsId": "TC1001028",
+  "n_aois": 3,
+  "n_products": 4
+ },
+ {
+  "code": "EMSR702",
+  "countries": [
+   "Vanuatu"
+  ],
+  "eventTime": "2023-10-24T08:00:00",
+  "name": "Tropical Cyclone LOLA in Vanuatu and Solomon Islands",
+  "centroid": "POINT (167.497748 -15.634979000000014)",
+  "activationTime": "2023-10-24T01:57:00",
+  "category": "Storm",
+  "lastUpdate": "2023-12-22T10:42:51",
+  "closed": true,
+  "gdacsId": "TC1001027",
+  "n_aois": 15,
+  "n_products": 20
+ },
+ {
+  "code": "EMSR701",
+  "countries": [
+   "Germany"
+  ],
+  "eventTime": "2023-10-20T14:00:00",
+  "name": "Flood in Schleswig Holstein region, Germany",
+  "centroid": "POINT (10.933228 54.293587)",
+  "activationTime": "2023-10-20T14:05:00",
+  "category": "Flood",
+  "lastUpdate": "2024-02-21T10:12:21.775424",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 8,
+  "n_products": 9
+ },
+ {
+  "code": "EMSR699",
+  "countries": [
+   "Croatia"
+  ],
+  "eventTime": "2023-10-04T00:00:00",
+  "name": "Industrial accident in Osijek, Croatia",
+  "centroid": "POINT (18.669033 45.519569999999995)",
+  "activationTime": "2023-10-09T10:06:00",
+  "category": "Industrial accident",
+  "lastUpdate": "2023-11-24T19:00:13",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 1
+ },
+ {
+  "code": "EMSR698",
+  "countries": [
+   "United Kingdom"
+  ],
+  "eventTime": "2023-10-07T12:00:00",
+  "name": "Flood in Scotland, United Kingdom",
+  "centroid": "POINT (-3.757324 56.86519)",
+  "activationTime": "2023-10-07T07:48:00",
+  "category": "Flood",
+  "lastUpdate": "2023-11-28T09:24:17.664120",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 3,
+  "n_products": 5
+ },
+ {
+  "code": "EMSR697",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2023-09-27T17:00:00",
+  "name": "Flood in Thessaly and Sterea Ellada regions, Greece",
+  "centroid": "POINT (22.421417 38.901433)",
+  "activationTime": "2023-09-26T10:32:00",
+  "category": "Flood",
+  "lastUpdate": "2023-11-28T09:30:31.488872",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 4,
+  "n_products": 5
+ },
+ {
+  "code": "EMSR696",
+  "countries": [
+   "Libya"
+  ],
+  "eventTime": "2023-09-11T02:00:00",
+  "name": "Flood in Libya",
+  "centroid": "POINT (22.619999999999994 32.719999999999985)",
+  "activationTime": "2023-09-12T10:37:00",
+  "category": "Flood",
+  "lastUpdate": "2023-11-28T09:25:50",
+  "closed": true,
+  "gdacsId": "FL1102204",
+  "n_aois": 8,
+  "n_products": 8
+ },
+ {
+  "code": "EMSR695",
+  "countries": [
+   "Morocco"
+  ],
+  "eventTime": "2023-09-08T22:11:00",
+  "name": "Earthquake in Marrakesh-Safi Region, Morocco",
+  "centroid": "POINT (-8.313904 31.813978999999975)",
+  "activationTime": "2023-09-09T09:06:00",
+  "category": "Earthquake",
+  "lastUpdate": "2023-11-28T09:24:44",
+  "closed": true,
+  "gdacsId": "EQ1390643",
+  "n_aois": 8,
+  "n_products": 8
+ },
+ {
+  "code": "EMSR694",
+  "countries": [
+   "Spain"
+  ],
+  "eventTime": "2023-09-03T17:00:00",
+  "name": "Flood in Spain",
+  "centroid": "POINT (-4.227295 40.096181)",
+  "activationTime": "2023-09-07T09:09:00",
+  "category": "Flood",
+  "lastUpdate": "2023-11-28T09:26:15.361712",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 3,
+  "n_products": 3
+ },
+ {
+  "code": "EMSR693",
+  "countries": [
+   "Bulgaria"
+  ],
+  "eventTime": "2023-09-05T20:00:00",
+  "name": "Flood in Burgas, Bulgaria",
+  "centroid": "POINT (27.903919 42.080255)",
+  "activationTime": "2023-09-06T16:04:00",
+  "category": "Flood",
+  "lastUpdate": "2023-11-28T10:00:19.490962",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 1
+ },
+ {
+  "code": "EMSR692",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2023-09-05T10:30:00",
+  "name": "Flood in Greece",
+  "centroid": "POINT (22.900257 39.362522)",
+  "activationTime": "2023-09-05T12:10:00",
+  "category": "Flood",
+  "lastUpdate": "2023-11-28T09:26:43.433021",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 7,
+  "n_products": 29
+ },
+ {
+  "code": "EMSR691",
+  "countries": [
+   "Slovenia"
+  ],
+  "eventTime": "2023-08-06T00:30:00",
+  "name": "Landslide in western Slovenia",
+  "centroid": "POINT (14.25532 46.087352)",
+  "activationTime": "2023-08-31T16:18:00",
+  "category": "Mass movement",
+  "lastUpdate": "2023-11-28T09:36:09.729848",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 2
+ },
+ {
+  "code": "EMSR690",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2023-08-22T08:56:00",
+  "name": "Wildfire in North Attica, Greece",
+  "centroid": "POINT (23.686523 38.157966)",
+  "activationTime": "2023-08-23T08:36:00",
+  "category": "Wildfire",
+  "lastUpdate": "2023-11-28T09:27:16.574468",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 4
+ },
+ {
+  "code": "EMSR689",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2023-08-21T10:03:00",
+  "name": "Wildfire in Rodopi, Greece",
+  "centroid": "POINT (25.504761 41.090738)",
+  "activationTime": "2023-08-22T08:53:00",
+  "category": "Wildfire",
+  "lastUpdate": "2023-11-28T09:27:40.534169",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 2,
+  "n_products": 7
+ },
+ {
+  "code": "EMSR688",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2023-08-21T08:11:00",
+  "name": "Wildfire in Euboea Island, Greece",
+  "centroid": "POINT (23.732529 38.452917)",
+  "activationTime": "2023-08-22T08:53:00",
+  "category": "Wildfire",
+  "lastUpdate": "2023-11-28T09:47:05.454890",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 1
+ },
+ {
+  "code": "EMSR687",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2023-08-21T05:59:00",
+  "name": "Wildfire in Sterea Ellada Region, Greece",
+  "centroid": "POINT (22.898369 38.264745)",
+  "activationTime": "2023-08-22T08:52:00",
+  "category": "Wildfire",
+  "lastUpdate": "2023-11-28T09:27:57.021662",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 3
+ },
+ {
+  "code": "EMSR686",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2023-08-19T02:49:00",
+  "name": "Wildfire in East Macedonia, Greece",
+  "centroid": "POINT (26.045013 40.874766)",
+  "activationTime": "2023-08-20T08:36:00",
+  "category": "Wildfire",
+  "lastUpdate": "2023-11-28T09:28:12.374063",
+  "closed": true,
+  "gdacsId": "WF1016606",
+  "n_aois": 1,
+  "n_products": 11
+ },
+ {
+  "code": "EMSR685",
+  "countries": [
+   "Spain"
+  ],
+  "eventTime": "2023-08-15T22:35:00",
+  "name": "Fire in Tenerife, Spain",
+  "centroid": "POINT (-16.38295 28.354053)",
+  "activationTime": "2023-08-16T12:54:00",
+  "category": "Wildfire",
+  "lastUpdate": "2023-11-28T09:28:36.392313",
+  "closed": true,
+  "gdacsId": "WF1016477",
+  "n_aois": 1,
+  "n_products": 4
+ },
+ {
+  "code": "EMSR684",
+  "countries": [
+   "Sweden"
+  ],
+  "eventTime": "2023-08-15T00:00:00",
+  "name": "Flood in Sweden",
+  "centroid": "POINT (16.419067 60.456315)",
+  "activationTime": "2023-08-15T17:45:00",
+  "category": "Flood",
+  "lastUpdate": "2023-11-28T09:29:17.041893",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 9,
+  "n_products": 10
+ },
+ {
+  "code": "EMSR683",
+  "countries": [
+   "Norway"
+  ],
+  "eventTime": "2023-08-08T09:00:00",
+  "name": "Flood in Norway",
+  "centroid": "POINT (9.821777 60.938438)",
+  "activationTime": "2023-08-08T09:02:00",
+  "category": "Flood",
+  "lastUpdate": "2023-11-28T10:06:21.322281",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 23,
+  "n_products": 32
+ },
+ {
+  "code": "EMSR682",
+  "countries": [
+   "Spain"
+  ],
+  "eventTime": "2023-08-04T14:30:00",
+  "name": "Wildfire in Portbou, Spain",
+  "centroid": "POINT (3.160887 42.423251)",
+  "activationTime": "2023-08-05T10:52:00",
+  "category": "Wildfire",
+  "lastUpdate": "2023-11-28T09:40:04.392040",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 2
+ },
+ {
+  "code": "EMSR681",
+  "countries": [
+   "Portugal"
+  ],
+  "eventTime": "2023-08-04T14:00:00",
+  "name": "Wildfire in Portugal",
+  "centroid": "POINT (-7.615585 39.717091)",
+  "activationTime": "2023-08-05T10:47:00",
+  "category": "Wildfire",
+  "lastUpdate": "2023-11-28T09:55:47.943803",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 1
+ },
+ {
+  "code": "EMSR680",
+  "countries": [
+   "Slovenia"
+  ],
+  "eventTime": "2023-08-04T09:00:00",
+  "name": "Flood in Slovenia",
+  "centroid": "POINT (14.619141 46.005388)",
+  "activationTime": "2023-08-04T10:40:00",
+  "category": "Flood",
+  "lastUpdate": "2023-11-28T10:33:34.221408",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 15,
+  "n_products": 17
+ },
+ {
+  "code": "EMSR679",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2023-07-26T10:30:00",
+  "name": "Wildfire in Thessaly region, Greece",
+  "centroid": "POINT (22.774735 39.372159)",
+  "activationTime": "2023-07-27T10:55:00",
+  "category": "Wildfire",
+  "lastUpdate": "2023-11-28T09:46:47.835357",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 3
+ },
+ {
+  "code": "EMSR678",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2023-07-23T10:30:00",
+  "name": "Wildfire in Euboea Prefecture, Greece",
+  "centroid": "POINT (24.525467 37.985881)",
+  "activationTime": "2023-07-24T10:07:00",
+  "category": "Wildfire",
+  "lastUpdate": "2023-11-28T09:47:36.887224",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 4
+ },
+ {
+  "code": "EMSR677",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2023-07-23T15:50:00",
+  "name": "Wildfire in Corfu, Greece",
+  "centroid": "POINT (19.892807 39.765418)",
+  "activationTime": "2023-07-24T11:06:00",
+  "category": "Wildfire",
+  "lastUpdate": "2023-11-28T09:36:35.852353",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 6
+ },
+ {
+  "code": "EMSR676",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2023-07-23T13:50:00",
+  "name": "Wildfire in Aigio, Peloponnese, Greece",
+  "centroid": "POINT (22.292633 38.120243)",
+  "activationTime": "2023-07-24T10:04:00",
+  "category": "Wildfire",
+  "lastUpdate": "2023-11-28T09:56:11.272560",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 4
+ },
+ {
+  "code": "EMSR675",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2023-07-18T17:00:00",
+  "name": "Wildfire on Rhodes island, Greece",
+  "centroid": "POINT (27.935333 36.207292)",
+  "activationTime": "2023-07-19T11:00:00",
+  "category": "Wildfire",
+  "lastUpdate": "2023-11-28T09:37:03.421378",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 11
+ },
+ {
+  "code": "EMSR674",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2023-07-17T12:30:00",
+  "name": "Wildfire in Eastern Peloponnese Region, Greece",
+  "centroid": "POINT (23.761597 37.971312)",
+  "activationTime": "2023-07-18T10:25:00",
+  "category": "Wildfire",
+  "lastUpdate": "2023-11-28T09:48:02.492927",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 3
+ },
+ {
+  "code": "EMSR673",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2023-07-17T15:00:00",
+  "name": "Wildfire in western Attica, Greece",
+  "centroid": "POINT (23.322601 38.085155)",
+  "activationTime": "2023-07-18T07:33:00",
+  "category": "Wildfire",
+  "lastUpdate": "2023-11-28T09:46:25.109686",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 4
+ },
+ {
+  "code": "EMSR672",
+  "countries": [
+   "Greece"
+  ],
+  "eventTime": "2023-07-17T11:30:00",
+  "name": "Wildfire in Attica, Greece",
+  "centroid": "POINT (23.95998 37.792795)",
+  "activationTime": "2023-07-17T13:45:00",
+  "category": "Wildfire",
+  "lastUpdate": "2023-11-28T09:48:31.143779",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 2
+ },
+ {
+  "code": "EMSR671",
+  "countries": [
+   "Spain"
+  ],
+  "eventTime": "2023-07-15T01:00:00",
+  "name": "Wildfire in La Palma, Spain",
+  "centroid": "POINT (-17.892609 28.718731)",
+  "activationTime": "2023-07-15T16:41:00",
+  "category": "Wildfire",
+  "lastUpdate": "2023-11-28T09:40:31.545162",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 4
+ },
+ {
+  "code": "EMSR670",
+  "countries": [
+   "Germany"
+  ],
+  "eventTime": "2023-06-27T11:00:00",
+  "name": "Wildfire in eastern Germany",
+  "centroid": "POINT (13.626328 51.176671)",
+  "activationTime": "2023-06-28T15:49:00",
+  "category": "Wildfire",
+  "lastUpdate": "2023-11-28T09:53:09.841415",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 0
+ },
+ {
+  "code": "EMSR669",
+  "countries": [
+   "Germany"
+  ],
+  "eventTime": "2023-06-12T20:00:00",
+  "name": "Wildfire in Germany",
+  "centroid": "POINT (11.166853 53.268274)",
+  "activationTime": "2023-06-12T21:40:00",
+  "category": "Wildfire",
+  "lastUpdate": "2023-11-28T10:29:49.801140",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 2
+ },
+ {
+  "code": "EMSR668",
+  "countries": [
+   "Norway"
+  ],
+  "eventTime": "2023-05-22T17:00:00",
+  "name": "Flood in Norway",
+  "centroid": "POINT (10.204582 59.747229)",
+  "activationTime": "2023-05-22T15:53:00",
+  "category": "Flood",
+  "lastUpdate": "2023-11-28T09:50:29.529200",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 7,
+  "n_products": 9
+ },
+ {
+  "code": "EMSR667",
+  "countries": [
+   "Spain"
+  ],
+  "eventTime": "2023-05-17T21:44:00",
+  "name": "Wildfire in Caceres, Spain",
+  "centroid": "POINT (-6.469831 40.297563)",
+  "activationTime": "2023-05-19T14:02:00",
+  "category": "Wildfire",
+  "lastUpdate": "2023-11-28T09:41:33.649038",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 2
+ },
+ {
+  "code": "EMSR666",
+  "countries": [
+   "Slovenia"
+  ],
+  "eventTime": "2023-05-17T00:00:00",
+  "name": "Landslides in Slovenia",
+  "centroid": "POINT (15.578957 46.416441)",
+  "activationTime": "2023-05-19T12:25:00",
+  "category": "Mass movement",
+  "lastUpdate": "2023-11-28T09:50:09.561986",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 2,
+  "n_products": 0
+ },
+ {
+  "code": "EMSR665",
+  "countries": [
+   "Bosnia and Herzegovina"
+  ],
+  "eventTime": "2023-05-17T11:00:00",
+  "name": "Flood in Bosnia and Herzegovina",
+  "centroid": "POINT (16.578369 44.944713)",
+  "activationTime": "2023-05-17T09:42:00",
+  "category": "Flood",
+  "lastUpdate": "2023-11-28T09:52:51.572156",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 2,
+  "n_products": 2
+ },
+ {
+  "code": "EMSR664",
+  "countries": [
+   "Italy"
+  ],
+  "eventTime": "2023-05-16T11:00:00",
+  "name": "Flood in Italy",
+  "centroid": "POINT (12.046509 44.251702)",
+  "activationTime": "2023-05-16T14:33:00",
+  "category": "Flood",
+  "lastUpdate": "2023-11-28T09:45:03.765684",
+  "closed": true,
+  "gdacsId": "FL1101976",
+  "n_aois": 8,
+  "n_products": 12
+ },
+ {
+  "code": "EMSR663",
+  "countries": [
+   "Mozambique"
+  ],
+  "eventTime": "2023-03-12T00:00:00",
+  "name": "Flood in Mozambique",
+  "centroid": "POINT (35.946045 -15.250623000000001)",
+  "activationTime": "2023-05-15T13:57:00",
+  "category": "Flood",
+  "lastUpdate": "2023-11-27T14:19:08",
+  "closed": true,
+  "gdacsId": "TC1000961",
+  "n_aois": 1,
+  "n_products": 1
+ },
+ {
+  "code": "EMSR662",
+  "countries": [
+   "Uganda"
+  ],
+  "eventTime": "2023-05-11T01:00:00",
+  "name": "Flood in Uganda",
+  "centroid": "POINT (31.762505 0.069695)",
+  "activationTime": "2023-05-15T17:39:00",
+  "category": "Flood",
+  "lastUpdate": "2023-11-28T09:59:10.203737",
+  "closed": true,
+  "gdacsId": "FL1101996",
+  "n_aois": 1,
+  "n_products": 1
+ },
+ {
+  "code": "EMSR661",
+  "countries": [
+   "Myanmar"
+  ],
+  "eventTime": "2003-05-14T06:00:00",
+  "name": "Storm in Myanmar",
+  "centroid": "POINT (92.86743 20.20721999999999)",
+  "activationTime": "2023-05-12T12:54:00",
+  "category": "Storm",
+  "lastUpdate": "2023-11-28T09:42:18",
+  "closed": true,
+  "gdacsId": "TC1000970",
+  "n_aois": 7,
+  "n_products": 14
+ },
+ {
+  "code": "EMSR660",
+  "countries": [
+   "Sweden"
+  ],
+  "eventTime": "2023-05-10T16:30:00",
+  "name": "Forest fire in Ulricehamn region, Sweden",
+  "centroid": "POINT (13.273636 57.828461)",
+  "activationTime": "2023-05-10T21:35:00",
+  "category": "Wildfire",
+  "lastUpdate": "2023-11-28T09:43:29.267326",
+  "closed": true,
+  "gdacsId": null,
+  "n_aois": 1,
+  "n_products": 1
+ },
+ {
+  "code": "EMSR659",
+  "countries": [
+   "Italy"
+  ],
+  "eventTime": "2023-05-02T18:00:00",
+  "name": "Flood in Emilia-Romagna, Italy",
+  "centroid": "POINT (11.845322 44.396995)",
+  "activationTime": "2023-05-03T09:39:00",
+  "category": "Flood",
+  "lastUpdate": "2023-11-27T14:18:33.903422",
+  "closed": true,
+  "gdacsId": "FL1101976",
+  "n_aois": 7,
+  "n_products": 12
+ },
+ {
+  "code": "EMSR657",
+  "countries": [
+   "Latvia"
+  ],
+  "eventTime": "2023-03-30T00:00:00",
+  "name": "Flood in Daugava River valley, Latvia",
+  "centroid": "POINT (26.361694 56.011946)",
+  "activationTime": "2023-03-31T11:49:00",
+  "category": "Flood",
+  "lastUpdate": "2023-11-28T09:42:43.957163",
+  "closed": true,
+  "gdacsId": "FL1101921",
+  "n_aois": 1,
+  "n_products": 7
+ },
+ {
+  "code": "EMSR656",
+  "countries": [
+   "Spain"
+  ],
+  "eventTime": "2023-03-23T12:40:00",
+  "name": "Fire in Castellon and Teruel provinces, Spain",
+  "centroid": "POINT (-0.600162 40.069301)",
+  "activationTime": "2023-03-24T12:39:00",
+  "category": "Wildfire",
+  "lastUpdate": "2023-11-28T09:43:09.187690",
+  "closed": true,
+  "gdacsId": "WF1013034",
+  "n_aois": 1,
+  "n_products": 5
+ }
+]

@@ -1,0 +1,1120 @@
+{
+ "code": "EMSR659",
+ "name": "Flood in Emilia-Romagna, Italy",
+ "reason": "On the 02 May 2023, an intense phase of bad weather, with considerable rainfall, hit Emilia-Romagna, Italy. The event is on-going with river levels very high, the breaking of the Sillaro River embankment and the overflow of the Lamone River producing flooding close to the cities of Massa Lombarda and Conselice. Copernicus EMS Rapid Mapping is requested to provide initial rough estimation, flood extent and damage assessment emergency mapping.",
+ "category": "Flood",
+ "subCategory": "Coastal flood",
+ "sensitive": false,
+ "reportLink": null,
+ "activator": "Italy|Presidenza del Consiglio dei Ministri - Dipartimento della Protezione Civile - Centro Situazioni",
+ "eventTime": "2023-05-02T18:00:00",
+ "activationTime": "2023-05-03T09:39:00",
+ "closed": true,
+ "gdacsId": "FL1101976",
+ "continent": "Europe",
+ "countries": [
+  {
+   "name": "Italy"
+  }
+ ],
+ "aois": [
+  {
+   "name": "Spazzate-Sassatelli",
+   "extent": "POLYGON ((11.840962 44.476923, 11.838964 44.476923, 11.732269 44.47816, 11.72805 44.481442, 11.727277 44.486023, 11.73263 44.549079, 11.73852174073028 44.54926399185932, 11.738531 44.549374, 11.746239832029243 44.54950724693229, 11.755208 44.54979, 11.801002 44.606496, 11.816617 44.61304, 11.943026 44.607686, 11.943541 44.553908, 11.918748 44.553909, 11.857711 44.544303, 11.851157 44.52357, 11.851097178288923 44.523296289552476, 11.842362 44.482962, 11.842281956021097 44.48296279876319, 11.840962 44.476923))",
+   "number": 1,
+   "activationCode": "EMSR659",
+   "products": [
+    {
+     "id": 63,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": false,
+     "images": [
+      {
+       "uuid": "3be933c1-8b06-44aa-8f54-ee376b651184",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Pleiades",
+       "resolutionClass": "VHR1",
+       "acquisitionTime": "2023-05-05T10:07:00",
+       "fileName": "EMSR659_AOI01_GRA_PRODUCT_PLEIADES1A_20230505_1007_ORTHO.tif"
+      }
+     ],
+     "stats": null,
+     "mapsCount": 0,
+     "activationCode": "EMSR659",
+     "aoiName": "Spazzate-Sassatelli",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((11.851157 44.52357, 11.842282 44.482963, 11.840962 44.476923, 11.838964 44.476923, 11.732269 44.47816, 11.72805 44.481442, 11.727277 44.486023, 11.73263 44.549079, 11.738522 44.549264, 11.746232 44.549507, 11.755208 44.54979, 11.801002 44.606496, 11.816617 44.61304, 11.943026 44.607686, 11.943541 44.553908, 11.918748 44.553909, 11.857711 44.544303, 11.851157 44.52357))",
+     "expectedDelivery": null,
+     "layers": [],
+     "downloadPath": "",
+     "version": {
+      "uuid": "8faef26a-cee5-4368-9647-5514c6a49185",
+      "number": 1,
+      "reason": "Cancelled because a Grading Product was defined due to the good quality of the satellite post-event imagery acquired.",
+      "deliveryTime": "2023-04-24T00:00:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     }
+    },
+    {
+     "id": 66,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "eee21749-bc36-44aa-9c0b-12c95a97eef5",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "aerial",
+       "resolutionClass": "Aerial",
+       "acquisitionTime": "2023-05-05T10:00:00",
+       "fileName": "EMSR659_AOI01_GRA_PRODUCT_AERIALIMAGE_20230505_1000_ORTHO.tif"
+      },
+      {
+       "uuid": "3be933c1-8b06-44aa-8f54-ee376b651184",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Pleiades",
+       "resolutionClass": "VHR1",
+       "acquisitionTime": "2023-05-05T10:07:00",
+       "fileName": "EMSR659_AOI01_GRA_PRODUCT_PLEIADES1A_20230505_1007_ORTHO.tif"
+      }
+     ],
+     "stats": null,
+     "mapsCount": 4,
+     "activationCode": "EMSR659",
+     "aoiName": "Spazzate-Sassatelli",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((11.816617 44.61304, 11.801002 44.606496, 11.755208 44.54979, 11.746232 44.549507, 11.738522 44.549264, 11.73263 44.549079, 11.727277 44.486023, 11.72805 44.481442, 11.732269 44.47816, 11.838964 44.476923, 11.840962 44.476923, 11.842282 44.482963, 11.851157 44.52357, 11.857711 44.544303, 11.918748 44.553909, 11.943541 44.553908, 11.943026 44.607686, 11.816617 44.61304))",
+     "expectedDelivery": "2023-05-05T22:10:00",
+     "layers": [
+      {
+       "name": "EMSR659/AOI01/GRA_PRODUCT/EMSR659_AOI01_GRA_PRODUCT_AERIALIMAGE_20230505_1000_ORTHO.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR659/AOI01/GRA_PRODUCT/EMSR659_AOI01_GRA_PRODUCT_PLEIADES1A_20230505_1007_ORTHO.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR659/AOI01/GRA_PRODUCT/EMSR659_AOI01_GRA_PRODUCT_builtUpP_v2_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI01/GRA_PRODUCT/EMSR659_AOI01_GRA_PRODUCT_builtUpP_v2.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI01/GRA_PRODUCT/EMSR659_AOI01_GRA_PRODUCT_builtUpP_v2.json"
+      },
+      {
+       "name": "EMSR659/AOI01/GRA_PRODUCT/EMSR659_AOI01_GRA_PRODUCT_facilitiesA_v2_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI01/GRA_PRODUCT/EMSR659_AOI01_GRA_PRODUCT_facilitiesA_v2.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI01/GRA_PRODUCT/EMSR659_AOI01_GRA_PRODUCT_facilitiesA_v2.json"
+      },
+      {
+       "name": "EMSR659/AOI01/GRA_PRODUCT/EMSR659_AOI01_GRA_PRODUCT_observedEventA_v2_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI01/GRA_PRODUCT/EMSR659_AOI01_GRA_PRODUCT_observedEventA_v2.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI01/GRA_PRODUCT/EMSR659_AOI01_GRA_PRODUCT_observedEventA_v2.json"
+      },
+      {
+       "name": "EMSR659/AOI01/GRA_PRODUCT/EMSR659_AOI01_GRA_PRODUCT_transportationL_v2_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI01/GRA_PRODUCT/EMSR659_AOI01_GRA_PRODUCT_transportationL_v2.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI01/GRA_PRODUCT/EMSR659_AOI01_GRA_PRODUCT_transportationL_v2.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR659/AOI01/GRA_PRODUCT/EMSR659_AOI01_GRA_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "7b171c81-0e21-4eb2-8782-116b055a0081",
+      "number": 2,
+      "reason": "The Version 2 was mostly linked to the need to improve the symbology files (LYR/SLD) for visualisation purposes.",
+      "deliveryTime": "2023-05-08T20:37:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 58,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "b04e721f-ceef-43cd-9c4a-2c88cc6d27ca",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Pleiades",
+       "resolutionClass": "VHR1",
+       "acquisitionTime": "2023-05-04T10:15:00",
+       "fileName": "EMSR659_AOI01_DEL_PRODUCT_PLEIADES1_20230504_1015_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Industrial buildings": {
+        "unit": "",
+        "total": 161,
+        "affected": 18
+       },
+       "Residential Buildings": {
+        "unit": "",
+        "total": 2900,
+        "affected": 139
+       },
+       "Buildings used as places of worship and for religious activities": {
+        "unit": "",
+        "total": 6,
+        "affected": 1
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 201.1,
+        "affected": 10.0
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 6156.0,
+        "affected": 1066.6
+       },
+       "Permanent crops ": {
+        "unit": "ha",
+        "total": 219.1,
+        "affected": 149.4
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 1481.5,
+        "affected": 90.3
+       }
+      },
+      "Facilities": {
+       "Sport and recreation constructions": {
+        "unit": "ha",
+        "total": 19.6,
+        "affected": 6.4
+       },
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 38.4,
+        "affected": 4.2
+       }
+      },
+      "Flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": 1316.3
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 117.9,
+        "affected": 16.9
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 47.0,
+        "affected": 1.7
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 12.0,
+        "affected": 1.9
+       },
+       "Airfield runways": {
+        "unit": "km",
+        "total": 0.5,
+        "affected": 0.3
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 7400,
+        "affected": 200
+       }
+      }
+     },
+     "mapsCount": 1,
+     "activationCode": "EMSR659",
+     "aoiName": "Spazzate-Sassatelli",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((11.769387 44.550237, 11.798798 44.556396, 11.859141 44.556968, 11.855465 44.543465, 11.851157 44.52357, 11.842282 44.482963, 11.840962 44.476923, 11.838964 44.476923, 11.732269 44.47816, 11.72805 44.481442, 11.727277 44.486023, 11.73263 44.549079, 11.738522 44.549264, 11.746232 44.549507, 11.769387 44.550237))",
+     "expectedDelivery": "2023-05-04T20:30:00",
+     "layers": [
+      {
+       "name": "EMSR659/AOI01/DEL_PRODUCT/EMSR659_AOI01_DEL_PRODUCT_PLEIADES1_20230504_1015_ORTHO.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR659/AOI01/DEL_PRODUCT/EMSR659_AOI01_DEL_PRODUCT_observedEventA_v2_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI01/DEL_PRODUCT/EMSR659_AOI01_DEL_PRODUCT_observedEventA_v2.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI01/DEL_PRODUCT/EMSR659_AOI01_DEL_PRODUCT_observedEventA_v2.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR659/AOI01/DEL_PRODUCT/EMSR659_AOI01_DEL_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "69ac2eea-a4d3-47aa-a202-50e466c780d6",
+      "number": 2,
+      "reason": "The Version 2 was mostly linked to the need to replace the corrupted layers of the Image Footprint and the Observed Event layers.",
+      "deliveryTime": "2023-05-08T20:13:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    }
+   ],
+   "blpPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR659/AOI01/EMSR659_AOI01_BLP.zip"
+  },
+  {
+   "name": "Lamone-Faenza",
+   "extent": "POLYGON ((11.929266567415914 44.276339902652985, 11.91348 44.27004, 11.871061 44.270257, 11.871938 44.287449, 11.872489989551196 44.28772375537576, 11.873232 44.296673, 11.902512241243532 44.296145565754514, 11.936739 44.296829, 11.935914 44.289153, 11.935793 44.288025, 11.934494 44.278426, 11.934127792272555 44.278279858475194, 11.933862 44.276316, 11.929266567415914 44.276339902652985))",
+   "number": 2,
+   "activationCode": "EMSR659",
+   "products": [
+    {
+     "id": 76,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "d6bff52b-f060-4fd4-aeaa-cd48f2434267",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "aerial",
+       "resolutionClass": "Aerial",
+       "acquisitionTime": "2023-05-05T10:00:00",
+       "fileName": "EMSR659_AOI02_GRA_PRODUCT_AERIALIMAGE_20230505_1000_ORTHO.tif"
+      }
+     ],
+     "stats": null,
+     "mapsCount": 2,
+     "activationCode": "EMSR659",
+     "aoiName": "Lamone-Faenza",
+     "aoiNumber": 2,
+     "extent": "POLYGON ((11.934494 44.278426, 11.935793 44.288025, 11.935914 44.289153, 11.936739 44.296829, 11.888862 44.295873, 11.871938 44.287449, 11.871061 44.270257, 11.91348 44.27004, 11.934494 44.278426))",
+     "expectedDelivery": "2023-05-07T21:54:00",
+     "layers": [
+      {
+       "name": "EMSR659/AOI02/GRA_PRODUCT/EMSR659_AOI02_GRA_PRODUCT_AERIALIMAGE_20230505_1000_ORTHO.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR659/AOI02/GRA_PRODUCT/EMSR659_AOI02_GRA_PRODUCT_builtUpP_v2_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI02/GRA_PRODUCT/EMSR659_AOI02_GRA_PRODUCT_builtUpP_v2.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI02/GRA_PRODUCT/EMSR659_AOI02_GRA_PRODUCT_builtUpP_v2.json"
+      },
+      {
+       "name": "EMSR659/AOI02/GRA_PRODUCT/EMSR659_AOI02_GRA_PRODUCT_facilitiesA_v2_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI02/GRA_PRODUCT/EMSR659_AOI02_GRA_PRODUCT_facilitiesA_v2.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI02/GRA_PRODUCT/EMSR659_AOI02_GRA_PRODUCT_facilitiesA_v2.json"
+      },
+      {
+       "name": "EMSR659/AOI02/GRA_PRODUCT/EMSR659_AOI02_GRA_PRODUCT_observedEventA_v2_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI02/GRA_PRODUCT/EMSR659_AOI02_GRA_PRODUCT_observedEventA_v2.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI02/GRA_PRODUCT/EMSR659_AOI02_GRA_PRODUCT_observedEventA_v2.json"
+      },
+      {
+       "name": "EMSR659/AOI02/GRA_PRODUCT/EMSR659_AOI02_GRA_PRODUCT_transportationL_v2_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI02/GRA_PRODUCT/EMSR659_AOI02_GRA_PRODUCT_transportationL_v2.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI02/GRA_PRODUCT/EMSR659_AOI02_GRA_PRODUCT_transportationL_v2.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR659/AOI02/GRA_PRODUCT/EMSR659_AOI02_GRA_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "28b50c52-bef8-4899-8739-2195812be937",
+      "number": 2,
+      "reason": "The Version 2 was mostly linked to the need to improve the symbology files (LYR/SLD) for visualisation purposes.",
+      "deliveryTime": "2023-05-08T20:04:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 57,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "96f3f526-43f9-49aa-b308-f2a237a1f0ee",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Pleiades",
+       "resolutionClass": "VHR1",
+       "acquisitionTime": "2023-05-04T10:15:00",
+       "fileName": "EMSR659_AOI02_DEL_PRODUCT_PLEIADES1_20230504_1015_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "",
+        "total": 2820,
+        "affected": 65
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 405.7,
+        "affected": 5.8
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 809.5,
+        "affected": 14.6
+       }
+      },
+      "Facilities": {
+       "Sport and recreation constructions": {
+        "unit": "ha",
+        "total": 34.3,
+        "affected": 1.0
+       }
+      },
+      "Flood trace": {
+       "None": {
+        "unit": "ha",
+        "total": 4.0
+       }
+      },
+      "Flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": 16.4
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 45.5,
+        "affected": 0.8
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 78.6,
+        "affected": 1.8
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 23000,
+        "affected": 400
+       }
+      }
+     },
+     "mapsCount": 1,
+     "activationCode": "EMSR659",
+     "aoiName": "Lamone-Faenza",
+     "aoiNumber": 2,
+     "extent": "POLYGON ((11.871061 44.270257, 11.871938 44.287449, 11.888862 44.295873, 11.936739 44.296829, 11.935914 44.289153, 11.935793 44.288025, 11.934494 44.278426, 11.91348 44.27004, 11.871061 44.270257))",
+     "expectedDelivery": "2023-05-04T22:45:00",
+     "layers": [
+      {
+       "name": "EMSR659/AOI02/DEL_PRODUCT/EMSR659_AOI02_DEL_PRODUCT_PLEIADES1_20230504_1015_ORTHO.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR659/AOI02/DEL_PRODUCT/EMSR659_AOI02_DEL_PRODUCT_observedEventA_v2_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI02/DEL_PRODUCT/EMSR659_AOI02_DEL_PRODUCT_observedEventA_v2.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI02/DEL_PRODUCT/EMSR659_AOI02_DEL_PRODUCT_observedEventA_v2.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR659/AOI02/DEL_PRODUCT/EMSR659_AOI02_DEL_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "b24f9d93-4647-444c-96bb-e6f1a4413643",
+      "number": 2,
+      "reason": "The Version 2 was mostly linked to the need to replace the corrupted layers of the Image Footprint and the Observed Event layers.",
+      "deliveryTime": "2023-05-08T20:14:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    }
+   ],
+   "blpPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR659/AOI02/EMSR659_AOI02_BLP.zip"
+  },
+  {
+   "name": "Bagnacavallo",
+   "extent": "POLYGON ((11.925037 44.426647, 11.961403735206881 44.42593471067406, 11.961463 44.426503, 12.00116 44.467392, 12.017307 44.475104, 12.03381 44.482983, 12.0347 44.483408, 12.035111922618594 44.48326430225278, 12.041664 44.485605, 12.050386 44.484512, 12.057171 44.482119, 12.064648 44.479588, 12.065141 44.479237, 12.066301 44.475208, 12.067207904727281 44.47207218514696, 12.067326 44.472031, 12.067261092297631 44.47188827787635, 12.067306 44.471733, 12.06453 44.465629, 12.051689 44.43738, 12.050249 44.435469, 12.048937 44.433727, 12.040755 44.422859, 12.039691 44.421445, 12.034135 44.414064, 12.026785 44.383917, 12.026443 44.382514, 11.990863 44.371012, 11.974496 44.3783, 11.965953494653625 44.386866554015036, 11.925653 44.387661, 11.925037 44.426647))",
+   "number": 3,
+   "activationCode": "EMSR659",
+   "products": [
+    {
+     "id": 62,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "0d6a8325-665c-4a71-b7ca-fd71556f005a",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Pleiades",
+       "resolutionClass": "VHR1",
+       "acquisitionTime": "2023-05-05T10:08:00",
+       "fileName": "EMSR659_AOI03_GRA_PRODUCT_PLEIADES1_20230505_1008_ORTHO.TIF"
+      },
+      {
+       "uuid": "eee8ba6f-be88-453f-9df7-96cc83109d9f",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "aerial",
+       "resolutionClass": "Aerial",
+       "acquisitionTime": "2023-05-05T10:00:00",
+       "fileName": "EMSR659_AOI03_GRA_PRODUCT_AERIALIMAGE_20230505_1000_ORTHO.tif"
+      }
+     ],
+     "stats": null,
+     "mapsCount": 6,
+     "activationCode": "EMSR659",
+     "aoiName": "Bagnacavallo",
+     "aoiNumber": 3,
+     "extent": "POLYGON ((12.026785 44.383917, 12.034135 44.414064, 12.039691 44.421445, 12.040755 44.422859, 12.048937 44.433727, 12.050249 44.435469, 12.051689 44.43738, 12.06453 44.465629, 12.067306 44.471733, 12.066301 44.475208, 12.065141 44.479237, 12.064648 44.479588, 12.057171 44.482119, 12.050386 44.484512, 12.041664 44.485605, 12.03468 44.48311, 12.03379 44.482685, 12.017287 44.474806, 12.00114 44.467094, 11.961443 44.426205, 11.958156 44.394686, 11.974496 44.3783, 11.990863 44.371012, 12.026443 44.382514, 12.026785 44.383917))",
+     "expectedDelivery": "2023-05-05T22:30:00",
+     "layers": [
+      {
+       "name": "EMSR659/AOI03/GRA_PRODUCT/EMSR659_AOI03_GRA_PRODUCT_AERIALIMAGE_20230505_1000_ORTHO.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR659/AOI03/GRA_PRODUCT/EMSR659_AOI03_GRA_PRODUCT_PLEIADES1_20230505_1008_ORTHO.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR659/AOI03/GRA_PRODUCT/EMSR659_AOI03_GRA_PRODUCT_builtUpP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI03/GRA_PRODUCT/EMSR659_AOI03_GRA_PRODUCT_builtUpP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI03/GRA_PRODUCT/EMSR659_AOI03_GRA_PRODUCT_builtUpP_v1.json"
+      },
+      {
+       "name": "EMSR659/AOI03/GRA_PRODUCT/EMSR659_AOI03_GRA_PRODUCT_facilitiesA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI03/GRA_PRODUCT/EMSR659_AOI03_GRA_PRODUCT_facilitiesA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI03/GRA_PRODUCT/EMSR659_AOI03_GRA_PRODUCT_facilitiesA_v1.json"
+      },
+      {
+       "name": "EMSR659/AOI03/GRA_PRODUCT/EMSR659_AOI03_GRA_PRODUCT_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI03/GRA_PRODUCT/EMSR659_AOI03_GRA_PRODUCT_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI03/GRA_PRODUCT/EMSR659_AOI03_GRA_PRODUCT_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR659/AOI03/GRA_PRODUCT/EMSR659_AOI03_GRA_PRODUCT_transportationL_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI03/GRA_PRODUCT/EMSR659_AOI03_GRA_PRODUCT_transportationL_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI03/GRA_PRODUCT/EMSR659_AOI03_GRA_PRODUCT_transportationL_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR659/AOI03/GRA_PRODUCT/EMSR659_AOI03_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "053e3ae5-1318-4b02-88a7-80c300b52727",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2023-05-06T01:40:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 59,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "c46be2c2-92ea-4d5f-92f4-a65ce6379286",
+       "new": true,
+       "sensorType": "sar",
+       "sensorName": "PAZ",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2023-05-04T05:10:00",
+       "fileName": "EMSR659_AOI03_DEL_PRODUCT_PAZ_20230504_0510_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Unclassified": {
+        "unit": "",
+        "total": 5802,
+        "affected": 5
+       },
+       "Industrial buildings": {
+        "unit": "",
+        "total": 221,
+        "affected": 1
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 407.4,
+        "affected": 6.9
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 1953.4,
+        "affected": 296.9
+       },
+       "Permanent crops ": {
+        "unit": "ha",
+        "total": 390.2,
+        "affected": 9.8
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 3537.8,
+        "affected": 145.3
+       }
+      },
+      "Facilities": {
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 26.0,
+        "affected": 1.7
+       }
+      },
+      "Flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": 458.9
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 100.8,
+        "affected": 7.6
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 92.5,
+        "affected": 1.6
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 11.6,
+        "affected": 0.3
+       },
+       "Long-distance railways": {
+        "unit": "km",
+        "total": 9.8,
+        "affected": 0.2
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 12000,
+        "affected": 150
+       }
+      }
+     },
+     "mapsCount": 1,
+     "activationCode": "EMSR659",
+     "aoiName": "Bagnacavallo",
+     "aoiNumber": 3,
+     "extent": "POLYGON ((11.958176 44.394984, 11.961463 44.426503, 12.00116 44.467392, 12.017307 44.475104, 12.03381 44.482983, 12.0347 44.483408, 12.037214 44.482531, 12.039555 44.481716, 12.067326 44.472031, 12.06455 44.465927, 12.051709 44.437678, 12.050269 44.435767, 12.048957 44.434025, 12.040775 44.423157, 12.039711 44.421743, 12.034155 44.414362, 12.026805 44.384215, 12.026463 44.382812, 11.990883 44.37131, 11.974516 44.378598, 11.958176 44.394984))",
+     "expectedDelivery": "2023-05-04T17:00:00",
+     "layers": [
+      {
+       "name": "EMSR659/AOI03/DEL_PRODUCT/EMSR659_AOI03_DEL_PRODUCT_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI03/DEL_PRODUCT/EMSR659_AOI03_DEL_PRODUCT_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI03/DEL_PRODUCT/EMSR659_AOI03_DEL_PRODUCT_observedEventA_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR659/AOI03/DEL_PRODUCT/EMSR659_AOI03_DEL_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "1c08b1d5-1517-4792-8d98-9ddf0a284adc",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2023-05-04T20:14:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    }
+   ],
+   "blpPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR659/AOI03/EMSR659_AOI03_BLP.zip"
+  },
+  {
+   "name": "Idice-Molinella",
+   "extent": "POLYGON ((11.70594 44.590213, 11.70590999696433 44.58976650559761, 11.721626 44.589052, 11.720182 44.542039, 11.632121 44.541805, 11.624862153872689 44.5557117031689, 11.581164 44.555246, 11.579338 44.587677, 11.57954403975932 44.58768521531928, 11.579423 44.590109, 11.671256 44.591342, 11.70594 44.590213))",
+   "number": 4,
+   "activationCode": "EMSR659",
+   "products": [
+    {
+     "id": 61,
+     "type": "FEP",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "3741a793-cbe3-4cd4-862e-829ba632b1b4",
+       "new": true,
+       "sensorType": "sar",
+       "sensorName": "Sentinel-1",
+       "resolutionClass": "HR+",
+       "acquisitionTime": "2023-05-03T05:28:00",
+       "fileName": "EMSR659_AOI04_FEP_PRODUCT_SENTINEL1_20230503_0528_ORTHO.tif"
+      }
+     ],
+     "stats": null,
+     "mapsCount": 1,
+     "activationCode": "EMSR659",
+     "aoiName": "Idice-Molinella",
+     "aoiNumber": 4,
+     "extent": "POLYGON ((11.579338 44.587677, 11.581164 44.555246, 11.624268 44.55685, 11.631106 44.545003, 11.702966 44.545955, 11.70594 44.590213, 11.671256 44.591342, 11.579338 44.587677))",
+     "expectedDelivery": "2023-05-03T19:35:00",
+     "layers": [
+      {
+       "name": "EMSR659/AOI04/FEP_PRODUCT/EMSR659_AOI04_FEP_PRODUCT_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI04/FEP_PRODUCT/EMSR659_AOI04_FEP_PRODUCT_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI04/FEP_PRODUCT/EMSR659_AOI04_FEP_PRODUCT_observedEventA_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR659/AOI04/FEP_PRODUCT/EMSR659_AOI04_FEP_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "35631e46-cf44-40b3-8e48-9dac7ec04833",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2023-05-04T04:42:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 64,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "3f3421c3-1d3f-4737-8f7a-da45cced7de5",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "aerial",
+       "resolutionClass": "Aerial",
+       "acquisitionTime": "2023-05-05T10:00:00",
+       "fileName": "EMSR659_AOI04_GRA_PRODUCT_ AERIALIMAGE_20230505_1000_ORTHO.tif"
+      },
+      {
+       "uuid": "5359e702-6db1-4c5e-9e09-19da5638f56f",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Pleiades",
+       "resolutionClass": "VHR1",
+       "acquisitionTime": "2023-05-05T10:08:00",
+       "fileName": "EMSR659_AOI04_GRA_PRODUCT_PLEIADES1_20230505_1008_ORTHO.tif"
+      }
+     ],
+     "stats": null,
+     "mapsCount": 2,
+     "activationCode": "EMSR659",
+     "aoiName": "Idice-Molinella",
+     "aoiNumber": 4,
+     "extent": "POLYGON ((11.579338 44.587677, 11.581164 44.555246, 11.624268 44.55685, 11.632121 44.541805, 11.720182 44.542039, 11.721626 44.589052, 11.671256 44.591342, 11.579338 44.587677))",
+     "expectedDelivery": "2023-05-06T01:22:00",
+     "layers": [
+      {
+       "name": "EMSR659/AOI04/GRA_PRODUCT/EMSR659_AOI04_GRA_PRODUCT_PLEIADES1_20230505_1008_ORTHO.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR659/AOI04/GRA_PRODUCT/EMSR659_AOI04_GRA_PRODUCT_PLEIADES1_20230505_1107_ORTHO.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR659/AOI04/GRA_PRODUCT/EMSR659_AOI04_GRA_PRODUCT_builtUpP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI04/GRA_PRODUCT/EMSR659_AOI04_GRA_PRODUCT_builtUpP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI04/GRA_PRODUCT/EMSR659_AOI04_GRA_PRODUCT_builtUpP_v1.json"
+      },
+      {
+       "name": "EMSR659/AOI04/GRA_PRODUCT/EMSR659_AOI04_GRA_PRODUCT_facilitiesA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI04/GRA_PRODUCT/EMSR659_AOI04_GRA_PRODUCT_facilitiesA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI04/GRA_PRODUCT/EMSR659_AOI04_GRA_PRODUCT_facilitiesA_v1.json"
+      },
+      {
+       "name": "EMSR659/AOI04/GRA_PRODUCT/EMSR659_AOI04_GRA_PRODUCT_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI04/GRA_PRODUCT/EMSR659_AOI04_GRA_PRODUCT_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI04/GRA_PRODUCT/EMSR659_AOI04_GRA_PRODUCT_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR659/AOI04/GRA_PRODUCT/EMSR659_AOI04_GRA_PRODUCT_transportationL_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI04/GRA_PRODUCT/EMSR659_AOI04_GRA_PRODUCT_transportationL_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI04/GRA_PRODUCT/EMSR659_AOI04_GRA_PRODUCT_transportationL_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR659/AOI04/GRA_PRODUCT/EMSR659_AOI04_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "d686d126-5c0a-4b38-bdf4-b74e294b6c05",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2023-05-07T22:21:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 60,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "528b432f-9e50-446e-a939-c266a65066f7",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Pleiades",
+       "resolutionClass": "VHR1",
+       "acquisitionTime": "2023-05-04T10:15:00",
+       "fileName": "EMSR659_AOI04_DEL_PRODUCT_PLEIADES_20230504_1015_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Unclassified": {
+        "unit": "",
+        "total": 834,
+        "affected": 27
+       },
+       "Industrial buildings": {
+        "unit": "",
+        "total": 26,
+        "affected": 4
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 42.3,
+        "affected": 0.9
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 3829.6,
+        "affected": 685.7
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 464.3,
+        "affected": 80.3
+       }
+      },
+      "Facilities": {
+       "Sport and recreation constructions": {
+        "unit": "ha",
+        "total": 19.0,
+        "affected": 3.0
+       },
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 22.6,
+        "affected": 3.2
+       }
+      },
+      "Dike breach": {
+       "None": {
+        "unit": "",
+        "total": 2
+       }
+      },
+      "Flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": 766.9
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 76.4,
+        "affected": 20.2
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 22.3,
+        "affected": 1.9
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 2400,
+        "affected": 70
+       }
+      }
+     },
+     "mapsCount": 3,
+     "activationCode": "EMSR659",
+     "aoiName": "Idice-Molinella",
+     "aoiNumber": 4,
+     "extent": "POLYGON ((11.579338 44.587677, 11.581164 44.555246, 11.624268 44.55685, 11.631106 44.545003, 11.702966 44.545955, 11.70594 44.590213, 11.671256 44.591342, 11.579338 44.587677))",
+     "expectedDelivery": "2023-05-04T22:00:00",
+     "layers": [
+      {
+       "name": "EMSR659/AOI04/DEL_PRODUCT/EMSR659_AOI04_DEL_PRODUCT_PLEIADES_20230504_1015_ORTHO.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR659/AOI04/DEL_PRODUCT/EMSR659_AOI04_DEL_PRODUCT_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI04/DEL_PRODUCT/EMSR659_AOI04_DEL_PRODUCT_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI04/DEL_PRODUCT/EMSR659_AOI04_DEL_PRODUCT_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR659/AOI04/DEL_PRODUCT/EMSR659_AOI04_DEL_PRODUCT_observedEventP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI04/DEL_PRODUCT/EMSR659_AOI04_DEL_PRODUCT_observedEventP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI04/DEL_PRODUCT/EMSR659_AOI04_DEL_PRODUCT_observedEventP_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR659/AOI04/DEL_PRODUCT/EMSR659_AOI04_DEL_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "f9c538b8-ecdd-426c-9cdc-6f9f1555a28e",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2023-05-05T04:42:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    }
+   ],
+   "blpPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR659/AOI04/EMSR659_AOI04_BLP.zip"
+  },
+  {
+   "name": "Modigliana",
+   "extent": "POLYGON ((11.733695 44.179356, 11.765934 44.223609, 11.880424 44.21472, 11.821788 44.113833, 11.709845 44.130052, 11.733695 44.179356))",
+   "number": 5,
+   "activationCode": "EMSR659",
+   "products": [
+    {
+     "id": 72,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "ae8a7c38-e673-4c07-b36a-0697e4fb1f53",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Pleiades",
+       "resolutionClass": "VHR1",
+       "acquisitionTime": "2023-05-06T09:42:00",
+       "fileName": "EMSR659_AOI05_GRA_PRODUCT_PLEIADES_20230506_0942_ORTHO.tif"
+      }
+     ],
+     "stats": null,
+     "mapsCount": 1,
+     "activationCode": "EMSR659",
+     "aoiName": "Modigliana",
+     "aoiNumber": 5,
+     "extent": "POLYGON ((11.733695 44.179356, 11.709845 44.130052, 11.821788 44.113833, 11.880424 44.21472, 11.765934 44.223609, 11.733695 44.179356))",
+     "expectedDelivery": "2023-05-07T02:15:00",
+     "layers": [
+      {
+       "name": "EMSR659/AOI05/GRA_PRODUCT/EMSR659_AOI05_GRA_PRODUCT_PLEIADES_20230506_0942_ORTHO.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR659/AOI05/GRA_PRODUCT/EMSR659_AOI05_GRA_PRODUCT_builtUpP_v2_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI05/GRA_PRODUCT/EMSR659_AOI05_GRA_PRODUCT_builtUpP_v2.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI05/GRA_PRODUCT/EMSR659_AOI05_GRA_PRODUCT_builtUpP_v2.json"
+      },
+      {
+       "name": "EMSR659/AOI05/GRA_PRODUCT/EMSR659_AOI05_GRA_PRODUCT_observedEventA_v2_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI05/GRA_PRODUCT/EMSR659_AOI05_GRA_PRODUCT_observedEventA_v2.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI05/GRA_PRODUCT/EMSR659_AOI05_GRA_PRODUCT_observedEventA_v2.json"
+      },
+      {
+       "name": "EMSR659/AOI05/GRA_PRODUCT/EMSR659_AOI05_GRA_PRODUCT_transportationL_v2_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI05/GRA_PRODUCT/EMSR659_AOI05_GRA_PRODUCT_transportationL_v2.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI05/GRA_PRODUCT/EMSR659_AOI05_GRA_PRODUCT_transportationL_v2.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR659/AOI05/GRA_PRODUCT/EMSR659_AOI05_GRA_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "aee46a90-8113-4fae-9c6f-1b9a1f0d693e",
+      "number": 2,
+      "reason": "The Version 2 was mostly linked to the need to improve the estimation of the affected population.",
+      "deliveryTime": "2023-05-08T17:00:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    }
+   ],
+   "blpPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR659/AOI05/EMSR659_AOI05_BLP.zip"
+  },
+  {
+   "name": "Fontanelice",
+   "extent": "POLYGON ((11.466985 44.200688, 11.465341 44.255629, 11.504978 44.295572, 11.611969 44.30219, 11.656468 44.266723, 11.649198 44.241036, 11.603145 44.218129, 11.530162 44.198601, 11.466985 44.200688))",
+   "number": 6,
+   "activationCode": "EMSR659",
+   "products": [
+    {
+     "id": 71,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "bc0b896f-9ee0-4647-8586-e1982900e95b",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Pleiades",
+       "resolutionClass": "VHR1",
+       "acquisitionTime": "2023-05-06T09:42:00",
+       "fileName": "EMSR659_AOI06_GRA_PRODUCT_PLEIADES_20230506_0942_ORTHO.tif"
+      }
+     ],
+     "stats": null,
+     "mapsCount": 1,
+     "activationCode": "EMSR659",
+     "aoiName": "Fontanelice",
+     "aoiNumber": 6,
+     "extent": "POLYGON ((11.466985 44.200688, 11.530162 44.198601, 11.603145 44.218129, 11.649198 44.241036, 11.656468 44.266723, 11.611969 44.30219, 11.504978 44.295572, 11.465341 44.255629, 11.466985 44.200688))",
+     "expectedDelivery": "2023-05-07T02:15:00",
+     "layers": [
+      {
+       "name": "EMSR659/AOI06/GRA_PRODUCT/EMSR659_AOI06_GRA_PRODUCT_PLEIADES_20230506_0942_ORTHO.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR659/AOI06/GRA_PRODUCT/EMSR659_AOI06_GRA_PRODUCT_builtUpP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI06/GRA_PRODUCT/EMSR659_AOI06_GRA_PRODUCT_builtUpP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI06/GRA_PRODUCT/EMSR659_AOI06_GRA_PRODUCT_builtUpP_v1.json"
+      },
+      {
+       "name": "EMSR659/AOI06/GRA_PRODUCT/EMSR659_AOI06_GRA_PRODUCT_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI06/GRA_PRODUCT/EMSR659_AOI06_GRA_PRODUCT_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI06/GRA_PRODUCT/EMSR659_AOI06_GRA_PRODUCT_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR659/AOI06/GRA_PRODUCT/EMSR659_AOI06_GRA_PRODUCT_transportationL_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI06/GRA_PRODUCT/EMSR659_AOI06_GRA_PRODUCT_transportationL_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI06/GRA_PRODUCT/EMSR659_AOI06_GRA_PRODUCT_transportationL_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR659/AOI06/GRA_PRODUCT/EMSR659_AOI06_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "cfc4aa0c-9b7c-46ea-b785-f3791550d4ad",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2023-05-07T04:10:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    }
+   ],
+   "blpPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR659/AOI06/EMSR659_AOI06_BLP.zip"
+  },
+  {
+   "name": "Pianoro",
+   "extent": "POLYGON ((11.249995 44.299349, 11.312063 44.422654, 11.320998 44.42313, 11.472371 44.391057, 11.352201 44.256757, 11.249995 44.299349))",
+   "number": 7,
+   "activationCode": "EMSR659",
+   "products": [
+    {
+     "id": 73,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "c3c6c602-8cae-4279-8e67-09fa4c2da578",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Pleiades",
+       "resolutionClass": "VHR1",
+       "acquisitionTime": "2023-05-06T10:00:00",
+       "fileName": "EMSR659_AOI07_GRA_PRODUCT_PLEAIDES_20230506_1000_ORTHO.tif"
+      }
+     ],
+     "stats": null,
+     "mapsCount": 2,
+     "activationCode": "EMSR659",
+     "aoiName": "Pianoro",
+     "aoiNumber": 7,
+     "extent": "POLYGON ((11.249995 44.299349, 11.352201 44.256757, 11.472371 44.391057, 11.320998 44.42313, 11.312063 44.422654, 11.249995 44.299349))",
+     "expectedDelivery": "2023-05-07T01:50:00",
+     "layers": [
+      {
+       "name": "EMSR659/AOI07/GRA_PRODUCT/EMSR659_AOI07_GRA_PRODUCT_PLEAIDES_20230506_1000_ORTHO.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR659/AOI07/GRA_PRODUCT/EMSR659_AOI07_GRA_PRODUCT_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI07/GRA_PRODUCT/EMSR659_AOI07_GRA_PRODUCT_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI07/GRA_PRODUCT/EMSR659_AOI07_GRA_PRODUCT_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR659/AOI07/GRA_PRODUCT/EMSR659_AOI07_GRA_PRODUCT_transportationL_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI07/GRA_PRODUCT/EMSR659_AOI07_GRA_PRODUCT_transportationL_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR659/AOI07/GRA_PRODUCT/EMSR659_AOI07_GRA_PRODUCT_transportationL_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR659/AOI07/GRA_PRODUCT/EMSR659_AOI07_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "9f55e17c-4691-44c7-bd2a-9b893697aae8",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2023-05-06T23:04:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    }
+   ],
+   "blpPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR659/AOI07/EMSR659_AOI07_BLP.zip"
+  }
+ ],
+ "centroid": "POINT (11.845322 44.396995)",
+ "infobulletins": [
+  {
+   "title": "Information Bulletin 166 - The Copernicus Emergency Management Service activities in the aftermath of the floods in Emilia Romagna",
+   "url": "https://emergency.copernicus.eu/mapping/ems/information-bulletin-166-copernicus-emergency-management-service-activities-aftermath-floods"
+  }
+ ],
+ "stats": null,
+ "charterNumber": null,
+ "charterUrl": null,
+ "extent": "POLYGON ((11.249995 44.113833, 11.249995 44.61304, 12.067326 44.61304, 12.067326 44.113833, 11.249995 44.113833))",
+ "aws_bucket": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com",
+ "productsPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR659/EMSR659_products.zip",
+ "relatedevents": []
+}

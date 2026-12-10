@@ -1,0 +1,628 @@
+{
+ "code": "EMSR656",
+ "name": "Fire in Castellon and Teruel provinces, Spain",
+ "reason": "On the 23 March 2023 at 12:40 UTC, a forest fire started in the provinces of Castellon and Teruel, Spain. The event is on-going and has already burned a considerable area. The flames are close to urban areas and several villages have been evacuated. Copernicus EMS Rapid Mapping is requested to provide initial rough estimation, fire extent and damage assessment emergency mapping.",
+ "category": "Wildfire",
+ "subCategory": "Forest fire",
+ "sensitive": false,
+ "reportLink": null,
+ "activator": "Spain|Centro de Coordinacion Operativa (CECOP) de la Direccion General de Proteccion Civil y Emergencias",
+ "eventTime": "2023-03-23T12:40:00",
+ "activationTime": "2023-03-24T12:39:00",
+ "closed": true,
+ "gdacsId": "WF1013034",
+ "continent": "Europe",
+ "countries": [
+  {
+   "name": "Spain"
+  }
+ ],
+ "aois": [
+  {
+   "name": "Villanueva de Viver",
+   "extent": "POLYGON ((-0.5309032145015223 40.01679408308094, -0.540648 40.000149, -0.736744 40.067124, -0.644632 40.153556, -0.486362 40.092875, -0.4962243326133757 40.076029134511515, -0.496224 40.076029, -0.530903 40.016794, -0.5309032145015223 40.01679408308094))",
+   "number": 1,
+   "activationCode": "EMSR656",
+   "products": [
+    {
+     "id": 39,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 3,
+     "feasible": false,
+     "images": [
+      {
+       "uuid": "eac14cd9-0d14-403a-a33a-7bff6cf985d1",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "GeoEye-1",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2023-03-29T10:35:00",
+       "fileName": "EMSR656_AOI01_GRA_PRODUCT_GEOEYE1_20230329_1035_ORTHO.tif"
+      }
+     ],
+     "stats": null,
+     "mapsCount": 0,
+     "activationCode": "EMSR656",
+     "aoiName": "Villanueva de Viver",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((-0.736744 40.067124, -0.540648 40.000149, -0.486362 40.092875, -0.644632 40.153556, -0.736744 40.067124))",
+     "expectedDelivery": null,
+     "layers": [],
+     "downloadPath": "",
+     "version": {
+      "uuid": "9cfd414a-b781-4a3b-ba8b-c3f19d6754f4",
+      "number": 1,
+      "reason": "The fire being not active anymore, a GRA product will be realised instead of the DEL MONIT3.",
+      "deliveryTime": null,
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     }
+    },
+    {
+     "id": 44,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "32d9b496-591a-47ae-b0b4-efc82f6f7c9a",
+       "new": false,
+       "sensorType": "optical",
+       "sensorName": "GeoEye-1",
+       "resolutionClass": "VHR1",
+       "acquisitionTime": "2023-03-29T10:35:00",
+       "fileName": "EMSR656_AOI01_GRA_PRODUCT_GEOEYE1_20230329_1035_ORTHO.tif"
+      }
+     ],
+     "stats": null,
+     "mapsCount": 4,
+     "activationCode": "EMSR656",
+     "aoiName": "Villanueva de Viver",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((-0.678659 40.074023, -0.63724 40.133057, -0.496224 40.076029, -0.530903 40.016794, -0.678659 40.074023))",
+     "expectedDelivery": "2023-03-30T07:51:00",
+     "layers": [
+      {
+       "name": "EMSR656/AOI01/GRA_PRODUCT/EMSR656_AOI01_GRA_PRODUCT_GEOEYE1_20230329_1035_ORTHO.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR656/AOI01/GRA_PRODUCT/EMSR656_AOI01_GRA_PRODUCT_builtUpP_v2_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR656/AOI01/GRA_PRODUCT/EMSR656_AOI01_GRA_PRODUCT_builtUpP_v2.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR656/AOI01/GRA_PRODUCT/EMSR656_AOI01_GRA_PRODUCT_builtUpP_v2.json"
+      },
+      {
+       "name": "EMSR656/AOI01/GRA_PRODUCT/EMSR656_AOI01_GRA_PRODUCT_facilitiesA_v2_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR656/AOI01/GRA_PRODUCT/EMSR656_AOI01_GRA_PRODUCT_facilitiesA_v2.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR656/AOI01/GRA_PRODUCT/EMSR656_AOI01_GRA_PRODUCT_facilitiesA_v2.json"
+      },
+      {
+       "name": "EMSR656/AOI01/GRA_PRODUCT/EMSR656_AOI01_GRA_PRODUCT_facilitiesL_v2_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR656/AOI01/GRA_PRODUCT/EMSR656_AOI01_GRA_PRODUCT_facilitiesL_v2.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR656/AOI01/GRA_PRODUCT/EMSR656_AOI01_GRA_PRODUCT_facilitiesL_v2.json"
+      },
+      {
+       "name": "EMSR656/AOI01/GRA_PRODUCT/EMSR656_AOI01_GRA_PRODUCT_naturalLandUseA_v2_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR656/AOI01/GRA_PRODUCT/EMSR656_AOI01_GRA_PRODUCT_naturalLandUseA_v2.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR656/AOI01/GRA_PRODUCT/EMSR656_AOI01_GRA_PRODUCT_naturalLandUseA_v2.json"
+      },
+      {
+       "name": "EMSR656/AOI01/GRA_PRODUCT/EMSR656_AOI01_GRA_PRODUCT_observedEventA_v2_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR656/AOI01/GRA_PRODUCT/EMSR656_AOI01_GRA_PRODUCT_observedEventA_v2.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR656/AOI01/GRA_PRODUCT/EMSR656_AOI01_GRA_PRODUCT_observedEventA_v2.json"
+      },
+      {
+       "name": "EMSR656/AOI01/GRA_PRODUCT/EMSR656_AOI01_GRA_PRODUCT_transportationL_v2_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR656/AOI01/GRA_PRODUCT/EMSR656_AOI01_GRA_PRODUCT_transportationL_v2.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR656/AOI01/GRA_PRODUCT/EMSR656_AOI01_GRA_PRODUCT_transportationL_v2.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR656/AOI01/GRA_PRODUCT/EMSR656_AOI01_GRA_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "a107bc58-6ca9-490b-a904-10d207f557eb",
+      "number": 2,
+      "reason": "The Version 2 was mostly linked to the need to improve our symbology files (LYR/SLD) for visualisation purposes.\nAlso, the damage classification of the natural landuse layer was changed with the damage levels being revised downwards.",
+      "deliveryTime": "2023-03-30T19:29:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 35,
+     "type": "FEP",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "0b4e6670-d4e8-4793-aa73-0f64757cce2d",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Sentinel-3",
+       "resolutionClass": "HR+",
+       "acquisitionTime": "2023-03-25T10:06:00",
+       "fileName": "EMSR656_AOI01_FEP_PRODUCT_SENTINEL3_20230325_1006_ORTHO.tif"
+      }
+     ],
+     "stats": null,
+     "mapsCount": 1,
+     "activationCode": "EMSR656",
+     "aoiName": "Villanueva de Viver",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((-0.736744 40.067124, -0.540648 40.000149, -0.486362 40.092875, -0.644632 40.153556, -0.736744 40.067124))",
+     "expectedDelivery": "2023-03-25T19:45:00",
+     "layers": [
+      {
+       "name": "EMSR656/AOI01/FEP_PRODUCT/EMSR656_AOI01_FEP_PRODUCT_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR656/AOI01/FEP_PRODUCT/EMSR656_AOI01_FEP_PRODUCT_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR656/AOI01/FEP_PRODUCT/EMSR656_AOI01_FEP_PRODUCT_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR656/AOI01/FEP_PRODUCT/EMSR656_AOI01_FEP_PRODUCT_observedEventP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR656/AOI01/FEP_PRODUCT/EMSR656_AOI01_FEP_PRODUCT_observedEventP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR656/AOI01/FEP_PRODUCT/EMSR656_AOI01_FEP_PRODUCT_observedEventP_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR656/AOI01/FEP_PRODUCT/EMSR656_AOI01_FEP_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "c9f2e650-58da-4e3b-a087-11d01ac8467a",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2023-03-25T20:42:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 38,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 2,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "a28c0496-ea15-4f3f-b956-561db3f27955",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "SPOT-6-7",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2023-03-28T10:24:00",
+       "fileName": "EMSR656_AOI01_DEL_MONIT02_SPOT6_20230328_1024_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 27.6,
+        "affected": 2.4
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 333.8,
+        "affected": 0.2
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 10526.5,
+        "affected": 2617.1
+       },
+       "Permanent crops ": {
+        "unit": "ha",
+        "total": 105.9,
+        "affected": 26.9
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 1544.7,
+        "affected": 288.5
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 76.3,
+        "affected": 0.1
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 5467.4,
+        "affected": 1587.8
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 4520.5
+       }
+      },
+      "Facilities": {
+       "Settling Basin": {
+        "unit": "ha",
+        "total": 0.6,
+        "affected": 0.3
+       },
+       "Local pipelines and cables": {
+        "unit": "km",
+        "total": 70.1,
+        "affected": 17.4
+       }
+      },
+      "Fire Fronts": {
+       "None": {
+        "unit": "km",
+        "total": 0.1
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": 4
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 345.2,
+        "affected": 71.0
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 82.7,
+        "affected": 17.3
+       },
+       "Primary Road": {
+        "unit": "km",
+        "total": 22.4,
+        "affected": 0.4
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 13.6,
+        "affected": 1.8
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1600,
+        "affected": 200
+       }
+      }
+     },
+     "mapsCount": 7,
+     "activationCode": "EMSR656",
+     "aoiName": "Villanueva de Viver",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((-0.736744 40.067124, -0.540648 40.000149, -0.486362 40.092875, -0.644632 40.153556, -0.736744 40.067124))",
+     "expectedDelivery": "2023-03-28T19:32:00",
+     "layers": [
+      {
+       "name": "EMSR656/AOI01/DEL_MONIT02/EMSR656_AOI01_DEL_MONIT02_SPOT6_20230328_1024_ORTHO.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR656/AOI01/DEL_MONIT02/EMSR656_AOI01_DEL_MONIT02_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR656/AOI01/DEL_MONIT02/EMSR656_AOI01_DEL_MONIT02_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR656/AOI01/DEL_MONIT02/EMSR656_AOI01_DEL_MONIT02_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR656/AOI01/DEL_MONIT02/EMSR656_AOI01_DEL_MONIT02_observedEventL_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR656/AOI01/DEL_MONIT02/EMSR656_AOI01_DEL_MONIT02_observedEventL_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR656/AOI01/DEL_MONIT02/EMSR656_AOI01_DEL_MONIT02_observedEventL_v1.json"
+      },
+      {
+       "name": "EMSR656/AOI01/DEL_MONIT02/EMSR656_AOI01_DEL_MONIT02_observedEventP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR656/AOI01/DEL_MONIT02/EMSR656_AOI01_DEL_MONIT02_observedEventP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR656/AOI01/DEL_MONIT02/EMSR656_AOI01_DEL_MONIT02_observedEventP_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR656/AOI01/DEL_MONIT02/EMSR656_AOI01_DEL_MONIT02_v1.zip",
+     "version": {
+      "uuid": "8ec4bce7-143a-4840-ae7e-8ac2b7c660f1",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2023-03-28T19:11:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 37,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "a1f67946-6e9b-41ad-88c0-5236f61325bf",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "GeoEye-1",
+       "resolutionClass": "VHR1",
+       "acquisitionTime": "2023-03-27T10:59:00",
+       "fileName": "EMSR656_AOI01_DEL_MONIT01_GEOEYE1_20230327_1059_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 27.6,
+        "affected": 2.4
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 10526.5,
+        "affected": 2151.0
+       },
+       "Permanent crops ": {
+        "unit": "ha",
+        "total": 105.9,
+        "affected": 22.8
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 1544.7,
+        "affected": 242.2
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 76.3,
+        "affected": 0.1
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 5467.4,
+        "affected": 1206.6
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 3622.6
+       }
+      },
+      "Facilities": {
+       "Local pipelines and cables": {
+        "unit": "km",
+        "total": 70.1,
+        "affected": 15.4
+       }
+      },
+      "Fire Fronts": {
+       "None": {
+        "unit": "km",
+        "total": 2.0
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": 24
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 345.2,
+        "affected": 53.3
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 82.7,
+        "affected": 16.3
+       },
+       "Primary Road": {
+        "unit": "km",
+        "total": 22.4,
+        "affected": 0.4
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1600,
+        "affected": 100
+       }
+      }
+     },
+     "mapsCount": 6,
+     "activationCode": "EMSR656",
+     "aoiName": "Villanueva de Viver",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((-0.736744 40.067124, -0.540648 40.000149, -0.486362 40.092875, -0.644632 40.153556, -0.736744 40.067124))",
+     "expectedDelivery": "2023-03-28T00:09:00",
+     "layers": [
+      {
+       "name": "EMSR656/AOI01/DEL_MONIT01/EMSR656_AOI01_DEL_MONIT01_GEOEYE1_20230327_1059_ORTHO.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR656/AOI01/DEL_MONIT01/EMSR656_AOI01_DEL_MONIT01_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR656/AOI01/DEL_MONIT01/EMSR656_AOI01_DEL_MONIT01_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR656/AOI01/DEL_MONIT01/EMSR656_AOI01_DEL_MONIT01_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR656/AOI01/DEL_MONIT01/EMSR656_AOI01_DEL_MONIT01_observedEventL_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR656/AOI01/DEL_MONIT01/EMSR656_AOI01_DEL_MONIT01_observedEventL_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR656/AOI01/DEL_MONIT01/EMSR656_AOI01_DEL_MONIT01_observedEventL_v1.json"
+      },
+      {
+       "name": "EMSR656/AOI01/DEL_MONIT01/EMSR656_AOI01_DEL_MONIT01_observedEventP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR656/AOI01/DEL_MONIT01/EMSR656_AOI01_DEL_MONIT01_observedEventP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR656/AOI01/DEL_MONIT01/EMSR656_AOI01_DEL_MONIT01_observedEventP_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR656/AOI01/DEL_MONIT01/EMSR656_AOI01_DEL_MONIT01_v1.zip",
+     "version": {
+      "uuid": "f22638c3-3f7f-4588-85a6-8074d4b6dfde",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2023-03-27T22:44:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 34,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "68e566e2-7c2a-4c06-b282-3cf60b829dde",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "SPOT-6-7",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2023-03-26T10:40:00",
+       "fileName": "EMSR656_AOI01_DEL_PRODUCT_SPOT6_20230326_1040_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 27.6,
+        "affected": 2.4
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 10526.5,
+        "affected": 2086.7
+       },
+       "Permanent crops ": {
+        "unit": "ha",
+        "total": 105.9,
+        "affected": 23.7
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 1544.7,
+        "affected": 237.7
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 76.3,
+        "affected": 0.1
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 5467.4,
+        "affected": 1183.5
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 3531.7
+       }
+      },
+      "Facilities": {
+       "Local pipelines and cables": {
+        "unit": "km",
+        "total": 70.1,
+        "affected": 15.1
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": 16
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 345.2,
+        "affected": 51.9
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 82.7,
+        "affected": 16.1
+       },
+       "Primary Road": {
+        "unit": "km",
+        "total": 22.4,
+        "affected": 0.2
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1600,
+        "affected": 100
+       }
+      }
+     },
+     "mapsCount": 5,
+     "activationCode": "EMSR656",
+     "aoiName": "Villanueva de Viver",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((-0.736744 40.067124, -0.540648 40.000149, -0.486362 40.092875, -0.644632 40.153556, -0.736744 40.067124))",
+     "expectedDelivery": "2023-03-26T19:59:00",
+     "layers": [
+      {
+       "name": "EMSR656/AOI01/DEL_PRODUCT/EMSR656_AOI01_DEL_PRODUCT_SPOT6_20230326_1040_ORTHO.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR656/AOI01/DEL_PRODUCT/EMSR656_AOI01_DEL_PRODUCT_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR656/AOI01/DEL_PRODUCT/EMSR656_AOI01_DEL_PRODUCT_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR656/AOI01/DEL_PRODUCT/EMSR656_AOI01_DEL_PRODUCT_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR656/AOI01/DEL_PRODUCT/EMSR656_AOI01_DEL_PRODUCT_observedEventP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR656/AOI01/DEL_PRODUCT/EMSR656_AOI01_DEL_PRODUCT_observedEventP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR656/AOI01/DEL_PRODUCT/EMSR656_AOI01_DEL_PRODUCT_observedEventP_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR656/AOI01/DEL_PRODUCT/EMSR656_AOI01_DEL_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "eaa39476-6503-4286-93ff-cd784df7fc5f",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2023-03-26T19:22:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    }
+   ],
+   "blpPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR656/AOI01/EMSR656_AOI01_BLP.zip"
+  }
+ ],
+ "centroid": "POINT (-0.600162 40.069301)",
+ "infobulletins": [],
+ "stats": null,
+ "charterNumber": null,
+ "charterUrl": null,
+ "extent": "POLYGON ((-0.736744 40.000149, -0.736744 40.153556, -0.486362 40.153556, -0.486362 40.000149, -0.736744 40.000149))",
+ "aws_bucket": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com",
+ "productsPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR656/EMSR656_products.zip",
+ "relatedevents": []
+}
