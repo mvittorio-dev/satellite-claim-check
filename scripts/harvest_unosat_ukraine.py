@@ -58,7 +58,7 @@ def fetch(pkg: dict) -> Path:
     for res in pkg.get("resources") or []:
         url = res.get("url", "")
         fname = url.split("/")[-1].split("?")[0]
-        if not fname.lower().endswith(".zip") or "gdb" not in fname.lower():
+        if not fname.lower().endswith(".zip"):
             continue
         dest = folder / fname
         if not dest.exists():
@@ -102,8 +102,14 @@ def main() -> None:
     for name in DATASETS:
         pkg = resolve(name)
         folder = fetch(pkg)
-        for gdb in sorted(folder.rglob("*.gdb")):
-            try:
+        read_ok = False
+        sources = sorted(folder.rglob("*.gdb"))
+        sources += sorted(folder.rglob("*.shp"))
+        for gdb in sources:
+            if gdb.suffix.lower() == ".shp" and read_ok:
+                continue
+            if gdb.suffix.lower() == ".gdb":
+              try:
                 txt = subprocess.run(["ogrinfo", "-ro", "-so", "-listfielddomains", str(gdb)],
                                      capture_output=True, text=True, timeout=120).stdout
                 names = re.findall(r"^\s*(\S+):", txt, re.M) or []
@@ -112,9 +118,14 @@ def main() -> None:
                     d = subprocess.run(["ogrinfo", "-ro", "-so", "-fielddomain", dn, str(gdb)],
                                        capture_output=True, text=True, timeout=120).stdout
                     domains.append(d)
-            except Exception as exc:
+              except Exception as exc:
                 domains.append(f"## {gdb.name}: ogrinfo failed: {exc}")
-            for layer, geom in pyogrio.list_layers(gdb):
+            try:
+                layers = pyogrio.list_layers(gdb)
+            except Exception as exc:
+                print(f"skip unreadable {gdb.name}: {type(exc).__name__}", flush=True)
+                continue
+            for layer, geom in layers:
                 if "RDA" in layer.upper() or not geom:
                     continue
                 try:
@@ -125,6 +136,7 @@ def main() -> None:
                 rs = rounds(df.columns)
                 if not rs or df.empty:
                     continue
+                read_ok = True
                 df = df.to_crs(4326)
                 pts = df.geometry.representative_point()
                 for i, row in df.iterrows():
