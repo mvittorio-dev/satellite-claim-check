@@ -1,11 +1,11 @@
 {
  "source": "firms",
- "z": 1.0,
- "absolute": 1.0,
+ "z": 17.0,
+ "absolute": 17.0,
  "usable": true,
  "reason": "",
  "details": {
-  "count": 1,
+  "count": 17,
   "baseline": [
    0,
    0,
@@ -16,5 +16,5 @@
    "VIIRS_SNPP_SP"
   ]
  },
- "fingerprint": "371aef9a70be052a"
+ "fingerprint": "3bb2d6264cc9c414"
 }

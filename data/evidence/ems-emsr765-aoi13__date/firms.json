@@ -1,6 +1,6 @@
 {
  "source": "firms",
- "z": 0.0,
+ "z": -0.5163977794943222,
  "absolute": 0.0,
  "usable": true,
  "reason": "",
@@ -8,7 +8,7 @@
   "count": 0,
   "baseline": [
    0,
-   0,
+   2,
    0
   ],
   "products": [
@@ -16,5 +16,5 @@
    "VIIRS_SNPP_SP"
   ]
  },
- "fingerprint": "0bedec968c36d3fa"
+ "fingerprint": "a4c41f88060f575c"
 }
