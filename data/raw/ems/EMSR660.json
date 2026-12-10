@@ -1,0 +1,131 @@
+{
+ "code": "EMSR660",
+ "name": "Forest fire in Ulricehamn region, Sweden",
+ "reason": "On the 10 may 2023 A forest fire started in Nitta, west of Ulricehamn, Sweden.\r\nThe event is on-going and has already burned a considerable area.\r\nThe authority for public safety and preparedness has sent about 30 firefighters and two scooping aircraft to the scene.\r\nFire containment is difficult because of strong winds and severe dry conditions of vegetation and soil.\r\nCopernicus EMS Rapid Mapping is requested to provide initial rough estimation, fire extent emergency mapping and daily monitoring.",
+ "category": "Wildfire",
+ "subCategory": "Forest fire",
+ "sensitive": false,
+ "reportLink": null,
+ "activator": "Sweden|Swedish Civil Contingencies Agency (MSB)",
+ "eventTime": "2023-05-10T16:30:00",
+ "activationTime": "2023-05-10T21:35:00",
+ "closed": true,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  {
+   "name": "Sweden"
+  }
+ ],
+ "aois": [
+  {
+   "name": "Nitta",
+   "extent": "POLYGON ((13.217514 57.831493, 13.213079 57.826771, 13.207003 57.822601, 13.19952 57.819143, 13.190919 57.81653, 13.181528 57.814862, 13.171709 57.814203, 13.161837 57.814578, 13.152291 57.815973, 13.143438 57.818334, 13.135617 57.821572, 13.129128 57.825561, 13.124221 57.830148, 13.121085 57.835158, 13.119841 57.840398, 13.120538 57.845666, 13.123149 57.850761, 13.127576 57.855486, 13.133648 57.85966, 13.141132 57.863122, 13.149741 57.865738, 13.159143 57.867409, 13.168977 57.868069, 13.178863 57.867693, 13.188422 57.866296, 13.197284 57.863932, 13.205109 57.860691, 13.211596 57.856698, 13.216495 57.852107, 13.21962 57.847095, 13.220849 57.841854, 13.220138 57.836586, 13.217514 57.831493))",
+   "number": 1,
+   "activationCode": "EMSR660",
+   "products": [
+    {
+     "id": 77,
+     "type": "FEP",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": false,
+     "images": [],
+     "stats": null,
+     "mapsCount": 1,
+     "activationCode": "EMSR660",
+     "aoiName": "Nitta",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((13.220849 57.841854, 13.220138 57.836586, 13.217514 57.831493, 13.213079 57.826771, 13.207003 57.822601, 13.19952 57.819143, 13.190919 57.81653, 13.181528 57.814862, 13.171709 57.814203, 13.161837 57.814578, 13.152291 57.815973, 13.143438 57.818334, 13.135617 57.821572, 13.129128 57.825561, 13.124221 57.830148, 13.121085 57.835158, 13.119841 57.840398, 13.120538 57.845666, 13.123149 57.850761, 13.127576 57.855486, 13.133648 57.85966, 13.141132 57.863122, 13.149741 57.865738, 13.159143 57.867409, 13.168977 57.868069, 13.178863 57.867693, 13.188422 57.866296, 13.197284 57.863932, 13.205109 57.860691, 13.211596 57.856698, 13.216495 57.852107, 13.21962 57.847095, 13.220849 57.841854))",
+     "expectedDelivery": null,
+     "layers": [],
+     "downloadPath": "",
+     "version": {
+      "uuid": "e1b9c1e5-1e6a-4355-9d9f-55270b45d116",
+      "number": 1,
+      "reason": "There was not suitable archive imagery for the FEP production",
+      "deliveryTime": "2023-06-12T00:00:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     }
+    },
+    {
+     "id": 78,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "74b384a5-3610-4b87-819e-7296d2c4a624",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Pleiades Neo",
+       "resolutionClass": "VHR1",
+       "acquisitionTime": "2023-05-11T10:51:00",
+       "fileName": "EMSR660_AOI01_DEL_PRODUCT_PNEO_20230511_1051_ORTHO.JP2"
+      }
+     ],
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 1732.0,
+        "affected": 16.6
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 16.6
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 550
+       }
+      }
+     },
+     "mapsCount": 1,
+     "activationCode": "EMSR660",
+     "aoiName": "Nitta",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((13.220849 57.841854, 13.220138 57.836586, 13.217514 57.831493, 13.213079 57.826771, 13.207003 57.822601, 13.19952 57.819143, 13.190919 57.81653, 13.181528 57.814862, 13.171709 57.814203, 13.161837 57.814578, 13.152291 57.815973, 13.143438 57.818334, 13.135617 57.821572, 13.129128 57.825561, 13.124221 57.830148, 13.121085 57.835158, 13.119841 57.840398, 13.120538 57.845666, 13.123149 57.850761, 13.127576 57.855486, 13.133648 57.85966, 13.141132 57.863122, 13.149741 57.865738, 13.159143 57.867409, 13.168977 57.868069, 13.178863 57.867693, 13.188422 57.866296, 13.197284 57.863932, 13.205109 57.860691, 13.211596 57.856698, 13.216495 57.852107, 13.21962 57.847095, 13.220849 57.841854))",
+     "expectedDelivery": "2023-05-11T21:00:00",
+     "layers": [
+      {
+       "name": "EMSR660/AOI01/DEL_PRODUCT/EMSR660_AOI01_DEL_PRODUCT_PNEO_20230511_1051_ORTHO.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR660/AOI01/DEL_PRODUCT/EMSR660_AOI01_DEL_PRODUCT_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR660/AOI01/DEL_PRODUCT/EMSR660_AOI01_DEL_PRODUCT_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR660/AOI01/DEL_PRODUCT/EMSR660_AOI01_DEL_PRODUCT_observedEventA_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR660/AOI01/DEL_PRODUCT/EMSR660_AOI01_DEL_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "638dd111-9845-45ea-b88d-2accdcfe35e5",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2023-05-11T18:51:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    }
+   ],
+   "blpPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR660/AOI01/EMSR660_AOI01_BLP.zip"
+  }
+ ],
+ "centroid": "POINT (13.273636 57.828461)",
+ "infobulletins": [],
+ "stats": null,
+ "charterNumber": null,
+ "charterUrl": null,
+ "extent": "POLYGON ((13.119841 57.814203, 13.119841 57.868069, 13.220849 57.868069, 13.220849 57.814203, 13.119841 57.814203))",
+ "aws_bucket": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com",
+ "productsPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR660/EMSR660_products.zip",
+ "relatedevents": []
+}

@@ -1,0 +1,1198 @@
+{
+ "code": "EMSR668",
+ "name": "Flood in Norway",
+ "reason": "On the 22 May 2023, there is an ongoing spring flood in several parts of Norway due to snow melt from winter with an high amount of snowfall. Some rivers in southeast of Norway and some places in northern Norway (Finnmark) have high discharge and rain is forecasted in in some places. Some rivers will probably peak very soon, today or tomorrow, while other rivers probably will peak in 2 to 3 days, depending on temperature and rainfall.",
+ "category": "Flood",
+ "subCategory": "Coastal flood",
+ "sensitive": false,
+ "reportLink": null,
+ "activator": "Norway|Directorate for Civil Protection and Emergency Planning (DSB)",
+ "eventTime": "2023-05-22T17:00:00",
+ "activationTime": "2023-05-22T15:53:00",
+ "closed": true,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  {
+   "name": "Norway"
+  }
+ ],
+ "aois": [
+  {
+   "name": "Drammen",
+   "extent": "POLYGON ((9.894768 59.785193, 9.913982 59.787993, 9.91565 59.778963, 9.979488 59.766534, 10.039949 59.758756, 10.067465 59.76621, 10.08446 59.766505, 10.110164 59.761622, 10.198669 59.748777, 10.221293 59.74372, 10.224012 59.737403, 10.235276 59.731626, 10.232075 59.725437, 10.179114 59.737135, 10.116781 59.744338, 10.079575 59.74879, 10.039875 59.748555, 10.028378 59.743421, 10.005544 59.742782, 9.991186 59.743151, 9.943938 59.756807, 9.911092 59.760694, 9.900724 59.752727, 9.881858 59.758753, 9.894768 59.785193))",
+   "number": 1,
+   "activationCode": "EMSR668",
+   "products": [
+    {
+     "id": 118,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "abb1bc56-89ff-4d19-91f0-3d2f80906277",
+       "new": true,
+       "sensorType": "sar",
+       "sensorName": "COSMO-SkyMed",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2023-05-23T17:22:00",
+       "fileName": "EMSR668_AOI01_DEL_COSMO-SkyMed_20230523_1722_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Office buildings": {
+        "unit": "ha",
+        "total": 44.5,
+        "affected": 2.2
+       },
+       "Industrial buildings": {
+        "unit": "ha",
+        "total": 182.7,
+        "affected": 3.6
+       },
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 682.4,
+        "affected": 2.1
+       },
+       "Wholesale and retail trade buildings": {
+        "unit": "ha",
+        "total": 20.5,
+        "affected": 0.2
+       },
+       "School, university and research buildings": {
+        "unit": "ha",
+        "total": 28.5,
+        "affected": 1.0
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 2340.8,
+        "affected": 23.0
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 636.6,
+        "affected": 9.0
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 771.8,
+        "affected": 2.7
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 51.8,
+        "affected": 0.5
+       }
+      },
+      "Facilities": {
+       "Local pipelines and cables": {
+        "unit": "km",
+        "total": 7.0,
+        "affected": 0.1
+       },
+       "Sport and recreation constructions": {
+        "unit": "ha",
+        "total": 111.3,
+        "affected": 6.4
+       },
+       "Constructions for mining or extraction": {
+        "unit": "ha",
+        "total": 22.2,
+        "affected": 0.4
+       },
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 34.1,
+        "affected": 0.2
+       }
+      },
+      "Flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": 35.1
+       }
+      },
+      "Transportation": {
+       "Harbours": {
+        "unit": "ha",
+        "total": 48.4,
+        "affected": 0.8
+       },
+       "Highways": {
+        "unit": "km",
+        "total": 29.7,
+        "affected": 0.5
+       },
+       "Cart Track": {
+        "unit": "km",
+        "total": 65.9,
+        "affected": 1.4
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 379.2,
+        "affected": 4.2
+       },
+       "Primary Road": {
+        "unit": "km",
+        "total": 31.3,
+        "affected": 1.0
+       },
+       "Long-distance railways": {
+        "unit": "km",
+        "total": 64.6,
+        "affected": 0.4
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 45000,
+        "affected": 450
+       }
+      }
+     },
+     "mapsCount": 2,
+     "activationCode": "EMSR668",
+     "aoiName": "Drammen",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((9.881858 59.758753, 9.900724 59.752727, 9.911092 59.760694, 9.943938 59.756807, 9.991186 59.743151, 10.005544 59.742782, 10.028378 59.743421, 10.039875 59.748555, 10.079575 59.74879, 10.116781 59.744338, 10.179114 59.737135, 10.232075 59.725437, 10.235276 59.731626, 10.224012 59.737403, 10.221293 59.74372, 10.198669 59.748777, 10.110164 59.761622, 10.08446 59.766505, 10.067465 59.76621, 10.039949 59.758756, 9.979488 59.766534, 9.91565 59.778963, 9.913982 59.787993, 9.894768 59.785193, 9.881858 59.758753))",
+     "expectedDelivery": "2023-05-24T02:30:00",
+     "layers": [
+      {
+       "name": "EMSR668/AOI01/DEL_PRODUCT/EMSR668_AOI01_DEL_PRODUCT_observedEventA_v2_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR668/AOI01/DEL_PRODUCT/EMSR668_AOI01_DEL_PRODUCT_observedEventA_v2.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR668/AOI01/DEL_PRODUCT/EMSR668_AOI01_DEL_PRODUCT_observedEventA_v2.json"
+      },
+      {
+       "name": "EMSR668/AOI01/DEL_PRODUCT/EMSR669_AOI01_DEL_PRODUCT_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR668/AOI01/DEL_PRODUCT/EMSR669_AOI01_DEL_PRODUCT_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR668/AOI01/DEL_PRODUCT/EMSR669_AOI01_DEL_PRODUCT_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR668/AOI01/DEL_PRODUCT/EMSR669_AOI01_DEL_PRODUCT_observedEventP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR668/AOI01/DEL_PRODUCT/EMSR669_AOI01_DEL_PRODUCT_observedEventP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR668/AOI01/DEL_PRODUCT/EMSR669_AOI01_DEL_PRODUCT_observedEventP_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR668/AOI01/DEL_PRODUCT/EMSR668_AOI01_DEL_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "3b08a7e2-d294-4242-9714-f50f4a66e318",
+      "number": 2,
+      "reason": "",
+      "deliveryTime": "2023-05-24T18:56:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 128,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "2f7651c5-cc95-4f07-83cf-289f419a09ea",
+       "new": true,
+       "sensorType": "sar",
+       "sensorName": "Sentinel-1",
+       "resolutionClass": "HR+",
+       "acquisitionTime": "2023-05-25T05:39:00",
+       "fileName": "EMSR668_AOI01_DEL_MONIT01_SENTINEL1_20230525_0539_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Industrial buildings": {
+        "unit": "ha",
+        "total": 182.7,
+        "affected": 0.2
+       },
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 669.8,
+        "affected": 0.6
+       },
+       "School, university and research buildings": {
+        "unit": "ha",
+        "total": 37.4,
+        "affected": 0.6
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 2340.8,
+        "affected": 9.0
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 636.6,
+        "affected": 5.0
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 771.8,
+        "affected": 9.0
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 51.8,
+        "affected": 0.7
+       }
+      },
+      "Facilities": {
+       "Sport and recreation constructions": {
+        "unit": "ha",
+        "total": 111.3,
+        "affected": 7.0
+       }
+      },
+      "Flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": 23.7
+       }
+      },
+      "Transportation": {
+       "Highways": {
+        "unit": "km",
+        "total": 29.7,
+        "affected": 0.4
+       },
+       "Cart Track": {
+        "unit": "km",
+        "total": 65.9,
+        "affected": 0.3
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 379.2,
+        "affected": 0.8
+       },
+       "Primary Road": {
+        "unit": "km",
+        "total": 31.3,
+        "affected": 0.4
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 45000,
+        "affected": 200
+       }
+      },
+      "Previous flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": 35.1
+       }
+      }
+     },
+     "mapsCount": 2,
+     "activationCode": "EMSR668",
+     "aoiName": "Drammen",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((9.979488 59.766534, 9.91565 59.778963, 9.913982 59.787993, 9.894768 59.785193, 9.881858 59.758753, 9.900724 59.752727, 9.911092 59.760694, 9.943938 59.756807, 9.991186 59.743151, 10.005544 59.742782, 10.028378 59.743421, 10.039875 59.748555, 10.079575 59.74879, 10.116781 59.744338, 10.179114 59.737135, 10.232075 59.725437, 10.235276 59.731626, 10.224012 59.737403, 10.221293 59.74372, 10.198669 59.748777, 10.110164 59.761622, 10.08446 59.766505, 10.067465 59.76621, 10.039949 59.758756, 9.979488 59.766534))",
+     "expectedDelivery": "2023-05-25T15:26:00",
+     "layers": [
+      {
+       "name": "EMSR668/AOI01/DEL_MONIT01/EMSR668_AOI01_DEL_MONIT01_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR668/AOI01/DEL_MONIT01/EMSR668_AOI01_DEL_MONIT01_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR668/AOI01/DEL_MONIT01/EMSR668_AOI01_DEL_MONIT01_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR668/AOI01/DEL_MONIT01/EMSR668_AOI01_DEL_MONIT01_previousObservedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR668/AOI01/DEL_MONIT01/EMSR668_AOI01_DEL_MONIT01_previousObservedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR668/AOI01/DEL_MONIT01/EMSR668_AOI01_DEL_MONIT01_previousObservedEventA_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR668/AOI01/DEL_MONIT01/EMSR668_AOI01_DEL_MONIT01_v1.zip",
+     "version": {
+      "uuid": "8f92874b-c6cf-4350-8579-dd9fb12bc2e6",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2023-05-25T16:29:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    }
+   ],
+   "blpPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR668/AOI01/EMSR668_AOI01_BLP.zip"
+  },
+  {
+   "name": "Amot",
+   "extent": "POLYGON ((9.591407 60.18705, 9.630521 60.186446, 9.642751 60.179266, 9.691365 60.177015, 9.745121 60.170393, 9.792855 60.142, 9.810872 60.124425, 9.859398 60.087472, 9.865999 60.050021, 9.874395 60.0254, 9.895274 60.006482, 9.939222 59.98568, 10.024039 59.973072, 9.98208 59.916848, 9.912381 59.875824, 9.8447 59.908938, 9.785945 59.942774, 9.741121 59.962079, 9.727405 59.98043, 9.714856 60.000039, 9.683043 60.013503, 9.629847 60.032348, 9.590443 60.032171, 9.555171 60.03631, 9.573947 60.059016, 9.622594 60.059159, 9.734291 60.023956, 9.772972 59.983133, 9.86882 59.927807, 9.89616 59.920012, 9.911865 59.91754, 9.92235 59.946893, 9.922381 59.9577, 9.887905 59.978076, 9.842667 60.008316, 9.816497 60.03274, 9.808719 60.063703, 9.769354 60.108109, 9.737325 60.114706, 9.723961 60.124267, 9.707293 60.137695, 9.617913 60.153677, 9.602802 60.164558, 9.59279 60.176713, 9.591407 60.18705))",
+   "number": 2,
+   "activationCode": "EMSR668",
+   "products": [
+    {
+     "id": 129,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "5583ffb8-c9ed-4042-8312-6b419fdd7e30",
+       "new": true,
+       "sensorType": "sar",
+       "sensorName": "Sentinel-1",
+       "resolutionClass": "HR+",
+       "acquisitionTime": "2023-05-25T05:39:00",
+       "fileName": "EMSR668_AOI02_DEL_MONIT01_SENTINEL1_20230525_0539_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 404.3,
+        "affected": 0.3
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 2822.4,
+        "affected": 6.5
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 13967.1,
+        "affected": 191.8
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 22.1,
+        "affected": 3.4
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 4065.7,
+        "affected": 199.8
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 367.1,
+        "affected": 33.2
+       }
+      },
+      "Facilities": {
+       "Dams": {
+        "unit": "ha",
+        "total": 0.4,
+        "affected": 0.1
+       },
+       "Local pipelines and cables": {
+        "unit": "km",
+        "total": 55.6,
+        "affected": 0.5
+       },
+       "Sport and recreation constructions": {
+        "unit": "ha",
+        "total": 41.8,
+        "affected": 4.8
+       },
+       "Constructions for mining or extraction": {
+        "unit": "ha",
+        "total": 13.1,
+        "affected": 2.6
+       },
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 54.2,
+        "affected": 0.5
+       }
+      },
+      "Flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": 434.8
+       }
+      },
+      "Transportation": {
+       "Highways": {
+        "unit": "km",
+        "total": 16.7,
+        "affected": 0.5
+       },
+       "Cart Track": {
+        "unit": "km",
+        "total": 155.3,
+        "affected": 5.4
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 466.5,
+        "affected": 8.9
+       },
+       "Primary Road": {
+        "unit": "km",
+        "total": 71.0,
+        "affected": 0.9
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 83.1,
+        "affected": 3.2
+       },
+       "Berthing Structure": {
+        "unit": "km",
+        "total": 0.2,
+        "affected": 0.1
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 12000,
+        "affected": 150
+       }
+      },
+      "Previous flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": 264.6
+       }
+      }
+     },
+     "mapsCount": 2,
+     "activationCode": "EMSR668",
+     "aoiName": "Amot",
+     "aoiNumber": 2,
+     "extent": "POLYGON ((9.59279 60.176713, 9.602802 60.164558, 9.617913 60.153677, 9.707293 60.137695, 9.723961 60.124267, 9.737325 60.114706, 9.769354 60.108109, 9.808719 60.063703, 9.816497 60.03274, 9.842667 60.008316, 9.887905 59.978076, 9.922381 59.9577, 9.92235 59.946893, 9.911865 59.91754, 9.89616 59.920012, 9.86882 59.927807, 9.772972 59.983133, 9.734291 60.023956, 9.622594 60.059159, 9.573947 60.059016, 9.555171 60.03631, 9.590443 60.032171, 9.629847 60.032348, 9.683043 60.013503, 9.714856 60.000039, 9.727405 59.98043, 9.741121 59.962079, 9.785945 59.942774, 9.8447 59.908938, 9.912381 59.875824, 9.98208 59.916848, 10.024039 59.973072, 9.939222 59.98568, 9.895274 60.006482, 9.874395 60.0254, 9.865999 60.050021, 9.859398 60.087472, 9.810872 60.124425, 9.792855 60.142, 9.745121 60.170393, 9.691365 60.177015, 9.642751 60.179266, 9.630521 60.186446, 9.591407 60.18705, 9.59279 60.176713))",
+     "expectedDelivery": "2023-05-25T15:26:00",
+     "layers": [
+      {
+       "name": "EMSR668/AOI02/DEL_MONIT01/EMSR668_AOI02_DEL_MONIT01_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR668/AOI02/DEL_MONIT01/EMSR668_AOI02_DEL_MONIT01_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR668/AOI02/DEL_MONIT01/EMSR668_AOI02_DEL_MONIT01_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR668/AOI02/DEL_MONIT01/EMSR668_AOI02_DEL_MONIT01_previousObservedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR668/AOI02/DEL_MONIT01/EMSR668_AOI02_DEL_MONIT01_previousObservedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR668/AOI02/DEL_MONIT01/EMSR668_AOI02_DEL_MONIT01_previousObservedEventA_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR668/AOI02/DEL_MONIT01/EMSR668_AOI02_DEL_MONIT01_v1.zip",
+     "version": {
+      "uuid": "47c09ad5-1c91-475f-9399-425a1ae12e97",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2023-05-25T17:42:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 119,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "a58f7209-95ac-486c-bba9-249e782b7bbb",
+       "new": true,
+       "sensorType": "sar",
+       "sensorName": "COSMO-SkyMed",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2023-05-23T17:04:00",
+       "fileName": "EMSR668_AOI02_DEL_COSMO-SkyMed_20230523_1704_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 404.3,
+        "affected": 0.4
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 2822.4,
+        "affected": 6.4
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 13967.1,
+        "affected": 135.3
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 22.1,
+        "affected": 3.4
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 4065.7,
+        "affected": 95.1
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 367.1,
+        "affected": 24.4
+       }
+      },
+      "Facilities": {
+       "Dams": {
+        "unit": "ha",
+        "total": 0.4,
+        "affected": 0.1
+       },
+       "Local pipelines and cables": {
+        "unit": "km",
+        "total": 55.6,
+        "affected": 0.5
+       },
+       "Sport and recreation constructions": {
+        "unit": "ha",
+        "total": 41.8,
+        "affected": 4.8
+       },
+       "Constructions for mining or extraction": {
+        "unit": "ha",
+        "total": 13.1,
+        "affected": 4.1
+       },
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 54.2,
+        "affected": 0.1
+       }
+      },
+      "Flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": 264.6
+       }
+      },
+      "Transportation": {
+       "Highways": {
+        "unit": "km",
+        "total": 16.7,
+        "affected": 0.5
+       },
+       "Cart Track": {
+        "unit": "km",
+        "total": 155.3,
+        "affected": 3.8
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 466.5,
+        "affected": 6.7
+       },
+       "Primary Road": {
+        "unit": "km",
+        "total": 71.0,
+        "affected": 0.7
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 83.1,
+        "affected": 2.0
+       },
+       "Berthing Structure": {
+        "unit": "km",
+        "total": 0.2,
+        "affected": 0.1
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 12000,
+        "affected": 150
+       }
+      }
+     },
+     "mapsCount": 2,
+     "activationCode": "EMSR668",
+     "aoiName": "Amot",
+     "aoiNumber": 2,
+     "extent": "POLYGON ((9.59279 60.176713, 9.602802 60.164558, 9.617913 60.153677, 9.707293 60.137695, 9.723961 60.124267, 9.737325 60.114706, 9.769354 60.108109, 9.808719 60.063703, 9.816497 60.03274, 9.842667 60.008316, 9.887905 59.978076, 9.922381 59.9577, 9.92235 59.946893, 9.911865 59.91754, 9.89616 59.920012, 9.86882 59.927807, 9.772972 59.983133, 9.734291 60.023956, 9.622594 60.059159, 9.573947 60.059016, 9.555171 60.03631, 9.590443 60.032171, 9.629847 60.032348, 9.683043 60.013503, 9.714856 60.000039, 9.727405 59.98043, 9.741121 59.962079, 9.785945 59.942774, 9.8447 59.908938, 9.912381 59.875824, 9.98208 59.916848, 10.024039 59.973072, 9.939222 59.98568, 9.895274 60.006482, 9.874395 60.0254, 9.865999 60.050021, 9.859398 60.087472, 9.810872 60.124425, 9.792855 60.142, 9.745121 60.170393, 9.691365 60.177015, 9.642751 60.179266, 9.630521 60.186446, 9.591407 60.18705, 9.59279 60.176713))",
+     "expectedDelivery": "2023-05-24T02:00:00",
+     "layers": [
+      {
+       "name": "EMSR668/AOI02/DEL_PRODUCT/EMSR668_AOI02_DEL_PRODUCT_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR668/AOI02/DEL_PRODUCT/EMSR668_AOI02_DEL_PRODUCT_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR668/AOI02/DEL_PRODUCT/EMSR668_AOI02_DEL_PRODUCT_observedEventA_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR668/AOI02/DEL_PRODUCT/EMSR668_AOI02_DEL_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "87f8807f-506b-4a8f-aeee-4580a449f4fc",
+      "number": 2,
+      "reason": "The Version 2 was mostly linked to the need to improve the indication of the Detail map in the Ready-to-Print map.",
+      "deliveryTime": "2023-05-24T16:59:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    }
+   ],
+   "blpPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR668/AOI02/EMSR668_AOI02_BLP.zip"
+  },
+  {
+   "name": "Honefoss",
+   "extent": "POLYGON ((10.225636 60.172783, 10.221801 60.18898, 10.227195 60.199442, 10.235271 60.200229, 10.272202 60.193498, 10.288489 60.210266, 10.293206 60.209352, 10.326165 60.19015, 10.304126 60.178518, 10.270413 60.147236, 10.290196 60.123763, 10.259681 60.105157, 10.194836 60.084345, 10.161439 60.085859, 10.181561 60.125401, 10.212076 60.138197, 10.222023 60.160848, 10.225636 60.172783))",
+   "number": 3,
+   "activationCode": "EMSR668",
+   "products": [
+    {
+     "id": 120,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "b6cf3b83-7876-4962-9c35-975b394ceee0",
+       "new": true,
+       "sensorType": "sar",
+       "sensorName": "RADARSAT-2",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2023-05-25T05:27:00",
+       "fileName": "EMSR668_AOI03_DEL_PRODUCT_RADARSAT2_20230525_0527_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Industrial buildings": {
+        "unit": "ha",
+        "total": 48.2,
+        "affected": 4.4
+       },
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 351.7,
+        "affected": 2.9
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 1663.9,
+        "affected": 44.1
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 1486.8,
+        "affected": 19.2
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 2155.4,
+        "affected": 11.5
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 177.0,
+        "affected": 3.0
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 74.5,
+        "affected": 1.7
+       }
+      },
+      "Facilities": {
+       "Sport and recreation constructions": {
+        "unit": "ha",
+        "total": 20.6,
+        "affected": 0.1
+       },
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 23.3,
+        "affected": 0.2
+       }
+      },
+      "Flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": 79.5
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 72.6,
+        "affected": 0.5
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 231.4,
+        "affected": 1.5
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 24.0,
+        "affected": 0.3
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 14000,
+        "affected": 80
+       }
+      }
+     },
+     "mapsCount": 2,
+     "activationCode": "EMSR668",
+     "aoiName": "Honefoss",
+     "aoiNumber": 3,
+     "extent": "POLYGON ((10.225636 60.172783, 10.222023 60.160848, 10.212076 60.138197, 10.181561 60.125401, 10.161439 60.085859, 10.194836 60.084345, 10.259681 60.105157, 10.290196 60.123763, 10.270413 60.147236, 10.304126 60.178518, 10.326165 60.19015, 10.293206 60.209352, 10.288489 60.210266, 10.272202 60.193498, 10.235271 60.200229, 10.227195 60.199442, 10.221801 60.18898, 10.225636 60.172783))",
+     "expectedDelivery": "2023-05-25T19:27:00",
+     "layers": [
+      {
+       "name": "EMSR668/AOI03/DEL_PRODUCT/EMSR668_AOI03_DEL_PRODUCT_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR668/AOI03/DEL_PRODUCT/EMSR668_AOI03_DEL_PRODUCT_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR668/AOI03/DEL_PRODUCT/EMSR668_AOI03_DEL_PRODUCT_observedEventA_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR668/AOI03/DEL_PRODUCT/EMSR668_AOI03_DEL_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "bbb78f28-8e99-49b8-ba69-4ef30f917f0f",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2023-05-25T16:51:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    }
+   ],
+   "blpPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR668/AOI03/EMSR668_AOI03_BLP.zip"
+  },
+  {
+   "name": "Jordet",
+   "extent": "POLYGON ((12.357581 61.248937, 12.318547 61.242172, 12.282749 61.269142, 12.236056 61.30487, 12.198675 61.343896, 12.206905 61.355535, 12.19695 61.369219, 12.134386 61.403412, 12.112768 61.418832, 12.123865 61.423493, 12.128086 61.432329, 12.117705 61.461306, 12.097482 61.489006, 12.08643 61.503416, 12.069153 61.513351, 12.054721 61.517986, 12.049448 61.52714, 12.093329 61.532803, 12.126786 61.495335, 12.140896 61.475911, 12.148887 61.461975, 12.155432 61.442376, 12.188361 61.404884, 12.223804 61.385141, 12.246007 61.376185, 12.25728 61.340045, 12.301024 61.292557, 12.357581 61.248937))",
+   "number": 4,
+   "activationCode": "EMSR668",
+   "products": [
+    {
+     "id": 121,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "f22728fc-fbc0-4737-af91-47e073b1e35d",
+       "new": true,
+       "sensorType": "sar",
+       "sensorName": "COSMO-SkyMed",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2023-05-23T17:22:00",
+       "fileName": "EMSR668_AOI04_DEL_PRODUCT_COSMOSKYMED_20230523_1722_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Unclassified": {
+        "unit": "",
+        "total": 82,
+        "affected": 1
+       },
+       "Residential Buildings": {
+        "unit": "",
+        "total": 1292,
+        "affected": 1
+       },
+       "Other buildings not elsewhere classified": {
+        "unit": "",
+        "total": 208,
+        "affected": 1
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 928.1,
+        "affected": 13.4
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 4912.3,
+        "affected": 5.9
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 134.9,
+        "affected": 3.4
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 695.3,
+        "affected": 10.6
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 1262.0,
+        "affected": 0.1
+       }
+      },
+      "Facilities": {
+       "Local pipelines and cables": {
+        "unit": "km",
+        "total": 12.1,
+        "affected": 0.2
+       },
+       "Sport and recreation constructions": {
+        "unit": "ha",
+        "total": 45.7,
+        "affected": 0.1
+       },
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 29.2,
+        "affected": 0.1
+       }
+      },
+      "Flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": 33.5
+       }
+      },
+      "Transportation": {
+       "Local Road": {
+        "unit": "km",
+        "total": 138.6,
+        "affected": 0.4
+       },
+       "No Driveway": {
+        "unit": "km",
+        "total": 83.6,
+        "affected": 0.1
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 19.8,
+        "affected": 0.2
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 4600,
+        "affected": 20
+       }
+      }
+     },
+     "mapsCount": 3,
+     "activationCode": "EMSR668",
+     "aoiName": "Jordet",
+     "aoiNumber": 4,
+     "extent": "POLYGON ((12.357581 61.248937, 12.301024 61.292557, 12.25728 61.340045, 12.246007 61.376185, 12.223804 61.385141, 12.188361 61.404884, 12.155432 61.442376, 12.148887 61.461975, 12.140896 61.475911, 12.126786 61.495335, 12.093329 61.532803, 12.049448 61.52714, 12.054721 61.517986, 12.069153 61.513351, 12.08643 61.503416, 12.097482 61.489006, 12.117705 61.461306, 12.128086 61.432329, 12.123865 61.423493, 12.112768 61.418832, 12.134386 61.403412, 12.19695 61.369219, 12.206905 61.355535, 12.198675 61.343896, 12.236056 61.30487, 12.282749 61.269142, 12.318547 61.242172, 12.357581 61.248937))",
+     "expectedDelivery": "2023-05-24T01:50:00",
+     "layers": [
+      {
+       "name": "EMSR668/AOI04/DEL_PRODUCT/EMSR668_AOI04_DEL_PRODUCT_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR668/AOI04/DEL_PRODUCT/EMSR668_AOI04_DEL_PRODUCT_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR668/AOI04/DEL_PRODUCT/EMSR668_AOI04_DEL_PRODUCT_observedEventA_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR668/AOI04/DEL_PRODUCT/EMSR668_AOI04_DEL_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "a474d5d5-a740-4b75-a112-5023b9fa623f",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2023-05-23T23:25:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    }
+   ],
+   "blpPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR668/AOI04/EMSR668_AOI04_BLP.zip"
+  },
+  {
+   "name": "Alta",
+   "extent": "POLYGON ((23.243715 69.881728, 23.218209 69.868476, 23.188389 69.873871, 23.173925 69.876591, 23.20522 69.893492, 23.231167 69.898856, 23.251528 69.906043, 23.259274 69.921369, 23.251453 69.926253, 23.242224 69.933986, 23.240766 69.939959, 23.263169 69.952217, 23.285349 69.967024, 23.316558 69.973368, 23.342938 69.976744, 23.372969 69.987249, 23.406461 69.981275, 23.430208 69.976411, 23.42088 69.958248, 23.418612 69.94602, 23.434339 69.935925, 23.482889 69.937164, 23.505777 69.932772, 23.524124 69.927214, 23.538335 69.923941, 23.529393 69.919554, 23.512878 69.914592, 23.475189 69.91131, 23.459378 69.917621, 23.443722 69.922965, 23.417536 69.927089, 23.405341 69.93035, 23.390862 69.936589, 23.38711 69.940069, 23.391037 69.944619, 23.38829 69.951974, 23.366405 69.953731, 23.349832 69.94997, 23.337383 69.946397, 23.325187 69.936831, 23.304241 69.933225, 23.304569 69.929226, 23.320324 69.923283, 23.308687 69.90948, 23.292652 69.898564, 23.282931 69.883905, 23.250535 69.883513, 23.243715 69.881728))",
+   "number": 5,
+   "activationCode": "EMSR668",
+   "products": [
+    {
+     "id": 122,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "f21b5eaf-b663-467a-827f-73814b55b0f3",
+       "new": true,
+       "sensorType": "sar",
+       "sensorName": "RADARSAT-2",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2023-05-24T15:47:00",
+       "fileName": "EMSR668_AOI05_DEL_PRODUCT_RADARSAT2_20230524_1547_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Unclassified": {
+        "unit": "",
+        "total": 852,
+        "affected": 1
+       },
+       "Communication buildings, stations, terminals and associated buildings": {
+        "unit": "",
+        "total": 1629,
+        "affected": 1
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 718.7,
+        "affected": 61.7
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 2026.0,
+        "affected": 11.7
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 518.1,
+        "affected": 0.1
+       },
+       "Coastal wetlands ": {
+        "unit": "ha",
+        "total": 303.8,
+        "affected": 190.0
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 1510.2,
+        "affected": 10.2
+       }
+      },
+      "Facilities": {
+       "Local pipelines and cables": {
+        "unit": "km",
+        "total": 32.3,
+        "affected": 0.3
+       },
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 16.6,
+        "affected": 0.3
+       }
+      },
+      "Flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": 273.7
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 117.6,
+        "affected": 1.8
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 159.8,
+        "affected": 0.1
+       },
+       "No Driveway": {
+        "unit": "km",
+        "total": 89.1,
+        "affected": 1.5
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 23.1,
+        "affected": 0.1
+       },
+       "Airfield runways": {
+        "unit": "ha",
+        "total": 55.3,
+        "affected": 0.2
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 9900,
+        "affected": 20
+       }
+      }
+     },
+     "mapsCount": 2,
+     "activationCode": "EMSR668",
+     "aoiName": "Alta",
+     "aoiNumber": 5,
+     "extent": "POLYGON ((23.243715 69.881728, 23.250535 69.883513, 23.282931 69.883905, 23.292652 69.898564, 23.308687 69.90948, 23.320324 69.923283, 23.304569 69.929226, 23.304241 69.933225, 23.325187 69.936831, 23.337383 69.946397, 23.349832 69.94997, 23.366405 69.953731, 23.38829 69.951974, 23.391037 69.944619, 23.38711 69.940069, 23.390862 69.936589, 23.405341 69.93035, 23.417536 69.927089, 23.443722 69.922965, 23.459378 69.917621, 23.475189 69.91131, 23.512878 69.914592, 23.529393 69.919554, 23.538335 69.923941, 23.524124 69.927214, 23.505777 69.932772, 23.482889 69.937164, 23.434339 69.935925, 23.418612 69.94602, 23.42088 69.958248, 23.430208 69.976411, 23.406461 69.981275, 23.372969 69.987249, 23.342938 69.976744, 23.316558 69.973368, 23.285349 69.967024, 23.263169 69.952217, 23.240766 69.939959, 23.242224 69.933986, 23.251453 69.926253, 23.259274 69.921369, 23.251528 69.906043, 23.231167 69.898856, 23.20522 69.893492, 23.173925 69.876591, 23.188389 69.873871, 23.218209 69.868476, 23.243715 69.881728))",
+     "expectedDelivery": "2023-05-25T00:20:00",
+     "layers": [
+      {
+       "name": "EMSR668/AOI05/DEL_PRODUCT/EMSR668_AOI05_DEL_PRODUCT_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR668/AOI05/DEL_PRODUCT/EMSR668_AOI05_DEL_PRODUCT_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR668/AOI05/DEL_PRODUCT/EMSR668_AOI05_DEL_PRODUCT_observedEventA_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR668/AOI05/DEL_PRODUCT/EMSR668_AOI05_DEL_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "a68dcfc4-e0bb-431f-be6b-e33afdfe4266",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2023-05-25T03:29:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    }
+   ],
+   "blpPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR668/AOI05/EMSR668_AOI05_BLP.zip"
+  },
+  {
+   "name": "Lakselv",
+   "extent": "POLYGON ((24.905835 70.064769, 24.905994 70.065393, 24.905928 70.077308, 24.907916 70.080787, 24.913621 70.083941, 24.913621820566544 70.08394145326533, 24.913763 70.084181, 24.961756 70.08283, 24.973116 70.0822, 24.977927 70.078552, 24.984535 70.076442, 24.991658 70.074766, 24.995785 70.069495, 25.004847 70.053599, 25.007353 70.034827, 24.967637282113813 70.02297208420936, 24.965161 70.016788, 24.955372 69.995459, 24.973159 69.980278, 24.978791 69.968821, 24.966987 69.957323, 24.920961 69.959345, 24.923572 69.966014, 24.932194 69.972655, 24.933147 69.976603, 24.930985 69.978226, 24.922994 69.98026, 24.910324 69.987445, 24.91111 69.995012, 24.911997 70.000556, 24.908008 70.007684, 24.908057 70.015842, 24.909584 70.026439, 24.907036 70.036419, 24.907601 70.04129, 24.907635 70.046025, 24.906577 70.053187, 24.906367 70.057595, 24.905835 70.064769))",
+   "number": 6,
+   "activationCode": "EMSR668",
+   "products": [
+    {
+     "id": 123,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "957dcf38-61e6-4254-a088-736be91c0dcc",
+       "new": true,
+       "sensorType": "sar",
+       "sensorName": "COSMO-SkyMed",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2023-05-23T16:13:00",
+       "fileName": "EMSR668_AOI06_DEL_PRODUCT_CSK_20230523_1613_ORTHO.tif"
+      }
+     ],
+     "stats": null,
+     "mapsCount": 0,
+     "activationCode": "EMSR668",
+     "aoiName": "Lakselv",
+     "aoiNumber": 6,
+     "extent": "POLYGON ((24.905835 70.064769, 24.906367 70.057595, 24.906577 70.053187, 24.907635 70.046025, 24.907601 70.04129, 24.907036 70.036419, 24.909584 70.026439, 24.908057 70.015842, 24.908008 70.007684, 24.911997 70.000556, 24.91111 69.995012, 24.910324 69.987445, 24.922994 69.98026, 24.930985 69.978226, 24.933147 69.976603, 24.932194 69.972655, 24.923572 69.966014, 24.920961 69.959345, 24.966987 69.957323, 24.978791 69.968821, 24.973159 69.980278, 24.955372 69.995459, 24.965161 70.016788, 24.967637 70.022972, 25.007353 70.034827, 25.004847 70.053599, 24.995785 70.069495, 24.991658 70.074766, 24.984535 70.076442, 24.977927 70.078552, 24.973116 70.0822, 24.961756 70.08283, 24.914041 70.084173, 24.913621 70.083941, 24.907916 70.080787, 24.905928 70.077308, 24.905994 70.065393, 24.905835 70.064769))",
+     "expectedDelivery": null,
+     "layers": [],
+     "downloadPath": "",
+     "version": {
+      "uuid": "9880778e-8e26-4156-9136-2014badb4cc1",
+      "number": 1,
+      "reason": "Not produced because of remote sensing limitations.",
+      "deliveryTime": "2024-09-30T00:00:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     }
+    }
+   ],
+   "blpPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR668/AOI06/EMSR668_AOI06_BLP.zip"
+  },
+  {
+   "name": "Bevkop",
+   "extent": "POLYGON ((24.934944 70.188141, 24.947398 70.181156, 24.924314 70.176445, 24.909399 70.173102, 24.887586 70.172445, 24.880267 70.172104, 24.875682 70.171186, 24.870676 70.170128, 24.860868 70.1686, 24.851454 70.16749, 24.846467 70.166949, 24.843088 70.167464, 24.840625 70.168369, 24.838938 70.17067, 24.836977 70.171223, 24.824447 70.172732, 24.812763 70.17321, 24.786124 70.157356, 24.781745 70.155204, 24.791998 70.149303, 24.793433 70.148169, 24.807842 70.144637, 24.808184 70.14248, 24.807046 70.137552, 24.804049 70.13602, 24.789466 70.1363, 24.781225 70.135012, 24.763453 70.132793, 24.750557 70.132399, 24.745899 70.135302, 24.750339 70.140638, 24.753092 70.147222, 24.750832 70.151378, 24.758405 70.1572, 24.761693 70.161835, 24.771504 70.164712, 24.777232 70.166591, 24.781159 70.170537, 24.789239 70.17358, 24.792728 70.175111, 24.795518 70.176321, 24.800451 70.177214, 24.809228 70.177949, 24.816142 70.177822, 24.821559 70.175915, 24.839651 70.176786, 24.850531 70.176471, 24.860318 70.177704, 24.87602 70.17976, 24.892253 70.17881, 24.896736 70.180768, 24.903459 70.184426, 24.909962 70.186752, 24.923359 70.186652, 24.934944 70.188141))",
+   "number": 7,
+   "activationCode": "EMSR668",
+   "products": [
+    {
+     "id": 124,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "3d2fc1cc-e8e0-462c-b40b-d3d0edc2d706",
+       "new": true,
+       "sensorType": "sar",
+       "sensorName": "Sentinel-1",
+       "resolutionClass": "HR+",
+       "acquisitionTime": "2023-05-23T15:35:00",
+       "fileName": "EMSR668_AOI07_DEL_PRODUCT_SENTINEL1_20230523_1535_ORTHO.tif"
+      }
+     ],
+     "stats": null,
+     "mapsCount": 0,
+     "activationCode": "EMSR668",
+     "aoiName": "Bevkop",
+     "aoiNumber": 7,
+     "extent": "POLYGON ((24.923359 70.186652, 24.909962 70.186752, 24.903459 70.184426, 24.896736 70.180768, 24.892253 70.17881, 24.87602 70.17976, 24.860318 70.177704, 24.850531 70.176471, 24.839651 70.176786, 24.821559 70.175915, 24.816142 70.177822, 24.809228 70.177949, 24.800451 70.177214, 24.795518 70.176321, 24.792728 70.175111, 24.789239 70.17358, 24.781159 70.170537, 24.777232 70.166591, 24.771504 70.164712, 24.761693 70.161835, 24.758405 70.1572, 24.750832 70.151378, 24.753092 70.147222, 24.750339 70.140638, 24.745899 70.135302, 24.750557 70.132399, 24.763453 70.132793, 24.781225 70.135012, 24.789466 70.1363, 24.804049 70.13602, 24.807046 70.137552, 24.808184 70.14248, 24.807842 70.144637, 24.793433 70.148169, 24.791998 70.149303, 24.781745 70.155204, 24.786124 70.157356, 24.812763 70.17321, 24.824447 70.172732, 24.836977 70.171223, 24.838938 70.17067, 24.840625 70.168369, 24.843088 70.167464, 24.846467 70.166949, 24.851454 70.16749, 24.860868 70.1686, 24.870676 70.170128, 24.875682 70.171186, 24.880267 70.172104, 24.887586 70.172445, 24.909399 70.173102, 24.924314 70.176445, 24.947398 70.181156, 24.934944 70.188141, 24.923359 70.186652))",
+     "expectedDelivery": null,
+     "layers": [],
+     "downloadPath": "",
+     "version": {
+      "uuid": "b6ee7448-21bc-444a-bae3-37189b4847ae",
+      "number": 1,
+      "reason": "Not produced because of remote sensing limitations.",
+      "deliveryTime": "2023-07-15T00:00:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     }
+    },
+    {
+     "id": 125,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": false,
+     "images": [],
+     "stats": null,
+     "mapsCount": 0,
+     "activationCode": "EMSR668",
+     "aoiName": "Bevkop",
+     "aoiNumber": 7,
+     "extent": "POLYGON ((24.923359 70.186652, 24.909962 70.186752, 24.903459 70.184426, 24.896736 70.180768, 24.892253 70.17881, 24.87602 70.17976, 24.860318 70.177704, 24.850531 70.176471, 24.839651 70.176786, 24.821559 70.175915, 24.816142 70.177822, 24.809228 70.177949, 24.800451 70.177214, 24.795518 70.176321, 24.792728 70.175111, 24.789239 70.17358, 24.781159 70.170537, 24.777232 70.166591, 24.771504 70.164712, 24.761693 70.161835, 24.758405 70.1572, 24.750832 70.151378, 24.753092 70.147222, 24.750339 70.140638, 24.745899 70.135302, 24.750557 70.132399, 24.763453 70.132793, 24.781225 70.135012, 24.789466 70.1363, 24.804049 70.13602, 24.807046 70.137552, 24.808184 70.14248, 24.807842 70.144637, 24.793433 70.148169, 24.791998 70.149303, 24.781745 70.155204, 24.786124 70.157356, 24.812763 70.17321, 24.824447 70.172732, 24.836977 70.171223, 24.838938 70.17067, 24.840625 70.168369, 24.843088 70.167464, 24.846467 70.166949, 24.851454 70.16749, 24.860868 70.1686, 24.870676 70.170128, 24.875682 70.171186, 24.880267 70.172104, 24.887586 70.172445, 24.909399 70.173102, 24.924314 70.176445, 24.947398 70.181156, 24.934944 70.188141, 24.923359 70.186652))",
+     "expectedDelivery": null,
+     "layers": [],
+     "downloadPath": "",
+     "version": {
+      "uuid": "7d9c624e-bf61-4360-8430-09bd69c47523",
+      "number": 1,
+      "reason": "The product was cancelled by the Authorised User.",
+      "deliveryTime": "2023-07-31T00:00:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     }
+    }
+   ],
+   "blpPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR668/AOI07/EMSR668_AOI07_BLP.zip"
+  }
+ ],
+ "centroid": "POINT (10.204582 59.747229)",
+ "infobulletins": [],
+ "stats": null,
+ "charterNumber": null,
+ "charterUrl": null,
+ "extent": "POLYGON ((9.555171 59.725437, 9.555171 70.188141, 25.007353 70.188141, 25.007353 59.725437, 9.555171 59.725437))",
+ "aws_bucket": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com",
+ "productsPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR668/EMSR668_products.zip",
+ "relatedevents": []
+}

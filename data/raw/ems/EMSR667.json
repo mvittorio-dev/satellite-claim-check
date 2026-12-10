@@ -1,0 +1,278 @@
+{
+ "code": "EMSR667",
+ "name": "Wildfire in Caceres, Spain",
+ "reason": "On the 17 May 2023 at 21:44, an wildfire is reported to have affected the provinces of Caceres, Spain. The fire that started in the municipality of Pinofranqueado has already burned about 8000 ha and several populations have been evacuated preventively, affecting about 700 people and about 200 have been sheltered. Roads are closed and extraordinary means of extinction are acting. Copernicus EMS Rapid Mapping is requested to provide wildfire extent and damage assessment emergency mapping.",
+ "category": "Wildfire",
+ "subCategory": "Forest fire",
+ "sensitive": false,
+ "reportLink": null,
+ "activator": "Spain|Centro de Coordinacion Operativa (CECOP) de la Direccion General de Proteccion Civil y Emergencias",
+ "eventTime": "2023-05-17T21:44:00",
+ "activationTime": "2023-05-19T14:02:00",
+ "closed": true,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  {
+   "name": "Spain"
+  }
+ ],
+ "aois": [
+  {
+   "name": "Pinofranqueado",
+   "extent": "POLYGON ((-6.695469 40.157732, -6.65835 40.395679, -6.586242 40.395306, -6.298546 40.40016, -6.282373 40.163623, -6.615898 40.158099, -6.695469 40.157732))",
+   "number": 1,
+   "activationCode": "EMSR667",
+   "products": [
+    {
+     "id": 108,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": false,
+     "images": [],
+     "stats": null,
+     "mapsCount": 1,
+     "activationCode": "EMSR667",
+     "aoiName": "Pinofranqueado",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((-6.586242 40.395306, -6.298546 40.40016, -6.282373 40.163623, -6.615898 40.158099, -6.695469 40.157732, -6.65835 40.395679, -6.586242 40.395306))",
+     "expectedDelivery": null,
+     "layers": [],
+     "downloadPath": "",
+     "version": {
+      "uuid": "51fff1b8-8c3a-4609-8ecf-a7f28a96db84",
+      "number": 1,
+      "reason": "The fire was not active and a Grading product was delivered.",
+      "deliveryTime": "2023-06-08T00:00:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     }
+    },
+    {
+     "id": 130,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "3c710c7f-65cc-42a5-9ca7-06edff544531",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "SPOT-6-7",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2023-06-05T10:44:00",
+       "fileName": "EMSR667_AOI01_GRA_PRODUCT_SPOT6_20230605_1044_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "ha": {
+        "total": 108.5,
+        "affected": 0.2
+       }
+      },
+      "Land use": {
+       "ha": {
+        "total": 58555.9,
+        "affected": 10355.5
+       }
+      },
+      "Burnt area": {
+       "ha": {
+        "total": 10807.3
+       }
+      },
+      "Facilities": {
+       "km": {
+        "total": 43.5,
+        "affected": 7.1
+       }
+      },
+      "Estimated population": {
+       "": {
+        "total": 3800,
+        "affected": 250
+       }
+      }
+     },
+     "mapsCount": 2,
+     "activationCode": "EMSR667",
+     "aoiName": "Pinofranqueado",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((-6.551693 40.159163, -6.552802 40.39587, -6.298546 40.40016, -6.282373 40.163623, -6.551693 40.159163))",
+     "expectedDelivery": "2023-06-06T00:44:00",
+     "layers": [
+      {
+       "name": "EMSR667/AOI01/GRA_PRODUCT/EMSR667_AOI01_GRA_PRODUCT_SPOT6_20230605_1044_ORTHO.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR667/AOI01/GRA_PRODUCT/EMSR667_AOI01_GRA_PRODUCT_builtUpA_v2_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR667/AOI01/GRA_PRODUCT/EMSR667_AOI01_GRA_PRODUCT_builtUpA_v2.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR667/AOI01/GRA_PRODUCT/EMSR667_AOI01_GRA_PRODUCT_builtUpA_v2.json"
+      },
+      {
+       "name": "EMSR667/AOI01/GRA_PRODUCT/EMSR667_AOI01_GRA_PRODUCT_facilitiesL_v2_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR667/AOI01/GRA_PRODUCT/EMSR667_AOI01_GRA_PRODUCT_facilitiesL_v2.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR667/AOI01/GRA_PRODUCT/EMSR667_AOI01_GRA_PRODUCT_facilitiesL_v2.json"
+      },
+      {
+       "name": "EMSR667/AOI01/GRA_PRODUCT/EMSR667_AOI01_GRA_PRODUCT_naturalLandUseA_v2_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR667/AOI01/GRA_PRODUCT/EMSR667_AOI01_GRA_PRODUCT_naturalLandUseA_v2.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR667/AOI01/GRA_PRODUCT/EMSR667_AOI01_GRA_PRODUCT_naturalLandUseA_v2.json"
+      },
+      {
+       "name": "EMSR667/AOI01/GRA_PRODUCT/EMSR667_AOI01_GRA_PRODUCT_observedEventA_v3_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR667/AOI01/GRA_PRODUCT/EMSR667_AOI01_GRA_PRODUCT_observedEventA_v3.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR667/AOI01/GRA_PRODUCT/EMSR667_AOI01_GRA_PRODUCT_observedEventA_v3.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR667/AOI01/GRA_PRODUCT/EMSR667_AOI01_GRA_PRODUCT_v3.zip",
+     "version": {
+      "uuid": "04f9f511-a148-4d68-990f-cbc5129151f6",
+      "number": 3,
+      "reason": "The version 2 was necessary to improve the symbology of the Not Analysed area for the Land Use and Land Cover due to the cloud coverage and to provide the whole extent of the observed event.",
+      "deliveryTime": "2023-06-08T00:16:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 107,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "9188f3b6-9d67-4a8d-af19-4fa1a1522989",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Sentinel-2",
+       "resolutionClass": "HR+",
+       "acquisitionTime": "2023-05-19T11:21:00",
+       "fileName": "EMSR667_AOI01_DEL_PRODUCT_SENTINEL2B_20230519_1121_ORTHO.zip"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 186.5,
+        "affected": 0.2
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 9598.2
+       }
+      },
+      "Facilities": {
+       "Local pipelines and cables": {
+        "unit": "km",
+        "total": 27.5,
+        "affected": 1.6
+       },
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 36.9,
+        "affected": 6.6
+       }
+      },
+      "Fire Fronts": {
+       "None": {
+        "unit": "km",
+        "total": 42.3
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 1500.0,
+        "affected": 176.2
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 275.4,
+        "affected": 3.5
+       },
+       "Primary Road": {
+        "unit": "km",
+        "total": 50.8,
+        "affected": 8.7
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 65.0,
+        "affected": 0.5
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 5800,
+        "affected": 200
+       }
+      }
+     },
+     "mapsCount": 2,
+     "activationCode": "EMSR667",
+     "aoiName": "Pinofranqueado",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((-6.586242 40.395306, -6.298546 40.40016, -6.282373 40.163623, -6.615898 40.158099, -6.695469 40.157732, -6.65835 40.395679, -6.586242 40.395306))",
+     "expectedDelivery": "2023-05-19T23:45:00",
+     "layers": [
+      {
+       "name": "EMSR667/AOI01/DEL_PRODUCT/EMSR667_AOI01_DEL_PRODUCT_SENTINEL2B_20230519_1121_ORTHO.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR667/AOI01/DEL_PRODUCT/EMSR667_AOI01_DEL_PRODUCT_observedEventA_v2_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR667/AOI01/DEL_PRODUCT/EMSR667_AOI01_DEL_PRODUCT_observedEventA_v2.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR667/AOI01/DEL_PRODUCT/EMSR667_AOI01_DEL_PRODUCT_observedEventA_v2.json"
+      },
+      {
+       "name": "EMSR667/AOI01/DEL_PRODUCT/EMSR667_AOI01_DEL_PRODUCT_observedEventL_v2_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR667/AOI01/DEL_PRODUCT/EMSR667_AOI01_DEL_PRODUCT_observedEventL_v2.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR667/AOI01/DEL_PRODUCT/EMSR667_AOI01_DEL_PRODUCT_observedEventL_v2.json"
+      },
+      {
+       "name": "EMSR667/AOI01/DEL_PRODUCT/EMSR667_AOI01_DEL_PRODUCT_observedEventP_v2_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR667/AOI01/DEL_PRODUCT/EMSR667_AOI01_DEL_PRODUCT_observedEventP_v2.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR667/AOI01/DEL_PRODUCT/EMSR667_AOI01_DEL_PRODUCT_observedEventP_v2.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR667/AOI01/DEL_PRODUCT/EMSR667_AOI01_DEL_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "3dd18cf9-223b-48e1-8d89-77255d10bd80",
+      "number": 2,
+      "reason": "The Version 2 was mostly linked to the need to improve our symbology files (LYR/SLD) for visualisation purposes.",
+      "deliveryTime": "2023-05-20T16:29:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    }
+   ],
+   "blpPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR667/AOI01/EMSR667_AOI01_BLP.zip"
+  }
+ ],
+ "centroid": "POINT (-6.469831 40.297563)",
+ "infobulletins": [],
+ "stats": null,
+ "charterNumber": null,
+ "charterUrl": null,
+ "extent": "POLYGON ((-6.695469 40.157732, -6.695469 40.40016, -6.282373 40.40016, -6.282373 40.157732, -6.695469 40.157732))",
+ "aws_bucket": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com",
+ "productsPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR667/EMSR667_products.zip",
+ "relatedevents": []
+}

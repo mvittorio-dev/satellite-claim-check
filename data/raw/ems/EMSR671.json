@@ -1,0 +1,477 @@
+{
+ "code": "EMSR671",
+ "name": "Wildfire in La Palma, Spain",
+ "reason": "On the 15 July 2023 at 01:00 UTC, a wildfire is reported to have affected wildland, urban boundaries and La Caldera Taburiente National Park in the East of La Palma, Spain.\r\nMore than 500 people have been evacuated. Weather conditions may lead to a dangerous wildfire behaviour in the coming days and hours. Copernicus EMS Rapid Mapping is requested to provide an initial rough estimation, fire extent monitoring and damage assessment emergency mapping",
+ "category": "Wildfire",
+ "subCategory": "Forest fire",
+ "sensitive": false,
+ "reportLink": "https://storymaps.arcgis.com/stories/c2ea6fd2659d4f029797cf10722ca10c",
+ "activator": "Spain|Centro de Coordinacion Operativa (CECOP) de la Direccion General de Proteccion Civil y Emergencias",
+ "eventTime": "2023-07-15T01:00:00",
+ "activationTime": "2023-07-15T16:41:00",
+ "closed": true,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  {
+   "name": "Spain"
+  }
+ ],
+ "aois": [
+  {
+   "name": "Puntagorda",
+   "extent": "POLYGON ((-17.871208 28.784396, -17.864241 28.644463, -17.941271 28.642189, -17.94645184572428 28.6420370020334, -17.998808 28.640492, -17.99759093784712 28.74385234514746, -17.997590937847075 28.743852345151527, -17.997571 28.745567, -17.997498 28.751765, -17.99713 28.782998, -17.871208 28.784396))",
+   "number": 1,
+   "activationCode": "EMSR671",
+   "products": [
+    {
+     "id": 137,
+     "type": "FEP",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "a19f3594-17b7-47c7-91dd-f11f0346d30c",
+       "new": false,
+       "sensorType": "optical",
+       "sensorName": "Sentinel-3",
+       "resolutionClass": "HR+",
+       "acquisitionTime": "2023-07-15T11:50:00",
+       "fileName": "EMSR671_AOI01_FEP_PRODUCT_SENTINEL3_20230715_1150_ORTHO.tif"
+      }
+     ],
+     "stats": null,
+     "mapsCount": 1,
+     "activationCode": "EMSR671",
+     "aoiName": "Puntagorda",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((-17.941271 28.642189, -17.946486 28.642036, -17.948315 28.648165, -17.958313 28.658675, -17.965106 28.666493, -17.966644 28.674184, -17.968567 28.677773, -17.968823 28.685719, -17.974335 28.69764, -17.977539 28.707381, -17.981641 28.714815, -17.98382 28.725453, -17.985101 28.727504, -17.991254 28.732631, -17.993176 28.737374, -17.997609 28.742299, -17.997571 28.745567, -17.99713 28.782998, -17.871208 28.784396, -17.864241 28.644463, -17.941271 28.642189))",
+     "expectedDelivery": "2023-07-15T20:10:00",
+     "layers": [
+      {
+       "name": "EMSR671/AOI01/FEP_PRODUCT/EMSR671_AOI01_FEP_PRODUCT_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR671/AOI01/FEP_PRODUCT/EMSR671_AOI01_FEP_PRODUCT_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR671/AOI01/FEP_PRODUCT/EMSR671_AOI01_FEP_PRODUCT_observedEventA_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR671/AOI01/FEP_PRODUCT/EMSR671_AOI01_FEP_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "3d7bd037-61ec-4b6a-85c2-bb907a7cc6e8",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2023-07-15T21:46:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 144,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 2,
+     "feasible": false,
+     "images": [],
+     "stats": null,
+     "mapsCount": 1,
+     "activationCode": "EMSR671",
+     "aoiName": "Puntagorda",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((-17.941271 28.642189, -17.946486 28.642036, -17.948315 28.648165, -17.958313 28.658675, -17.965106 28.666493, -17.966644 28.674184, -17.968567 28.677773, -17.968823 28.685719, -17.974335 28.69764, -17.977539 28.707381, -17.981641 28.714815, -17.98382 28.725453, -17.985101 28.727504, -17.991254 28.732631, -17.993176 28.737374, -17.997609 28.742299, -17.997571 28.745567, -17.99713 28.782998, -17.871208 28.784396, -17.864241 28.644463, -17.941271 28.642189))",
+     "expectedDelivery": null,
+     "layers": [
+      {
+       "name": "EMSR671/AOI01/DEL_MONIT02/EMSR671_AOI01_DEL_MONIT02_PLEIADES_20230719_1213_ORTHO.tif",
+       "format": "cog"
+      }
+     ],
+     "downloadPath": "",
+     "version": {
+      "uuid": "f571a7e4-e317-48a6-b625-afaebbf20602",
+      "number": 1,
+      "reason": "Product cancelled (because the fire was no longer active) and replaced with a Grading product to provide damage assessment",
+      "deliveryTime": "2023-07-20T10:00:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     }
+    },
+    {
+     "id": 136,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "e358fc4c-3297-4c32-90da-e67f40e84700",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Pleiades",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2023-07-16T11:46:00",
+       "fileName": "EMSR671_AOI01_DEL_PRODUCT_PLEIADES_20230716_1146_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 220.2,
+        "affected": 1.2
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 6189.5,
+        "affected": 1280.0
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 75.4,
+        "affected": 13.5
+       },
+       "Permanent crops ": {
+        "unit": "ha",
+        "total": 1902.5,
+        "affected": 254.7
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 1689.4,
+        "affected": 54.5
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 5148.1,
+        "affected": 216.9
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 1298.5,
+        "affected": 297.6
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 2117.1
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 355.3,
+        "affected": 50.3
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 331.5,
+        "affected": 13.4
+       },
+       "Primary Road": {
+        "unit": "km",
+        "total": 67.1,
+        "affected": 3.3
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 18000,
+        "affected": 350
+       }
+      }
+     },
+     "mapsCount": 1,
+     "activationCode": "EMSR671",
+     "aoiName": "Puntagorda",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((-17.941271 28.642189, -17.946486 28.642036, -17.948315 28.648165, -17.958313 28.658675, -17.965106 28.666493, -17.966644 28.674184, -17.968567 28.677773, -17.968823 28.685719, -17.974335 28.69764, -17.977539 28.707381, -17.981641 28.714815, -17.98382 28.725453, -17.985101 28.727504, -17.991254 28.732631, -17.993176 28.737374, -17.997609 28.742299, -17.997571 28.745567, -17.99713 28.782998, -17.871208 28.784396, -17.864241 28.644463, -17.941271 28.642189))",
+     "expectedDelivery": "2023-07-16T21:10:00",
+     "layers": [
+      {
+       "name": "EMSR671/AOI01/DEL_PRODUCT/EMSR671_AOI01_DEL_PLEIADES_20230716_1146_ORTHO.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR671/AOI01/DEL_PRODUCT/EMSR671_AOI01_DEL_PRODUCT_PLEIADES_20230716_1146_ORTHO.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR671/AOI01/DEL_PRODUCT/EMSR671_AOI01_DEL_PRODUCT_observedEventA_v2_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR671/AOI01/DEL_PRODUCT/EMSR671_AOI01_DEL_PRODUCT_observedEventA_v2.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR671/AOI01/DEL_PRODUCT/EMSR671_AOI01_DEL_PRODUCT_observedEventA_v2.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR671/AOI01/DEL_PRODUCT/EMSR671_AOI01_DEL_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "20c739b1-5a04-4d3d-b21b-cfdd6a2dc17c",
+      "number": 2,
+      "reason": "The omission/commission error in the fire extent has been corrected",
+      "deliveryTime": "2023-07-19T22:12:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 138,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "1d0a8d56-02cd-4d40-aee7-300ba5391a1d",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Pleiades",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2023-07-18T12:21:00",
+       "fileName": "EMSR671_AOI01_DEL_MONIT01_PLEIADES_20230718_1221_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 220.2,
+        "affected": 1.2
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 6189.5,
+        "affected": 1294.1
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 75.4,
+        "affected": 13.5
+       },
+       "Permanent crops ": {
+        "unit": "ha",
+        "total": 1902.5,
+        "affected": 254.7
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 1689.4,
+        "affected": 54.5
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 5148.1,
+        "affected": 233.1
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 1298.5,
+        "affected": 297.6
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 2147.4
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": 1
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 355.3,
+        "affected": 50.3
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 331.5,
+        "affected": 13.4
+       },
+       "Primary Road": {
+        "unit": "km",
+        "total": 67.1,
+        "affected": 3.3
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 18000,
+        "affected": 350
+       }
+      }
+     },
+     "mapsCount": 1,
+     "activationCode": "EMSR671",
+     "aoiName": "Puntagorda",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((-17.965265 28.668337, -17.96518 28.669076, -17.96477 28.669295, -17.964378 28.67585, -17.965268 28.677835, -17.966511 28.678944, -17.967936 28.680726, -17.968458 28.682004, -17.966483 28.682575, -17.966602 28.683432, -17.967554 28.684098, -17.968999 28.68837, -17.969534 28.689649, -17.970635 28.690482, -17.970754 28.693516, -17.971289 28.695151, -17.971943 28.696073, -17.9723 28.699137, -17.973252 28.701041, -17.974123 28.702423, -17.974853 28.702746, -17.975549 28.704236, -17.975044 28.706348, -17.974479 28.706973, -17.97546 28.710453, -17.976587 28.711228, -17.978343 28.712993, -17.978799 28.714172, -17.979737 28.714184, -17.980423 28.715044, -17.980114 28.71637, -17.98132 28.717591, -17.981587 28.719167, -17.980546 28.721844, -17.982033 28.724283, -17.982092 28.725304, -17.98298 28.7265, -17.98334 28.727769, -17.984037 28.728399, -17.984399 28.729302, -17.985849 28.729987, -17.986777 28.730796, -17.986444 28.731795, -17.989054 28.732464, -17.989918 28.732794, -17.990751 28.735007, -17.990489 28.735697, -17.991875 28.73699, -17.992392 28.73722, -17.992178 28.73822, -17.992012 28.739409, -17.993458 28.740095, -17.994248 28.741204, -17.994054 28.741991, -17.994791 28.743288, -17.995372 28.74368, -17.996447 28.744716, -17.997573 28.74533, -17.997571 28.745567, -17.99713 28.782998, -17.871208 28.784396, -17.864241 28.644463, -17.941271 28.642189, -17.943018 28.642138, -17.946486 28.642036, -17.946059 28.64387, -17.9461 28.647847, -17.946994 28.649236, -17.947603 28.650378, -17.948225 28.650696, -17.948484 28.650361, -17.948698 28.65022, -17.949432 28.650194, -17.949968 28.651785, -17.950458 28.652008, -17.951316 28.652717, -17.95228 28.653818, -17.953348 28.654725, -17.954541 28.656274, -17.95568 28.656858, -17.956834 28.657498, -17.95708 28.65814, -17.959363 28.664473, -17.960873 28.665239, -17.962246 28.666506, -17.962907 28.666375, -17.964161 28.667294, -17.965265 28.668337))",
+     "expectedDelivery": "2023-07-18T22:28:00",
+     "layers": [
+      {
+       "name": "EMSR671/AOI01/DEL_MONIT01/EMSR671_AOI01_DEL_MONIT01_PLEIADES_20230718_1221_ORTHO.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR671/AOI01/DEL_MONIT01/EMSR671_AOI01_DEL_MONIT01_observedEventA_v2_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR671/AOI01/DEL_MONIT01/EMSR671_AOI01_DEL_MONIT01_observedEventA_v2.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR671/AOI01/DEL_MONIT01/EMSR671_AOI01_DEL_MONIT01_observedEventA_v2.json"
+      },
+      {
+       "name": "EMSR671/AOI01/DEL_MONIT01/EMSR671_AOI01_DEL_MONIT01_observedEventP_v2_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR671/AOI01/DEL_MONIT01/EMSR671_AOI01_DEL_MONIT01_observedEventP_v2.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR671/AOI01/DEL_MONIT01/EMSR671_AOI01_DEL_MONIT01_observedEventP_v2.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR671/AOI01/DEL_MONIT01/EMSR671_AOI01_DEL_MONIT01_v2.zip",
+     "version": {
+      "uuid": "8e4b9a2e-598c-4c81-84d4-7634a9dd9497",
+      "number": 2,
+      "reason": "",
+      "deliveryTime": "2023-07-19T22:15:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 152,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "9fe5731a-b4f2-4b39-b977-2f717fb98fbe",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Pleiades",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2023-07-19T12:13:00",
+       "fileName": "EMSR671_AOI01_GRA_PRODUCT_PLEIADES_20230719_1213_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "hab",
+        "total": 220.2,
+        "affected": 48.2
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 6189.5,
+        "affected": 1382.4
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 75.4,
+        "affected": 13.5
+       },
+       "Permanent crops ": {
+        "unit": "ha",
+        "total": 1902.5,
+        "affected": 256.2
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 1689.4,
+        "affected": 55.2
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 5148.1,
+        "affected": 233.1
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 1298.5,
+        "affected": 299.9
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 2240.2
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 18000,
+        "affected": 350
+       }
+      }
+     },
+     "mapsCount": 1,
+     "activationCode": "EMSR671",
+     "aoiName": "Puntagorda",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((-17.867586 28.711641, -17.871208 28.784396, -17.99713 28.782998, -17.997498 28.751765, -17.997571 28.745567, -17.997573 28.74533, -17.996447 28.744716, -17.995372 28.743679, -17.994791 28.743288, -17.994054 28.741991, -17.994248 28.741204, -17.993458 28.740095, -17.992012 28.739409, -17.992178 28.73822, -17.992392 28.73722, -17.991875 28.73699, -17.990489 28.735697, -17.990751 28.735007, -17.989918 28.732794, -17.989054 28.732464, -17.986444 28.731795, -17.986777 28.730796, -17.985849 28.729987, -17.984399 28.729302, -17.984037 28.728399, -17.98334 28.727769, -17.98298 28.7265, -17.982092 28.725304, -17.982033 28.724283, -17.980546 28.721844, -17.981587 28.719167, -17.98132 28.717591, -17.980114 28.716369, -17.980423 28.715044, -17.979737 28.714184, -17.978799 28.714172, -17.978343 28.712993, -17.976587 28.711228, -17.97546 28.710453, -17.974479 28.706973, -17.975044 28.706348, -17.975549 28.704236, -17.974853 28.702746, -17.974123 28.702423, -17.973252 28.701041, -17.9723 28.699137, -17.971943 28.696073, -17.867586 28.711641))",
+     "expectedDelivery": "2023-07-20T02:12:00",
+     "layers": [
+      {
+       "name": "EMSR671/AOI01/GRA_PRODUCT/EMSR671_AOI01_GRA_PRODUCT_PLEIADES_20230719_1213_ORTHO.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR671/AOI01/GRA_PRODUCT/EMSR671_AOI01_GRA_PRODUCT_builtUpA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR671/AOI01/GRA_PRODUCT/EMSR671_AOI01_GRA_PRODUCT_builtUpA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR671/AOI01/GRA_PRODUCT/EMSR671_AOI01_GRA_PRODUCT_builtUpA_v1.json"
+      },
+      {
+       "name": "EMSR671/AOI01/GRA_PRODUCT/EMSR671_AOI01_GRA_PRODUCT_facilitiesA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR671/AOI01/GRA_PRODUCT/EMSR671_AOI01_GRA_PRODUCT_facilitiesA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR671/AOI01/GRA_PRODUCT/EMSR671_AOI01_GRA_PRODUCT_facilitiesA_v1.json"
+      },
+      {
+       "name": "EMSR671/AOI01/GRA_PRODUCT/EMSR671_AOI01_GRA_PRODUCT_naturalLandUseA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR671/AOI01/GRA_PRODUCT/EMSR671_AOI01_GRA_PRODUCT_naturalLandUseA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR671/AOI01/GRA_PRODUCT/EMSR671_AOI01_GRA_PRODUCT_naturalLandUseA_v1.json"
+      },
+      {
+       "name": "EMSR671/AOI01/GRA_PRODUCT/EMSR671_AOI01_GRA_PRODUCT_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR671/AOI01/GRA_PRODUCT/EMSR671_AOI01_GRA_PRODUCT_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR671/AOI01/GRA_PRODUCT/EMSR671_AOI01_GRA_PRODUCT_observedEventA_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR671/AOI01/GRA_PRODUCT/EMSR671_AOI01_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "165d82d1-ed90-4c4a-a208-8fca3a1f5b31",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2023-07-20T07:48:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    }
+   ],
+   "blpPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR671/AOI01/EMSR671_AOI01_BLP.zip"
+  }
+ ],
+ "centroid": "POINT (-17.892609 28.718731)",
+ "infobulletins": [],
+ "stats": null,
+ "charterNumber": null,
+ "charterUrl": null,
+ "extent": "POLYGON ((-17.998808 28.640492, -17.998808 28.784396, -17.864241 28.784396, -17.864241 28.640492, -17.998808 28.640492))",
+ "aws_bucket": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com",
+ "productsPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR671/EMSR671_products.zip",
+ "relatedevents": []
+}

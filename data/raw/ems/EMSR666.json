@@ -1,0 +1,129 @@
+{
+ "code": "EMSR666",
+ "name": "Landslides in Slovenia",
+ "reason": "On the 17 May 2023, a heavy rainfall is reported to have affected Eastern Slovenia, triggering more than 1,100 landslides. Civil protection, firefighters and soldiers are continuing to tackle the consequences of floods and landslides in the east of Slovenia. Copernicus EMS Rapid Mapping is requested to provide damage assessment emergency mapping.",
+ "category": "Mass movement",
+ "subCategory": "Landslide",
+ "sensitive": false,
+ "reportLink": "https://storymaps.arcgis.com/stories/72e02d2dc2104b47a0ec6cc28b280481",
+ "activator": "Slovenia|Ministry of Defence - Administration for Civil Protection and Disaster Relief / Notification Centre of the Republic of Slovenia",
+ "eventTime": "2023-05-17T00:00:00",
+ "activationTime": "2023-05-19T12:25:00",
+ "closed": true,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  {
+   "name": "Slovenia"
+  }
+ ],
+ "aois": [
+  {
+   "name": "Lenart",
+   "extent": "POLYGON ((15.817144 46.619529, 15.848553 46.610963, 15.872348 46.646655, 15.933262 46.638089, 15.908991 46.616674, 15.946587 46.589548, 16.028916 46.595735, 16.046524 46.611915, 16.091258 46.567657, 16.069367 46.541007, 16.028916 46.541959, 16.010832 46.509598, 16.112197 46.50008, 16.117908 46.490562, 16.106487 46.453443, 16.055566 46.443925, 16.013688 46.489135, 15.968478 46.443449, 15.934214 46.454395, 15.923268 46.505315, 15.80953 46.496749, 15.803343 46.507219, 15.77241 46.549097, 15.757475 46.570562, 15.750192 46.535306, 15.693085 46.496402, 15.552459 46.505325, 15.525039 46.613321, 15.566977 46.649013, 15.594341 46.670428, 15.641336 46.681731, 15.670484 46.703741, 15.690709 46.696305, 15.74157 46.690654, 15.796893 46.704633, 15.805515 46.65416, 15.812385 46.64951, 15.817144 46.619529))",
+   "number": 1,
+   "activationCode": "EMSR666",
+   "products": [
+    {
+     "id": 113,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": false,
+     "images": [
+      {
+       "uuid": "1ef64790-0c31-4a4d-a5df-b5f416663844",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "SPOT-6-7",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2023-05-22T09:10:00",
+       "fileName": "EMSR666_AOI01_GRA_PRODUCT_SPOT6_20230522_0910_ORTHO.tif"
+      }
+     ],
+     "stats": null,
+     "mapsCount": 0,
+     "activationCode": "EMSR666",
+     "aoiName": "Lenart",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((15.817144 46.619529, 15.848553 46.610963, 15.872348 46.646655, 15.933262 46.638089, 15.908991 46.616674, 15.946587 46.589548, 16.028916 46.595735, 16.046524 46.611915, 16.091258 46.567657, 16.069367 46.541007, 16.028916 46.541959, 16.010832 46.509598, 16.112197 46.50008, 16.117908 46.490562, 16.106487 46.453443, 16.055566 46.443925, 16.013688 46.489135, 15.968478 46.443449, 15.934214 46.454395, 15.923268 46.505315, 15.80953 46.496749, 15.803343 46.507219, 15.77241 46.549097, 15.757475 46.570562, 15.750192 46.535306, 15.693085 46.496402, 15.552459 46.505325, 15.525039 46.613321, 15.566977 46.649013, 15.594341 46.670428, 15.641336 46.681731, 15.670484 46.703741, 15.690709 46.696305, 15.74157 46.690654, 15.796893 46.704633, 15.805515 46.65416, 15.812385 46.64951, 15.817144 46.619529))",
+     "expectedDelivery": null,
+     "layers": [
+      {
+       "name": "EMSR666/AOI01/GRA_PRODUCT/EMSR666_AOI01_GRA_PRODUCT_SPOT6_20230522_0910_ORTHO.tif",
+       "format": "cog"
+      }
+     ],
+     "downloadPath": "",
+     "version": {
+      "uuid": "f1cb580b-733d-4293-8485-807d2f0f792e",
+      "number": 1,
+      "reason": "Not produced because of remote sensing limitations.",
+      "deliveryTime": "2023-05-31T11:14:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     }
+    }
+   ],
+   "blpPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR666/AOI01/EMSR666_AOI01_BLP.zip"
+  },
+  {
+   "name": "Zgornje Gruskovje",
+   "extent": "POLYGON ((15.670123 46.37157, 15.808548 46.357055, 15.814497 46.392152, 15.89183 46.40048, 15.944178 46.368357, 16.055418 46.395126, 16.076833 46.343373, 15.857327 46.263066, 15.677083 46.26604, 15.676837 46.281388, 15.686839 46.281626, 15.7029 46.312678, 15.704685 46.345158, 15.669528 46.346585, 15.670123 46.37157))",
+   "number": 2,
+   "activationCode": "EMSR666",
+   "products": [
+    {
+     "id": 114,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": false,
+     "images": [
+      {
+       "uuid": "80b503a6-4bdc-47a3-8b8b-692b4ee9c0cd",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "SPOT-6-7",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2023-05-22T09:10:00",
+       "fileName": "EMSR666_AOI02_GRA_PRODUCT_SPOT6_20230522_0910_ORTHO.tif"
+      }
+     ],
+     "stats": null,
+     "mapsCount": 0,
+     "activationCode": "EMSR666",
+     "aoiName": "Zgornje Gruskovje",
+     "aoiNumber": 2,
+     "extent": "POLYGON ((15.670123 46.37157, 15.808548 46.357055, 15.814497 46.392152, 15.89183 46.40048, 15.944178 46.368357, 16.055418 46.395126, 16.076833 46.343373, 15.857327 46.263066, 15.677083 46.26604, 15.676837 46.281388, 15.686839 46.281626, 15.7029 46.312678, 15.704685 46.345158, 15.669528 46.346585, 15.670123 46.37157))",
+     "expectedDelivery": null,
+     "layers": [
+      {
+       "name": "EMSR666/AOI02/GRA_PRODUCT/EMSR666_AOI02_GRA_PRODUCT_SPOT6_20230522_0910_ORTHO.tif",
+       "format": "cog"
+      }
+     ],
+     "downloadPath": "",
+     "version": {
+      "uuid": "4082a8bb-c0e2-4fc1-b177-64f6decfe4fd",
+      "number": 1,
+      "reason": "Not produced because of remote sensing limitations.",
+      "deliveryTime": "2023-05-31T11:14:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     }
+    }
+   ],
+   "blpPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR666/AOI02/EMSR666_AOI02_BLP.zip"
+  }
+ ],
+ "centroid": "POINT (15.578957 46.416441)",
+ "infobulletins": [],
+ "stats": null,
+ "charterNumber": null,
+ "charterUrl": null,
+ "extent": "POLYGON ((15.525039 46.263066, 15.525039 46.704633, 16.117908 46.704633, 16.117908 46.263066, 15.525039 46.263066))",
+ "aws_bucket": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com",
+ "productsPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR666/EMSR666_products.zip",
+ "relatedevents": []
+}

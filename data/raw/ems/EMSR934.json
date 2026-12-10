@@ -1,0 +1,882 @@
+{
+ "code": "EMSR934",
+ "name": "Earthquake in Los Santos, Panama",
+ "reason": "On 09 October at 17:56 UTC (12:56 Local Time) Panama was struck by a 7.7M earthquake. The epicentre was 12 km west-southwest of Pitaloza Arriba, Panama (inland). Copernicus EMS Rapid Mapping was requested to provide earthquake damage assessment emergency mapping.",
+ "category": "Earthquake",
+ "subCategory": "Ground shaking",
+ "sensitive": false,
+ "reportLink": "https://storymaps.arcgis.com/stories/45486c6299274028946e658405515e39",
+ "activator": "EC Services|DG ECHO",
+ "eventTime": "2026-10-09T17:56:00",
+ "activationTime": "2026-10-09T23:19:00",
+ "closed": true,
+ "gdacsId": "EQ1570339",
+ "continent": "North America",
+ "countries": [
+  {
+   "name": "Panama"
+  }
+ ],
+ "aois": [
+  {
+   "name": "Panama Central",
+   "extent": "POLYGON ((-80.416694 8.267634, -80.416694 8.067634, -79.916694 7.667634, -79.916694 7.467634, -80.416694 7.167634, -80.916694 7.167634, -81.116694 7.467634, -80.816694 8.967634, -79.616694 9.667634, -78.916694 9.667634, -78.916694 9.467634, -78.416694 9.467634, -78.616694 8.667634, -78.716694 8.667634, -78.816694 8.167634, -79.216694 8.167634, -79.116694 8.667634, -78.916694 8.667634, -78.916694 8.867634, -79.416694 8.867634, -79.616694 8.867634, -79.616694 8.667634, -80.116694 8.267634, -80.416694 8.267634))",
+   "number": 0,
+   "activationCode": "EMSR934",
+   "products": [
+    {
+     "id": 2970,
+     "type": "GRM",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "1cf64eef-ee5a-40b4-9384-cbcde7af1eeb",
+       "new": false,
+       "sensorType": "sar",
+       "sensorName": "Sentinel-1",
+       "resolutionClass": "HR+",
+       "acquisitionTime": "2026-10-17T11:06:00",
+       "fileName": "EMSR934_AOI00_GRM_PRODUCT_SENTINEL1_20261017_1106_ORTHO.tif"
+      },
+      {
+       "uuid": "ab502ad6-3e40-4263-8110-a8254b4caea6",
+       "new": false,
+       "sensorType": "sar",
+       "sensorName": "Sentinel-1",
+       "resolutionClass": "HR+",
+       "acquisitionTime": "2026-10-17T11:05:00",
+       "fileName": "EMSR934_AOI00_GRM_PRODUCT_SENTINEL1_20261017_1105_ORTHO.tif"
+      }
+     ],
+     "stats": null,
+     "mapsCount": 0,
+     "activationCode": "EMSR934",
+     "aoiName": "Panama Central",
+     "aoiNumber": 0,
+     "extent": "POLYGON ((-80.11669399999998 8.26763399999999, -80.416694 8.26763399999999, -80.416694 8.06763399999999, -79.916694 7.667634000000002, -79.916694 7.467634000000002, -80.416694 7.167633999999995, -80.91669399999999 7.167633999999995, -81.116694 7.467634000000002, -80.816694 8.967633999999997, -79.616694 9.667633999999993, -78.91669399999999 9.667633999999993, -78.91669399999999 9.467634000000004, -78.41669400000002 9.467634000000004, -78.616694 8.667634000000003, -78.71669399999999 8.667634000000003, -78.816694 8.167633999999996, -79.21669399999999 8.167633999999996, -79.116694 8.667634000000003, -78.91669399999999 8.667634000000003, -78.91669399999999 8.867633999999992, -79.41669399999999 8.867633999999992, -79.616694 8.867633999999992, -79.616694 8.667634000000003, -80.11669399999998 8.26763399999999))",
+     "expectedDelivery": null,
+     "layers": [],
+     "downloadPath": "",
+     "version": {
+      "uuid": "a9622cc4-f6ef-4229-88c0-5fa2a1d50d07",
+      "number": 1,
+      "reason": "Because of remote sensing limitations",
+      "deliveryTime": "2026-10-17T22:43:00",
+      "lastUpdateTime": "2026-10-17T22:44:04",
+      "statusCode": "N"
+     }
+    }
+   ],
+   "blpPath": ""
+  },
+  {
+   "name": "Las Minas",
+   "extent": "POLYGON ((-80.752271 7.806273, -80.736302 7.805168, -80.737282 7.794209, -80.75289 7.795049, -80.752271 7.806273))",
+   "number": 1,
+   "activationCode": "EMSR934",
+   "products": [
+    {
+     "id": 2966,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "d8ed35d1-8758-4a17-94a2-709a44f8871b",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Pleiades Neo",
+       "resolutionClass": "VHR1",
+       "acquisitionTime": "2026-10-10T15:57:00",
+       "fileName": "EMSR934_AOI01_GRA_PRODUCT_PNEO_20261010_1557_ORTHO.tif"
+      }
+     ],
+     "stats": null,
+     "mapsCount": 0,
+     "activationCode": "EMSR934",
+     "aoiName": "Las Minas",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((-80.75289 7.795049, -80.737282 7.794209, -80.736302 7.805168, -80.752271 7.806273, -80.75289 7.795049))",
+     "expectedDelivery": null,
+     "layers": [
+      {
+       "name": "EMSR934/AOI01/GRA_PRODUCT/EMSR934_AOI01_GRA_PRODUCT_PNEO_20261010_1557_ORTHO_cog.tif",
+       "format": "cog"
+      }
+     ],
+     "downloadPath": "",
+     "version": {
+      "uuid": "51369111-f8ee-4366-8c27-5fdd72f2f149",
+      "number": 1,
+      "reason": "Because of remote sensing limitations",
+      "deliveryTime": "2026-10-10T21:36:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     }
+    },
+    {
+     "id": 2972,
+     "type": "GRA",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "f5107110-efb8-4685-a818-a336ec2f76df",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Legion",
+       "resolutionClass": "VHR1",
+       "acquisitionTime": "2026-10-11T15:53:00",
+       "fileName": "EMSR934_AOI01_GRA_MONIT01_LEGION_20261011_1553_ORTHO.tif"
+      }
+     ],
+     "stats": null,
+     "mapsCount": 0,
+     "activationCode": "EMSR934",
+     "aoiName": "Las Minas",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((-80.75289 7.795049, -80.737282 7.794209, -80.736302 7.805168, -80.752271 7.806273, -80.75289 7.795049))",
+     "expectedDelivery": null,
+     "layers": [
+      {
+       "name": "EMSR934/AOI01/GRA_MONIT01/EMSR934_AOI01_GRA_MONIT01_LEGION_20261011_1553_ORTHO_cog.tif",
+       "format": "cog"
+      }
+     ],
+     "downloadPath": "",
+     "version": {
+      "uuid": "1b05a7a6-8caa-4d3d-9071-e50514cd5e73",
+      "number": 1,
+      "reason": "Because of remote sensing limitations",
+      "deliveryTime": "2026-10-11T21:08:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     }
+    }
+   ],
+   "blpPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR934/AOI01/EMSR934_AOI01_BLP.zip"
+  },
+  {
+   "name": "Chitré",
+   "extent": "POLYGON ((-80.475033 7.971856, -80.465694 7.978599, -80.454419 7.986077, -80.445408 7.996226, -80.433093 8.002061, -80.424861 7.99686, -80.419861 7.989026, -80.409629 7.992731, -80.407764 7.997321, -80.397427 7.993233, -80.394248 7.977878, -80.396584 7.961674, -80.405218 7.952803, -80.403507 7.946813, -80.397954 7.946109, -80.399155 7.939571, -80.39556 7.934158, -80.393183 7.928897, -80.401791 7.911273, -80.412925 7.92003, -80.421369 7.924617, -80.436675 7.929927, -80.436035 7.950617, -80.450192 7.944989, -80.455917 7.947424, -80.456137 7.9528, -80.457781 7.957898, -80.464829 7.961143, -80.470739 7.957218, -80.476504 7.954009, -80.481295 7.957258, -80.482437 7.962231, -80.475033 7.971856))",
+   "number": 2,
+   "activationCode": "EMSR934",
+   "products": [
+    {
+     "id": 2968,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "a2d6d50e-7f8a-4921-aa93-982f26c14a59",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Pleiades Neo",
+       "resolutionClass": "VHR1",
+       "acquisitionTime": "2026-10-10T15:57:00",
+       "fileName": "EMSR934_AOI02_GRA_PRODUCT_PNEO_20261010_1557_ORTHO.tif"
+      }
+     ],
+     "stats": null,
+     "mapsCount": 0,
+     "activationCode": "EMSR934",
+     "aoiName": "Chitré",
+     "aoiNumber": 2,
+     "extent": "POLYGON ((-80.482437 7.962231, -80.481295 7.957258, -80.476504 7.954009, -80.470739 7.957218, -80.464829 7.961143, -80.457781 7.957898, -80.456137 7.9528, -80.455917 7.947424, -80.450192 7.944989, -80.436035 7.950617, -80.436675 7.929927, -80.421369 7.924617, -80.412925 7.92003, -80.401791 7.911273, -80.393183 7.928897, -80.39556 7.934158, -80.399155 7.939571, -80.397954 7.946109, -80.403507 7.946813, -80.405218 7.952803, -80.396584 7.961674, -80.394248 7.977878, -80.397427 7.993233, -80.407764 7.997321, -80.409629 7.992731, -80.419861 7.989026, -80.424861 7.99686, -80.433093 8.002061, -80.445408 7.996226, -80.454419 7.986077, -80.465694 7.978599, -80.475033 7.971856, -80.482437 7.962231))",
+     "expectedDelivery": null,
+     "layers": [
+      {
+       "name": "EMSR934/AOI02/GRA_PRODUCT/EMSR934_AOI02_GRA_PRODUCT_PNEO_20261010_1557_ORTHO_cog.tif",
+       "format": "cog"
+      }
+     ],
+     "downloadPath": "",
+     "version": {
+      "uuid": "3b7294b5-6cf3-4432-adc6-83e449be0fba",
+      "number": 1,
+      "reason": "Because of remote sensing limitations",
+      "deliveryTime": "2026-10-10T21:28:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     }
+    },
+    {
+     "id": 2971,
+     "type": "GRA",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "090d3084-793d-40c0-b4e5-3945e0193e05",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Legion",
+       "resolutionClass": "VHR1",
+       "acquisitionTime": "2026-10-11T17:49:00",
+       "fileName": "EMSR934_AOI02_GRA_MONIT01_LEGION_20261011_1749_ORTHO.tif"
+      }
+     ],
+     "stats": null,
+     "mapsCount": 0,
+     "activationCode": "EMSR934",
+     "aoiName": "Chitré",
+     "aoiNumber": 2,
+     "extent": "POLYGON ((-80.482437 7.962231, -80.481295 7.957258, -80.476504 7.954009, -80.470739 7.957218, -80.464829 7.961143, -80.457781 7.957898, -80.456137 7.9528, -80.455917 7.947424, -80.450192 7.944989, -80.436035 7.950617, -80.436675 7.929927, -80.421369 7.924617, -80.412925 7.92003, -80.401791 7.911273, -80.393183 7.928897, -80.39556 7.934158, -80.399155 7.939571, -80.397954 7.946109, -80.403507 7.946813, -80.405218 7.952803, -80.396584 7.961674, -80.394248 7.977878, -80.397427 7.993233, -80.407764 7.997321, -80.409629 7.992731, -80.419861 7.989026, -80.424861 7.99686, -80.433093 8.002061, -80.445408 7.996226, -80.454419 7.986077, -80.465694 7.978599, -80.475033 7.971856, -80.482437 7.962231))",
+     "expectedDelivery": null,
+     "layers": [
+      {
+       "name": "EMSR934/AOI02/GRA_MONIT01/EMSR934_AOI02_GRA_MONIT01_LEGION_20261011_1749_ORTHO_cog.tif",
+       "format": "cog"
+      }
+     ],
+     "downloadPath": "",
+     "version": {
+      "uuid": "69befafa-5031-406a-bab8-377b879af54b",
+      "number": 1,
+      "reason": "Because of remote sensing limitations",
+      "deliveryTime": "2026-10-11T22:32:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     }
+    }
+   ],
+   "blpPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR934/AOI02/EMSR934_AOI02_BLP.zip"
+  },
+  {
+   "name": "Santiago de Veraguas",
+   "extent": "POLYGON ((-81.014966 8.110006, -80.976526 8.151907, -80.931695 8.108865, -80.970287 8.065815, -81.014966 8.110006))",
+   "number": 3,
+   "activationCode": "EMSR934",
+   "products": [
+    {
+     "id": 2969,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "c19de92d-3ae8-4c17-9e56-e1c1ed280bdd",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "GeoEye-1",
+       "resolutionClass": "VHR1",
+       "acquisitionTime": "2026-10-11T15:52:00",
+       "fileName": "EMSR934_AOI03_GRA_PRODUCT_GEOEYE1_20261011_1552_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Office buildings": {
+        "unit": "",
+        "total": 65,
+        "affected": 1
+       },
+       "Wholesale and retail trade buildings": {
+        "unit": "",
+        "total": 758,
+        "affected": 1
+       },
+       "Other buildings not elsewhere classified": {
+        "unit": "",
+        "total": 2,
+        "affected": 2
+       },
+       "School, university and research buildings": {
+        "unit": "",
+        "total": 133,
+        "affected": 3
+       },
+       "Buildings used as places of worship and for religious activities": {
+        "unit": "",
+        "total": 24,
+        "affected": 1
+       }
+      },
+      "Food Security": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 1
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 43000
+       }
+      }
+     },
+     "mapsCount": 3,
+     "activationCode": "EMSR934",
+     "aoiName": "Santiago de Veraguas",
+     "aoiNumber": 3,
+     "extent": "POLYGON ((-81.014966 8.110006, -80.970287 8.065815, -80.931695 8.108865, -80.976526 8.151907, -81.014966 8.110006))",
+     "expectedDelivery": "2026-10-12T03:45:00",
+     "layers": [
+      {
+       "name": "EMSR934/AOI03/GRA_PRODUCT/EMSR934_AOI03_GRA_PRODUCT_GEOEYE1_20261011_1552_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR934/AOI03/GRA_PRODUCT/EMSR934_AOI03_GRA_PRODUCT_ancillaryCrisisInfoP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR934/AOI03/GRA_PRODUCT/EMSR934_AOI03_GRA_PRODUCT_ancillaryCrisisInfoP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR934/AOI03/GRA_PRODUCT/EMSR934_AOI03_GRA_PRODUCT_ancillaryCrisisInfoP_v1.json"
+      },
+      {
+       "name": "EMSR934/AOI03/GRA_PRODUCT/EMSR934_AOI03_GRA_PRODUCT_builtUpP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR934/AOI03/GRA_PRODUCT/EMSR934_AOI03_GRA_PRODUCT_builtUpP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR934/AOI03/GRA_PRODUCT/EMSR934_AOI03_GRA_PRODUCT_builtUpP_v1.json"
+      },
+      {
+       "name": "EMSR934/AOI03/GRA_PRODUCT/EMSR934_AOI03_GRA_PRODUCT_transportationL_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR934/AOI03/GRA_PRODUCT/EMSR934_AOI03_GRA_PRODUCT_transportationL_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR934/AOI03/GRA_PRODUCT/EMSR934_AOI03_GRA_PRODUCT_transportationL_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR934/AOI03/GRA_PRODUCT/EMSR934_AOI03_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "f4c461ce-23c0-4338-b69f-635120c6d24d",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-10-12T01:53:49.543361",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    }
+   ],
+   "blpPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR934/AOI03/EMSR934_AOI03_BLP.zip"
+  },
+  {
+   "name": "Macaracas",
+   "extent": "POLYGON ((-80.564983 7.755368, -80.553443 7.758493, -80.54774 7.758253, -80.539289 7.753089, -80.531887 7.748219, -80.529139 7.740651, -80.529039 7.734656, -80.528862 7.73318, -80.528868 7.727911, -80.528049 7.720183, -80.52746 7.704924, -80.532134 7.699016, -80.543781 7.697105, -80.553523 7.704884, -80.559746 7.706669, -80.563787 7.709668, -80.567419 7.716953, -80.57072 7.727637, -80.569107 7.743368, -80.564983 7.755368))",
+   "number": 4,
+   "activationCode": "EMSR934",
+   "products": [
+    {
+     "id": 2967,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "5e8dbfdd-9080-41c3-bd18-75a77f1e9537",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Pleiades Neo",
+       "resolutionClass": "VHR1",
+       "acquisitionTime": "2026-10-15T15:54:00",
+       "fileName": "EMSR934_AOI04_GRA_PRODUCT_PNEO_20261015_1554_ORTHO.tif"
+      }
+     ],
+     "stats": null,
+     "mapsCount": 0,
+     "activationCode": "EMSR934",
+     "aoiName": "Macaracas",
+     "aoiNumber": 4,
+     "extent": "POLYGON ((-80.569107 7.743368, -80.57072 7.727637, -80.567419 7.716953, -80.563787 7.709668, -80.559746 7.706669, -80.553523 7.704884, -80.543781 7.697105, -80.532134 7.699016, -80.52746 7.704924, -80.528049 7.720183, -80.528868 7.727911, -80.528862 7.73318, -80.529039 7.734656, -80.529139 7.740651, -80.531887 7.748219, -80.539289 7.753089, -80.54774 7.758253, -80.553443 7.758493, -80.564983 7.755368, -80.569107 7.743368))",
+     "expectedDelivery": null,
+     "layers": [
+      {
+       "name": "EMSR934/AOI04/GRA_PRODUCT/EMSR934_AOI04_GRA_PRODUCT_PNEO_20261015_1554_ORTHO_cog.tif",
+       "format": "cog"
+      }
+     ],
+     "downloadPath": "",
+     "version": {
+      "uuid": "aa8c9d18-cd16-44b5-8bee-108488c5e58e",
+      "number": 1,
+      "reason": "Because of remote sensing limitations",
+      "deliveryTime": "2026-10-15T22:05:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     }
+    },
+    {
+     "id": 2974,
+     "type": "GRA",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "a52ee43e-8c6e-4642-9467-88555175b067",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Pleiades Neo",
+       "resolutionClass": "VHR1",
+       "acquisitionTime": "2026-10-16T16:12:00",
+       "fileName": "EMSR934_AOI04_GRA_PRODUCT_PNEO_20261016_1612_ORTHO.tif"
+      }
+     ],
+     "stats": null,
+     "mapsCount": 0,
+     "activationCode": "EMSR934",
+     "aoiName": "Macaracas",
+     "aoiNumber": 4,
+     "extent": "POLYGON ((-80.569107 7.743368, -80.57072 7.727637, -80.567419 7.716953, -80.563787 7.709668, -80.559746 7.706669, -80.553523 7.704884, -80.543781 7.697105, -80.532134 7.699016, -80.52746 7.704924, -80.528049 7.720183, -80.528868 7.727911, -80.528862 7.73318, -80.529039 7.734656, -80.529139 7.740651, -80.531887 7.748219, -80.539289 7.753089, -80.54774 7.758253, -80.553443 7.758493, -80.564983 7.755368, -80.569107 7.743368))",
+     "expectedDelivery": null,
+     "layers": [
+      {
+       "name": "EMSR934/AOI04/GRA_MONIT01/EMSR934_AOI04_GRA_PRODUCT_PNEO_20261016_1612_ORTHO_cog.tif",
+       "format": "cog"
+      }
+     ],
+     "downloadPath": "",
+     "version": {
+      "uuid": "81c7e225-a32c-409b-a6af-32c0834c6e5b",
+      "number": 1,
+      "reason": "Because of remote sensing limitations",
+      "deliveryTime": "2026-10-16T21:22:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     }
+    }
+   ],
+   "blpPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR934/AOI04/EMSR934_AOI04_BLP.zip"
+  },
+  {
+   "name": "Tonosí",
+   "extent": "POLYGON ((-80.44718 7.417337, -80.435971 7.418694, -80.429863 7.413326, -80.428339 7.406947, -80.423331 7.398239, -80.413479 7.39358, -80.41738 7.385226, -80.422048 7.385812, -80.424906 7.386841, -80.43094 7.390977, -80.437936 7.39314, -80.449225 7.398165, -80.451907 7.404635, -80.458941 7.407253, -80.457866 7.41308, -80.45152 7.411599, -80.44718 7.417337))",
+   "number": 5,
+   "activationCode": "EMSR934",
+   "products": [
+    {
+     "id": 2978,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "9a84858e-1001-4f2e-8c9e-8415eef10970",
+       "new": false,
+       "sensorType": "optical",
+       "sensorName": "Pleiades Neo",
+       "resolutionClass": "VHR1",
+       "acquisitionTime": "2026-10-16T16:12:00",
+       "fileName": "EMSR934_AOI05_GRA_PRODUCT_PNEO_20261016_1612_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "NA": {
+       "None": {
+        "unit": "",
+        "total": "NA"
+       }
+      },
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "",
+        "total": 958,
+        "affected": 3
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1800
+       }
+      }
+     },
+     "mapsCount": 1,
+     "activationCode": "EMSR934",
+     "aoiName": "Tonosí",
+     "aoiNumber": 5,
+     "extent": "POLYGON ((-80.44718 7.417337, -80.45152 7.411599, -80.457866 7.41308, -80.458941 7.407253, -80.451907 7.404635, -80.449225 7.398165, -80.437936 7.39314, -80.43094 7.390977, -80.424906 7.386841, -80.422048 7.385812, -80.41738 7.385226, -80.413479 7.39358, -80.423331 7.398239, -80.428339 7.406947, -80.429863 7.413326, -80.435971 7.418694, -80.44718 7.417337))",
+     "expectedDelivery": "2026-10-18T04:10:00",
+     "layers": [
+      {
+       "name": "EMSR934/AOI05/GRA_PRODUCT/EMSR934_AOI05_GRA_PRODUCT_PNEO_20261016_1612_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR934/AOI05/GRA_PRODUCT/EMSR934_AOI05_GRA_PRODUCT_builtUpP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR934/AOI05/GRA_PRODUCT/EMSR934_AOI05_GRA_PRODUCT_builtUpP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR934/AOI05/GRA_PRODUCT/EMSR934_AOI05_GRA_PRODUCT_builtUpP_v1.json"
+      },
+      {
+       "name": "EMSR934/AOI05/GRA_PRODUCT/EMSR934_AOI05_GRA_PRODUCT_transportationL_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR934/AOI05/GRA_PRODUCT/EMSR934_AOI05_GRA_PRODUCT_transportationL_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR934/AOI05/GRA_PRODUCT/EMSR934_AOI05_GRA_PRODUCT_transportationL_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR934/AOI05/GRA_PRODUCT/EMSR934_AOI05_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "5a9ae9f7-41df-49c7-8d1f-4c4c56d7372c",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-10-17T20:34:15.486580",
+      "lastUpdateTime": "2026-10-17T21:53:17",
+      "statusCode": "F"
+     }
+    }
+   ],
+   "blpPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR934/AOI05/EMSR934_AOI05_BLP.zip"
+  },
+  {
+   "name": "Penonomé",
+   "extent": "POLYGON ((-80.377848 8.535937, -80.364145 8.541342, -80.353912 8.539841, -80.341578 8.540184, -80.341354 8.540293, -80.336079 8.530948, -80.3217 8.50587, -80.321613 8.498505, -80.331025 8.487278, -80.333872 8.489037, -80.342985 8.493884, -80.366827 8.492024, -80.376841 8.497993, -80.37906 8.50955, -80.378759 8.511946, -80.374846 8.515856, -80.384633 8.524588, -80.377848 8.535937))",
+   "number": 6,
+   "activationCode": "EMSR934",
+   "products": [
+    {
+     "id": 2976,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "6ed97b84-55d2-43bc-a5cc-44ad24597a0f",
+       "new": false,
+       "sensorType": "optical",
+       "sensorName": "Pleiades Neo",
+       "resolutionClass": "VHR1",
+       "acquisitionTime": "2026-10-15T15:53:00",
+       "fileName": "EMSR934_AOI06_GRA_PRODUCT_PNEO_20261015_1553_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "NA": {
+       "None": {
+        "unit": "",
+        "total": "NA"
+       }
+      },
+      "Built-up": {
+       "Unclassified": {
+        "unit": "",
+        "total": 8793,
+        "affected": 2
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 30000
+       }
+      }
+     },
+     "mapsCount": 2,
+     "activationCode": "EMSR934",
+     "aoiName": "Penonomé",
+     "aoiNumber": 6,
+     "extent": "POLYGON ((-80.377848 8.535937, -80.384633 8.524588, -80.374846 8.515856, -80.378759 8.511946, -80.37906 8.50955, -80.376841 8.497993, -80.366827 8.492024, -80.342985 8.493884, -80.333872 8.489037, -80.331025 8.487278, -80.321613 8.498505, -80.3217 8.50587, -80.336079 8.530948, -80.341354 8.540293, -80.341578 8.540184, -80.353912 8.539841, -80.364145 8.541342, -80.377848 8.535937))",
+     "expectedDelivery": "2026-10-16T20:15:00",
+     "layers": [
+      {
+       "name": "EMSR934/AOI06/GRA_PRODUCT/EMSR934_AOI06_GRA_PRODUCT_PNEO_20261015_1553_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR934/AOI06/GRA_PRODUCT/EMSR934_AOI06_GRA_PRODUCT_builtUpP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR934/AOI06/GRA_PRODUCT/EMSR934_AOI06_GRA_PRODUCT_builtUpP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR934/AOI06/GRA_PRODUCT/EMSR934_AOI06_GRA_PRODUCT_builtUpP_v1.json"
+      },
+      {
+       "name": "EMSR934/AOI06/GRA_PRODUCT/EMSR934_AOI06_GRA_PRODUCT_notAnalysedA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR934/AOI06/GRA_PRODUCT/EMSR934_AOI06_GRA_PRODUCT_notAnalysedA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR934/AOI06/GRA_PRODUCT/EMSR934_AOI06_GRA_PRODUCT_notAnalysedA_v1.json"
+      },
+      {
+       "name": "EMSR934/AOI06/GRA_PRODUCT/EMSR934_AOI06_GRA_PRODUCT_transportationL_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR934/AOI06/GRA_PRODUCT/EMSR934_AOI06_GRA_PRODUCT_transportationL_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR934/AOI06/GRA_PRODUCT/EMSR934_AOI06_GRA_PRODUCT_transportationL_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR934/AOI06/GRA_PRODUCT/EMSR934_AOI06_GRA_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "b3c78afc-f70b-46d7-ad64-46a57573ec9a",
+      "number": 2,
+      "reason": "Correction of the legend (in the map)",
+      "deliveryTime": "2026-10-19T10:07:15.224823",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    }
+   ],
+   "blpPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR934/AOI06/EMSR934_AOI06_BLP.zip"
+  },
+  {
+   "name": "Soná",
+   "extent": "POLYGON ((-81.314432 8.025839, -81.306406 8.01785, -81.298116 8.005114, -81.303582 7.990889, -81.311596 7.984748, -81.315098 7.983999, -81.319728 7.987354, -81.325183 7.98719, -81.32927 7.980901, -81.338764 7.99258, -81.339466 7.993476, -81.339822 7.994037, -81.335784 7.999781, -81.333036 8.014108, -81.334802 8.016863, -81.339409 8.019827, -81.333887 8.024933, -81.328159 8.023318, -81.314432 8.025839))",
+   "number": 7,
+   "activationCode": "EMSR934",
+   "products": [
+    {
+     "id": 2977,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "d877fe16-fbb4-4333-9a2f-286f6b20f739",
+       "new": false,
+       "sensorType": "optical",
+       "sensorName": "Pleiades",
+       "resolutionClass": "VHR1",
+       "acquisitionTime": "2026-10-14T16:25:00",
+       "fileName": "EMSR934_AOI07_GRA_PRODUCT_PLEIADES_20261014_1625_ORTHO.tif"
+      }
+     ],
+     "stats": null,
+     "mapsCount": 0,
+     "activationCode": "EMSR934",
+     "aoiName": "Soná",
+     "aoiNumber": 7,
+     "extent": "POLYGON ((-81.314432 8.025839, -81.328159 8.023318, -81.333887 8.024933, -81.339409 8.019827, -81.334802 8.016863, -81.333036 8.014108, -81.335784 7.999781, -81.339822 7.994037, -81.339466 7.993476, -81.338764 7.99258, -81.32927 7.980901, -81.325183 7.98719, -81.319728 7.987354, -81.315098 7.983999, -81.311596 7.984748, -81.303582 7.990889, -81.298116 8.005114, -81.306406 8.01785, -81.314432 8.025839))",
+     "expectedDelivery": null,
+     "layers": [
+      {
+       "name": "EMSR934/AOI07/GRA_PRODUCT/EMSR934_AOI07_GRA_PRODUCT_PLEIADES_20261014_1625_ORTHO_cog.tif",
+       "format": "cog"
+      }
+     ],
+     "downloadPath": "",
+     "version": {
+      "uuid": "0e8745ee-985c-49be-a06e-acb6ea02854b",
+      "number": 1,
+      "reason": "Because of remote sensing limitations",
+      "deliveryTime": "2026-10-16T18:31:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     }
+    }
+   ],
+   "blpPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR934/AOI07/EMSR934_AOI07_BLP.zip"
+  },
+  {
+   "name": "Llano de Piedras",
+   "extent": "POLYGON ((-80.556375 7.654004, -80.557935 7.650194, -80.565232 7.651152, -80.568561 7.651786, -80.573456 7.655301, -80.57346 7.655808, -80.576903 7.673166, -80.569842 7.680594, -80.558331 7.680167, -80.558018 7.679709, -80.551729 7.665185, -80.556375 7.654004))",
+   "number": 8,
+   "activationCode": "EMSR934",
+   "products": [
+    {
+     "id": 2975,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "2c0da4da-a542-44d7-ad61-3ce2b9fcef04",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Pleiades Neo",
+       "resolutionClass": "VHR1",
+       "acquisitionTime": "2026-10-17T15:42:00",
+       "fileName": "EMSR934_AOI08_GRA_PRODUCT_PNEO_20261017_1542_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "NA": {
+       "None": {
+        "unit": "",
+        "total": "NA"
+       }
+      },
+      "Built-up": {
+       "Unclassified": {
+        "unit": "",
+        "total": 793,
+        "affected": 6
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1300
+       }
+      }
+     },
+     "mapsCount": 2,
+     "activationCode": "EMSR934",
+     "aoiName": "Llano de Piedras",
+     "aoiNumber": 8,
+     "extent": "POLYGON ((-80.558018 7.679709, -80.558331 7.680167, -80.569842 7.680594, -80.576903 7.673166, -80.57346 7.655808, -80.573456 7.655301, -80.568561 7.651786, -80.565232 7.651152, -80.557935 7.650194, -80.556375 7.654004, -80.551729 7.665185, -80.558018 7.679709))",
+     "expectedDelivery": "2026-10-18T03:55:00",
+     "layers": [
+      {
+       "name": "EMSR934/AOI08/GRA_PRODUCT/EMSR934_AOI08_GRA_PRODUCT_PNEO_20261017_1542_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR934/AOI08/GRA_PRODUCT/EMSR934_AOI08_GRA_PRODUCT_builtUpP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR934/AOI08/GRA_PRODUCT/EMSR934_AOI08_GRA_PRODUCT_builtUpP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR934/AOI08/GRA_PRODUCT/EMSR934_AOI08_GRA_PRODUCT_builtUpP_v1.json"
+      },
+      {
+       "name": "EMSR934/AOI08/GRA_PRODUCT/EMSR934_AOI08_GRA_PRODUCT_notAnalysedA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR934/AOI08/GRA_PRODUCT/EMSR934_AOI08_GRA_PRODUCT_notAnalysedA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR934/AOI08/GRA_PRODUCT/EMSR934_AOI08_GRA_PRODUCT_notAnalysedA_v1.json"
+      },
+      {
+       "name": "EMSR934/AOI08/GRA_PRODUCT/EMSR934_AOI08_GRA_PRODUCT_transportationL_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR934/AOI08/GRA_PRODUCT/EMSR934_AOI08_GRA_PRODUCT_transportationL_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR934/AOI08/GRA_PRODUCT/EMSR934_AOI08_GRA_PRODUCT_transportationL_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR934/AOI08/GRA_PRODUCT/EMSR934_AOI08_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "4a3ff25b-8415-4bb3-adfd-e986e2bea836",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-10-17T21:27:43.837920",
+      "lastUpdateTime": "2026-10-17T21:43:40",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2979,
+     "type": "GRA",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "4c5d1e51-694a-40bb-b567-42f38cba8176",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Pleiades Neo",
+       "resolutionClass": "VHR1",
+       "acquisitionTime": "2026-10-18T16:01:00",
+       "fileName": "EMSR934_AOI08_GRA_MONIT01_PNEO_20261018_1601_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "NA": {
+       "None": {
+        "unit": "",
+        "total": "NA"
+       }
+      },
+      "Built-up": {
+       "Unclassified": {
+        "unit": "",
+        "total": 793,
+        "affected": 7
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1300
+       }
+      }
+     },
+     "mapsCount": 1,
+     "activationCode": "EMSR934",
+     "aoiName": "Llano de Piedras",
+     "aoiNumber": 8,
+     "extent": "POLYGON ((-80.558018 7.679709, -80.558331 7.680167, -80.569842 7.680594, -80.576903 7.673166, -80.57346 7.655808, -80.573456 7.655301, -80.568561 7.651786, -80.565232 7.651152, -80.557935 7.650194, -80.556375 7.654004, -80.551729 7.665185, -80.558018 7.679709))",
+     "expectedDelivery": "2026-10-19T04:10:00",
+     "layers": [
+      {
+       "name": "EMSR934/AOI08/GRA_MONIT01/EMSR934_AOI08_GRA_MONIT01_PNEO_20261018_1601_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR934/AOI08/GRA_MONIT01/EMSR934_AOI08_GRA_MONIT01_builtUpP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR934/AOI08/GRA_MONIT01/EMSR934_AOI08_GRA_MONIT01_builtUpP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR934/AOI08/GRA_MONIT01/EMSR934_AOI08_GRA_MONIT01_builtUpP_v1.json"
+      },
+      {
+       "name": "EMSR934/AOI08/GRA_MONIT01/EMSR934_AOI08_GRA_MONIT01_notAnalysedA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR934/AOI08/GRA_MONIT01/EMSR934_AOI08_GRA_MONIT01_notAnalysedA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR934/AOI08/GRA_MONIT01/EMSR934_AOI08_GRA_MONIT01_notAnalysedA_v1.json"
+      },
+      {
+       "name": "EMSR934/AOI08/GRA_MONIT01/EMSR934_AOI08_GRA_MONIT01_transportationL_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR934/AOI08/GRA_MONIT01/EMSR934_AOI08_GRA_MONIT01_transportationL_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR934/AOI08/GRA_MONIT01/EMSR934_AOI08_GRA_MONIT01_transportationL_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR934/AOI08/GRA_MONIT01/EMSR934_AOI08_GRA_MONIT01_v1.zip",
+     "version": {
+      "uuid": "503e0b30-2274-4860-8425-1e662292d66e",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-10-18T20:38:31.827753",
+      "lastUpdateTime": "2026-10-18T21:08:09",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2980,
+     "type": "GRA",
+     "monitoring": true,
+     "monitoringNumber": 2,
+     "feasible": false,
+     "images": [
+      {
+       "uuid": "a62e9d8f-4101-4839-8b85-743711795c19",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": null,
+       "resolutionClass": "VHR1",
+       "acquisitionTime": null,
+       "fileName": ""
+      }
+     ],
+     "stats": null,
+     "mapsCount": 0,
+     "activationCode": "EMSR934",
+     "aoiName": "Llano de Piedras",
+     "aoiNumber": 8,
+     "extent": "POLYGON ((-80.558018 7.679709, -80.558331 7.680167, -80.569842 7.680594, -80.576903 7.673166, -80.57346 7.655808, -80.573456 7.655301, -80.568561 7.651786, -80.565232 7.651152, -80.557935 7.650194, -80.556375 7.654004, -80.551729 7.665185, -80.558018 7.679709))",
+     "expectedDelivery": null,
+     "layers": [],
+     "downloadPath": "",
+     "version": {
+      "uuid": "b3403c1d-7663-4df4-803e-5c4bf42165ac",
+      "number": 1,
+      "reason": "Product cancelled at the request of the Authorised User",
+      "deliveryTime": "2026-10-21T16:41:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     }
+    }
+   ],
+   "blpPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR934/AOI08/EMSR934_AOI08_BLP.zip"
+  }
+ ],
+ "centroid": "POINT (-80.67084785156302 8.006692455305457)",
+ "infobulletins": [],
+ "stats": {
+  "Roads [km]": "-",
+  "max_extent": "-",
+  "Population [No.]": "-",
+  "Built-up area [ha]": "-",
+  "Identified buildings [No.]": 20
+ },
+ "charterNumber": "1054",
+ "charterUrl": "https://disasterscharter.org/activations/earthquake-in-panama-activation-1054-",
+ "extent": "POLYGON ((-81.339822 7.167634, -81.339822 9.667634, -78.416694 9.667634, -78.416694 7.167634, -81.339822 7.167634))",
+ "aws_bucket": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com",
+ "productsPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR934/EMSR934_products.zip",
+ "relatedevents": []
+}

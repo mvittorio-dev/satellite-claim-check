@@ -1,0 +1,151 @@
+{
+ "code": "EMSR932",
+ "name": "Wildfire in Huelva Province, Spain",
+ "reason": "On the 15 September 2025 at 13:00 UTC, an active fire was reported to have affected anthropic forestry land in Huelva Province. Copernicus EMS Rapid Mapping was requested to provide initial rough estimation, fire extent and damage assessment emergency mapping.",
+ "category": "Wildfire",
+ "subCategory": "Forest fire",
+ "sensitive": false,
+ "reportLink": "https://storymaps.arcgis.com/stories/f66f94f502bc4bc7ae01730c0cac7603",
+ "activator": "Spain|Ministry of Interior - Centro Nacional de Emergencias (CENEM) de la Direccion General de Proteccion Civil y Emergencias",
+ "eventTime": "2026-09-15T13:00:00",
+ "activationTime": "2026-09-15T16:58:00",
+ "closed": true,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  {
+   "name": "Spain"
+  }
+ ],
+ "aois": [
+  {
+   "name": "Santa Barbara de Casa",
+   "extent": "POLYGON ((-7.289126 37.743771, -7.28691 37.837867, -7.154606 37.836849, -7.152939 37.744646, -7.289126 37.743771))",
+   "number": 1,
+   "activationCode": "EMSR932",
+   "products": [
+    {
+     "id": 2946,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "f2a9bb5a-a24e-4e04-9c6f-3ca1299aea89",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Legion",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-09-16T14:53:00",
+       "fileName": "EMSR932_AOI01_GRA_PRODUCT_LEGION_20260916_1453_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Unclassified": {
+        "unit": "",
+        "total": 2364,
+        "affected": 29
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 1032.1,
+        "affected": 54.0
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 7428.3,
+        "affected": 251.4
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 305.4
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1200,
+        "affected": 10
+       }
+      },
+      "Maximum of all extents*": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 305.4
+       }
+      }
+     },
+     "mapsCount": 1,
+     "activationCode": "EMSR932",
+     "aoiName": "Santa Barbara de Casa",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((-7.289126 37.743771, -7.152939 37.744646, -7.154606 37.836849, -7.28691 37.837867, -7.289126 37.743771))",
+     "expectedDelivery": "2026-09-17T01:55:00",
+     "layers": [
+      {
+       "name": "EMSR932/AOI01/GRA_PRODUCT/EMSR932_AOI01_GRA_PRODUCT_LEGION_20260916_1453_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR932/AOI01/GRA_PRODUCT/EMSR932_AOI01_GRA_PRODUCT_builtUpP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR932/AOI01/GRA_PRODUCT/EMSR932_AOI01_GRA_PRODUCT_builtUpP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR932/AOI01/GRA_PRODUCT/EMSR932_AOI01_GRA_PRODUCT_builtUpP_v1.json"
+      },
+      {
+       "name": "EMSR932/AOI01/GRA_PRODUCT/EMSR932_AOI01_GRA_PRODUCT_naturalLandUseA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR932/AOI01/GRA_PRODUCT/EMSR932_AOI01_GRA_PRODUCT_naturalLandUseA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR932/AOI01/GRA_PRODUCT/EMSR932_AOI01_GRA_PRODUCT_naturalLandUseA_v1.json"
+      },
+      {
+       "name": "EMSR932/AOI01/GRA_PRODUCT/EMSR932_AOI01_GRA_PRODUCT_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR932/AOI01/GRA_PRODUCT/EMSR932_AOI01_GRA_PRODUCT_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR932/AOI01/GRA_PRODUCT/EMSR932_AOI01_GRA_PRODUCT_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR932/AOI01/GRA_PRODUCT/EMSR932_AOI01_GRA_PRODUCT_transportationL_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR932/AOI01/GRA_PRODUCT/EMSR932_AOI01_GRA_PRODUCT_transportationL_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR932/AOI01/GRA_PRODUCT/EMSR932_AOI01_GRA_PRODUCT_transportationL_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR932/AOI01/GRA_PRODUCT/EMSR932_AOI01_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "10d9e789-4e67-47b7-b790-924006552d0b",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-09-16T21:02:17.072327",
+      "lastUpdateTime": "2026-09-29T13:32:20",
+      "statusCode": "F"
+     }
+    }
+   ],
+   "blpPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR932/AOI01/EMSR932_AOI01_BLP.zip"
+  }
+ ],
+ "centroid": "POINT (-7.213497 37.789542)",
+ "infobulletins": [],
+ "stats": {
+  "Roads [km]": 3,
+  "max_extent": 310,
+  "Population [No.]": 10,
+  "Built-up area [ha]": 3,
+  "Identified buildings [No.]": 29
+ },
+ "charterNumber": null,
+ "charterUrl": null,
+ "extent": "POLYGON ((-7.289126 37.743771, -7.289126 37.837867, -7.152939 37.837867, -7.152939 37.743771, -7.289126 37.743771))",
+ "aws_bucket": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com",
+ "productsPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR932/EMSR932_products.zip",
+ "relatedevents": []
+}

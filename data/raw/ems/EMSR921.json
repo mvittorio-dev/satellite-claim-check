@@ -1,0 +1,513 @@
+{
+ "code": "EMSR921",
+ "name": "Wildfire in Aragon, Spain",
+ "reason": "On 10 August at approximately 10:00 UTC, a wildfire spread across the area. It affected the transition zone between natural, agricultural, and cultural heritage areas, with an estimated burned area of nearly 13,000 hectares. Preventive evacuations were ordered for 18 localities across the municipalities of Las Peñas de Riglos, Bailo, Jaca, Santa Cilia de Jaca, Santa Cruz de la Serós, and Caldearenas. The fire spread along the entire perimeter, remaining out of control. Copernicus EMS Rapid Mapping was requested to provide burnt area delineation and damage assessment emergency mapping.",
+ "category": "Wildfire",
+ "subCategory": "Land fire: brush, bush, pasture",
+ "sensitive": false,
+ "reportLink": "https://storymaps.arcgis.com/stories/fe808703ccf241c094d3bbc4a41fa7ae",
+ "activator": "Spain|Ministry of Interior - Centro Nacional de Emergencias (CENEM) de la Direccion General de Proteccion Civil y Emergencias",
+ "eventTime": "2026-08-10T10:08:00",
+ "activationTime": "2026-08-15T08:52:00",
+ "closed": true,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  {
+   "name": "Spain"
+  }
+ ],
+ "aois": [
+  {
+   "name": "Santa Cruz del la Seros",
+   "extent": "POLYGON ((-0.497663 42.52348, -0.499837 42.416637, -0.515909 42.363634, -0.784181 42.333494, -0.882002 42.359306, -0.903293 42.482147, -0.879572 42.594309, -0.689712 42.602584, -0.502606 42.594382, -0.497663 42.52348))",
+   "number": 1,
+   "activationCode": "EMSR921",
+   "products": [
+    {
+     "id": 2788,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "47182286-38db-43bb-8cb8-a0da0d04f957",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "SPOT-6-7",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-08-16T10:57:00",
+       "fileName": "EMSR921_AOI01_DEL_PRODUCT_SPOT6_20260816_1057_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 234.5,
+        "affected": 0.1
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 45371.9,
+        "affected": 6625.9
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 14900.0,
+        "affected": 49.6
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 3110.3,
+        "affected": 157.6
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 641.9,
+        "affected": 109.2
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 24210.0,
+        "affected": 3617.4
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 10559.6
+       }
+      },
+      "Facilities": {
+       "Local pipelines and cables": {
+        "unit": "km",
+        "total": 123.6,
+        "affected": 1.8
+       },
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 153.9,
+        "affected": 0.1
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 1249.8,
+        "affected": 78.3
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 218.5,
+        "affected": 1.5
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 64.8,
+        "affected": 4.4
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 12000,
+        "affected": 10
+       }
+      }
+     },
+     "mapsCount": 1,
+     "activationCode": "EMSR921",
+     "aoiName": "Santa Cruz del la Seros",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((-0.879572 42.594309, -0.903293 42.482147, -0.882002 42.359306, -0.784181 42.333494, -0.515909 42.363634, -0.499837 42.416637, -0.497663 42.52348, -0.502606 42.594382, -0.689712 42.602584, -0.879572 42.594309))",
+     "expectedDelivery": "2026-08-16T20:24:00",
+     "layers": [
+      {
+       "name": "EMSR921/AOI01/DEL_PRODUCT/EMSR921_AOI01_DEL_PRODUCT_SPOT6_20260816_1057_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR921/AOI01/DEL_PRODUCT/EMSR921_AOI01_DEL_PRODUCT_notAnalysedA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR921/AOI01/DEL_PRODUCT/EMSR921_AOI01_DEL_PRODUCT_notAnalysedA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR921/AOI01/DEL_PRODUCT/EMSR921_AOI01_DEL_PRODUCT_notAnalysedA_v1.json"
+      },
+      {
+       "name": "EMSR921/AOI01/DEL_PRODUCT/EMSR921_AOI01_DEL_PRODUCT_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR921/AOI01/DEL_PRODUCT/EMSR921_AOI01_DEL_PRODUCT_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR921/AOI01/DEL_PRODUCT/EMSR921_AOI01_DEL_PRODUCT_observedEventA_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR921/AOI01/DEL_PRODUCT/EMSR921_AOI01_DEL_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "24db6c38-31a7-4f8d-8fc0-c89657c02e99",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-16T17:06:26.397841",
+      "lastUpdateTime": "2026-08-17T18:03:19",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2801,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "79cb69f6-373d-4d24-a00a-4fc347439a88",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Sentinel-2",
+       "resolutionClass": "HR+",
+       "acquisitionTime": "2026-08-17T10:46:00",
+       "fileName": "EMSR921_AOI01_DEL_MONIT01_SENTINEL2_20260817_1046_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 45371.9,
+        "affected": 8246.4
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 14900.0,
+        "affected": 93.1
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 3110.3,
+        "affected": 208.5
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 641.9,
+        "affected": 153.5
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 24210.0,
+        "affected": 5151.3
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 13852.8
+       }
+      },
+      "Facilities": {
+       "Local pipelines and cables": {
+        "unit": "km",
+        "total": 123.6,
+        "affected": 3.1
+       },
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 153.9,
+        "affected": 1.5
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 1249.8,
+        "affected": 121.6
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 218.5,
+        "affected": 1.1
+       },
+       "Primary Road": {
+        "unit": "km",
+        "total": 45.1,
+        "affected": 0.9
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 64.8,
+        "affected": 5.3
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 12000,
+        "affected": 30
+       }
+      }
+     },
+     "mapsCount": 2,
+     "activationCode": "EMSR921",
+     "aoiName": "Santa Cruz del la Seros",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((-0.879572 42.594309, -0.903293 42.482147, -0.882002 42.359306, -0.784181 42.333494, -0.515909 42.363634, -0.499837 42.416637, -0.497663 42.52348, -0.502606 42.594382, -0.689712 42.602584, -0.879572 42.594309))",
+     "expectedDelivery": "2026-08-17T22:06:00",
+     "layers": [
+      {
+       "name": "EMSR921/AOI01/DEL_MONIT01/EMSR921_AOI01_DEL_MONIT01_SENTINEL2_20260817_1046_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR921/AOI01/DEL_MONIT01/EMSR921_AOI01_DEL_MONIT01_notAnalysedA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR921/AOI01/DEL_MONIT01/EMSR921_AOI01_DEL_MONIT01_notAnalysedA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR921/AOI01/DEL_MONIT01/EMSR921_AOI01_DEL_MONIT01_notAnalysedA_v1.json"
+      },
+      {
+       "name": "EMSR921/AOI01/DEL_MONIT01/EMSR921_AOI01_DEL_MONIT01_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR921/AOI01/DEL_MONIT01/EMSR921_AOI01_DEL_MONIT01_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR921/AOI01/DEL_MONIT01/EMSR921_AOI01_DEL_MONIT01_observedEventA_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR921/AOI01/DEL_MONIT01/EMSR921_AOI01_DEL_MONIT01_v1.zip",
+     "version": {
+      "uuid": "3f91eddc-d905-47a4-8530-ec20746f88b4",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-17T16:55:06.293879",
+      "lastUpdateTime": "2026-08-17T18:18:58",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2812,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "0b929a45-87b0-4ce6-8692-4e62e6da086d",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "SPOT-6-7",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-08-18T10:42:00",
+       "fileName": "EMSR921_AOI01_GRA_PRODUCT_SPOT6_20260818_1042_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Unclassified": {
+        "unit": "",
+        "total": 1375,
+        "affected": 8
+       },
+       "Residential Buildings": {
+        "unit": "",
+        "total": 1496,
+        "affected": 1
+       },
+       "Other non-residential buildings": {
+        "unit": "",
+        "total": 31,
+        "affected": 26
+       },
+       "Buildings used as places of worship and for religious activities": {
+        "unit": "",
+        "total": 48,
+        "affected": 2
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 45371.9,
+        "affected": 8982.2
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 14900.0,
+        "affected": 60.3
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 3110.3,
+        "affected": 174.3
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 641.9,
+        "affected": 155.4
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 24210.0,
+        "affected": 5080.3
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 14452.6
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 12000,
+        "affected": 20
+       }
+      },
+      "Maximum of all extents*": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 14452.6
+       }
+      }
+     },
+     "mapsCount": 2,
+     "activationCode": "EMSR921",
+     "aoiName": "Santa Cruz del la Seros",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((-0.879572 42.594309, -0.903293 42.482147, -0.882002 42.359306, -0.784181 42.333494, -0.515909 42.363634, -0.499837 42.416637, -0.497663 42.52348, -0.502606 42.594382, -0.689712 42.602584, -0.879572 42.594309))",
+     "expectedDelivery": "2026-08-18T22:32:00",
+     "layers": [
+      {
+       "name": "EMSR921/AOI01/GRA_PRODUCT/EMSR921_AOI01_GRA_PRODUCT_SPOT6_20260818_1042_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR921/AOI01/GRA_PRODUCT/EMSR921_AOI01_GRA_PRODUCT_builtUpP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR921/AOI01/GRA_PRODUCT/EMSR921_AOI01_GRA_PRODUCT_builtUpP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR921/AOI01/GRA_PRODUCT/EMSR921_AOI01_GRA_PRODUCT_builtUpP_v1.json"
+      },
+      {
+       "name": "EMSR921/AOI01/GRA_PRODUCT/EMSR921_AOI01_GRA_PRODUCT_naturalLandUseA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR921/AOI01/GRA_PRODUCT/EMSR921_AOI01_GRA_PRODUCT_naturalLandUseA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR921/AOI01/GRA_PRODUCT/EMSR921_AOI01_GRA_PRODUCT_naturalLandUseA_v1.json"
+      },
+      {
+       "name": "EMSR921/AOI01/GRA_PRODUCT/EMSR921_AOI01_GRA_PRODUCT_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR921/AOI01/GRA_PRODUCT/EMSR921_AOI01_GRA_PRODUCT_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR921/AOI01/GRA_PRODUCT/EMSR921_AOI01_GRA_PRODUCT_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR921/AOI01/GRA_PRODUCT/EMSR921_AOI01_GRA_PRODUCT_transportationL_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR921/AOI01/GRA_PRODUCT/EMSR921_AOI01_GRA_PRODUCT_transportationL_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR921/AOI01/GRA_PRODUCT/EMSR921_AOI01_GRA_PRODUCT_transportationL_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR921/AOI01/GRA_PRODUCT/EMSR921_AOI01_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "87576f11-2f3c-4652-b211-7576a0c5e701",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-18T17:23:57.100502",
+      "lastUpdateTime": "2026-08-18T17:54:44",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2786,
+     "type": "FEP",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "829d41cd-7c83-436b-8424-452706262e91",
+       "new": false,
+       "sensorType": "optical",
+       "sensorName": "Sentinel-2",
+       "resolutionClass": "HR+",
+       "acquisitionTime": "2026-08-12T10:56:00",
+       "fileName": "EMSR921_AOI01_FEP_PRODUCT_SENTINEL2_20260812_1056_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 4740.8219869,
+        "affected": null
+       }
+      },
+      "Fire Fronts": {
+       "None": {
+        "unit": "km",
+        "total": 8.7169148539,
+        "affected": null
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 12000,
+        "affected": 10
+       }
+      }
+     },
+     "mapsCount": 1,
+     "activationCode": "EMSR921",
+     "aoiName": "Santa Cruz del la Seros",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((-0.879572 42.594309, -0.903293 42.482147, -0.882002 42.359306, -0.784181 42.333494, -0.515909 42.363634, -0.499837 42.416637, -0.497663 42.52348, -0.502606 42.594382, -0.689712 42.602584, -0.879572 42.594309))",
+     "expectedDelivery": "2026-08-15T12:37:00",
+     "layers": [
+      {
+       "name": "EMSR921/AOI01/FEP_PRODUCT/EMSR921_AOI01_FEP_PRODUCT_SENTINEL2_20260812_1056_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR921/AOI01/FEP_PRODUCT/EMSR921_AOI01_FEP_PRODUCT_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR921/AOI01/FEP_PRODUCT/EMSR921_AOI01_FEP_PRODUCT_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR921/AOI01/FEP_PRODUCT/EMSR921_AOI01_FEP_PRODUCT_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR921/AOI01/FEP_PRODUCT/EMSR921_AOI01_FEP_PRODUCT_observedEventL_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR921/AOI01/FEP_PRODUCT/EMSR921_AOI01_FEP_PRODUCT_observedEventL_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR921/AOI01/FEP_PRODUCT/EMSR921_AOI01_FEP_PRODUCT_observedEventL_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR921/AOI01/FEP_PRODUCT/EMSR921_AOI01_FEP_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "cd36e2e5-643c-4a15-9358-f97aebae09f1",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-15T14:51:55.494573",
+      "lastUpdateTime": "2026-08-15T14:55:04",
+      "statusCode": "F"
+     }
+    }
+   ],
+   "blpPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR921/AOI01/EMSR921_AOI01_BLP.zip"
+  }
+ ],
+ "centroid": "POINT (-0.693036057514768 42.47825244999649)",
+ "infobulletins": [],
+ "stats": {
+  "Roads [km]": 160,
+  "max_extent": 15200,
+  "Population [No.]": 40,
+  "Built-up area [ha]": 0.2,
+  "Identified buildings [No.]": 37
+ },
+ "charterNumber": null,
+ "charterUrl": null,
+ "extent": "POLYGON ((-0.903293 42.333494, -0.903293 42.602584, -0.497663 42.602584, -0.497663 42.333494, -0.903293 42.333494))",
+ "aws_bucket": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com",
+ "productsPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR921/EMSR921_products.zip",
+ "relatedevents": []
+}

@@ -1,0 +1,4867 @@
+{
+ "code": "EMSR914",
+ "name": "Wildfire in Serbia",
+ "reason": "On the 02 August 2026 at 10:00, several wildfires were reported to have affected some areas in Serbia. Copernicus EMS Rapid Mapping was requested to provide burnt area delineation and damage assessment emergency mapping.",
+ "category": "Wildfire",
+ "subCategory": "Forest fire",
+ "sensitive": false,
+ "reportLink": "https://storymaps.arcgis.com/stories/332d4c1f9ebf4e71b04020b1da72d957",
+ "activator": "Serbia|Ministry of Interior, Sector for Emergency Management",
+ "eventTime": "2026-08-02T10:00:00",
+ "activationTime": "2026-08-08T20:22:00",
+ "closed": true,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  {
+   "name": "Serbia"
+  }
+ ],
+ "aois": [
+  {
+   "name": "Kraljevo-Maglic-Stolovi Mountain",
+   "extent": "POLYGON ((20.587348322425175 43.57291686817324, 20.585565 43.573686, 20.581015 43.577058, 20.58064621871523 43.57781941712554, 20.57794 43.579799, 20.568051 43.587942, 20.557058 43.596995, 20.549174 43.599588, 20.543321 43.599699, 20.542236 43.632079, 20.54891286279614 43.632052979100244, 20.548913 43.632137, 20.555579 43.632027, 20.563534 43.632091, 20.632117 43.632621, 20.669555 43.609078, 20.665562 43.58186, 20.643196 43.566747, 20.637054 43.557228, 20.63226 43.554653, 20.633735 43.548928, 20.628779 43.544905, 20.621598 43.539381, 20.617 43.543181, 20.61599 43.548619, 20.608082 43.551786, 20.609598 43.556641, 20.606721842424008 43.55874525366482, 20.587348322425175 43.57291686817324))",
+   "number": 1,
+   "activationCode": "EMSR914",
+   "products": [
+    {
+     "id": 2881,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 17,
+     "feasible": false,
+     "images": [
+      {
+       "uuid": "f867aef7-55ce-47ed-82d0-f7cb98034258",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Sentinel-2",
+       "resolutionClass": "HR+",
+       "acquisitionTime": "2026-09-04T09:52:00",
+       "fileName": ""
+      }
+     ],
+     "stats": null,
+     "mapsCount": 0,
+     "activationCode": "EMSR914",
+     "aoiName": "Kraljevo-Maglic-Stolovi Mountain",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((20.557058 43.596995, 20.549174 43.599588, 20.543321 43.599699, 20.542236 43.632079, 20.555579 43.632027, 20.563534 43.632091, 20.632117 43.632621, 20.669555 43.609078, 20.665562 43.58186, 20.643196 43.566747, 20.637054 43.557228, 20.63226 43.554653, 20.633735 43.548928, 20.628779 43.544905, 20.621598 43.539381, 20.617 43.543181, 20.61599 43.548619, 20.608082 43.551786, 20.609599 43.556641, 20.592052 43.569478, 20.587067 43.573125, 20.57794 43.579799, 20.568051 43.587942, 20.557058 43.596995))",
+     "expectedDelivery": null,
+     "layers": [],
+     "downloadPath": "",
+     "version": {
+      "uuid": "931ad53d-b860-41d0-ae2f-dd3452bc5653",
+      "number": 1,
+      "reason": "Product cancelled at the request of the Authorised User",
+      "deliveryTime": "2026-09-07T10:41:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     }
+    },
+    {
+     "id": 2737,
+     "type": "FEP",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "b6d6bd4a-24a9-4ba5-b5f2-90bd566120c3",
+       "new": false,
+       "sensorType": "optical",
+       "sensorName": "Sentinel-2",
+       "resolutionClass": "HR+",
+       "acquisitionTime": "2026-08-08T09:30:00",
+       "fileName": "EMSR914_AOI01_FEP_PRODUCT_SENTINEL2_20260808_0930_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 140.487701976,
+        "affected": null
+       }
+      },
+      "Fire Fronts": {
+       "None": {
+        "unit": "km",
+        "total": 0.1558999187,
+        "affected": null
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": 8,
+        "affected": null
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": "NA"
+       }
+      }
+     },
+     "mapsCount": 1,
+     "activationCode": "EMSR914",
+     "aoiName": "Kraljevo-Maglic-Stolovi Mountain",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((20.57638 43.587969, 20.575415 43.588814, 20.57486 43.594365, 20.576525 43.598529, 20.580134 43.600611, 20.582632 43.603109, 20.590681 43.605329, 20.604422 43.599223, 20.615941 43.591034, 20.623713 43.584234, 20.624962 43.577988, 20.619827 43.570771, 20.60803 43.569244, 20.607045 43.569511, 20.601877 43.568734, 20.59234 43.570764, 20.585565 43.573686, 20.581015 43.577058, 20.577382 43.584559, 20.57638 43.587969))",
+     "expectedDelivery": "2026-08-08T23:55:00",
+     "layers": [
+      {
+       "name": "EMSR914/AOI01/FEP_PRODUCT/EMSR914_AOI01_FEP_PRODUCT_SENTINEL2_20260808_0930_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR914/AOI01/FEP_PRODUCT/EMSR914_AOI01_FEP_PRODUCT_notAnalysedA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/FEP_PRODUCT/EMSR914_AOI01_FEP_PRODUCT_notAnalysedA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/FEP_PRODUCT/EMSR914_AOI01_FEP_PRODUCT_notAnalysedA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/FEP_PRODUCT/EMSR914_AOI01_FEP_PRODUCT_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/FEP_PRODUCT/EMSR914_AOI01_FEP_PRODUCT_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/FEP_PRODUCT/EMSR914_AOI01_FEP_PRODUCT_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/FEP_PRODUCT/EMSR914_AOI01_FEP_PRODUCT_observedEventL_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/FEP_PRODUCT/EMSR914_AOI01_FEP_PRODUCT_observedEventL_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/FEP_PRODUCT/EMSR914_AOI01_FEP_PRODUCT_observedEventL_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/FEP_PRODUCT/EMSR914_AOI01_FEP_PRODUCT_observedEventP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/FEP_PRODUCT/EMSR914_AOI01_FEP_PRODUCT_observedEventP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/FEP_PRODUCT/EMSR914_AOI01_FEP_PRODUCT_observedEventP_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI01/FEP_PRODUCT/EMSR914_AOI01_FEP_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "eb4514df-39bc-451e-beb6-773fec873999",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-08T23:54:11.486180",
+      "lastUpdateTime": "2026-08-09T12:47:08",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2739,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "d5fd623c-7d7f-4c9b-aca4-fec7a5428710",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Legion",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-08-09T09:34:00",
+       "fileName": "EMSR914_AOI01_DEL_PRODUCT_LEGION_20260809_0934_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 372.2,
+        "affected": 3.7
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 77.9,
+        "affected": 7.0
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 1506.6,
+        "affected": 180.8
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 191.5
+       }
+      },
+      "Fire Fronts": {
+       "None": {
+        "unit": "km",
+        "total": "NA",
+        "affected": 0.2
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 7
+       }
+      },
+      "Transportation": {
+       "Long-distance railways": {
+        "unit": "km",
+        "total": 8.4,
+        "affected": 0.4
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": "NA"
+       }
+      }
+     },
+     "mapsCount": 3,
+     "activationCode": "EMSR914",
+     "aoiName": "Kraljevo-Maglic-Stolovi Mountain",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((20.555522 43.601602, 20.565503 43.603751, 20.576558 43.601755, 20.590223 43.598531, 20.603582 43.596074, 20.61218 43.593157, 20.620471 43.586247, 20.630759 43.581334, 20.640432 43.575039, 20.643196 43.566747, 20.637054 43.557228, 20.628763 43.552775, 20.623389 43.551854, 20.611105 43.555539, 20.57794 43.579799, 20.557058 43.596995, 20.555522 43.601602))",
+     "expectedDelivery": "2026-08-09T17:45:00",
+     "layers": [
+      {
+       "name": "EMSR914/AOI01/DEL_PRODUCT/EMSR914_AOI01_DEL_PRODUCT_LEGION_20260809_0934_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_PRODUCT/EMSR914_AOI01_DEL_PRODUCT_notAnalysedA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_PRODUCT/EMSR914_AOI01_DEL_PRODUCT_notAnalysedA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_PRODUCT/EMSR914_AOI01_DEL_PRODUCT_notAnalysedA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_PRODUCT/EMSR914_AOI01_DEL_PRODUCT_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_PRODUCT/EMSR914_AOI01_DEL_PRODUCT_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_PRODUCT/EMSR914_AOI01_DEL_PRODUCT_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_PRODUCT/EMSR914_AOI01_DEL_PRODUCT_observedEventL_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_PRODUCT/EMSR914_AOI01_DEL_PRODUCT_observedEventL_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_PRODUCT/EMSR914_AOI01_DEL_PRODUCT_observedEventL_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_PRODUCT/EMSR914_AOI01_DEL_PRODUCT_observedEventP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_PRODUCT/EMSR914_AOI01_DEL_PRODUCT_observedEventP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_PRODUCT/EMSR914_AOI01_DEL_PRODUCT_observedEventP_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI01/DEL_PRODUCT/EMSR914_AOI01_DEL_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "11b877dc-067e-4a69-be05-638b3a589816",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-09T16:11:10.496680",
+      "lastUpdateTime": "2026-08-09T17:08:42",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2741,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "3d6aea27-c9cf-4dc9-acef-11f3e5c7cacc",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Legion",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-08-10T07:39:00",
+       "fileName": "EMSR914_AOI01_DEL_MONIT01_LEGION_20260810_0736_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 372.2,
+        "affected": 5.8
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 77.9,
+        "affected": 12.2
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 1506.6,
+        "affected": 170.7
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 188.7
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 5
+       }
+      },
+      "Transportation": {
+       "Long-distance railways": {
+        "unit": "km",
+        "total": 8.4,
+        "affected": 0.5
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": "NA"
+       }
+      }
+     },
+     "mapsCount": 3,
+     "activationCode": "EMSR914",
+     "aoiName": "Kraljevo-Maglic-Stolovi Mountain",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((20.555522 43.601602, 20.565503 43.603751, 20.576558 43.601755, 20.590223 43.598531, 20.603582 43.596074, 20.61218 43.593157, 20.620471 43.586247, 20.630759 43.581334, 20.640432 43.575039, 20.643196 43.566747, 20.637054 43.557228, 20.628763 43.552775, 20.623389 43.551854, 20.611105 43.555539, 20.57794 43.579799, 20.557058 43.596995, 20.555522 43.601602))",
+     "expectedDelivery": "2026-08-10T16:00:00",
+     "layers": [
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT01/EMSR914_AOI01_DEL_MONIT01_LEGION_20260810_0736_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT01/EMSR914_AOI01_DEL_MONIT01_notAnalysedA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT01/EMSR914_AOI01_DEL_MONIT01_notAnalysedA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT01/EMSR914_AOI01_DEL_MONIT01_notAnalysedA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT01/EMSR914_AOI01_DEL_MONIT01_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT01/EMSR914_AOI01_DEL_MONIT01_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT01/EMSR914_AOI01_DEL_MONIT01_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT01/EMSR914_AOI01_DEL_MONIT01_observedEventP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT01/EMSR914_AOI01_DEL_MONIT01_observedEventP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT01/EMSR914_AOI01_DEL_MONIT01_observedEventP_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI01/DEL_MONIT01/EMSR914_AOI01_DEL_MONIT01_v1.zip",
+     "version": {
+      "uuid": "335cb594-35bb-45f6-89f1-18df5ee125e9",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-10T14:24:10.470903",
+      "lastUpdateTime": "2026-08-10T15:50:19",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2845,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 15,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "160516ee-0fa6-475f-bb7a-375f1394ebf0",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "SPOT-6-7",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-08-25T08:58:00",
+       "fileName": "EMSR914_AOI01_DEL_MONIT15_SPOT6_20260825_0858_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 1777.4,
+        "affected": 86.5
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 47.1,
+        "affected": 8.6
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 447.8,
+        "affected": 35.5
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 4175.1,
+        "affected": 784.2
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 914.8
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 2
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 11.6,
+        "affected": 0.4
+       },
+       "Long-distance railways": {
+        "unit": "km",
+        "total": 13.4,
+        "affected": 0.6
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 20
+       }
+      }
+     },
+     "mapsCount": 2,
+     "activationCode": "EMSR914",
+     "aoiName": "Kraljevo-Maglic-Stolovi Mountain",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((20.557058 43.596995, 20.549174 43.599588, 20.543321 43.599699, 20.542236 43.632079, 20.555579 43.632027, 20.563534 43.632091, 20.632117 43.632621, 20.669555 43.609078, 20.665562 43.58186, 20.643196 43.566747, 20.637054 43.557228, 20.63226 43.554653, 20.633735 43.548928, 20.628779 43.544905, 20.621598 43.539381, 20.617 43.543181, 20.61599 43.548619, 20.608082 43.551786, 20.609599 43.556641, 20.592052 43.569478, 20.587067 43.573125, 20.57794 43.579799, 20.568051 43.587942, 20.557058 43.596995))",
+     "expectedDelivery": "2026-08-25T17:18:00",
+     "layers": [
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT15/EMSR914_AOI01_DEL_MONIT15_SPOT6_20260825_0858_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT15/EMSR914_AOI01_DEL_MONIT15_notAnalysedA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT15/EMSR914_AOI01_DEL_MONIT15_notAnalysedA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT15/EMSR914_AOI01_DEL_MONIT15_notAnalysedA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT15/EMSR914_AOI01_DEL_MONIT15_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT15/EMSR914_AOI01_DEL_MONIT15_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT15/EMSR914_AOI01_DEL_MONIT15_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT15/EMSR914_AOI01_DEL_MONIT15_observedEventP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT15/EMSR914_AOI01_DEL_MONIT15_observedEventP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT15/EMSR914_AOI01_DEL_MONIT15_observedEventP_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI01/DEL_MONIT15/EMSR914_AOI01_DEL_MONIT15_v1.zip",
+     "version": {
+      "uuid": "c750e45f-ec23-434e-be71-ad8881aaeda1",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-25T13:39:19.323654",
+      "lastUpdateTime": "2026-08-25T13:42:28",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2822,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 11,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "9f590e6b-fcf4-434e-9976-219626168419",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Legion",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-08-21T09:24:00",
+       "fileName": "EMSR914_AOI01_DEL_MONIT11_LEGION_20260821_0924_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 1777.4,
+        "affected": 83.8
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 47.1,
+        "affected": 8.6
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 447.8,
+        "affected": 24.1
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 4175.1,
+        "affected": 606.1
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 722.6
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 4
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 11.6,
+        "affected": 0.4
+       },
+       "Long-distance railways": {
+        "unit": "km",
+        "total": 13.4,
+        "affected": 0.6
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 20
+       }
+      }
+     },
+     "mapsCount": 3,
+     "activationCode": "EMSR914",
+     "aoiName": "Kraljevo-Maglic-Stolovi Mountain",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((20.557058 43.596995, 20.549174 43.599588, 20.543321 43.599699, 20.542236 43.632079, 20.555579 43.632027, 20.563534 43.632091, 20.632117 43.632621, 20.669555 43.609078, 20.665562 43.58186, 20.643196 43.566747, 20.637054 43.557228, 20.63226 43.554653, 20.633735 43.548928, 20.628779 43.544905, 20.621598 43.539381, 20.617 43.543181, 20.61599 43.548619, 20.608082 43.551786, 20.609599 43.556641, 20.592052 43.569478, 20.587067 43.573125, 20.57794 43.579799, 20.568051 43.587942, 20.557058 43.596995))",
+     "expectedDelivery": "2026-08-21T17:16:00",
+     "layers": [
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT11/EMSR914_AOI01_DEL_MONIT11_LEGION_20260821_0924_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT11/EMSR914_AOI01_DEL_MONIT11_notAnalysedA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT11/EMSR914_AOI01_DEL_MONIT11_notAnalysedA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT11/EMSR914_AOI01_DEL_MONIT11_notAnalysedA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT11/EMSR914_AOI01_DEL_MONIT11_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT11/EMSR914_AOI01_DEL_MONIT11_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT11/EMSR914_AOI01_DEL_MONIT11_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT11/EMSR914_AOI01_DEL_MONIT11_observedEventP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT11/EMSR914_AOI01_DEL_MONIT11_observedEventP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT11/EMSR914_AOI01_DEL_MONIT11_observedEventP_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI01/DEL_MONIT11/EMSR914_AOI01_DEL_MONIT11_v1.zip",
+     "version": {
+      "uuid": "8f6f07cd-816d-4a04-b7df-f19184129401",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-21T19:43:37.947748",
+      "lastUpdateTime": "2026-08-21T20:15:30",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2754,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 3,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "57934075-02b7-4bad-92a6-435df170cdcf",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Legion",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-08-12T07:04:00",
+       "fileName": "EMSR914_AOI01_DEL_MONIT03_LEGION_20260812_0704_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 618.3,
+        "affected": 40.9
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 115.8,
+        "affected": 14.5
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 1936.4,
+        "affected": 296.6
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 351.9
+       }
+      },
+      "Fire Fronts": {
+       "None": {
+        "unit": "km",
+        "total": "NA",
+        "affected": 0.2
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 15
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 2.5,
+        "affected": 0.3
+       },
+       "Long-distance railways": {
+        "unit": "km",
+        "total": 9.7,
+        "affected": 0.5
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 20
+       }
+      }
+     },
+     "mapsCount": 3,
+     "activationCode": "EMSR914",
+     "aoiName": "Kraljevo-Maglic-Stolovi Mountain",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((20.609598 43.556641, 20.592052 43.569478, 20.587067 43.573125, 20.57794 43.579799, 20.568051 43.587942, 20.557058 43.596995, 20.555522 43.601602, 20.565503 43.603751, 20.578828 43.60763, 20.587944 43.607541, 20.593538 43.607486, 20.610816 43.603711, 20.621746 43.596765, 20.632638 43.589878, 20.633336 43.589437, 20.636488 43.583594, 20.640432 43.575039, 20.643196 43.566747, 20.637054 43.557228, 20.63226 43.554653, 20.633735 43.548928, 20.628779 43.544905, 20.621598 43.539381, 20.617 43.543181, 20.61599 43.548619, 20.608082 43.551786, 20.609598 43.556641))",
+     "expectedDelivery": "2026-08-12T14:54:00",
+     "layers": [
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT03/EMSR914_AOI01_DEL_MONIT03_LEGION_20260812_0704_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT03/EMSR914_AOI01_DEL_MONIT03_notAnalysedA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT03/EMSR914_AOI01_DEL_MONIT03_notAnalysedA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT03/EMSR914_AOI01_DEL_MONIT03_notAnalysedA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT03/EMSR914_AOI01_DEL_MONIT03_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT03/EMSR914_AOI01_DEL_MONIT03_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT03/EMSR914_AOI01_DEL_MONIT03_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT03/EMSR914_AOI01_DEL_MONIT03_observedEventL_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT03/EMSR914_AOI01_DEL_MONIT03_observedEventL_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT03/EMSR914_AOI01_DEL_MONIT03_observedEventL_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT03/EMSR914_AOI01_DEL_MONIT03_observedEventP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT03/EMSR914_AOI01_DEL_MONIT03_observedEventP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT03/EMSR914_AOI01_DEL_MONIT03_observedEventP_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI01/DEL_MONIT03/EMSR914_AOI01_DEL_MONIT03_v1.zip",
+     "version": {
+      "uuid": "7a586f74-f61c-4009-acb6-48f553ba2545",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-12T13:01:16.025647",
+      "lastUpdateTime": "2026-08-12T14:16:26",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2806,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 9,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "38498da4-24e5-49d6-9d4e-3299876eefe6",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Legion",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-08-19T06:51:00",
+       "fileName": "EMSR914_AOI01_DEL_MONIT09_LEGION_20260819_0651_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 1659.2,
+        "affected": 76.8
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 47.1,
+        "affected": 8.2
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 333.9,
+        "affected": 9.0
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 4059.4,
+        "affected": 462.8
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 556.8
+       }
+      },
+      "Fire Fronts": {
+       "None": {
+        "unit": "km",
+        "total": "NA",
+        "affected": 0.1
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 2
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 9.3,
+        "affected": 0.4
+       },
+       "Long-distance railways": {
+        "unit": "km",
+        "total": 10.7,
+        "affected": 0.5
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 20
+       }
+      }
+     },
+     "mapsCount": 3,
+     "activationCode": "EMSR914",
+     "aoiName": "Kraljevo-Maglic-Stolovi Mountain",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((20.555522 43.601602, 20.557058 43.596995, 20.568051 43.587942, 20.57794 43.579799, 20.587067 43.573125, 20.592052 43.569478, 20.609599 43.556641, 20.608082 43.551786, 20.61599 43.548619, 20.617 43.543181, 20.621598 43.539381, 20.628779 43.544905, 20.633735 43.548928, 20.63226 43.554653, 20.637054 43.557228, 20.643196 43.566747, 20.665562 43.58186, 20.669555 43.609078, 20.632117 43.632621, 20.555579 43.632027, 20.555522 43.601602))",
+     "expectedDelivery": "2026-08-19T15:20:20",
+     "layers": [
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT09/EMSR914_AOI01_DEL_MONIT09_LEGION_20260819_0651_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT09/EMSR914_AOI01_DEL_MONIT09_notAnalysedA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT09/EMSR914_AOI01_DEL_MONIT09_notAnalysedA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT09/EMSR914_AOI01_DEL_MONIT09_notAnalysedA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT09/EMSR914_AOI01_DEL_MONIT09_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT09/EMSR914_AOI01_DEL_MONIT09_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT09/EMSR914_AOI01_DEL_MONIT09_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT09/EMSR914_AOI01_DEL_MONIT09_observedEventL_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT09/EMSR914_AOI01_DEL_MONIT09_observedEventL_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT09/EMSR914_AOI01_DEL_MONIT09_observedEventL_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT09/EMSR914_AOI01_DEL_MONIT09_observedEventP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT09/EMSR914_AOI01_DEL_MONIT09_observedEventP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT09/EMSR914_AOI01_DEL_MONIT09_observedEventP_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI01/DEL_MONIT09/EMSR914_AOI01_DEL_MONIT09_v1.zip",
+     "version": {
+      "uuid": "616f13dd-fafc-4908-9dcf-713d1c0c0628",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-19T13:25:09.490472",
+      "lastUpdateTime": "2026-08-19T14:21:30",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2834,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 13,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "8d113ce7-621b-4e5d-acc1-b631463def35",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "SPOT-6-7",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-08-23T09:14:00",
+       "fileName": "EMSR914_AOI01_DEL_MONIT13_SPOT6_20260823_0914_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 1777.4,
+        "affected": 86.5
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 47.1,
+        "affected": 8.6
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 447.8,
+        "affected": 34.8
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 4175.1,
+        "affected": 711.2
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 841.2
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 7
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 11.6,
+        "affected": 0.4
+       },
+       "Long-distance railways": {
+        "unit": "km",
+        "total": 13.4,
+        "affected": 0.5
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 20
+       }
+      }
+     },
+     "mapsCount": 2,
+     "activationCode": "EMSR914",
+     "aoiName": "Kraljevo-Maglic-Stolovi Mountain",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((20.557058 43.596995, 20.549174 43.599588, 20.543321 43.599699, 20.542236 43.632079, 20.555579 43.632027, 20.563534 43.632091, 20.632117 43.632621, 20.669555 43.609078, 20.665562 43.58186, 20.643196 43.566747, 20.637054 43.557228, 20.63226 43.554653, 20.633735 43.548928, 20.628779 43.544905, 20.621598 43.539381, 20.617 43.543181, 20.61599 43.548619, 20.608082 43.551786, 20.609599 43.556641, 20.592052 43.569478, 20.587067 43.573125, 20.57794 43.579799, 20.568051 43.587942, 20.557058 43.596995))",
+     "expectedDelivery": "2026-08-23T18:05:00",
+     "layers": [
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT13/EMSR914_AOI01_DEL_MONIT13_SPOT6_20260823_0914_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT13/EMSR914_AOI01_DEL_MONIT13_notAnalysedA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT13/EMSR914_AOI01_DEL_MONIT13_notAnalysedA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT13/EMSR914_AOI01_DEL_MONIT13_notAnalysedA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT13/EMSR914_AOI01_DEL_MONIT13_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT13/EMSR914_AOI01_DEL_MONIT13_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT13/EMSR914_AOI01_DEL_MONIT13_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT13/EMSR914_AOI01_DEL_MONIT13_observedEventP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT13/EMSR914_AOI01_DEL_MONIT13_observedEventP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT13/EMSR914_AOI01_DEL_MONIT13_observedEventP_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI01/DEL_MONIT13/EMSR914_AOI01_DEL_MONIT13_v1.zip",
+     "version": {
+      "uuid": "51568648-caae-4adb-b52a-2db6c9cf7393",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-23T17:15:25.147068",
+      "lastUpdateTime": "2026-08-23T17:18:13",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2875,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 16,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "0429d931-f8e9-42fe-ae58-5dfcc19bbd9e",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Legion",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-08-31T16:00:00",
+       "fileName": "EMSR914_AOI01_DEL_MONIT16_LEGION_20260831_1600_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 1777.4,
+        "affected": 86.6
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 47.1,
+        "affected": 8.6
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 447.8,
+        "affected": 36.2
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 4175.1,
+        "affected": 947.4
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 1078.8
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 1
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 11.6,
+        "affected": 0.4
+       },
+       "Long-distance railways": {
+        "unit": "km",
+        "total": 13.4,
+        "affected": 0.6
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 20
+       }
+      }
+     },
+     "mapsCount": 2,
+     "activationCode": "EMSR914",
+     "aoiName": "Kraljevo-Maglic-Stolovi Mountain",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((20.557058 43.596995, 20.549174 43.599588, 20.543321 43.599699, 20.542236 43.632079, 20.555579 43.632027, 20.563534 43.632091, 20.632117 43.632621, 20.669555 43.609078, 20.665562 43.58186, 20.643196 43.566747, 20.637054 43.557228, 20.63226 43.554653, 20.633735 43.548928, 20.628779 43.544905, 20.621598 43.539381, 20.617 43.543181, 20.61599 43.548619, 20.608082 43.551786, 20.609599 43.556641, 20.592052 43.569478, 20.587067 43.573125, 20.57794 43.579799, 20.568051 43.587942, 20.557058 43.596995))",
+     "expectedDelivery": "2026-09-01T00:26:00",
+     "layers": [
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT16/EMSR914_AOI01_DEL_MONIT16_LEGION_20260831_1600_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT16/EMSR914_AOI01_DEL_MONIT16_notAnalysedA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT16/EMSR914_AOI01_DEL_MONIT16_notAnalysedA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT16/EMSR914_AOI01_DEL_MONIT16_notAnalysedA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT16/EMSR914_AOI01_DEL_MONIT16_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT16/EMSR914_AOI01_DEL_MONIT16_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT16/EMSR914_AOI01_DEL_MONIT16_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT16/EMSR914_AOI01_DEL_MONIT16_observedEventP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT16/EMSR914_AOI01_DEL_MONIT16_observedEventP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT16/EMSR914_AOI01_DEL_MONIT16_observedEventP_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI01/DEL_MONIT16/EMSR914_AOI01_DEL_MONIT16_v1.zip",
+     "version": {
+      "uuid": "5b9ff51a-307f-4f68-baaa-4540dad68c59",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-31T22:04:00.944305",
+      "lastUpdateTime": "2026-08-31T23:06:49",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2849,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "6afb2db0-1e8e-421d-be94-09803a303412",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Legion",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-08-27T09:28:00",
+       "fileName": "EMSR914_AOI01_GRA_PRODUCT_LEGION_20260827_0928_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "",
+        "total": 131,
+        "affected": 2
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 1777.4,
+        "affected": 86.6
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 47.1,
+        "affected": 8.6
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 447.8,
+        "affected": 36.2
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 4175.1,
+        "affected": 881.8
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 1013.3
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 1
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 20
+       }
+      },
+      "Maximum of all extents*": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 1013.3
+       }
+      }
+     },
+     "mapsCount": 2,
+     "activationCode": "EMSR914",
+     "aoiName": "Kraljevo-Maglic-Stolovi Mountain",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((20.555522 43.601602, 20.557058 43.596995, 20.568051 43.587942, 20.57794 43.579799, 20.587067 43.573125, 20.592052 43.569478, 20.609599 43.556641, 20.608082 43.551786, 20.61599 43.548619, 20.617 43.543181, 20.621598 43.539381, 20.628779 43.544905, 20.633735 43.548928, 20.63226 43.554653, 20.637054 43.557228, 20.643196 43.566747, 20.665562 43.58186, 20.669555 43.609078, 20.632117 43.632621, 20.555579 43.632027, 20.555522 43.601602))",
+     "expectedDelivery": "2026-08-27T20:04:00",
+     "layers": [
+      {
+       "name": "EMSR914/AOI01/GRA_PRODUCT/EMSR914_AOI01_GRA_PRODUCT_LEGION_20260827_0928_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR914/AOI01/GRA_PRODUCT/EMSR914_AOI01_GRA_PRODUCT_builtUpP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/GRA_PRODUCT/EMSR914_AOI01_GRA_PRODUCT_builtUpP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/GRA_PRODUCT/EMSR914_AOI01_GRA_PRODUCT_builtUpP_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/GRA_PRODUCT/EMSR914_AOI01_GRA_PRODUCT_naturalLandUseA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/GRA_PRODUCT/EMSR914_AOI01_GRA_PRODUCT_naturalLandUseA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/GRA_PRODUCT/EMSR914_AOI01_GRA_PRODUCT_naturalLandUseA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/GRA_PRODUCT/EMSR914_AOI01_GRA_PRODUCT_notAnalysedA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/GRA_PRODUCT/EMSR914_AOI01_GRA_PRODUCT_notAnalysedA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/GRA_PRODUCT/EMSR914_AOI01_GRA_PRODUCT_notAnalysedA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/GRA_PRODUCT/EMSR914_AOI01_GRA_PRODUCT_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/GRA_PRODUCT/EMSR914_AOI01_GRA_PRODUCT_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/GRA_PRODUCT/EMSR914_AOI01_GRA_PRODUCT_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/GRA_PRODUCT/EMSR914_AOI01_GRA_PRODUCT_observedEventP_v2_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/GRA_PRODUCT/EMSR914_AOI01_GRA_PRODUCT_observedEventP_v2.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/GRA_PRODUCT/EMSR914_AOI01_GRA_PRODUCT_observedEventP_v2.json"
+      },
+      {
+       "name": "EMSR914/AOI01/GRA_PRODUCT/EMSR914_AOI01_GRA_PRODUCT_transportationL_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/GRA_PRODUCT/EMSR914_AOI01_GRA_PRODUCT_transportationL_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/GRA_PRODUCT/EMSR914_AOI01_GRA_PRODUCT_transportationL_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI01/GRA_PRODUCT/EMSR914_AOI01_GRA_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "cf428d4a-c250-484f-8c08-3700768064ed",
+      "number": 2,
+      "reason": "Correction of the Observed Event layer and the Image Footprint layer",
+      "deliveryTime": "2026-08-28T18:30:34.738304",
+      "lastUpdateTime": "2026-08-28T18:30:38",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2777,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 6,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "509cddbe-4657-43a0-b8e6-f8c86e08e386",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Legion",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-08-15T07:56:00",
+       "fileName": "EMSR914_AOI01_DEL_MONIT06_LEGION_20260815_0756_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 635.9,
+        "affected": 76.9
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 16.7,
+        "affected": 2.5
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 115.8,
+        "affected": 9.0
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 2234.6,
+        "affected": 399.8
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 488.1
+       }
+      },
+      "Fire Fronts": {
+       "None": {
+        "unit": "km",
+        "total": "NA",
+        "affected": 0.3
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 6
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 2.5,
+        "affected": 0.4
+       },
+       "Long-distance railways": {
+        "unit": "km",
+        "total": 9.7,
+        "affected": 0.5
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 20
+       }
+      }
+     },
+     "mapsCount": 1,
+     "activationCode": "EMSR914",
+     "aoiName": "Kraljevo-Maglic-Stolovi Mountain",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((20.643257 43.590898, 20.643614 43.587592, 20.643957 43.587449, 20.645648 43.586738, 20.645964 43.582739, 20.643551 43.579986, 20.640247 43.579337, 20.638675 43.578851, 20.638875 43.578417, 20.640432 43.575039, 20.643196 43.566747, 20.637054 43.557228, 20.63226 43.554653, 20.633735 43.548928, 20.628779 43.544905, 20.621598 43.539381, 20.617 43.543181, 20.61599 43.548619, 20.608082 43.551786, 20.609599 43.556641, 20.592052 43.569478, 20.587067 43.573125, 20.57794 43.579799, 20.568051 43.587942, 20.557058 43.596995, 20.555522 43.601602, 20.565503 43.603751, 20.578828 43.60763, 20.587944 43.607541, 20.593538 43.607486, 20.600496 43.611726, 20.611578 43.610468, 20.611804 43.603084, 20.612209 43.602826, 20.621746 43.596765, 20.622169 43.596498, 20.63098 43.601438, 20.644935 43.598503, 20.645306 43.595057, 20.643257 43.590898))",
+     "expectedDelivery": "2026-08-15T16:20:00",
+     "layers": [
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT06/EMSR914_AOI01_DEL_MONIT06_LEGION_20260815_0756_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT06/EMSR914_AOI01_DEL_MONIT06_notAnalysedA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT06/EMSR914_AOI01_DEL_MONIT06_notAnalysedA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT06/EMSR914_AOI01_DEL_MONIT06_notAnalysedA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT06/EMSR914_AOI01_DEL_MONIT06_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT06/EMSR914_AOI01_DEL_MONIT06_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT06/EMSR914_AOI01_DEL_MONIT06_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT06/EMSR914_AOI01_DEL_MONIT06_observedEventL_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT06/EMSR914_AOI01_DEL_MONIT06_observedEventL_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT06/EMSR914_AOI01_DEL_MONIT06_observedEventL_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT06/EMSR914_AOI01_DEL_MONIT06_observedEventP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT06/EMSR914_AOI01_DEL_MONIT06_observedEventP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT06/EMSR914_AOI01_DEL_MONIT06_observedEventP_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI01/DEL_MONIT06/EMSR914_AOI01_DEL_MONIT06_v1.zip",
+     "version": {
+      "uuid": "f86963c3-1fea-46c0-995d-a65941c31e20",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-15T14:10:57.140006",
+      "lastUpdateTime": "2026-08-15T18:21:25",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2819,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 10,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "e015c09e-4441-4190-a772-2edd90f7c308",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "SPOT-6-7",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-08-20T08:47:00",
+       "fileName": "EMSR914_AOI01_DEL_MONIT10_SPOT6_20260820_0847_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 1736.5,
+        "affected": 77.4
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 47.1,
+        "affected": 8.2
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 412.8,
+        "affected": 14.3
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 4104.4,
+        "affected": 498.5
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 598.4
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 12
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 9.7,
+        "affected": 0.4
+       },
+       "Long-distance railways": {
+        "unit": "km",
+        "total": 12.5,
+        "affected": 0.5
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 20
+       }
+      }
+     },
+     "mapsCount": 3,
+     "activationCode": "EMSR914",
+     "aoiName": "Kraljevo-Maglic-Stolovi Mountain",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((20.557058 43.596995, 20.568051 43.587942, 20.57794 43.579799, 20.587067 43.573125, 20.592052 43.569478, 20.609599 43.556641, 20.608082 43.551786, 20.61599 43.548619, 20.617 43.543181, 20.621598 43.539381, 20.628779 43.544905, 20.633735 43.548928, 20.63226 43.554653, 20.637054 43.557228, 20.643196 43.566747, 20.665562 43.58186, 20.669555 43.609078, 20.632117 43.632621, 20.563534 43.632091, 20.555579 43.632027, 20.548913 43.632137, 20.548863 43.601518, 20.549174 43.599588, 20.557058 43.596995))",
+     "expectedDelivery": "2026-08-20T17:47:00",
+     "layers": [
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT10/EMSR914_AOI01_DEL_MONIT10_SPOT6_20260820_0847_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT10/EMSR914_AOI01_DEL_MONIT10_notAnalysedA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT10/EMSR914_AOI01_DEL_MONIT10_notAnalysedA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT10/EMSR914_AOI01_DEL_MONIT10_notAnalysedA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT10/EMSR914_AOI01_DEL_MONIT10_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT10/EMSR914_AOI01_DEL_MONIT10_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT10/EMSR914_AOI01_DEL_MONIT10_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT10/EMSR914_AOI01_DEL_MONIT10_observedEventP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT10/EMSR914_AOI01_DEL_MONIT10_observedEventP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT10/EMSR914_AOI01_DEL_MONIT10_observedEventP_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI01/DEL_MONIT10/EMSR914_AOI01_DEL_MONIT10_v1.zip",
+     "version": {
+      "uuid": "46ea0fe7-1289-41d1-90d5-ea4e011a0a4b",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-20T16:55:22.772149",
+      "lastUpdateTime": "2026-08-20T16:58:36",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2769,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 5,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "4f756075-4eaf-49b7-b7de-2f4c0d7f0f15",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "SPOT-6-7",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-08-14T09:34:00",
+       "fileName": "EMSR914_AOI01_DEL_MONIT05_SPOT6_20260814_0934_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 618.3,
+        "affected": 75.3
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 3.8,
+        "affected": 0.1
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 115.8,
+        "affected": 9.0
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 2045.6,
+        "affected": 362.0
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 446.3
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 2.5,
+        "affected": 0.4
+       },
+       "Long-distance railways": {
+        "unit": "km",
+        "total": 9.7,
+        "affected": 0.5
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 20
+       }
+      }
+     },
+     "mapsCount": 1,
+     "activationCode": "EMSR914",
+     "aoiName": "Kraljevo-Maglic-Stolovi Mountain",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((20.625201 43.594581, 20.621746 43.596765, 20.610816 43.603711, 20.593538 43.607486, 20.587944 43.607541, 20.578828 43.60763, 20.565503 43.603751, 20.555522 43.601602, 20.557058 43.596995, 20.568051 43.587942, 20.57794 43.579799, 20.587067 43.573125, 20.592052 43.569478, 20.609599 43.556641, 20.608082 43.551786, 20.61599 43.548619, 20.617 43.543181, 20.621598 43.539381, 20.628779 43.544905, 20.633735 43.548928, 20.63226 43.554653, 20.637054 43.557228, 20.643196 43.566747, 20.640432 43.575039, 20.63812 43.580053, 20.638428 43.580705, 20.640113 43.581005, 20.642953 43.583607, 20.644117 43.586545, 20.643829 43.587502, 20.642002 43.588265, 20.642978 43.59033, 20.637112 43.593362, 20.63733 43.595054, 20.636805 43.595856, 20.635532 43.595959, 20.633361 43.595301, 20.625201 43.594581))",
+     "expectedDelivery": "2026-08-14T17:55:00",
+     "layers": [
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT05/EMSR914_AOI01_DEL_MONIT05_SPOT6_20260814_0934_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT05/EMSR914_AOI01_DEL_MONIT05_notAnalysedA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT05/EMSR914_AOI01_DEL_MONIT05_notAnalysedA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT05/EMSR914_AOI01_DEL_MONIT05_notAnalysedA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT05/EMSR914_AOI01_DEL_MONIT05_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT05/EMSR914_AOI01_DEL_MONIT05_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT05/EMSR914_AOI01_DEL_MONIT05_observedEventA_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI01/DEL_MONIT05/EMSR914_AOI01_DEL_MONIT05_v1.zip",
+     "version": {
+      "uuid": "23aa3693-f798-40d2-9479-ce3e73cf2d50",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-14T20:11:55.521587",
+      "lastUpdateTime": "2026-08-14T20:15:01",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2840,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 14,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "eb1d51b0-80a0-444c-9356-35b573c4625f",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Legion",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-08-24T09:29:00",
+       "fileName": "EMSR914_AOI01_DEL_MONIT14_LEGION_20260824_0929_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 1777.4,
+        "affected": 86.5
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 47.1,
+        "affected": 8.6
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 447.8,
+        "affected": 35.5
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 4175.1,
+        "affected": 751.7
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 882.3
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 2
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 11.6,
+        "affected": 0.4
+       },
+       "Long-distance railways": {
+        "unit": "km",
+        "total": 13.4,
+        "affected": 0.6
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 20
+       }
+      }
+     },
+     "mapsCount": 2,
+     "activationCode": "EMSR914",
+     "aoiName": "Kraljevo-Maglic-Stolovi Mountain",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((20.557058 43.596995, 20.549174 43.599588, 20.543321 43.599699, 20.542236 43.632079, 20.555579 43.632027, 20.563534 43.632091, 20.632117 43.632621, 20.669555 43.609078, 20.665562 43.58186, 20.643196 43.566747, 20.637054 43.557228, 20.63226 43.554653, 20.633735 43.548928, 20.628779 43.544905, 20.621598 43.539381, 20.617 43.543181, 20.61599 43.548619, 20.608082 43.551786, 20.609599 43.556641, 20.592052 43.569478, 20.587067 43.573125, 20.57794 43.579799, 20.568051 43.587942, 20.557058 43.596995))",
+     "expectedDelivery": "2026-08-24T18:06:00",
+     "layers": [
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT14/EMSR914_AOI01_DEL_MONIT14_LEGION_20260824_0929_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT14/EMSR914_AOI01_DEL_MONIT14_notAnalysedA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT14/EMSR914_AOI01_DEL_MONIT14_notAnalysedA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT14/EMSR914_AOI01_DEL_MONIT14_notAnalysedA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT14/EMSR914_AOI01_DEL_MONIT14_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT14/EMSR914_AOI01_DEL_MONIT14_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT14/EMSR914_AOI01_DEL_MONIT14_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT14/EMSR914_AOI01_DEL_MONIT14_observedEventP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT14/EMSR914_AOI01_DEL_MONIT14_observedEventP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT14/EMSR914_AOI01_DEL_MONIT14_observedEventP_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI01/DEL_MONIT14/EMSR914_AOI01_DEL_MONIT14_v1.zip",
+     "version": {
+      "uuid": "da50f657-d434-4d34-a08b-3329a25b627c",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-24T15:58:20.938717",
+      "lastUpdateTime": "2026-08-24T16:01:30",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2794,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 7,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "3bd727e5-e188-453f-b132-4b25a87eb6fb",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Legion",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-08-16T06:00:00",
+       "fileName": "EMSR914_AOI01_DEL_MONIT07_LEGION_20260816_0600_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 635.9,
+        "affected": 76.9
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 18.9,
+        "affected": 8.0
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 116.1,
+        "affected": 9.0
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 2268.3,
+        "affected": 421.8
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 515.7
+       }
+      },
+      "Fire Fronts": {
+       "None": {
+        "unit": "km",
+        "total": "NA",
+        "affected": 0.1
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 4
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 2.5,
+        "affected": 0.4
+       },
+       "Long-distance railways": {
+        "unit": "km",
+        "total": 9.7,
+        "affected": 0.5
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 20
+       }
+      }
+     },
+     "mapsCount": 1,
+     "activationCode": "EMSR914",
+     "aoiName": "Kraljevo-Maglic-Stolovi Mountain",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((20.612209 43.602826, 20.611804 43.603084, 20.611578 43.610468, 20.600496 43.611726, 20.593538 43.607486, 20.587944 43.607541, 20.578828 43.60763, 20.565503 43.603751, 20.555522 43.601602, 20.557058 43.596995, 20.568051 43.587942, 20.57794 43.579799, 20.587067 43.573125, 20.592052 43.569478, 20.609599 43.556641, 20.608082 43.551786, 20.61599 43.548619, 20.617 43.543181, 20.621598 43.539381, 20.628779 43.544905, 20.633735 43.548928, 20.63226 43.554653, 20.637054 43.557228, 20.643196 43.566747, 20.640432 43.575039, 20.638875 43.578417, 20.638675 43.578851, 20.640247 43.579337, 20.643551 43.579986, 20.645902 43.580322, 20.645964 43.582739, 20.645648 43.586738, 20.643957 43.587449, 20.643614 43.587592, 20.643257 43.590898, 20.645306 43.595057, 20.644935 43.598503, 20.63098 43.601438, 20.625585 43.602561, 20.617495 43.599467, 20.612209 43.602826))",
+     "expectedDelivery": "2026-08-16T14:02:00",
+     "layers": [
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT07/EMSR914_AOI01_DEL_MONIT07_LEGION_20260816_0600_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT07/EMSR914_AOI01_DEL_MONIT07_notAnalysedA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT07/EMSR914_AOI01_DEL_MONIT07_notAnalysedA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT07/EMSR914_AOI01_DEL_MONIT07_notAnalysedA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT07/EMSR914_AOI01_DEL_MONIT07_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT07/EMSR914_AOI01_DEL_MONIT07_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT07/EMSR914_AOI01_DEL_MONIT07_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT07/EMSR914_AOI01_DEL_MONIT07_observedEventL_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT07/EMSR914_AOI01_DEL_MONIT07_observedEventL_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT07/EMSR914_AOI01_DEL_MONIT07_observedEventL_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT07/EMSR914_AOI01_DEL_MONIT07_observedEventP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT07/EMSR914_AOI01_DEL_MONIT07_observedEventP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT07/EMSR914_AOI01_DEL_MONIT07_observedEventP_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI01/DEL_MONIT07/EMSR914_AOI01_DEL_MONIT07_v1.zip",
+     "version": {
+      "uuid": "b4ffb179-4de6-4569-8441-b07db9e223e9",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-16T12:01:50.885675",
+      "lastUpdateTime": "2026-08-16T12:04:54",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2748,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 2,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "35b4ad61-2368-42d7-b800-0da28e87b44f",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Legion",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-08-11T09:00:00",
+       "fileName": "EMSR914_AOI01_DEL_MONIT02_LEGION_20260811_0900_ORTHO.tif"
+      },
+      {
+       "uuid": "66cfaec3-10a3-4d04-9f0b-b98615a4531c",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Legion",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-08-11T05:42:00",
+       "fileName": "EMSR914_AOI01_DEL_MONIT02_LEGION_20260811_0542_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 618.3,
+        "affected": 30.7
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 115.8,
+        "affected": 14.6
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 1936.4,
+        "affected": 272.0
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 317.3
+       }
+      },
+      "Fire Fronts": {
+       "None": {
+        "unit": "km",
+        "total": "NA",
+        "affected": 0.1
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 11
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 2.5,
+        "affected": 0.3
+       },
+       "Long-distance railways": {
+        "unit": "km",
+        "total": 9.7,
+        "affected": 0.7
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 20
+       }
+      }
+     },
+     "mapsCount": 3,
+     "activationCode": "EMSR914",
+     "aoiName": "Kraljevo-Maglic-Stolovi Mountain",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((20.609598 43.556641, 20.592052 43.569478, 20.587067 43.573125, 20.57794 43.579799, 20.568051 43.587942, 20.557058 43.596995, 20.555522 43.601602, 20.565503 43.603751, 20.578828 43.60763, 20.587944 43.607541, 20.593538 43.607486, 20.610816 43.603711, 20.621746 43.596765, 20.632638 43.589878, 20.633336 43.589437, 20.636488 43.583594, 20.640432 43.575039, 20.643196 43.566747, 20.637054 43.557228, 20.63226 43.554653, 20.633735 43.548928, 20.628779 43.544905, 20.621598 43.539381, 20.617 43.543181, 20.61599 43.548619, 20.608082 43.551786, 20.609598 43.556641))",
+     "expectedDelivery": "2026-08-11T16:55:00",
+     "layers": [
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT02/EMSR914_AOI01_DEL_MONIT02_LEGION_20260811_0542_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT02/EMSR914_AOI01_DEL_MONIT02_LEGION_20260811_0900_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT02/EMSR914_AOI01_DEL_MONIT02_notAnalysedA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT02/EMSR914_AOI01_DEL_MONIT02_notAnalysedA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT02/EMSR914_AOI01_DEL_MONIT02_notAnalysedA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT02/EMSR914_AOI01_DEL_MONIT02_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT02/EMSR914_AOI01_DEL_MONIT02_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT02/EMSR914_AOI01_DEL_MONIT02_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT02/EMSR914_AOI01_DEL_MONIT02_observedEventL_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT02/EMSR914_AOI01_DEL_MONIT02_observedEventL_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT02/EMSR914_AOI01_DEL_MONIT02_observedEventL_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT02/EMSR914_AOI01_DEL_MONIT02_observedEventP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT02/EMSR914_AOI01_DEL_MONIT02_observedEventP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT02/EMSR914_AOI01_DEL_MONIT02_observedEventP_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI01/DEL_MONIT02/EMSR914_AOI01_DEL_MONIT02_v1.zip",
+     "version": {
+      "uuid": "c3e40a75-7447-42e8-8a6e-b7853a626110",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-11T16:25:16.442003",
+      "lastUpdateTime": "2026-08-11T16:28:18",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2758,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 4,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "b2cfcf2a-8222-4ddd-bbf9-8f0a9403a42a",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "SPOT-6-7",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-08-13T08:51:00",
+       "fileName": "EMSR914_AOI01_DEL_MONIT04_SPOT6_20260813_0851_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 618.3,
+        "affected": 75.1
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 115.8,
+        "affected": 9.0
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 2024.7,
+        "affected": 318.9
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 403.0
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 18
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 2.5,
+        "affected": 0.4
+       },
+       "Long-distance railways": {
+        "unit": "km",
+        "total": 9.7,
+        "affected": 0.5
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 20
+       }
+      }
+     },
+     "mapsCount": 3,
+     "activationCode": "EMSR914",
+     "aoiName": "Kraljevo-Maglic-Stolovi Mountain",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((20.625201 43.594581, 20.633361 43.595301, 20.642978 43.59033, 20.63812 43.580053, 20.640432 43.575039, 20.643196 43.566747, 20.637054 43.557228, 20.63226 43.554653, 20.633735 43.548928, 20.628779 43.544905, 20.621598 43.539381, 20.617 43.543181, 20.61599 43.548619, 20.608082 43.551786, 20.609598 43.556641, 20.592052 43.569478, 20.587067 43.573125, 20.57794 43.579799, 20.568051 43.587942, 20.557058 43.596995, 20.555522 43.601602, 20.565503 43.603751, 20.578828 43.60763, 20.587944 43.607541, 20.593538 43.607486, 20.610816 43.603711, 20.621746 43.596765, 20.625201 43.594581))",
+     "expectedDelivery": "2026-08-13T17:50:00",
+     "layers": [
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT04/EMSR914_AOI01_DEL_MONIT04_SPOT6_20260813_0851_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT04/EMSR914_AOI01_DEL_MONIT04_notAnalysedA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT04/EMSR914_AOI01_DEL_MONIT04_notAnalysedA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT04/EMSR914_AOI01_DEL_MONIT04_notAnalysedA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT04/EMSR914_AOI01_DEL_MONIT04_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT04/EMSR914_AOI01_DEL_MONIT04_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT04/EMSR914_AOI01_DEL_MONIT04_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT04/EMSR914_AOI01_DEL_MONIT04_observedEventP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT04/EMSR914_AOI01_DEL_MONIT04_observedEventP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT04/EMSR914_AOI01_DEL_MONIT04_observedEventP_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI01/DEL_MONIT04/EMSR914_AOI01_DEL_MONIT04_v1.zip",
+     "version": {
+      "uuid": "0761ff43-1899-40e2-9c85-b82ea2000be9",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-13T15:55:42.293433",
+      "lastUpdateTime": "2026-08-13T17:34:47",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2828,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 12,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "95aff910-ba3e-4168-9ed5-cae908fb21c1",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Legion",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-08-22T13:46:00",
+       "fileName": "EMSR914_AOI01_DEL_MONIT12_LEGION_20260822_1346_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 1777.4,
+        "affected": 84.1
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 47.1,
+        "affected": 8.6
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 447.8,
+        "affected": 34.0
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 4175.1,
+        "affected": 637.2
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 763.9
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 1
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 11.6,
+        "affected": 0.4
+       },
+       "Long-distance railways": {
+        "unit": "km",
+        "total": 13.4,
+        "affected": 0.5
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 20
+       }
+      }
+     },
+     "mapsCount": 1,
+     "activationCode": "EMSR914",
+     "aoiName": "Kraljevo-Maglic-Stolovi Mountain",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((20.557058 43.596995, 20.549174 43.599588, 20.543321 43.599699, 20.542236 43.632079, 20.555579 43.632027, 20.563534 43.632091, 20.632117 43.632621, 20.669555 43.609078, 20.665562 43.58186, 20.643196 43.566747, 20.637054 43.557228, 20.63226 43.554653, 20.633735 43.548928, 20.628779 43.544905, 20.621598 43.539381, 20.617 43.543181, 20.61599 43.548619, 20.608082 43.551786, 20.609599 43.556641, 20.592052 43.569478, 20.587067 43.573125, 20.57794 43.579799, 20.568051 43.587942, 20.557058 43.596995))",
+     "expectedDelivery": "2026-08-22T22:35:00",
+     "layers": [
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT12/EMSR914_AOI01_DEL_MONIT12_LEGION_20260822_1346_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT12/EMSR914_AOI01_DEL_MONIT12_notAnalysedA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT12/EMSR914_AOI01_DEL_MONIT12_notAnalysedA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT12/EMSR914_AOI01_DEL_MONIT12_notAnalysedA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT12/EMSR914_AOI01_DEL_MONIT12_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT12/EMSR914_AOI01_DEL_MONIT12_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT12/EMSR914_AOI01_DEL_MONIT12_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT12/EMSR914_AOI01_DEL_MONIT12_observedEventP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT12/EMSR914_AOI01_DEL_MONIT12_observedEventP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT12/EMSR914_AOI01_DEL_MONIT12_observedEventP_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI01/DEL_MONIT12/EMSR914_AOI01_DEL_MONIT12_v1.zip",
+     "version": {
+      "uuid": "b7869952-9a45-482a-8717-b95aeb076d81",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-22T19:48:45.849611",
+      "lastUpdateTime": "2026-08-22T19:52:04",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2796,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 8,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "bdb33b5b-77d0-4d55-a73e-8ce80dccfc90",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Legion",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-08-17T07:24:00",
+       "fileName": "EMSR914_AOI01_DEL_MONIT08_LEGION_20260817_0724_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 635.9,
+        "affected": 76.8
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 18.9,
+        "affected": 8.0
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 116.1,
+        "affected": 8.9
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 2268.3,
+        "affected": 439.2
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 532.9
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 5
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 2.5,
+        "affected": 0.4
+       },
+       "Long-distance railways": {
+        "unit": "km",
+        "total": 9.7,
+        "affected": 0.5
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 20
+       }
+      }
+     },
+     "mapsCount": 3,
+     "activationCode": "EMSR914",
+     "aoiName": "Kraljevo-Maglic-Stolovi Mountain",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((20.612209 43.602826, 20.611804 43.603084, 20.611578 43.610468, 20.600496 43.611726, 20.593538 43.607486, 20.587944 43.607541, 20.578828 43.60763, 20.565503 43.603751, 20.555522 43.601602, 20.557058 43.596995, 20.568051 43.587942, 20.57794 43.579799, 20.587067 43.573125, 20.592052 43.569478, 20.609599 43.556641, 20.608082 43.551786, 20.61599 43.548619, 20.617 43.543181, 20.621598 43.539381, 20.628779 43.544905, 20.633735 43.548928, 20.63226 43.554653, 20.637054 43.557228, 20.643196 43.566747, 20.640432 43.575039, 20.638875 43.578417, 20.638675 43.578851, 20.640247 43.579337, 20.643551 43.579986, 20.645902 43.580322, 20.645964 43.582739, 20.645648 43.586738, 20.643957 43.587449, 20.643614 43.587592, 20.643257 43.590898, 20.645306 43.595057, 20.644935 43.598503, 20.63098 43.601438, 20.625585 43.602561, 20.617495 43.599467, 20.612209 43.602826))",
+     "expectedDelivery": "2026-08-17T15:26:00",
+     "layers": [
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT08/EMSR914_AOI01_DEL_MONIT08_LEGION_20260817_0724_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT08/EMSR914_AOI01_DEL_MONIT08_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT08/EMSR914_AOI01_DEL_MONIT08_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT08/EMSR914_AOI01_DEL_MONIT08_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI01/DEL_MONIT08/EMSR914_AOI01_DEL_MONIT08_observedEventP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT08/EMSR914_AOI01_DEL_MONIT08_observedEventP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI01/DEL_MONIT08/EMSR914_AOI01_DEL_MONIT08_observedEventP_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI01/DEL_MONIT08/EMSR914_AOI01_DEL_MONIT08_v1.zip",
+     "version": {
+      "uuid": "328fad5b-76ed-46cb-9b76-51c3c26a09c5",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-17T12:56:32.155120",
+      "lastUpdateTime": "2026-08-17T12:59:39",
+      "statusCode": "F"
+     }
+    }
+   ],
+   "blpPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI01/EMSR914_AOI01_BLP.zip"
+  },
+  {
+   "name": "Kovin-Deliblato Sands",
+   "extent": "POLYGON ((21.114600375162116 44.795831342718714, 21.085107 44.821206, 21.047626 44.859238, 21.019601 44.882496, 21.011175 44.912862, 21.023886 44.926924, 21.025812 44.92927, 21.03022 44.947652, 21.044282 44.955295, 21.050368 44.954733, 21.05427 44.957122, 21.087415 44.963813, 21.099912 44.970317, 21.158409 44.958656, 21.230096 44.926349, 21.251315 44.897866, 21.289474 44.868204, 21.314549 44.830709, 21.288771 44.81946, 21.279417 44.809165, 21.23503 44.786481, 21.204439 44.771048, 21.146289 44.768568, 21.114641 44.795796, 21.114600375162116 44.795831342718714))",
+   "number": 2,
+   "activationCode": "EMSR914",
+   "products": [
+    {
+     "id": 2736,
+     "type": "FEP",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "b39f4207-b02f-46c9-ad20-64bcecb542be",
+       "new": false,
+       "sensorType": "optical",
+       "sensorName": "Sentinel-2",
+       "resolutionClass": "HR+",
+       "acquisitionTime": "2026-08-08T09:30:00",
+       "fileName": "EMSR914_AOI02_FEP_PRODUCT_SENTINEL2_20260808_0930_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 1792.9922888,
+        "affected": null
+       }
+      },
+      "Fire Fronts": {
+       "None": {
+        "unit": "km",
+        "total": 3.1944706454,
+        "affected": null
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": 64,
+        "affected": null
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1400,
+        "affected": 10
+       }
+      }
+     },
+     "mapsCount": 1,
+     "activationCode": "EMSR914",
+     "aoiName": "Kovin-Deliblato Sands",
+     "aoiNumber": 2,
+     "extent": "POLYGON ((21.090343 44.913255, 21.052311 44.886522, 21.047626 44.859238, 21.085107 44.821206, 21.146289 44.768568, 21.204439 44.771048, 21.23503 44.786481, 21.256251 44.815143, 21.244676 44.847112, 21.21877 44.877703, 21.185148 44.909672, 21.142982 44.926483, 21.090343 44.913255))",
+     "expectedDelivery": "2026-08-08T23:56:00",
+     "layers": [
+      {
+       "name": "EMSR914/AOI02/FEP_PRODUCT/EMSR914_AOI02_FEP_PRODUCT_SENTINEL2_20260808_0930_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR914/AOI02/FEP_PRODUCT/EMSR914_AOI02_FEP_PRODUCT_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/FEP_PRODUCT/EMSR914_AOI02_FEP_PRODUCT_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/FEP_PRODUCT/EMSR914_AOI02_FEP_PRODUCT_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI02/FEP_PRODUCT/EMSR914_AOI02_FEP_PRODUCT_observedEventL_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/FEP_PRODUCT/EMSR914_AOI02_FEP_PRODUCT_observedEventL_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/FEP_PRODUCT/EMSR914_AOI02_FEP_PRODUCT_observedEventL_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI02/FEP_PRODUCT/EMSR914_AOI02_FEP_PRODUCT_observedEventP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/FEP_PRODUCT/EMSR914_AOI02_FEP_PRODUCT_observedEventP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/FEP_PRODUCT/EMSR914_AOI02_FEP_PRODUCT_observedEventP_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI02/FEP_PRODUCT/EMSR914_AOI02_FEP_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "c059cd32-c8fd-449d-a43b-76111fe3516a",
+      "number": 2,
+      "reason": "",
+      "deliveryTime": "2026-08-10T11:20:43.514530",
+      "lastUpdateTime": "2026-08-10T13:14:35",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2756,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 3,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "dff45f8e-f3b7-4b59-b352-c498f2f1c4db",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Legion",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-08-12T13:28:00",
+       "fileName": "EMSR914_AOI02_DEL_MONIT03_LEGION_20260812_1328_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 137.5,
+        "affected": 0.8
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 8493.6,
+        "affected": 825.2
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 2839.1,
+        "affected": 8.6
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 6659.7,
+        "affected": 1844.5
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 2678.2
+       }
+      },
+      "Facilities": {
+       "Sport and recreation constructions": {
+        "unit": "ha",
+        "total": 0.1,
+        "affected": 0.1
+       }
+      },
+      "Fire Fronts": {
+       "None": {
+        "unit": "km",
+        "total": "NA",
+        "affected": 0.6
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 57
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 453.2,
+        "affected": 69.1
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1400,
+        "affected": 10
+       }
+      }
+     },
+     "mapsCount": 2,
+     "activationCode": "EMSR914",
+     "aoiName": "Kovin-Deliblato Sands",
+     "aoiNumber": 2,
+     "extent": "POLYGON ((21.090343 44.913255, 21.052311 44.886522, 21.047626 44.859238, 21.085107 44.821206, 21.146289 44.768568, 21.204439 44.771048, 21.23503 44.786481, 21.256251 44.815143, 21.244676 44.847112, 21.21877 44.877703, 21.185148 44.909672, 21.142982 44.926483, 21.090343 44.913255))",
+     "expectedDelivery": "2026-08-12T22:20:00",
+     "layers": [
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT03/EMSR914_AOI02_DEL_MONIT03_LEGION_20260812_1328_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT03/EMSR914_AOI02_DEL_MONIT03_notAnalysedA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT03/EMSR914_AOI02_DEL_MONIT03_notAnalysedA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT03/EMSR914_AOI02_DEL_MONIT03_notAnalysedA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT03/EMSR914_AOI02_DEL_MONIT03_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT03/EMSR914_AOI02_DEL_MONIT03_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT03/EMSR914_AOI02_DEL_MONIT03_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT03/EMSR914_AOI02_DEL_MONIT03_observedEventL_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT03/EMSR914_AOI02_DEL_MONIT03_observedEventL_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT03/EMSR914_AOI02_DEL_MONIT03_observedEventL_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT03/EMSR914_AOI02_DEL_MONIT03_observedEventP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT03/EMSR914_AOI02_DEL_MONIT03_observedEventP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT03/EMSR914_AOI02_DEL_MONIT03_observedEventP_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI02/DEL_MONIT03/EMSR914_AOI02_DEL_MONIT03_v1.zip",
+     "version": {
+      "uuid": "bbef6787-c6c4-4005-bea0-d898521b1e6b",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-12T22:11:29.644874",
+      "lastUpdateTime": "2026-08-12T23:49:58",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2740,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "0131dc1e-11f6-47a3-afaa-e427a92d34f1",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Legion",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-08-10T07:39:00",
+       "fileName": "EMSR914_AOI02_DEL_MONIT01_LEGION_20260810_0739_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 137.5,
+        "affected": 0.8
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 8493.6,
+        "affected": 693.8
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 2839.1,
+        "affected": 8.6
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 6659.7,
+        "affected": 1806.6
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 2509.0
+       }
+      },
+      "Facilities": {
+       "Sport and recreation constructions": {
+        "unit": "ha",
+        "total": 0.1,
+        "affected": 0.1
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 3
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 453.2,
+        "affected": 65.7
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1400,
+        "affected": 10
+       }
+      }
+     },
+     "mapsCount": 2,
+     "activationCode": "EMSR914",
+     "aoiName": "Kovin-Deliblato Sands",
+     "aoiNumber": 2,
+     "extent": "POLYGON ((21.090343 44.913255, 21.052311 44.886522, 21.047626 44.859238, 21.085107 44.821206, 21.146289 44.768568, 21.204439 44.771048, 21.23503 44.786481, 21.256251 44.815143, 21.244676 44.847112, 21.21877 44.877703, 21.185148 44.909672, 21.142982 44.926483, 21.090343 44.913255))",
+     "expectedDelivery": "2026-08-10T15:55:00",
+     "layers": [
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT01/EMSR914_AOI02_DEL_MONIT01_LEGION_20260810_0739_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT01/EMSR914_AOI02_DEL_MONIT01_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT01/EMSR914_AOI02_DEL_MONIT01_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT01/EMSR914_AOI02_DEL_MONIT01_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT01/EMSR914_AOI02_DEL_MONIT01_observedEventP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT01/EMSR914_AOI02_DEL_MONIT01_observedEventP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT01/EMSR914_AOI02_DEL_MONIT01_observedEventP_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI02/DEL_MONIT01/EMSR914_AOI02_DEL_MONIT01_v1.zip",
+     "version": {
+      "uuid": "9b1ec460-6a89-4bf6-a419-f50b3b8055ba",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-10T15:39:48.303386",
+      "lastUpdateTime": "2026-08-10T15:43:00",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2776,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 6,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "2b5350eb-d86d-48c7-9476-aa278f415026",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Legion",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-08-15T07:56:00",
+       "fileName": "EMSR914_AOI02_DEL_MONIT06_LEGION_20260815_0756_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 137.5,
+        "affected": 0.6
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 8493.6,
+        "affected": 1501.3
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 2839.1,
+        "affected": 8.1
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 6659.7,
+        "affected": 2098.9
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 3608.3
+       }
+      },
+      "Fire Fronts": {
+       "None": {
+        "unit": "km",
+        "total": "NA",
+        "affected": 0.2
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 24
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 453.2,
+        "affected": 99.0
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1400,
+        "affected": 10
+       }
+      }
+     },
+     "mapsCount": 2,
+     "activationCode": "EMSR914",
+     "aoiName": "Kovin-Deliblato Sands",
+     "aoiNumber": 2,
+     "extent": "POLYGON ((21.090343 44.913255, 21.052311 44.886522, 21.047626 44.859238, 21.085107 44.821206, 21.146289 44.768568, 21.204439 44.771048, 21.23503 44.786481, 21.256251 44.815143, 21.244676 44.847112, 21.21877 44.877703, 21.185148 44.909672, 21.142982 44.926483, 21.090343 44.913255))",
+     "expectedDelivery": "2026-08-15T16:12:00",
+     "layers": [
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT06/EMSR914_AOI02_DEL_MONIT06_LEGION_20260815_0756_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT06/EMSR914_AOI02_DEL_MONIT06_notAnalysedA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT06/EMSR914_AOI02_DEL_MONIT06_notAnalysedA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT06/EMSR914_AOI02_DEL_MONIT06_notAnalysedA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT06/EMSR914_AOI02_DEL_MONIT06_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT06/EMSR914_AOI02_DEL_MONIT06_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT06/EMSR914_AOI02_DEL_MONIT06_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT06/EMSR914_AOI02_DEL_MONIT06_observedEventL_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT06/EMSR914_AOI02_DEL_MONIT06_observedEventL_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT06/EMSR914_AOI02_DEL_MONIT06_observedEventL_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT06/EMSR914_AOI02_DEL_MONIT06_observedEventP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT06/EMSR914_AOI02_DEL_MONIT06_observedEventP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT06/EMSR914_AOI02_DEL_MONIT06_observedEventP_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI02/DEL_MONIT06/EMSR914_AOI02_DEL_MONIT06_v1.zip",
+     "version": {
+      "uuid": "173bb72b-c27c-4b00-a7b0-df6fa6ba5c19",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-15T15:44:47.190009",
+      "lastUpdateTime": "2026-08-15T15:48:06",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2846,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 14,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "18a64962-7f4a-4276-b128-95e4d7049eae",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Legion",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-08-25T09:59:00",
+       "fileName": "EMSR914_AOI02_DEL_MONIT14_LEGION_20260825_0959_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 369.5,
+        "affected": 2.4
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 857.6,
+        "affected": 0.6
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 14817.2,
+        "affected": 6010.5
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 169.7,
+        "affected": 13.1
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 4506.5,
+        "affected": 12.3
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 941.8,
+        "affected": 12.6
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 11089.9,
+        "affected": 5443.9
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 11493.0
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 24
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 835.0,
+        "affected": 308.1
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 61.7,
+        "affected": 0.5
+       },
+       "Primary Road": {
+        "unit": "km",
+        "total": 3.5,
+        "affected": 0.3
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 20.2,
+        "affected": 2.0
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 2800,
+        "affected": 30
+       }
+      }
+     },
+     "mapsCount": 1,
+     "activationCode": "EMSR914",
+     "aoiName": "Kovin-Deliblato Sands",
+     "aoiNumber": 2,
+     "extent": "POLYGON ((21.011175 44.912862, 21.023886 44.926924, 21.052095 44.945414, 21.099912 44.970317, 21.158409 44.958656, 21.230096 44.926349, 21.251315 44.897866, 21.289474 44.868204, 21.314549 44.830709, 21.288771 44.81946, 21.279417 44.809165, 21.23503 44.786481, 21.204439 44.771048, 21.146289 44.768568, 21.114641 44.795796, 21.083154 44.823189, 21.047626 44.859238, 21.019601 44.882496, 21.011175 44.912862))",
+     "expectedDelivery": "2026-08-25T18:12:00",
+     "layers": [
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT14/EMSR914_AOI02_DEL_MONIT14_LEGION_20260825_0959_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT14/EMSR914_AOI02_DEL_MONIT14_notAnalysedA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT14/EMSR914_AOI02_DEL_MONIT14_notAnalysedA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT14/EMSR914_AOI02_DEL_MONIT14_notAnalysedA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT14/EMSR914_AOI02_DEL_MONIT14_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT14/EMSR914_AOI02_DEL_MONIT14_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT14/EMSR914_AOI02_DEL_MONIT14_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT14/EMSR914_AOI02_DEL_MONIT14_observedEventP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT14/EMSR914_AOI02_DEL_MONIT14_observedEventP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT14/EMSR914_AOI02_DEL_MONIT14_observedEventP_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI02/DEL_MONIT14/EMSR914_AOI02_DEL_MONIT14_v1.zip",
+     "version": {
+      "uuid": "7e52f359-c3cf-422c-8402-7adf8e5b165b",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-25T18:42:49.562470",
+      "lastUpdateTime": "2026-08-25T19:26:44",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2746,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 2,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "46df60e3-32c9-40b7-b605-6e514114d880",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Legion",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-08-11T13:44:00",
+       "fileName": "EMSR914_AOI02_DEL_MONIT02_LEGION_20260811_1344_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 137.5,
+        "affected": 0.8
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 8493.6,
+        "affected": 767.2
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 2839.1,
+        "affected": 8.6
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 6659.7,
+        "affected": 1827.4
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 2603.1
+       }
+      },
+      "Facilities": {
+       "Sport and recreation constructions": {
+        "unit": "ha",
+        "total": 0.1,
+        "affected": 0.1
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 87
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 453.2,
+        "affected": 68.1
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1400,
+        "affected": 10
+       }
+      }
+     },
+     "mapsCount": 2,
+     "activationCode": "EMSR914",
+     "aoiName": "Kovin-Deliblato Sands",
+     "aoiNumber": 2,
+     "extent": "POLYGON ((21.090343 44.913255, 21.052311 44.886522, 21.047626 44.859238, 21.085107 44.821206, 21.146289 44.768568, 21.204439 44.771048, 21.23503 44.786481, 21.256251 44.815143, 21.244676 44.847112, 21.21877 44.877703, 21.185148 44.909672, 21.142982 44.926483, 21.090343 44.913255))",
+     "expectedDelivery": "2026-08-11T22:45:00",
+     "layers": [
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT02/EMSR914_AOI02_DEL_MONIT02_LEGION_20260811_1344_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT02/EMSR914_AOI02_DEL_MONIT02_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT02/EMSR914_AOI02_DEL_MONIT02_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT02/EMSR914_AOI02_DEL_MONIT02_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT02/EMSR914_AOI02_DEL_MONIT02_observedEventP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT02/EMSR914_AOI02_DEL_MONIT02_observedEventP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT02/EMSR914_AOI02_DEL_MONIT02_observedEventP_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI02/DEL_MONIT02/EMSR914_AOI02_DEL_MONIT02_v1.zip",
+     "version": {
+      "uuid": "1ec77a27-8a1e-47e2-af61-809da3d90363",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-11T18:54:50.072646",
+      "lastUpdateTime": "2026-08-11T18:58:07",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2738,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "7d46f5db-2249-4e7f-aeef-859008d20be7",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Legion",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-08-09T07:54:00",
+       "fileName": "EMSR914_AOI02_DEL_PRODUCT_LEGION_20260809_0754_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 137.5,
+        "affected": 0.8
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 8493.6,
+        "affected": 685.0
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 2839.1,
+        "affected": 8.6
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 6659.7,
+        "affected": 1796.8
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 2490.4
+       }
+      },
+      "Facilities": {
+       "Sport and recreation constructions": {
+        "unit": "ha",
+        "total": 0.1,
+        "affected": 0.1
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 7
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 453.2,
+        "affected": 65.3
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1400,
+        "affected": 10
+       }
+      }
+     },
+     "mapsCount": 2,
+     "activationCode": "EMSR914",
+     "aoiName": "Kovin-Deliblato Sands",
+     "aoiNumber": 2,
+     "extent": "POLYGON ((21.090343 44.913255, 21.052311 44.886522, 21.047626 44.859238, 21.085107 44.821206, 21.146289 44.768568, 21.204439 44.771048, 21.23503 44.786481, 21.256251 44.815143, 21.244676 44.847112, 21.21877 44.877703, 21.185148 44.909672, 21.142982 44.926483, 21.090343 44.913255))",
+     "expectedDelivery": "2026-08-09T15:58:00",
+     "layers": [
+      {
+       "name": "EMSR914/AOI02/DEL_PRODUCT/EMSR914_AOI02_DEL_PRODUCT_LEGION_20260809_0754_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_PRODUCT/EMSR914_AOI02_DEL_PRODUCT_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_PRODUCT/EMSR914_AOI02_DEL_PRODUCT_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_PRODUCT/EMSR914_AOI02_DEL_PRODUCT_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_PRODUCT/EMSR914_AOI02_DEL_PRODUCT_observedEventP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_PRODUCT/EMSR914_AOI02_DEL_PRODUCT_observedEventP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_PRODUCT/EMSR914_AOI02_DEL_PRODUCT_observedEventP_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI02/DEL_PRODUCT/EMSR914_AOI02_DEL_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "2d321c96-54df-455a-9b7b-4380b9985f83",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-09T14:13:25.709280",
+      "lastUpdateTime": "2026-09-02T19:43:31",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2892,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 15,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "5433084c-d72c-4454-b46d-ddcc09f57a6c",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Sentinel-2",
+       "resolutionClass": "HR+",
+       "acquisitionTime": "2026-09-02T09:30:00",
+       "fileName": "EMSR914_AOI02_DEL_MONIT15_SENTINEL2_20260902_0930_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 369.5,
+        "affected": 2.1
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 857.6,
+        "affected": 0.5
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 15085.3,
+        "affected": 5882.4
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 169.7,
+        "affected": 12.5
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 4506.5,
+        "affected": 11.4
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 941.8,
+        "affected": 12.4
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 11309.0,
+        "affected": 5450.1
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 11369.5
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 1
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 850.6,
+        "affected": 299.2
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 61.7,
+        "affected": 0.5
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 20.2,
+        "affected": 0.9
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 2800,
+        "affected": 30
+       }
+      }
+     },
+     "mapsCount": 2,
+     "activationCode": "EMSR914",
+     "aoiName": "Kovin-Deliblato Sands",
+     "aoiNumber": 2,
+     "extent": "POLYGON ((21.025812 44.92927, 21.03022 44.947652, 21.044282 44.955295, 21.050368 44.954733, 21.05427 44.957122, 21.087415 44.963813, 21.099912 44.970317, 21.158409 44.958656, 21.230096 44.926349, 21.251315 44.897866, 21.289474 44.868204, 21.314549 44.830709, 21.288771 44.81946, 21.279417 44.809165, 21.23503 44.786481, 21.204439 44.771048, 21.146289 44.768568, 21.114641 44.795796, 21.083154 44.823189, 21.047626 44.859238, 21.019601 44.882496, 21.011175 44.912862, 21.023886 44.926924, 21.025812 44.92927))",
+     "expectedDelivery": "2026-09-02T21:10:00",
+     "layers": [
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT15/EMSR914_AOI02_DEL_MONIT15_SENTINEL2_20260902_0930_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT15/EMSR914_AOI02_DEL_MONIT15_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT15/EMSR914_AOI02_DEL_MONIT15_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT15/EMSR914_AOI02_DEL_MONIT15_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT15/EMSR914_AOI02_DEL_MONIT15_observedEventP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT15/EMSR914_AOI02_DEL_MONIT15_observedEventP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT15/EMSR914_AOI02_DEL_MONIT15_observedEventP_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI02/DEL_MONIT15/EMSR914_AOI02_DEL_MONIT15_v1.zip",
+     "version": {
+      "uuid": "93bd5fa9-34c2-439a-95a5-4230775626dc",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-09-02T19:41:11.245677",
+      "lastUpdateTime": "2026-09-02T19:45:03",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2795,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 7,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "6afec937-140b-4479-953a-152298bc6151",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Legion",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-08-16T06:01:00",
+       "fileName": "EMSR914_AOI02_DEL_MONIT07_LEGION_20260816_0601_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 137.5,
+        "affected": 1.2
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 8493.6,
+        "affected": 1792.6
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 2839.1,
+        "affected": 10.2
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 6659.7,
+        "affected": 2287.6
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 4090.4
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 10
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 453.2,
+        "affected": 123.4
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1400,
+        "affected": 10
+       }
+      }
+     },
+     "mapsCount": 1,
+     "activationCode": "EMSR914",
+     "aoiName": "Kovin-Deliblato Sands",
+     "aoiNumber": 2,
+     "extent": "POLYGON ((21.090343 44.913255, 21.052311 44.886522, 21.047626 44.859238, 21.085107 44.821206, 21.146289 44.768568, 21.204439 44.771048, 21.23503 44.786481, 21.256251 44.815143, 21.244676 44.847112, 21.21877 44.877703, 21.185148 44.909672, 21.142982 44.926483, 21.090343 44.913255))",
+     "expectedDelivery": "2026-08-16T14:35:00",
+     "layers": [
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT07/EMSR914_AOI02_DEL_MONIT07_LEGION_20260816_0601_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT07/EMSR914_AOI02_DEL_MONIT07_notAnalysedA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT07/EMSR914_AOI02_DEL_MONIT07_notAnalysedA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT07/EMSR914_AOI02_DEL_MONIT07_notAnalysedA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT07/EMSR914_AOI02_DEL_MONIT07_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT07/EMSR914_AOI02_DEL_MONIT07_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT07/EMSR914_AOI02_DEL_MONIT07_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT07/EMSR914_AOI02_DEL_MONIT07_observedEventP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT07/EMSR914_AOI02_DEL_MONIT07_observedEventP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT07/EMSR914_AOI02_DEL_MONIT07_observedEventP_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI02/DEL_MONIT07/EMSR914_AOI02_DEL_MONIT07_v1.zip",
+     "version": {
+      "uuid": "cdb6341b-802f-4a39-a58f-6af22cca44b3",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-16T14:11:12.485896",
+      "lastUpdateTime": "2026-08-16T14:14:19",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2826,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 11,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "df58b8ee-2547-4a52-b7f3-9eb8b961eed5",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Legion",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-08-22T10:47:00",
+       "fileName": "EMSR914_AOI02_DEL_MONIT11_LEGION_20260822_1047_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 352.5,
+        "affected": 2.3
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 14356.2,
+        "affected": 4035.8
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 169.7,
+        "affected": 12.4
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 4207.1,
+        "affected": 11.2
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 834.5,
+        "affected": 6.9
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 10356.7,
+        "affected": 4384.5
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 8450.9
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 808.4,
+        "affected": 244.0
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 43.8,
+        "affected": 0.1
+       },
+       "Primary Road": {
+        "unit": "km",
+        "total": 3.5,
+        "affected": 0.3
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 17.5,
+        "affected": 1.5
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 2700,
+        "affected": 20
+       }
+      }
+     },
+     "mapsCount": 1,
+     "activationCode": "EMSR914",
+     "aoiName": "Kovin-Deliblato Sands",
+     "aoiNumber": 2,
+     "extent": "POLYGON ((21.011175 44.912862, 21.023886 44.926924, 21.052095 44.945414, 21.099912 44.970317, 21.158409 44.958656, 21.230096 44.926349, 21.251315 44.897866, 21.267182 44.856574, 21.279417 44.809165, 21.23503 44.786481, 21.204439 44.771048, 21.146289 44.768568, 21.114641 44.795796, 21.083154 44.823189, 21.047626 44.859238, 21.019601 44.882496, 21.011175 44.912862))",
+     "expectedDelivery": "2026-08-22T19:39:00",
+     "layers": [
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT11/EMSR914_AOI02_DEL_MONIT11_LEGION_20260822_1047_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT11/EMSR914_AOI02_DEL_MONIT11_notAnalysedA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT11/EMSR914_AOI02_DEL_MONIT11_notAnalysedA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT11/EMSR914_AOI02_DEL_MONIT11_notAnalysedA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT11/EMSR914_AOI02_DEL_MONIT11_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT11/EMSR914_AOI02_DEL_MONIT11_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT11/EMSR914_AOI02_DEL_MONIT11_observedEventA_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI02/DEL_MONIT11/EMSR914_AOI02_DEL_MONIT11_v1.zip",
+     "version": {
+      "uuid": "b196202a-7f02-457a-b9f5-d406ca90665a",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-22T21:39:44.699340",
+      "lastUpdateTime": "2026-08-23T09:16:01",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2797,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 8,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "c3869122-fe16-4bdc-a979-3d7bd582a0b2",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Legion",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-08-17T09:41:00",
+       "fileName": "EMSR914_AOI02_DEL_MONIT08_LEGION_20260817_0941_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 143.6,
+        "affected": 1.2
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 8992.1,
+        "affected": 2112.9
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 2839.1,
+        "affected": 10.2
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 7029.9,
+        "affected": 2657.8
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 4780.9
+       }
+      },
+      "Fire Fronts": {
+       "None": {
+        "unit": "km",
+        "total": "NA",
+        "affected": 0.1
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 85
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 490.4,
+        "affected": 140.3
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1400,
+        "affected": 10
+       }
+      }
+     },
+     "mapsCount": 1,
+     "activationCode": "EMSR914",
+     "aoiName": "Kovin-Deliblato Sands",
+     "aoiNumber": 2,
+     "extent": "POLYGON ((21.038189 44.895467, 21.048573 44.904381, 21.059781 44.930468, 21.071172 44.923777, 21.090343 44.913255, 21.142982 44.926483, 21.185148 44.909672, 21.21877 44.877703, 21.244676 44.847112, 21.256251 44.815143, 21.23503 44.786481, 21.204439 44.771048, 21.146289 44.768568, 21.085107 44.821206, 21.047626 44.859238, 21.052311 44.886522, 21.038189 44.895467))",
+     "expectedDelivery": "2026-08-17T21:58:00",
+     "layers": [
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT08/EMSR914_AOI02_DEL_MONIT08_LEGION_20260817_0941_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT08/EMSR914_AOI02_DEL_MONIT08_notAnalysedA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT08/EMSR914_AOI02_DEL_MONIT08_notAnalysedA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT08/EMSR914_AOI02_DEL_MONIT08_notAnalysedA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT08/EMSR914_AOI02_DEL_MONIT08_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT08/EMSR914_AOI02_DEL_MONIT08_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT08/EMSR914_AOI02_DEL_MONIT08_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT08/EMSR914_AOI02_DEL_MONIT08_observedEventL_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT08/EMSR914_AOI02_DEL_MONIT08_observedEventL_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT08/EMSR914_AOI02_DEL_MONIT08_observedEventL_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT08/EMSR914_AOI02_DEL_MONIT08_observedEventP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT08/EMSR914_AOI02_DEL_MONIT08_observedEventP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT08/EMSR914_AOI02_DEL_MONIT08_observedEventP_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI02/DEL_MONIT08/EMSR914_AOI02_DEL_MONIT08_v2.zip",
+     "version": {
+      "uuid": "9d97cd2c-00c1-4c52-9d53-69cb596db366",
+      "number": 2,
+      "reason": "Correction of the event extent in the ready-to-print map",
+      "deliveryTime": "2026-08-18T14:09:50.624104",
+      "lastUpdateTime": "2026-08-18T14:12:45",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2835,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 12,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "dcd28ea2-3da1-4bfc-8fb5-9c835f522b99",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Legion",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-08-23T08:50:00",
+       "fileName": "EMSR914_AOI02_DEL_MONIT12_LEGION_20260823_0850_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 352.5,
+        "affected": 2.4
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 720.3,
+        "affected": 0.4
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 14356.2,
+        "affected": 4379.9
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 169.7,
+        "affected": 13.0
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 4207.1,
+        "affected": 11.2
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 834.5,
+        "affected": 10.7
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 10356.7,
+        "affected": 4520.2
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 8935.4
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 808.4,
+        "affected": 249.4
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 43.8,
+        "affected": 0.4
+       },
+       "Primary Road": {
+        "unit": "km",
+        "total": 3.5,
+        "affected": 0.3
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 17.5,
+        "affected": 1.5
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 2700,
+        "affected": 20
+       }
+      }
+     },
+     "mapsCount": 1,
+     "activationCode": "EMSR914",
+     "aoiName": "Kovin-Deliblato Sands",
+     "aoiNumber": 2,
+     "extent": "POLYGON ((21.011175 44.912862, 21.023886 44.926924, 21.052095 44.945414, 21.099912 44.970317, 21.158409 44.958656, 21.230096 44.926349, 21.251315 44.897866, 21.267182 44.856574, 21.279417 44.809165, 21.23503 44.786481, 21.204439 44.771048, 21.146289 44.768568, 21.114641 44.795796, 21.083154 44.823189, 21.047626 44.859238, 21.019601 44.882496, 21.011175 44.912862))",
+     "expectedDelivery": "2026-08-23T17:05:00",
+     "layers": [
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT12/EMSR914_AOI02_DEL_MONIT12_LEGION_20260823_0850_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT12/EMSR914_AOI02_DEL_MONIT12_notAnalysedA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT12/EMSR914_AOI02_DEL_MONIT12_notAnalysedA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT12/EMSR914_AOI02_DEL_MONIT12_notAnalysedA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT12/EMSR914_AOI02_DEL_MONIT12_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT12/EMSR914_AOI02_DEL_MONIT12_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT12/EMSR914_AOI02_DEL_MONIT12_observedEventA_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI02/DEL_MONIT12/EMSR914_AOI02_DEL_MONIT12_v1.zip",
+     "version": {
+      "uuid": "e7ed2fb0-f45f-4f8f-8769-d3632e93e2b3",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-23T16:09:12.768218",
+      "lastUpdateTime": "2026-08-23T16:46:54",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2839,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 13,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "eea5b8a4-5eb8-4703-b5ac-619520ca2938",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Legion",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-08-24T10:13:00",
+       "fileName": "EMSR914_AOI02_DEL_MONIT13_LEGION_20260824_1013_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 352.5,
+        "affected": 2.4
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 720.3,
+        "affected": 0.6
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 14356.2,
+        "affected": 5265.1
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 169.7,
+        "affected": 13.0
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 4207.1,
+        "affected": 12.1
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 834.5,
+        "affected": 11.5
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 10356.7,
+        "affected": 4727.5
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 10029.8
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 15
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 808.4,
+        "affected": 276.3
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 43.8,
+        "affected": 0.4
+       },
+       "Primary Road": {
+        "unit": "km",
+        "total": 3.5,
+        "affected": 0.3
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 17.5,
+        "affected": 1.5
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 2700,
+        "affected": 30
+       }
+      }
+     },
+     "mapsCount": 1,
+     "activationCode": "EMSR914",
+     "aoiName": "Kovin-Deliblato Sands",
+     "aoiNumber": 2,
+     "extent": "POLYGON ((21.011175 44.912862, 21.023886 44.926924, 21.052095 44.945414, 21.099912 44.970317, 21.158409 44.958656, 21.230096 44.926349, 21.251315 44.897866, 21.267182 44.856574, 21.279417 44.809165, 21.23503 44.786481, 21.204439 44.771048, 21.146289 44.768568, 21.114641 44.795796, 21.083154 44.823189, 21.047626 44.859238, 21.019601 44.882496, 21.011175 44.912862))",
+     "expectedDelivery": "2026-08-24T19:10:00",
+     "layers": [
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT13/EMSR914_AOI02_DEL_MONIT13_LEGION_20260824_1013_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT13/EMSR914_AOI02_DEL_MONIT13_notAnalysedA_v2_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT13/EMSR914_AOI02_DEL_MONIT13_notAnalysedA_v2.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT13/EMSR914_AOI02_DEL_MONIT13_notAnalysedA_v2.json"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT13/EMSR914_AOI02_DEL_MONIT13_observedEventA_v2_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT13/EMSR914_AOI02_DEL_MONIT13_observedEventA_v2.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT13/EMSR914_AOI02_DEL_MONIT13_observedEventA_v2.json"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT13/EMSR914_AOI02_DEL_MONIT13_observedEventP_v2_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT13/EMSR914_AOI02_DEL_MONIT13_observedEventP_v2.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT13/EMSR914_AOI02_DEL_MONIT13_observedEventP_v2.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI02/DEL_MONIT13/EMSR914_AOI02_DEL_MONIT13_v2.zip",
+     "version": {
+      "uuid": "bf526b28-301d-4c70-86b2-52345be15ade",
+      "number": 2,
+      "reason": "Correction of the Observed Event layer and the Image Footprint layer",
+      "deliveryTime": "2026-08-25T12:50:28.184426",
+      "lastUpdateTime": "2026-08-25T12:53:21",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2850,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "bf36ebba-58b0-454d-9c60-bb32fc766c81",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Legion",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-08-27T06:07:00",
+       "fileName": "EMSR914_AOI02_GRA_PRODUCT_LEGION_20260827_0607_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Unclassified": {
+        "unit": "",
+        "total": 80,
+        "affected": 5
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 857.6,
+        "affected": 0.5
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 15085.3,
+        "affected": 5878.7
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 169.7,
+        "affected": 12.5
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 4506.5,
+        "affected": 1.1
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 941.8,
+        "affected": 12.4
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 11309.0,
+        "affected": 5441.5
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 11346.7
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 2800,
+        "affected": 30
+       }
+      },
+      "Maximum of all extents*": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 11346.7
+       }
+      }
+     },
+     "mapsCount": 2,
+     "activationCode": "EMSR914",
+     "aoiName": "Kovin-Deliblato Sands",
+     "aoiNumber": 2,
+     "extent": "POLYGON ((21.025812 44.92927, 21.03022 44.947652, 21.044282 44.955295, 21.050368 44.954733, 21.05427 44.957122, 21.087415 44.963813, 21.099912 44.970317, 21.158409 44.958656, 21.230096 44.926349, 21.251315 44.897866, 21.289474 44.868204, 21.314549 44.830709, 21.288771 44.81946, 21.279417 44.809165, 21.23503 44.786481, 21.204439 44.771048, 21.146289 44.768568, 21.114641 44.795796, 21.083154 44.823189, 21.047626 44.859238, 21.019601 44.882496, 21.011175 44.912862, 21.023886 44.926924, 21.025812 44.92927))",
+     "expectedDelivery": "2026-08-27T19:20:00",
+     "layers": [
+      {
+       "name": "EMSR914/AOI02/GRA_PRODUCT/EMSR914_AOI02_GRA_PRODUCT_LEGION_20260827_0607_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR914/AOI02/GRA_PRODUCT/EMSR914_AOI02_GRA_PRODUCT_builtUpP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/GRA_PRODUCT/EMSR914_AOI02_GRA_PRODUCT_builtUpP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/GRA_PRODUCT/EMSR914_AOI02_GRA_PRODUCT_builtUpP_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI02/GRA_PRODUCT/EMSR914_AOI02_GRA_PRODUCT_naturalLandUseA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/GRA_PRODUCT/EMSR914_AOI02_GRA_PRODUCT_naturalLandUseA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/GRA_PRODUCT/EMSR914_AOI02_GRA_PRODUCT_naturalLandUseA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI02/GRA_PRODUCT/EMSR914_AOI02_GRA_PRODUCT_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/GRA_PRODUCT/EMSR914_AOI02_GRA_PRODUCT_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/GRA_PRODUCT/EMSR914_AOI02_GRA_PRODUCT_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI02/GRA_PRODUCT/EMSR914_AOI02_GRA_PRODUCT_transportationL_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/GRA_PRODUCT/EMSR914_AOI02_GRA_PRODUCT_transportationL_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/GRA_PRODUCT/EMSR914_AOI02_GRA_PRODUCT_transportationL_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI02/GRA_PRODUCT/EMSR914_AOI02_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "ad4a106e-3f51-4010-bf83-6ffc490151c5",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-27T19:51:53.722012",
+      "lastUpdateTime": "2026-08-27T19:55:17",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2815,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 10,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "5c69e97c-39ee-433e-a438-9d167fc790eb",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Legion",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-08-20T09:39:00",
+       "fileName": "EMSR914_AOI02_DEL_MONIT10_LEGION_20260820_0939_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 152.4,
+        "affected": 2.3
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 11303.3,
+        "affected": 3434.0
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 2920.8,
+        "affected": 11.1
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 332.8,
+        "affected": 0.2
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 8208.5,
+        "affected": 4015.7
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 7461.0
+       }
+      },
+      "Fire Fronts": {
+       "None": {
+        "unit": "km",
+        "total": "NA",
+        "affected": 0.2
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 85
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 610.2,
+        "affected": 220.2
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 15.9,
+        "affected": 0.1
+       },
+       "Primary Road": {
+        "unit": "km",
+        "total": 3.5,
+        "affected": 0.3
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 15.4,
+        "affected": 1.5
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1400,
+        "affected": 20
+       }
+      }
+     },
+     "mapsCount": 1,
+     "activationCode": "EMSR914",
+     "aoiName": "Kovin-Deliblato Sands",
+     "aoiNumber": 2,
+     "extent": "POLYGON ((21.146289 44.768568, 21.085107 44.821206, 21.047626 44.859238, 21.019601 44.882496, 21.011175 44.912862, 21.023886 44.926924, 21.052095 44.945414, 21.074813 44.947542, 21.105639 44.947427, 21.142982 44.926483, 21.185148 44.909672, 21.21877 44.877703, 21.244676 44.847112, 21.256251 44.815143, 21.23503 44.786481, 21.204439 44.771048, 21.146289 44.768568))",
+     "expectedDelivery": "2026-08-20T17:20:00",
+     "layers": [
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT10/EMSR914_AOI02_DEL_MONIT10_LEGION_20260820_0939_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT10/EMSR914_AOI02_DEL_MONIT10_notAnalysedA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT10/EMSR914_AOI02_DEL_MONIT10_notAnalysedA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT10/EMSR914_AOI02_DEL_MONIT10_notAnalysedA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT10/EMSR914_AOI02_DEL_MONIT10_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT10/EMSR914_AOI02_DEL_MONIT10_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT10/EMSR914_AOI02_DEL_MONIT10_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT10/EMSR914_AOI02_DEL_MONIT10_observedEventL_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT10/EMSR914_AOI02_DEL_MONIT10_observedEventL_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT10/EMSR914_AOI02_DEL_MONIT10_observedEventL_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT10/EMSR914_AOI02_DEL_MONIT10_observedEventP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT10/EMSR914_AOI02_DEL_MONIT10_observedEventP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT10/EMSR914_AOI02_DEL_MONIT10_observedEventP_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI02/DEL_MONIT10/EMSR914_AOI02_DEL_MONIT10_v1.zip",
+     "version": {
+      "uuid": "5c3a919f-e805-41c2-908a-58e9710b0748",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-20T22:40:12.657157",
+      "lastUpdateTime": "2026-08-20T22:43:10",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2770,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 5,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "0bbaf67c-2f04-4b63-a914-7c7022bd4e9f",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Legion",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-08-14T06:33:00",
+       "fileName": "EMSR914_AOI02_DEL_MONIT05_LEGION_20260814_0633_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 137.5,
+        "affected": 0.6
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 8493.6,
+        "affected": 1298.9
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 2839.1,
+        "affected": 8.1
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 6659.7,
+        "affected": 2044.2
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 3351.2
+       }
+      },
+      "Fire Fronts": {
+       "None": {
+        "unit": "km",
+        "total": "NA",
+        "affected": 0.1
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 24
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 453.2,
+        "affected": 92.8
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1400,
+        "affected": 10
+       }
+      }
+     },
+     "mapsCount": 2,
+     "activationCode": "EMSR914",
+     "aoiName": "Kovin-Deliblato Sands",
+     "aoiNumber": 2,
+     "extent": "POLYGON ((21.090343 44.913255, 21.052311 44.886522, 21.047626 44.859238, 21.085107 44.821206, 21.146289 44.768568, 21.204439 44.771048, 21.23503 44.786481, 21.256251 44.815143, 21.244676 44.847112, 21.21877 44.877703, 21.185148 44.909672, 21.142982 44.926483, 21.090343 44.913255))",
+     "expectedDelivery": "2026-08-14T14:50:00",
+     "layers": [
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT05/EMSR914_AOI02_DEL_MONIT05_LEGION_20260814_0633_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT05/EMSR914_AOI02_DEL_MONIT05_notAnalysedA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT05/EMSR914_AOI02_DEL_MONIT05_notAnalysedA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT05/EMSR914_AOI02_DEL_MONIT05_notAnalysedA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT05/EMSR914_AOI02_DEL_MONIT05_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT05/EMSR914_AOI02_DEL_MONIT05_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT05/EMSR914_AOI02_DEL_MONIT05_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT05/EMSR914_AOI02_DEL_MONIT05_observedEventL_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT05/EMSR914_AOI02_DEL_MONIT05_observedEventL_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT05/EMSR914_AOI02_DEL_MONIT05_observedEventL_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT05/EMSR914_AOI02_DEL_MONIT05_observedEventP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT05/EMSR914_AOI02_DEL_MONIT05_observedEventP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT05/EMSR914_AOI02_DEL_MONIT05_observedEventP_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI02/DEL_MONIT05/EMSR914_AOI02_DEL_MONIT05_v1.zip",
+     "version": {
+      "uuid": "dcfa5135-708e-44bc-b458-796fa05516db",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-14T14:58:30.787458",
+      "lastUpdateTime": "2026-08-14T15:01:27",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2763,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 4,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "bc834bd2-5a92-4142-935b-01ce0c164514",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Legion",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-08-13T09:52:00",
+       "fileName": "EMSR914_AOI02_DEL_MONIT04_LEGION_20260813_0952_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 137.5,
+        "affected": 0.8
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 8493.6,
+        "affected": 971.8
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 2839.1,
+        "affected": 8.6
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 6659.7,
+        "affected": 1879.9
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 2860.2
+       }
+      },
+      "Facilities": {
+       "Sport and recreation constructions": {
+        "unit": "ha",
+        "total": 0.1,
+        "affected": 0.1
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 19
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 453.2,
+        "affected": 75.9
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1400,
+        "affected": 10
+       }
+      }
+     },
+     "mapsCount": 2,
+     "activationCode": "EMSR914",
+     "aoiName": "Kovin-Deliblato Sands",
+     "aoiNumber": 2,
+     "extent": "POLYGON ((21.090343 44.913255, 21.052311 44.886522, 21.047626 44.859238, 21.085107 44.821206, 21.146289 44.768568, 21.204439 44.771048, 21.23503 44.786481, 21.256251 44.815143, 21.244676 44.847112, 21.21877 44.877703, 21.185148 44.909672, 21.142982 44.926483, 21.090343 44.913255))",
+     "expectedDelivery": "2026-08-13T18:08:00",
+     "layers": [
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT04/EMSR914_AOI02_DEL_MONIT04_LEGION_20260813_0952_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT04/EMSR914_AOI02_DEL_MONIT04_notAnalysedA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT04/EMSR914_AOI02_DEL_MONIT04_notAnalysedA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT04/EMSR914_AOI02_DEL_MONIT04_notAnalysedA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT04/EMSR914_AOI02_DEL_MONIT04_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT04/EMSR914_AOI02_DEL_MONIT04_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT04/EMSR914_AOI02_DEL_MONIT04_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT04/EMSR914_AOI02_DEL_MONIT04_observedEventP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT04/EMSR914_AOI02_DEL_MONIT04_observedEventP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT04/EMSR914_AOI02_DEL_MONIT04_observedEventP_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI02/DEL_MONIT04/EMSR914_AOI02_DEL_MONIT04_v1.zip",
+     "version": {
+      "uuid": "da4595d8-c631-4df1-ae36-c786088ca6da",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-13T16:41:54.635625",
+      "lastUpdateTime": "2026-08-13T16:45:14",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2813,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 9,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "ccc47c2a-edc0-44bd-a08d-ca95d91d4987",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "SPOT-6-7",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-08-18T09:02:00",
+       "fileName": "EMSR914_AOI02_DEL_MONIT09_SPOT6_20260818_0902_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 152.4,
+        "affected": 1.4
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 11303.3,
+        "affected": 2386.5
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 2920.8,
+        "affected": 10.2
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 332.8,
+        "affected": 0.2
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 8208.5,
+        "affected": 2952.6
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 5349.6
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 610.2,
+        "affected": 157.6
+       },
+       "Primary Road": {
+        "unit": "km",
+        "total": 3.5,
+        "affected": 0.1
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1400,
+        "affected": 10
+       }
+      }
+     },
+     "mapsCount": 1,
+     "activationCode": "EMSR914",
+     "aoiName": "Kovin-Deliblato Sands",
+     "aoiNumber": 2,
+     "extent": "POLYGON ((21.011175 44.912862, 21.023886 44.926924, 21.052095 44.945414, 21.074813 44.947542, 21.105639 44.947427, 21.142982 44.926483, 21.185148 44.909672, 21.21877 44.877703, 21.244676 44.847112, 21.256251 44.815143, 21.23503 44.786481, 21.204439 44.771048, 21.146289 44.768568, 21.085107 44.821206, 21.047626 44.859238, 21.019601 44.882496, 21.011175 44.912862))",
+     "expectedDelivery": "2026-08-18T17:20:00",
+     "layers": [
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT09/EMSR914_AOI02_DEL_MONIT09_SPOT6_20260818_0902_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT09/EMSR914_AOI02_DEL_MONIT09_notAnalysedA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT09/EMSR914_AOI02_DEL_MONIT09_notAnalysedA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT09/EMSR914_AOI02_DEL_MONIT09_notAnalysedA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI02/DEL_MONIT09/EMSR914_AOI02_DEL_MONIT09_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT09/EMSR914_AOI02_DEL_MONIT09_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI02/DEL_MONIT09/EMSR914_AOI02_DEL_MONIT09_observedEventA_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI02/DEL_MONIT09/EMSR914_AOI02_DEL_MONIT09_v1.zip",
+     "version": {
+      "uuid": "1b1eb799-3265-4c5e-a311-0a6eccb2c600",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-18T17:26:37.698218",
+      "lastUpdateTime": "2026-08-18T18:04:41",
+      "statusCode": "F"
+     }
+    }
+   ],
+   "blpPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI02/EMSR914_AOI02_BLP.zip"
+  },
+  {
+   "name": "Zajecar-Gabrovnica",
+   "extent": "POLYGON ((22.443273 43.462589, 22.450645 43.463187, 22.458714 43.460398, 22.459212 43.456214, 22.457718 43.448045, 22.455825 43.439279, 22.452139 43.4338, 22.443672 43.432405, 22.431618 43.433601, 22.427832 43.442865, 22.43102 43.456314, 22.443273 43.462589))",
+   "number": 3,
+   "activationCode": "EMSR914",
+   "products": [
+    {
+     "id": 2735,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "cebcd0f6-509c-4612-97c5-2e09e20543af",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Legion",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-08-09T09:34:00",
+       "fileName": "EMSR914_AOI03_GRA_PRODUCT_LEGION_20260809_0934_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 679.2,
+        "affected": 63.1
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 63.1
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": "NA"
+       }
+      },
+      "Maximum of all extents*": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 63.1
+       }
+      }
+     },
+     "mapsCount": 1,
+     "activationCode": "EMSR914",
+     "aoiName": "Zajecar-Gabrovnica",
+     "aoiNumber": 3,
+     "extent": "POLYGON ((22.443273 43.462589, 22.43102 43.456314, 22.427832 43.442865, 22.431618 43.433601, 22.443672 43.432405, 22.452139 43.4338, 22.455825 43.439279, 22.457718 43.448045, 22.459212 43.456214, 22.458714 43.460398, 22.450645 43.463187, 22.443273 43.462589))",
+     "expectedDelivery": "2026-08-09T20:33:00",
+     "layers": [
+      {
+       "name": "EMSR914/AOI03/GRA_PRODUCT/EMSR914_AOI03_GRA_PRODUCT_LEGION_20260809_0934_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR914/AOI03/GRA_PRODUCT/EMSR914_AOI03_GRA_PRODUCT_naturalLandUseA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI03/GRA_PRODUCT/EMSR914_AOI03_GRA_PRODUCT_naturalLandUseA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI03/GRA_PRODUCT/EMSR914_AOI03_GRA_PRODUCT_naturalLandUseA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI03/GRA_PRODUCT/EMSR914_AOI03_GRA_PRODUCT_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI03/GRA_PRODUCT/EMSR914_AOI03_GRA_PRODUCT_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI03/GRA_PRODUCT/EMSR914_AOI03_GRA_PRODUCT_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI03/GRA_PRODUCT/EMSR914_AOI03_GRA_PRODUCT_transportationL_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI03/GRA_PRODUCT/EMSR914_AOI03_GRA_PRODUCT_transportationL_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI03/GRA_PRODUCT/EMSR914_AOI03_GRA_PRODUCT_transportationL_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI03/GRA_PRODUCT/EMSR914_AOI03_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "cb7714d6-f748-4aaa-ad55-d555f1c6655f",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-09T12:56:01.068608",
+      "lastUpdateTime": "2026-08-09T12:58:53",
+      "statusCode": "F"
+     }
+    }
+   ],
+   "blpPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI03/EMSR914_AOI03_BLP.zip"
+  },
+  {
+   "name": "Lukovo",
+   "extent": "POLYGON ((22.00284 42.529569, 22.009059 42.530693, 22.013147 42.531444, 22.016808 42.531411, 22.017399 42.531406, 22.020231 42.53125, 22.021613 42.53074, 22.025691 42.529235, 22.027716 42.528464, 22.028509 42.528162, 22.036221 42.523112, 22.062583 42.506564, 22.072423 42.49552, 22.074089 42.489345, 22.072399 42.483726, 22.064016 42.480134, 22.055312 42.47838, 22.052187 42.478864, 22.039417 42.480753, 22.03589 42.481571, 22.032703 42.4816, 22.028085 42.480724, 22.017923 42.476359, 22.012429 42.476015, 22.00588 42.476072, 21.998437 42.475613, 21.992777 42.475925, 21.987477 42.476626, 21.983766 42.477051, 21.97864 42.477619, 21.975114 42.478566, 21.973004 42.479501, 21.968106 42.483344, 21.964443 42.486913, 21.963583 42.488264, 21.961909 42.490894, 21.961676 42.491261, 21.960298 42.493762, 21.959402 42.496793, 21.958782 42.498886, 21.95883 42.502031, 21.958834 42.502293, 21.959219 42.504256, 21.96015 42.507262, 21.960247 42.507411, 21.960459 42.507737, 21.96142 42.509217, 21.963231 42.511823, 21.969675 42.516523, 21.986028 42.524287, 21.9975 42.528043, 22.00284 42.529569))",
+   "number": 4,
+   "activationCode": "EMSR914",
+   "products": [
+    {
+     "id": 2867,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "00145e0b-3060-4695-a24f-e8267b2b5a97",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Sentinel-2",
+       "resolutionClass": "HR+",
+       "acquisitionTime": "2026-08-30T09:20:00",
+       "fileName": "EMSR914_AOI04_DEL_MONIT01_SENTINEL2_20260830_0920_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 6.7,
+        "affected": 0.4
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 4107.0,
+        "affected": 205.2
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 82.7,
+        "affected": 2.4
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 207.6
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 100.1,
+        "affected": 7.9
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 18.0,
+        "affected": 0.2
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 450
+       }
+      }
+     },
+     "mapsCount": 1,
+     "activationCode": "EMSR914",
+     "aoiName": "Lukovo",
+     "aoiNumber": 4,
+     "extent": "POLYGON ((21.969675 42.516523, 21.986028 42.524287, 21.9975 42.528043, 22.00284 42.529569, 22.009059 42.530693, 22.013147 42.531444, 22.016808 42.531411, 22.017399 42.531406, 22.020231 42.53125, 22.021613 42.53074, 22.025691 42.529235, 22.027716 42.528464, 22.028509 42.528162, 22.036221 42.523112, 22.062583 42.506564, 22.072423 42.49552, 22.074089 42.489345, 22.072399 42.483726, 22.064016 42.480134, 22.055312 42.47838, 22.052187 42.478864, 22.039417 42.480753, 22.03589 42.481571, 22.032703 42.4816, 22.028085 42.480724, 22.017923 42.476359, 22.012429 42.476015, 22.00588 42.476072, 21.998437 42.475613, 21.992777 42.475925, 21.987477 42.476626, 21.983766 42.477051, 21.97864 42.477619, 21.975114 42.478566, 21.973004 42.479501, 21.968106 42.483344, 21.964443 42.486913, 21.963583 42.488264, 21.961909 42.490894, 21.961676 42.491261, 21.960298 42.493762, 21.959402 42.496793, 21.958782 42.498886, 21.95883 42.502031, 21.958834 42.502293, 21.959219 42.504256, 21.96015 42.507262, 21.960247 42.507411, 21.960459 42.507737, 21.96142 42.509217, 21.963231 42.511823, 21.969675 42.516523))",
+     "expectedDelivery": "2026-08-30T22:42:00",
+     "layers": [
+      {
+       "name": "EMSR914/AOI04/DEL_MONIT01/EMSR914_AOI04_DEL_MONIT01_SENTINEL2_20260830_0920_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR914/AOI04/DEL_MONIT01/EMSR914_AOI04_DEL_MONIT01_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI04/DEL_MONIT01/EMSR914_AOI04_DEL_MONIT01_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI04/DEL_MONIT01/EMSR914_AOI04_DEL_MONIT01_observedEventA_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI04/DEL_MONIT01/EMSR914_AOI04_DEL_MONIT01_v1.zip",
+     "version": {
+      "uuid": "cbabcca8-ad19-4853-8118-6b4c029f42fa",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-30T17:25:38.320600",
+      "lastUpdateTime": "2026-08-30T17:28:36",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2870,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "1cc1d9e0-7401-4ee7-84b3-f3c7bb1df99a",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "GeoSat-2",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-08-31T06:44:00",
+       "fileName": "EMSR914_AOI04_GRA_PRODUCT_GEOSAT2_20260831_0644_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "",
+        "total": 13,
+        "affected": 7
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 4107.0,
+        "affected": 195.5
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 82.7,
+        "affected": 1.8
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 197.3
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 450
+       }
+      },
+      "Maximum of all extents*": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 197.3
+       }
+      }
+     },
+     "mapsCount": 1,
+     "activationCode": "EMSR914",
+     "aoiName": "Lukovo",
+     "aoiNumber": 4,
+     "extent": "POLYGON ((21.969675 42.516523, 21.986028 42.524287, 21.9975 42.528043, 22.00284 42.529569, 22.009059 42.530693, 22.013147 42.531444, 22.016808 42.531411, 22.017399 42.531406, 22.020231 42.53125, 22.021613 42.53074, 22.025691 42.529235, 22.027716 42.528464, 22.028509 42.528162, 22.036221 42.523112, 22.062583 42.506564, 22.072423 42.49552, 22.074089 42.489345, 22.072399 42.483726, 22.064016 42.480134, 22.055312 42.47838, 22.052187 42.478864, 22.039417 42.480753, 22.03589 42.481571, 22.032703 42.4816, 22.028085 42.480724, 22.017923 42.476359, 22.012429 42.476015, 22.00588 42.476072, 21.998437 42.475613, 21.992777 42.475925, 21.987477 42.476626, 21.983766 42.477051, 21.97864 42.477619, 21.975114 42.478566, 21.973004 42.479501, 21.968106 42.483344, 21.964443 42.486913, 21.963583 42.488264, 21.961909 42.490894, 21.961676 42.491261, 21.960298 42.493762, 21.959402 42.496793, 21.958782 42.498886, 21.95883 42.502031, 21.958834 42.502293, 21.959219 42.504256, 21.96015 42.507262, 21.960247 42.507411, 21.960459 42.507737, 21.96142 42.509217, 21.963231 42.511823, 21.969675 42.516523))",
+     "expectedDelivery": "2026-08-31T19:01:00",
+     "layers": [
+      {
+       "name": "EMSR914/AOI04/GRA_PRODUCT/EMSR914_AOI04_GRA_PRODUCT_GEOSAT2_20260831_0644_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR914/AOI04/GRA_PRODUCT/EMSR914_AOI04_GRA_PRODUCT_builtUpP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI04/GRA_PRODUCT/EMSR914_AOI04_GRA_PRODUCT_builtUpP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI04/GRA_PRODUCT/EMSR914_AOI04_GRA_PRODUCT_builtUpP_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI04/GRA_PRODUCT/EMSR914_AOI04_GRA_PRODUCT_naturalLandUseA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI04/GRA_PRODUCT/EMSR914_AOI04_GRA_PRODUCT_naturalLandUseA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI04/GRA_PRODUCT/EMSR914_AOI04_GRA_PRODUCT_naturalLandUseA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI04/GRA_PRODUCT/EMSR914_AOI04_GRA_PRODUCT_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI04/GRA_PRODUCT/EMSR914_AOI04_GRA_PRODUCT_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI04/GRA_PRODUCT/EMSR914_AOI04_GRA_PRODUCT_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI04/GRA_PRODUCT/EMSR914_AOI04_GRA_PRODUCT_transportationL_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI04/GRA_PRODUCT/EMSR914_AOI04_GRA_PRODUCT_transportationL_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI04/GRA_PRODUCT/EMSR914_AOI04_GRA_PRODUCT_transportationL_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI04/GRA_PRODUCT/EMSR914_AOI04_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "80473e19-11b3-45e8-91bf-a7fcabdb90dc",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-31T14:41:55.893840",
+      "lastUpdateTime": "2026-08-31T14:45:03",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2858,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "cedd7bf1-ff18-4317-99da-4dec3a5eff54",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Sentinel-2",
+       "resolutionClass": "HR+",
+       "acquisitionTime": "2026-08-28T09:30:00",
+       "fileName": "EMSR914_AOI04_DEL_PRODUCT_SENTINEL2_20260828_0930_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 6.7,
+        "affected": 0.4
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 4107.0,
+        "affected": 177.7
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 177.8
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 12
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 100.1,
+        "affected": 6.6
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 18.0,
+        "affected": 0.1
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 450
+       }
+      }
+     },
+     "mapsCount": 1,
+     "activationCode": "EMSR914",
+     "aoiName": "Lukovo",
+     "aoiNumber": 4,
+     "extent": "POLYGON ((21.969675 42.516523, 21.986028 42.524287, 21.9975 42.528043, 22.00284 42.529569, 22.009059 42.530693, 22.013147 42.531444, 22.016808 42.531411, 22.017399 42.531406, 22.020231 42.53125, 22.021613 42.53074, 22.025691 42.529235, 22.027716 42.528464, 22.028509 42.528162, 22.036221 42.523112, 22.062583 42.506564, 22.072423 42.49552, 22.074089 42.489345, 22.072399 42.483726, 22.064016 42.480134, 22.055312 42.47838, 22.052187 42.478864, 22.039417 42.480753, 22.03589 42.481571, 22.032703 42.4816, 22.028085 42.480724, 22.017923 42.476359, 22.012429 42.476015, 22.00588 42.476072, 21.998437 42.475613, 21.992777 42.475925, 21.987477 42.476626, 21.983766 42.477051, 21.97864 42.477619, 21.975114 42.478566, 21.973004 42.479501, 21.968106 42.483344, 21.964443 42.486913, 21.963583 42.488264, 21.961909 42.490894, 21.961676 42.491261, 21.960298 42.493762, 21.959402 42.496793, 21.958782 42.498886, 21.95883 42.502031, 21.958834 42.502293, 21.959219 42.504256, 21.96015 42.507262, 21.960247 42.507411, 21.960459 42.507737, 21.96142 42.509217, 21.963231 42.511823, 21.969675 42.516523))",
+     "expectedDelivery": "2026-08-29T06:06:00",
+     "layers": [
+      {
+       "name": "EMSR914/AOI04/DEL_PRODUCT/EMSR914_AOI04_DEL_PRODUCT_SENTINEL2_20260828_0930_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR914/AOI04/DEL_PRODUCT/EMSR914_AOI04_DEL_PRODUCT_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI04/DEL_PRODUCT/EMSR914_AOI04_DEL_PRODUCT_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI04/DEL_PRODUCT/EMSR914_AOI04_DEL_PRODUCT_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR914/AOI04/DEL_PRODUCT/EMSR914_AOI04_DEL_PRODUCT_observedEventP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI04/DEL_PRODUCT/EMSR914_AOI04_DEL_PRODUCT_observedEventP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR914/AOI04/DEL_PRODUCT/EMSR914_AOI04_DEL_PRODUCT_observedEventP_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI04/DEL_PRODUCT/EMSR914_AOI04_DEL_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "82cae438-3b0d-4c2c-961b-41651b48fa21",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-29T02:47:05.518335",
+      "lastUpdateTime": "2026-08-29T02:50:14",
+      "statusCode": "F"
+     }
+    }
+   ],
+   "blpPath": ""
+  }
+ ],
+ "centroid": "POINT (21.16667230811224 44.737865616308824)",
+ "infobulletins": [],
+ "stats": {
+  "Roads [km]": 331.4,
+  "max_extent": 13320,
+  "Population [No.]": 40,
+  "Built-up area [ha]": 3.7,
+  "Identified buildings [No.]": 14
+ },
+ "charterNumber": "1051",
+ "charterUrl": "https://disasterscharter.org/activations/wildfire-in-serbia-activation-1051-",
+ "extent": "POLYGON ((20.542236 42.475613, 20.542236 44.970317, 22.459212 44.970317, 22.459212 42.475613, 20.542236 42.475613))",
+ "aws_bucket": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com",
+ "productsPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/EMSR914_products.zip",
+ "relatedevents": []
+}

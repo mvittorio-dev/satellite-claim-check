@@ -1,0 +1,496 @@
+{
+ "code": "EMSR931",
+ "name": "Wildfire in Island of Brac, Croatia",
+ "reason": "On the 10 September 2026 at 20:15, a forest fire was reported to have affected the Island of Brac in Croatia and was spreading towards the settlements of Milna and Nerežišća. Copernicus EMS Rapid Mapping was requested to provide initial rough estimation, fire extent and damage assessment emergency mapping.",
+ "category": "Wildfire",
+ "subCategory": "Forest fire",
+ "sensitive": false,
+ "reportLink": "https://storymaps.arcgis.com/stories/b5440fb8fac8400b8dd308dd79077967",
+ "activator": "Croatia|National Protection and Rescue Directorate in the Civil Protection Sector",
+ "eventTime": "2026-09-10T20:15:00",
+ "activationTime": "2026-09-12T07:01:00",
+ "closed": true,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  {
+   "name": "Croatia"
+  }
+ ],
+ "aois": [
+  {
+   "name": "Podhume",
+   "extent": "POLYGON ((16.502741 43.274119, 16.454162 43.293829, 16.425996 43.30558, 16.394205 43.32132, 16.406379 43.335719, 16.421333 43.353527, 16.433436 43.36768, 16.442727 43.379293, 16.448611 43.385193, 16.485216405658 43.3663998827191, 16.485315 43.366501, 16.592027 43.338284, 16.57820553553901 43.32101116947358, 16.582472 43.31892, 16.583063 43.318657, 16.576358 43.305599, 16.572237 43.300992, 16.541529 43.266663, 16.521296 43.270185, 16.502741 43.274119))",
+   "number": 1,
+   "activationCode": "EMSR931",
+   "products": [
+    {
+     "id": 2941,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "a15eb385-2d14-4ca7-803f-1b5faa89a92c",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Legion",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-09-15T10:11:00",
+       "fileName": "EMSR931_AOI01_GRA_PRODUCT_LEGION_20260915_1011_ORTHO.tif"
+      },
+      {
+       "uuid": "2f73eb6f-7d0b-46b4-8653-c372cec2d631",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "WorldView-3",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-09-14T09:36:00",
+       "fileName": "EMSR931_AOI01_GRA_PRODUCT_WORLDVIEW3_20260914_0936_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Unclassified": {
+        "unit": "",
+        "total": 1158,
+        "affected": 75
+       },
+       "Residential Buildings": {
+        "unit": "",
+        "total": 293,
+        "affected": 63
+       },
+       "Buildings used as places of worship and for religious activities": {
+        "unit": "",
+        "total": 9,
+        "affected": 1
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 2148.6,
+        "affected": 6.0
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 927.5,
+        "affected": 269.7
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 392.3,
+        "affected": 317.5
+       },
+       "Permanent crops ": {
+        "unit": "ha",
+        "total": 493.9,
+        "affected": 26.0
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 2545.9,
+        "affected": 434.6
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 1655.3,
+        "affected": 1248.3
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 2444.5,
+        "affected": 1060.1
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 3362.2
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1300,
+        "affected": 100
+       }
+      },
+      "Maximum of all extents*": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 3362.2
+       }
+      }
+     },
+     "mapsCount": 1,
+     "activationCode": "EMSR931",
+     "aoiName": "Podhume",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((16.572237 43.300992, 16.541529 43.266663, 16.521296 43.270185, 16.502741 43.274119, 16.454162 43.293829, 16.425996 43.30558, 16.394205 43.32132, 16.406379 43.335719, 16.421333 43.353527, 16.433436 43.36768, 16.442727 43.379293, 16.448611 43.385193, 16.485596 43.366205, 16.52704 43.346106, 16.557875 43.330976, 16.582472 43.31892, 16.583063 43.318657, 16.576358 43.305599, 16.572237 43.300992))",
+     "expectedDelivery": "2026-09-16T00:25:00",
+     "layers": [
+      {
+       "name": "EMSR931/AOI01/GRA_PRODUCT/EMSR931_AOI01_GRA_PRODUCT_LEGION_20260915_1011_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR931/AOI01/GRA_PRODUCT/EMSR931_AOI01_GRA_PRODUCT_WORLDVIEW3_20260914_0936_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR931/AOI01/GRA_PRODUCT/EMSR931_AOI01_GRA_PRODUCT_builtUpP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR931/AOI01/GRA_PRODUCT/EMSR931_AOI01_GRA_PRODUCT_builtUpP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR931/AOI01/GRA_PRODUCT/EMSR931_AOI01_GRA_PRODUCT_builtUpP_v1.json"
+      },
+      {
+       "name": "EMSR931/AOI01/GRA_PRODUCT/EMSR931_AOI01_GRA_PRODUCT_naturalLandUseA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR931/AOI01/GRA_PRODUCT/EMSR931_AOI01_GRA_PRODUCT_naturalLandUseA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR931/AOI01/GRA_PRODUCT/EMSR931_AOI01_GRA_PRODUCT_naturalLandUseA_v1.json"
+      },
+      {
+       "name": "EMSR931/AOI01/GRA_PRODUCT/EMSR931_AOI01_GRA_PRODUCT_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR931/AOI01/GRA_PRODUCT/EMSR931_AOI01_GRA_PRODUCT_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR931/AOI01/GRA_PRODUCT/EMSR931_AOI01_GRA_PRODUCT_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR931/AOI01/GRA_PRODUCT/EMSR931_AOI01_GRA_PRODUCT_transportationL_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR931/AOI01/GRA_PRODUCT/EMSR931_AOI01_GRA_PRODUCT_transportationL_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR931/AOI01/GRA_PRODUCT/EMSR931_AOI01_GRA_PRODUCT_transportationL_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR931/AOI01/GRA_PRODUCT/EMSR931_AOI01_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "44c93d8d-a14a-44d7-b868-41f232ffd97b",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-09-15T18:56:53.425822",
+      "lastUpdateTime": "2026-09-15T21:10:22",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2939,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "bc8bfb5f-cdb9-44d6-b4c8-abb8c83523dc",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Sentinel-2",
+       "resolutionClass": "HR+",
+       "acquisitionTime": "2026-09-13T09:50:00",
+       "fileName": "EMSR931_AOI01_DEL_MONIT01_SENTINEL2_20260913_0950_ORTHO.tif"
+      },
+      {
+       "uuid": "16395761-b2dd-4e10-9461-54d8ca20251a",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Legion",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-09-13T09:51:00",
+       "fileName": "EMSR931_AOI01_DEL_MONIT01_LEGION_20260913_0951_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 62.6,
+        "affected": 4.3
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 2148.6,
+        "affected": 6.0
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 927.5,
+        "affected": 242.5
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 392.3,
+        "affected": 317.2
+       },
+       "Permanent crops ": {
+        "unit": "ha",
+        "total": 493.9,
+        "affected": 26.0
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 2545.9,
+        "affected": 434.6
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 1655.3,
+        "affected": 1234.2
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 2444.5,
+        "affected": 1034.0
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 3294.4
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 12
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 203.8,
+        "affected": 27.4
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 26.9,
+        "affected": 3.0
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 16.5,
+        "affected": 1.0
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1300,
+        "affected": 100
+       }
+      }
+     },
+     "mapsCount": 3,
+     "activationCode": "EMSR931",
+     "aoiName": "Podhume",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((16.572237 43.300992, 16.541529 43.266663, 16.521296 43.270185, 16.502741 43.274119, 16.454162 43.293829, 16.425996 43.30558, 16.394205 43.32132, 16.406379 43.335719, 16.421333 43.353527, 16.433436 43.36768, 16.442727 43.379293, 16.448611 43.385193, 16.485596 43.366205, 16.52704 43.346106, 16.557875 43.330976, 16.582472 43.31892, 16.583063 43.318657, 16.576358 43.305599, 16.572237 43.300992))",
+     "expectedDelivery": "2026-09-13T21:45:00",
+     "layers": [
+      {
+       "name": "EMSR931/AOI01/DEL_MONIT01/EMSR931_AOI01_DEL_MONIT01_LEGION_20260913_0951_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR931/AOI01/DEL_MONIT01/EMSR931_AOI01_DEL_MONIT01_SENTINEL2_20260913_0950_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR931/AOI01/DEL_MONIT01/EMSR931_AOI01_DEL_MONIT01_notAnalysedA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR931/AOI01/DEL_MONIT01/EMSR931_AOI01_DEL_MONIT01_notAnalysedA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR931/AOI01/DEL_MONIT01/EMSR931_AOI01_DEL_MONIT01_notAnalysedA_v1.json"
+      },
+      {
+       "name": "EMSR931/AOI01/DEL_MONIT01/EMSR931_AOI01_DEL_MONIT01_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR931/AOI01/DEL_MONIT01/EMSR931_AOI01_DEL_MONIT01_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR931/AOI01/DEL_MONIT01/EMSR931_AOI01_DEL_MONIT01_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR931/AOI01/DEL_MONIT01/EMSR931_AOI01_DEL_MONIT01_observedEventL_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR931/AOI01/DEL_MONIT01/EMSR931_AOI01_DEL_MONIT01_observedEventL_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR931/AOI01/DEL_MONIT01/EMSR931_AOI01_DEL_MONIT01_observedEventL_v1.json"
+      },
+      {
+       "name": "EMSR931/AOI01/DEL_MONIT01/EMSR931_AOI01_DEL_MONIT01_observedEventP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR931/AOI01/DEL_MONIT01/EMSR931_AOI01_DEL_MONIT01_observedEventP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR931/AOI01/DEL_MONIT01/EMSR931_AOI01_DEL_MONIT01_observedEventP_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR931/AOI01/DEL_MONIT01/EMSR931_AOI01_DEL_MONIT01_v1.zip",
+     "version": {
+      "uuid": "8079d7a1-650c-448a-97a4-bc2f86268d51",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-09-13T17:19:33.849252",
+      "lastUpdateTime": "2026-09-13T19:37:30",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2937,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "07bea654-63a1-4f31-b37d-71ff9551ca3a",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Legion",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2026-09-12T15:47:00",
+       "fileName": "EMSR931_AOI01_DEL_PRODUCT_LEGION_20260912_1547_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 322.0,
+        "affected": 0.8
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 500.9,
+        "affected": 1.9
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 531.1,
+        "affected": 260.7
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 2470.2,
+        "affected": 220.5
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 1624.9,
+        "affected": 1019.9
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 1999.6,
+        "affected": 511.6
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 2015.5
+       }
+      },
+      "Fire Fronts": {
+       "None": {
+        "unit": "km",
+        "total": "NA",
+        "affected": 1.0
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 63
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 151.2,
+        "affected": 14.5
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 12.4,
+        "affected": 0.3
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1200,
+        "affected": 10
+       }
+      }
+     },
+     "mapsCount": 3,
+     "activationCode": "EMSR931",
+     "aoiName": "Podhume",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((16.432988 43.312835, 16.485315 43.366501, 16.592027 43.338284, 16.535878 43.268114, 16.486785 43.290158, 16.432988 43.312835))",
+     "expectedDelivery": "2026-09-13T00:35:00",
+     "layers": [
+      {
+       "name": "EMSR931/AOI01/DEL_PRODUCT/EMSR931_AOI01_DEL_PRODUCT_LEGION_20260912_1547_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR931/AOI01/DEL_PRODUCT/EMSR931_AOI01_DEL_PRODUCT_notAnalysedA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR931/AOI01/DEL_PRODUCT/EMSR931_AOI01_DEL_PRODUCT_notAnalysedA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR931/AOI01/DEL_PRODUCT/EMSR931_AOI01_DEL_PRODUCT_notAnalysedA_v1.json"
+      },
+      {
+       "name": "EMSR931/AOI01/DEL_PRODUCT/EMSR931_AOI01_DEL_PRODUCT_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR931/AOI01/DEL_PRODUCT/EMSR931_AOI01_DEL_PRODUCT_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR931/AOI01/DEL_PRODUCT/EMSR931_AOI01_DEL_PRODUCT_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR931/AOI01/DEL_PRODUCT/EMSR931_AOI01_DEL_PRODUCT_observedEventL_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR931/AOI01/DEL_PRODUCT/EMSR931_AOI01_DEL_PRODUCT_observedEventL_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR931/AOI01/DEL_PRODUCT/EMSR931_AOI01_DEL_PRODUCT_observedEventL_v1.json"
+      },
+      {
+       "name": "EMSR931/AOI01/DEL_PRODUCT/EMSR931_AOI01_DEL_PRODUCT_observedEventP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR931/AOI01/DEL_PRODUCT/EMSR931_AOI01_DEL_PRODUCT_observedEventP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR931/AOI01/DEL_PRODUCT/EMSR931_AOI01_DEL_PRODUCT_observedEventP_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR931/AOI01/DEL_PRODUCT/EMSR931_AOI01_DEL_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "08b2a332-d3a1-49a3-9160-3d91b315d73f",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-09-12T21:41:20.819477",
+      "lastUpdateTime": "2026-09-12T22:42:19",
+      "statusCode": "F"
+     }
+    }
+   ],
+   "blpPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR931/AOI01/EMSR931_AOI01_BLP.zip"
+  }
+ ],
+ "centroid": "POINT (16.511327265522922 43.32315366146852)",
+ "infobulletins": [],
+ "stats": {
+  "Roads [km]": 30,
+  "max_extent": 3380,
+  "Population [No.]": 100,
+  "Built-up area [ha]": 4,
+  "Identified buildings [No.]": 139
+ },
+ "charterNumber": null,
+ "charterUrl": null,
+ "extent": "POLYGON ((16.394205 43.266663, 16.394205 43.385193, 16.592027 43.385193, 16.592027 43.266663, 16.394205 43.266663))",
+ "aws_bucket": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com",
+ "productsPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR931/EMSR931_products.zip",
+ "relatedevents": []
+}
