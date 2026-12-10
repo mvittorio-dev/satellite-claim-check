@@ -1,0 +1,12 @@
+{
+ "source": "sentinel1",
+ "z": null,
+ "absolute": null,
+ "usable": false,
+ "reason": "error:RasterioIOError",
+ "details": {
+  "message": "'/vsicurl/https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2021/5/20/IW/DV/S1B_IW_GRDH_1SDV_20210520T153732_20210520T153757_026990_033977_6C07/measurement/iw-vh.rtc.tiff?st=2026-12-09T18%3A35%3A05Z&se=2026-12-10T19%3A20%3A05Z&sp=rl&sv=2025-07-05&sr=c&skoid=9c8ff44a-6a2c-4dfb-b298-1c9212f64d9a&sktid=72f988bf-86f1-41af-91ab-2d7cd011db47&skt=2026-12-09T20%3A21%3A50Z&ske=2026-12-16T20%3A21%3A50Z&sks=b&skv=2025-07-05&sig=DRhjPDfemuq2HEH3akXFTVeumjAnn/rwy/V6xvqtX3k%3D' not recogn",
+  "trace": "Z&sks=b&skv=2025-07-05&sig=DRhjPDfemuq2HEH3akXFTVeumjAnn/rwy/V6xvqtX3k%3D' not recognized as being in a supported file format.\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/satellite-claim-check/satellite-claim-check/src/satcheck/engine.py\", line 85, in gather\n    e = ev_mod.get(name).evidence(claim)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/satellite-claim-check/satellite-claim-check/src/satcheck/evidence/sentinel1.py\", line 121, in evidence\n    by_orbit, site, copies, _ = _load(claim)\n                                ^^^^^^^^^^^^\n  File \"/home/runner/work/satellite-claim-check/satellite-claim-check/src/satcheck/evidence/sentinel1.py\", line 106, in _load\n    ds = odc.stac.load(orbit_items, bands=[\"vv\", \"vh\"], crs=f\"EPSG:{epsg}\",\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nrasterio.errors.RasterioIOError: '/vsicurl/https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2021/5/20/IW/DV/S1B_IW_GRDH_1SDV_20210520T153732_20210520T153757_026990_033977_6C07/measurement/iw-vh.rtc.tiff?st=2026-12-09T18%3A35%3A05Z&se=2026-12-10T19%3A20%3A05Z&sp=rl&sv=2025-07-05&sr=c&skoid=9c8ff44a-6a2c-4dfb-b298-1c9212f64d9a&sktid=72f988bf-86f1-41af-91ab-2d7cd011db47&skt=2026-12-09T20%3A21%3A50Z&ske=2026-12-16T20%3A21%3A50Z&sks=b&skv=2025-07-05&sig=DRhjPDfemuq2HEH3akXFTVeumjAnn/rwy/V6xvqtX3k%3D' not recognized as being in a supported file format.\n"
+ },
+ "fingerprint": "690c4379bc04c33c"
+}
