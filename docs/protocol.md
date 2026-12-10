@@ -23,7 +23,7 @@ Built automatically, with no hand choices, from the Copernicus Emergency Managem
 1. Floods and wildfires (claim types `flooded`, `burned`).
 2. The first delineation map of each mapped area (product DEL, monitoring number 0), finished (status F), with its observed-event polygons published.
 3. Independent of this tool's evidence: at least one post-event image listed (by acquisition time) and no Sentinel-1 or Sentinel-2 image used for the map.
-4. Event on or after 1 March 2023.
+4. Event between 1 March 2023 and the data cut-off of 31 October 2026 (so every 30-day after-window has closed before scoring).
 5. One mapped area per activation. The activation's areas are tried in a fixed random order (seed 20261209) and the first whose largest mapped polygon can hold the site circle is used; activations with no such area are excluded. The site is a 250 m circle wholly inside that polygon: its centre is the point farthest from any edge or unaffected hole (computed on a 25 m grid), and must be at least 275 m from the edge.
 6. Period by event date: development before 1 January 2025, held-out from 1 January 2025.
 7. At most 40 claims per hazard and period, chosen at random (same seed).
@@ -88,7 +88,7 @@ Claims are hand-structured (place, window, type) for the main analysis. This kee
 ## 5. Split and replication
 
 - **Development set:** main-set claims about events before 1 January 2025. Thresholds are tuned here (section 4).
-- **Held-out set:** main-set claims about events from 1 January 2025. Built by the same rules at the same time, checksummed (`ems_flow.json`), and scored **once**, after the development results are written up and audited. The held-out run is never repeated.
+- **Held-out set:** main-set claims about events from 1 January 2025 to 31 October 2026. Built by the same rules at the same time, checksummed (`ems_flow.json`), and scored **once**, after the development results are written up and audited. The held-out run is never repeated.
 
 ## 6. Outcomes and analysis
 

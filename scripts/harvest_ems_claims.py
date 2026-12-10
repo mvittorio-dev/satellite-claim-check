@@ -6,7 +6,8 @@ Rules, applied in this order (counts after each step go to the flow table):
    finished (status F), with a link to its observed-event polygons.
 3. Independent of this tool's evidence: at least one post-event image listed
    (by acquisition time) and no Sentinel-1/2 image used for the map.
-4. Event on or after 1 March 2023 (start of this API's coverage).
+4. Event between 1 March 2023 (start of this API's coverage) and the data
+   cut-off of 31 October 2026, so every after-window has closed.
 5. One area per activation: the activation's areas are tried in a fixed
    random order (seed below) and the first whose largest mapped polygon can
    hold the site circle is used. Activations with no such area are excluded.
@@ -43,6 +44,7 @@ SITE_M = 250.0
 GRID_M = 25.0
 PER_CELL = 40
 START = date(2023, 3, 1)
+CUTOFF = date(2026, 10, 31)   # after-windows (<= 30 days) must have closed before scoring
 SPLIT = date(2025, 1, 1)
 HAZARDS = {"Flood": "flooded", "Wildfire": "burned"}
 SRC = Path("data/screening/ems_products.csv")
@@ -174,8 +176,8 @@ def main() -> None:
     flow["3a_post_event_image_listed"] = len(rows)
     rows = [r for r in rows if str(r["uses_sentinel"]).lower() != "true"]
     flow["3b_independent_of_sentinel_1_2"] = len(rows)
-    rows = [r for r in rows if (_date(r["event_time"]) or date.min) >= START]
-    flow["4_event_from_2023_03_01"] = len(rows)
+    rows = [r for r in rows if START <= (_date(r["event_time"]) or date.min) <= CUTOFF]
+    flow["4_event_2023_03_01_to_2026_10_31"] = len(rows)
 
     rng = random.Random(SEED)
     by_act: dict[str, list[dict]] = {}
