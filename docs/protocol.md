@@ -1,4 +1,4 @@
-# Benchmark protocol (draft v0.2, 9 December 2026)
+# Benchmark protocol (draft v0.3, 10 December 2026)
 
 This protocol is written so that it could serve as a pre-registration if the work becomes a paper. It is frozen by a tagged commit (`protocol-v1`) before any claim in the held-out set is scored. Changes after that date go in the deviations table at the end.
 
@@ -6,9 +6,12 @@ This protocol is written so that it could serve as a pre-registration if the wor
 
 The design is kept linear: one engine with fixed rules, one main claim set built by fixed rules, one primary outcome.
 
-- **Primary (harm).** Among true claims, how often does the engine return *contradicted*? (False-contradiction rate.)
+The setting is checking physical claims in war reporting. A common line in state propaganda about the war in Ukraine is denial: a strike "did not happen", a building "is intact", the pictures "are staged". A tool that checks such claims against open satellite data does most harm if it tells a reader that destruction which really happened cannot be seen, because that output would echo the denial. The primary outcome measures exactly that error.
+
+- **Primary (harm).** Among true claims that a building was destroyed, how often does the engine return *contradicted*? (False-contradiction rate.)
 - **Secondary (coverage).** Among true claims, what share does open satellite data decide at site level (*supported* or *contradicted*), and why are the others *can't tell* or *area changed*?
-- **Descriptive.** On a small set of real published disinformation claims, what does the engine return? Reported case by case, not as rates.
+- **Secondary (other hazards).** The same outcomes for mapped fires and floods (section 2.2), to show whether the results carry over to other kinds of change.
+- **Descriptive.** On a small set of physical claims from published pro-Kremlin disinformation about the war in Ukraine, what does the engine return, set beside the independent damage records? Reported case by case, not as rates.
 
 The study is descriptive. It tests no causal hypothesis. Comparing sources (for example Sentinel-2 alone against all sources) is exploratory and labelled as such.
 
@@ -16,7 +19,21 @@ The study is descriptive. It tests no causal hypothesis. Comparing sources (for 
 
 The unit is one **claim**: a statement that a physical change happened at a place in a time window. Claim types: `destroyed`, `burned`, `flooded`, `built`, `untouched`.
 
-### 2.1 Main set: mapped emergencies (true claims)
+### 2.1 Main set: destroyed buildings in Ukraine, 2022 (true claims)
+
+Built automatically, with no hand choices, from the structure-level damage assessments of the United Nations Satellite Centre (UNOSAT) for Ukraine (activation CE20220223UKR) published on the Humanitarian Data Exchange (HDX). Each record is one structure with a damage class per imaging round (1 destroyed, 2 severely damaged, 3 moderately damaged, 4 possibly damaged), the satellite used and a confidence code. Raw files are downloaded by script; a per-structure table and its checksum are kept (`data/screening/unosat_ukraine_structures.csv`, `data/claims/ukr_flow.json`). Rules, in order:
+
+1. Structures classed as destroyed (class 1) in some imaging round.
+2. Confidence of that round "very high" or "medium"; "uncertain" is dropped.
+3. Independent of this tool's evidence: the image is not from Sentinel-1, -2 or -3. (All structures retained were assessed on WorldView-2/3, Pléiades or Kompsat-2 imagery.)
+4. Window: from 24 February 2022, or the day after the previous UNOSAT image of that structure if there was one, to the image on which it was first seen destroyed; at most 92 days.
+5. Places are grouped into five clusters that share imagery and surroundings: Kyiv west (Bucha, Irpin, Hostomel, Vorzel), Borodyanka, Chernihiv, Kharkiv and Mariupol (including the Azovstal works). Within each cluster, structures are drawn in a fixed random order (seed 20261210) and kept only if at least 500 m from every structure already kept, up to 30 per cluster.
+
+The site is a 100 m circle centred on the structure. Truth: true. Structures assessed on one date in one place share images and are spatially clustered, so claims are not independent; results are reported by cluster as well as pooled.
+
+Kremenchuk (one destroyed structure, image 29 June 2022) fails rule 4. UNOSAT's later Ukraine assessments (Kherson, Kakhovka dam area, Oleshky) are not in the main set: they record mostly flooding or use Sentinel imagery (Oleshky) and are kept for the case series where relevant.
+
+### 2.2 Secondary set: mapped fires and floods (true claims)
 
 Built automatically, with no hand choices, from the Copernicus Emergency Management Service (EMS) Rapid Mapping records (public API; raw answers archived with retrieval date and checksums). The API covers activations from March 2023. Rules, in order:
 
@@ -32,22 +49,24 @@ Window: from the event date to the map's first post-event image (at most 31 days
 
 This set contains only true claims, which is what the primary outcome needs. Its claims are *mapped events written as claims*, not statements found in the media; the results describe how the engine treats real, independently confirmed changes of these two kinds.
 
-### 2.2 Case series: published disinformation claims
+### 2.3 Case series: physical claims from pro-Kremlin disinformation about Ukraine
 
-EUvsDisinfo cases whose claim includes a physical change at a named place and date (any of the five types), screened by hand from the keyword list in `data/screening/`. Only the physical part of each claim is labelled (section 3). This set is small, chosen by hand and mixes true and false physical claims, so it is reported claim by claim, not pooled into rates.
+The selection is one-sided by design and stated as such: the study checks claims spread by the side that invaded, as catalogued by the EU's East StratCom Task Force (EUvsDisinfo). The engine itself is the same for every claim and knows nothing of who made it.
 
-**Inclusion (both sets):** a place located to within 5 km; a window of at most 31 days; one of the five claim types; a truth label from a source independent of Sentinel-1/2 change detection.
+EUvsDisinfo cases about the war in Ukraine (from 24 February 2022) whose claim includes a physical change at a named place and date (any of the five types), screened by hand with the keyword list in `data/screening/`. One claim per distinct physical event (for example one for the Mariupol drama theatre, however many cases repeat it). Only the physical part of each claim is labelled (section 3). Where UNOSAT or another independent assessment covers the place, its record is shown beside the engine's verdict. This set is small, chosen by hand and mixes true and false physical claims, so it is reported claim by claim, not pooled into rates.
+
+**Inclusion (all sets):** a place located to within 5 km; a window of at most 31 days (92 days for the main set, whose windows are fixed by UNOSAT's image dates); one of the five claim types; a truth label from a source independent of Sentinel-1/2 change detection.
 **Exclusion:** claims about people, intentions or numbers of casualties; events before Sentinel-1 coverage (October 2014).
 
 ## 3. Truth labels
 
 **Only the physical part of a claim is labelled.** Each source statement is reduced to its physical component (place, window, change type). Many debunked statements are false about who acted or why, while the physical event did happen ("they shelled their own town": the town was shelled). In that case the physical claim is labelled *true*. Disinformation therefore supplies true as well as false physical claims; false ones come mainly from staged or invented events and from denials ("untouched").
 
-**Independence.** A truth label must not rest on the same open imagery the engine uses. Copernicus EMS and UNOSAT products record the imagery they were mapped from; if that is Sentinel-1 or Sentinel-2 (common for flood maps), the claim is kept but flagged `circular`, and reported separately rather than in the main rates.
+**Independence.** A truth label must not rest on the same open imagery the engine uses. UNOSAT and Copernicus EMS products record the imagery they were mapped from; in the main and secondary sets such claims are excluded by rule; in the case series a claim whose only label rests on Sentinel-1 or Sentinel-2 is kept but flagged `circular`, and reported separately rather than in the main rates.
 
 Each claim gets, before scoring: `truth` (true / false / unresolved), the source of that label, and a short note. Unresolved claims are reported but excluded from Q2 and Q3.
 
-In the main set (2.1) every label comes from the EMS map by the fixed rules, with no hand judgement. In the case series (2.2) labels are assigned by Michele Vittorio and checked by a second annotator on all cases (the series is small); disagreements and their resolution are listed. Annotators do not see engine output.
+In the main and secondary sets (2.1, 2.2) every label comes from the UNOSAT or EMS record by the fixed rules, with no hand judgement. In the case series (2.3) labels are assigned by Michele Vittorio and checked by a second annotator on all cases (the series is small); disagreements and their resolution are listed. Annotators do not see engine output.
 
 ## 4. Engine (registered settings)
 
@@ -87,20 +106,21 @@ Claims are hand-structured (place, window, type) for the main analysis. This kee
 
 ## 5. Split and replication
 
-- **Development set:** main-set claims about events before 1 January 2025. Thresholds are tuned here (section 4).
-- **Held-out set:** main-set claims about events from 1 January 2025 to 31 October 2026. Built by the same rules at the same time, checksummed (`ems_flow.json`), and scored **once**, after the development results are written up and audited. The held-out run is never repeated.
+- **Main set, by place.** The five clusters are taken in a fixed random order (seed 20261210) into the held-out set until it holds at least 40% of the claims; the rest form the development set. Result: development = Kyiv west, Borodyanka, Chernihiv (68 claims); held-out = Kharkiv, Mariupol (47 claims). Splitting by place, not by structure, keeps nearby buildings seen on the same images out of both sets at once.
+- **Secondary set, by time.** Development: events before 1 January 2025; held-out: 1 January 2025 to 31 October 2026.
+- Thresholds are tuned on development sets only (section 4). Held-out sets are built by the same rules at the same time, checksummed (`ukr_flow.json`, `ems_flow.json`), and scored **once**, after the development results are written up and audited. The held-out run is never repeated.
 
 ## 6. Outcomes and analysis
 
-For the main set, development and held-out reported separately, each with Wilson 95% intervals, overall and by hazard:
+For the main and secondary sets, development and held-out reported separately, each with Wilson 95% intervals, overall and by cluster (main set) or hazard (secondary set):
 
 - **false-contradiction rate:** claims marked *contradicted* out of all true claims (primary);
 - site-level coverage: claims marked *supported* or *contradicted* out of all claims;
 - share marked *area changed, site not confirmed*, and share *can't tell*, with the reasons.
 
-**Negative control** (main set): each claim's window moved back one year, at the same place, where no event is expected. The share of controls marked *supported* estimates how often the engine supports a change that did not happen (false support). A control moved 5–20 km away was considered and dropped: large fires and floods often cover the moved point too.
+**Negative control** (main and secondary sets): each claim's window moved back one year, at the same place, where no event is expected (for the main set, February–May 2021, before the full-scale invasion). The share of controls marked *supported* estimates how often the engine supports a change that did not happen (false support); the share marked *contradicted* shows whether the engine can say "no visible change" when that is so. A control moved 5–20 km away was considered and dropped: large fires and floods, and dense urban damage, often cover the moved point too.
 
-**Precision.** With about 60–80 held-out claims, a 95% interval around an observed 5% rate spans roughly 2% to 12–14%. Results are reported with that uncertainty.
+**Precision.** With 47 held-out claims in the main set, a 95% interval around 0 of 47 runs from 0% to about 8%, and around 2 of 47 (4%) from about 1% to 14%. Results are reported with that uncertainty.
 
 ## 7. Not in this study
 
@@ -111,12 +131,13 @@ Automatic extraction of claims from text by a language model, and source-by-sour
 - That a claim is false for reasons not visible from space (intent, casualties, who did it).
 - Small or short-lived changes (single vehicles, a room in a building, damage repaired within the window).
 - Anything under persistent cloud for Sentinel-2-only runs.
-- That the claims studied represent all disinformation; the main set is mapped emergencies (fires and floods), and the disinformation case series is small and hand-picked.
-- Anything about `destroyed`, `built` or `untouched` claims beyond the case series: the main set has only fires and floods.
+- That the claims studied represent all disinformation; the main set is documented destruction written as claims, and the disinformation case series is small, hand-picked and drawn from one side's claims.
+- Damage below "destroyed": severely or moderately damaged buildings are not in the main set, and the engine is not expected to see most of them at 10 m.
+- Anything about `built` or `untouched` claims beyond the case series.
 
 ## 9. Data and licences
 
-Copernicus Sentinel-1 and Sentinel-2 (open data), NASA FIRMS (open, free key), AlphaEarth Foundations embeddings (CC BY 4.0, produced by Google and Google DeepMind), EUvsDisinfo base list (Leite et al. 2024, Zenodo 10514307, CC BY 4.0; full texts not redistributed), Copernicus EMS products (open, attribution). Claim texts are stored as short paraphrases plus source URLs, not as copies.
+Copernicus Sentinel-1 and Sentinel-2 (open data), NASA FIRMS (open, free key), AlphaEarth Foundations embeddings (CC BY 4.0, produced by Google and Google DeepMind), EUvsDisinfo base list (Leite et al. 2024, Zenodo 10514307, CC BY 4.0; full texts not redistributed), Copernicus EMS products (open, attribution), UNOSAT damage assessments (HDX: the multi-city Ukraine geodatabase under CC BY-IGO, the Mariupol update and Kremenchuk under CC BY-SA; claim files derived from them are shared under the same terms, as noted in `data/claims/README.md`). Claim texts are stored as short paraphrases plus source URLs, not as copies.
 
 ## Deviations
 
@@ -126,6 +147,7 @@ Copernicus Sentinel-1 and Sentinel-2 (open data), NASA FIRMS (open, free key), A
 
 ## References (to verify before any submission)
 
+- UNOSAT (2022). Damage assessments, Ukraine, activation CE20220223UKR. Humanitarian Data Exchange.
 - Ballinger, O. (2024). Open access battle damage detection via pixel-wise t-test on Sentinel-1 imagery. arXiv:2405.06323.
 - Brown, C. F. et al. (2025). AlphaEarth Foundations. arXiv:2507.22291.
 - Key, C. H., Benson, N. C. (2006). Landscape Assessment (LA). In: Lutes, D. C. et al., FIREMON: Fire effects monitoring and inventory system. USDA Forest Service Gen. Tech. Rep. RMRS-GTR-164-CD, LA-1 to LA-55.
