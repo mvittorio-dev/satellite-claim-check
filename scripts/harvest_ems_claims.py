@@ -56,32 +56,48 @@ def _date(s: str) -> date | None:
         return None
 
 
-def site_point(geojson: dict, top: int = 5) -> tuple[float, float] | None:
-    """Centre of a 500 m circle wholly inside the largest observed polygon.
+def largest_polygons(path: Path, top: int = 5) -> list:
+    """The ``top`` largest polygons of a GeoJSON file, read one feature at a time.
 
-    Flood maps can hold tens of thousands of small polygons, so areas are first
-    estimated cheaply in degrees (scaled by latitude); only the few largest are
-    projected to metres and checked. Memory stays small.
+    Flood maps can be hundreds of megabytes with tens of thousands of
+    polygons; streaming keeps memory small. Areas are compared in degrees
+    scaled by latitude, which is enough to rank them.
     """
+    import heapq
     import math
 
-    from pyproj import Transformer
-    from shapely import transform as shp_transform
+    import ijson
     from shapely.geometry import shape
 
-    polys = []
-    for f in geojson.get("features", []):
-        try:
-            g = shape(f["geometry"])
-        except Exception:
-            continue
-        polys += [p for p in getattr(g, "geoms", [g])
-                  if p.geom_type == "Polygon" and not p.is_empty]
+    heap: list = []
+    k = None
+    with path.open("rb") as fh:
+        for i, feat in enumerate(ijson.items(fh, "features.item", use_float=True)):
+            try:
+                g = shape(feat["geometry"])
+            except Exception:
+                continue
+            for p in getattr(g, "geoms", [g]):
+                if p.geom_type != "Polygon" or p.is_empty:
+                    continue
+                if k is None:
+                    k = math.cos(math.radians(p.representative_point().y))
+                item = (p.area * k, i, id(p), p)
+                if len(heap) < top:
+                    heapq.heappush(heap, item)
+                elif item[0] > heap[0][0]:
+                    heapq.heapreplace(heap, item)
+    return [it[3] for it in sorted(heap, reverse=True)]
+
+
+def site_point_from_polygons(polys: list) -> tuple[float, float] | None:
+    """Centre of a 500 m circle wholly inside the largest of ``polys``."""
+    import numpy as np
+    from pyproj import Transformer
+    from shapely import transform as shp_transform
+
     if not polys:
         return None
-    lat_c = polys[0].representative_point().y
-    k = math.cos(math.radians(lat_c))
-    polys = sorted(polys, key=lambda p: p.area * k, reverse=True)[:top]
     lon0, lat0 = polys[0].representative_point().coords[0]
     epsg = (32600 if lat0 >= 0 else 32700) + int((lon0 + 180) // 6) + 1
     fwd = Transformer.from_crs(4326, epsg, always_xy=True)
@@ -89,7 +105,7 @@ def site_point(geojson: dict, top: int = 5) -> tuple[float, float] | None:
 
     def to_m(coords):
         x, y = fwd.transform(coords[:, 0], coords[:, 1])
-        return __import__("numpy").column_stack([x, y])
+        return np.column_stack([x, y])
 
     proj = [shp_transform(p, to_m).buffer(0) for p in polys]
     largest = max(proj, key=lambda p: p.area)
@@ -99,6 +115,27 @@ def site_point(geojson: dict, top: int = 5) -> tuple[float, float] | None:
     x, y = inner.representative_point().coords[0]
     lon, lat = back.transform(x, y)
     return round(lat, 6), round(lon, 6)
+
+
+def site_point(geojson: dict) -> tuple[float, float] | None:
+    """Same rule for an in-memory GeoJSON (used in tests)."""
+    import json as _json
+    import tempfile
+    with tempfile.NamedTemporaryFile("w", suffix=".geojson", delete=False) as fh:
+        _json.dump(geojson, fh)
+    return site_point_from_polygons(largest_polygons(Path(fh.name)))
+
+
+def download(url: str, dest: Path) -> int:
+    """Stream a file to disk; returns its size in bytes."""
+    tmp = dest.with_suffix(".part")
+    with requests.get(url, timeout=300, stream=True) as r:
+        r.raise_for_status()
+        with tmp.open("wb") as fh:
+            for chunk in r.iter_content(1 << 20):
+                fh.write(chunk)
+    tmp.rename(dest)
+    return dest.stat().st_size
 
 
 def main() -> None:
@@ -145,11 +182,10 @@ def main() -> None:
         cache = RAW / f"{r['code']}_AOI{int(r['aoi_number']):02d}.geojson"
         try:
             if not cache.exists():
-                resp = requests.get(r["observed_event_json"], timeout=120)
-                resp.raise_for_status()
-                cache.write_text(resp.text)
+                size = download(r["observed_event_json"], cache)
+                print(f"    downloaded {size / 1e6:.1f} MB", flush=True)
                 time.sleep(0.3)
-            pt = site_point(json.loads(cache.read_text()))
+            pt = site_point_from_polygons(largest_polygons(cache))
         except Exception as exc:
             failed.append(f"{r['code']} AOI{r['aoi_number']}: {type(exc).__name__}: {exc}")
             continue
