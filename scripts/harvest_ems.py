@@ -5,11 +5,13 @@ provenance) and one flat table, data/screening/ems_products.csv, with one row
 per area of interest (AOI) and product:
 
     code, hazard, event_time, activation_time, countries, aoi_number, aoi_name,
-    aoi_extent_wkt, product_type, status_code, monitoring, sensors_post,
-    sensors_pre, first_post_image, uses_sentinel
+    aoi_extent_wkt, product_type, status_code, monitoring, monitoring_number,
+    sensors_post, sensors_pre, first_post_image, uses_sentinel,
+    observed_event_json, download_path
 
+``observed_event_json`` links the mapped affected-area polygons (GeoJSON).
 ``uses_sentinel`` is True when any image used for the product is Sentinel-1
-or Sentinel-2: such a map is not independent of this tool's evidence and the
+or Sentinel-2 (Sentinel-3 and others do not count): such a map is not independent of this tool's evidence and the
 claim is flagged ``circular`` (protocol section 3).
 
 API (documented at mapping.emergency.copernicus.eu/about/how-to-harvest-cems-
@@ -24,7 +26,9 @@ Usage: python scripts/harvest_ems.py [--since 2015-01-01] [--limit N]
 from __future__ import annotations
 
 import argparse
+import ast
 import csv
+import re
 import hashlib
 import json
 import time
@@ -88,6 +92,26 @@ def _hazard(act: dict) -> str:
     return str(cat or act.get("eventType") or "")
 
 
+SENTINEL_12 = re.compile(r"sentinel[\s_-]*[12]", re.I)
+
+
+def _maybe(v):
+    """Some fields arrive as Python-literal strings; parse them when they do."""
+    if isinstance(v, str) and v[:1] in "{[":
+        try:
+            return ast.literal_eval(v)
+        except Exception:
+            return v
+    return v
+
+
+def _observed_json(prod: dict) -> str:
+    for layer in _maybe(prod.get("layers")) or []:
+        if isinstance(layer, dict) and "observedEvent" in str(layer.get("name", "")):
+            return layer.get("json", "") or ""
+    return ""
+
+
 def rows(act: dict):
     countries = act.get("countries") or []
     names = ";".join((c.get("short_name") or c.get("name") or str(c)) if isinstance(c, dict) else str(c)
@@ -98,6 +122,7 @@ def rows(act: dict):
             post = [i for i in imgs if i.get("new")]
             pre = [i for i in imgs if not i.get("new")]
             sensors = {str(i.get("sensorName", "")) for i in imgs}
+            version = _maybe(prod.get("version")) or {}
             yield {
                 "code": act.get("code", ""),
                 "hazard": _hazard(act),
@@ -108,12 +133,16 @@ def rows(act: dict):
                 "aoi_name": aoi.get("name", ""),
                 "aoi_extent_wkt": aoi.get("extent", ""),
                 "product_type": prod.get("type", ""),
-                "status_code": (prod.get("version") or {}).get("statusCode", ""),
+                "status_code": version.get("statusCode", "") if isinstance(version, dict) else "",
                 "monitoring": prod.get("monitoring", ""),
+                "monitoring_number": prod.get("monitoringNumber", ""),
+                "observed_event_json": _observed_json(prod),
+                "download_path": prod.get("downloadPath", ""),
                 "sensors_post": ";".join(sorted({str(i.get("sensorName", "")) for i in post})),
                 "sensors_pre": ";".join(sorted({str(i.get("sensorName", "")) for i in pre})),
                 "first_post_image": min((str(i.get("acquisitionTime", "")) for i in post), default=""),
-                "uses_sentinel": any("sentinel" in s.lower() for s in sensors),
+                # Only Sentinel-1/2 matter: they are this tool's own evidence
+                "uses_sentinel": any(SENTINEL_12.search(s) for s in sensors),
             }
 
 
@@ -149,7 +178,8 @@ def main() -> None:
 
     fields = ["code", "hazard", "event_time", "activation_time", "countries", "aoi_number",
               "aoi_name", "aoi_extent_wkt", "product_type", "status_code", "monitoring",
-              "sensors_post", "sensors_pre", "first_post_image", "uses_sentinel"]
+              "monitoring_number", "sensors_post", "sensors_pre", "first_post_image",
+              "uses_sentinel", "observed_event_json", "download_path"]
     with OUT.open("w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=fields)
         w.writeheader()
