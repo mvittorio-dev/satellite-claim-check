@@ -1,0 +1,54 @@
+{
+ "0_structures_assessed": 10720,
+ "1_destroyed": 1192,
+ "2_confidence_very_high_or_medium": 1186,
+ "3_not_sentinel_imagery": 1186,
+ "4_window_at_most_92_days": 1185,
+ "5a_destroyed_by_cluster": {
+  "Borodyanka": 41,
+  "Chernihiv": 264,
+  "Kharkiv": 45,
+  "Kyiv west": 395,
+  "Mariupol": 440
+ },
+ "5b_sampled_by_cluster": {
+  "Borodyanka": 8,
+  "Chernihiv": 30,
+  "Kharkiv": 17,
+  "Kyiv west": 30,
+  "Mariupol": 30
+ },
+ "6_heldout_clusters": [
+  "Kharkiv",
+  "Mariupol"
+ ],
+ "6_dev_clusters": [
+  "Borodyanka",
+  "Chernihiv",
+  "Kyiv west"
+ ],
+ "final_dev": {
+  "claims": 68,
+  "by_cluster": {
+   "Borodyanka": 8,
+   "Chernihiv": 30,
+   "Kyiv west": 30
+  },
+  "sha256": "eb0ef288c6b177440cc207c011d1674b663b1f1fadf589c5a9428c804512e700"
+ },
+ "final_heldout": {
+  "claims": 47,
+  "by_cluster": {
+   "Kharkiv": 17,
+   "Mariupol": 30
+  },
+  "sha256": "82c0b5c641aaf4a65ecf1bb6b3bdc98643e3314b22f25e7c827a9b98baa09a08"
+ },
+ "seed": 20261210,
+ "site_radius_m": 100.0,
+ "spacing_m": 500.0,
+ "per_cluster_cap": 30,
+ "max_window_days": 92,
+ "heldout_share": 0.4,
+ "source_sha256": "6de1042e2e30032515da53e925ad8d11bba9615c7be21deeecfdd4b77a717645"
+}
