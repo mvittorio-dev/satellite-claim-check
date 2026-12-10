@@ -1,0 +1,251 @@
+{
+ "code": "EMSR669",
+ "name": "Wildfire in Germany",
+ "reason": "On the 12 June 2023 at 20:00, a wildfire is reported to have affected an area of about 90 hectares with a fast spreading in northern Germany. The area is known to contain old ammunitions from the World War II.  Copernicus EMS Rapid Mapping is requested to provide an initial rough estimation, fire extent monitoring and damage assessment emergency mapping.",
+ "category": "Wildfire",
+ "subCategory": "Forest fire",
+ "sensitive": false,
+ "reportLink": "https://storymaps.arcgis.com/stories/b53d1db9ee9e4c72a9956bc21b98bd71",
+ "activator": "Germany|Gemeinsames Melde- und Lagezentrum von Bund und Landern (GMLZ)",
+ "eventTime": "2023-06-12T20:00:00",
+ "activationTime": "2023-06-12T21:40:00",
+ "closed": true,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  {
+   "name": "Germany"
+  }
+ ],
+ "aois": [
+  {
+   "name": "Vielank",
+   "extent": "POLYGON ((11.176001 53.289426, 11.176854 53.230532, 11.075401 53.229465, 11.073675 53.288067, 11.176001 53.289426))",
+   "number": 1,
+   "activationCode": "EMSR669",
+   "products": [
+    {
+     "id": 132,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": false,
+     "images": [],
+     "stats": null,
+     "mapsCount": 0,
+     "activationCode": "EMSR669",
+     "aoiName": "Vielank",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((11.075401 53.229465, 11.176854 53.230532, 11.176001 53.289426, 11.073675 53.288067, 11.075401 53.229465))",
+     "expectedDelivery": null,
+     "layers": [],
+     "downloadPath": "",
+     "version": {
+      "uuid": "cfd62216-89fa-42f0-8567-c62b01ce23d4",
+      "number": 1,
+      "reason": "The production of the Delineation MONIT1 Product was cancelled because the fire was no longer active. The product  was replaced with a Grading Product.",
+      "deliveryTime": "2024-01-31T00:00:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     }
+    },
+    {
+     "id": 131,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "fd4b5a6a-590f-4a1a-b882-2b15aa69089f",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Pleiades",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2023-06-13T10:05:00",
+       "fileName": "EMSR669_AOI01_DEL_PRODUCT_PLEIADES1_20230613_1005_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 2585.5,
+        "affected": 93.2
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 93.2
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": 5
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 106.3,
+        "affected": 1.9
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 19.5,
+        "affected": 0.9
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1100
+       }
+      }
+     },
+     "mapsCount": 1,
+     "activationCode": "EMSR669",
+     "aoiName": "Vielank",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((11.075401 53.229465, 11.176854 53.230532, 11.176001 53.289426, 11.073675 53.288067, 11.075401 53.229465))",
+     "expectedDelivery": "2023-06-13T18:20:00",
+     "layers": [
+      {
+       "name": "EMSR669/AOI01/DEL_PRODUCT/EMSR669_AOI01_DEL_PRODUCT_PLEIADES1_20230613_1005_ORTHO.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR669/AOI01/DEL_PRODUCT/EMSR669_AOI01_DEL_PRODUCT_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR669/AOI01/DEL_PRODUCT/EMSR669_AOI01_DEL_PRODUCT_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR669/AOI01/DEL_PRODUCT/EMSR669_AOI01_DEL_PRODUCT_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR669/AOI01/DEL_PRODUCT/EMSR669_AOI01_DEL_PRODUCT_observedEventP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR669/AOI01/DEL_PRODUCT/EMSR669_AOI01_DEL_PRODUCT_observedEventP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR669/AOI01/DEL_PRODUCT/EMSR669_AOI01_DEL_PRODUCT_observedEventP_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR669/AOI01/DEL_PRODUCT/EMSR669_AOI01_DEL_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "848235fc-4177-4a6d-a4ea-c7d5c51b0499",
+      "number": 2,
+      "reason": "The Version 2 was mostly linked to the need to integrate the Ready-to-Print map in the Crisis Information Package and the indications of the imagery used as background in the map.",
+      "deliveryTime": "2023-06-14T15:22:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 133,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "06bee7de-6fdb-4e91-981c-b6b7eba37815",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Pleiades",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2023-06-18T10:16:00",
+       "fileName": "EMSR669_AOI01_GRA_PRODUCT_PLEIADES1_20230618_1016_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 2585.5,
+        "affected": 110.0
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 110.0
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 106.3,
+        "affected": 2.1
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 19.5,
+        "affected": 1.1
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1100
+       }
+      }
+     },
+     "mapsCount": 2,
+     "activationCode": "EMSR669",
+     "aoiName": "Vielank",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((11.075401 53.229465, 11.176854 53.230532, 11.176001 53.289426, 11.073675 53.288067, 11.075401 53.229465))",
+     "expectedDelivery": "2023-06-18T21:45:00",
+     "layers": [
+      {
+       "name": "EMSR669/AOI01/GRA_PRODUCT/EMSR669_AOI01_GRA_PRODUCT_PLEIADES1_20230618_1016_ORTHO.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR669/AOI01/GRA_PRODUCT/EMSR669_AOI01_GRA_PRODUCT_naturalLandUseA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR669/AOI01/GRA_PRODUCT/EMSR669_AOI01_GRA_PRODUCT_naturalLandUseA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR669/AOI01/GRA_PRODUCT/EMSR669_AOI01_GRA_PRODUCT_naturalLandUseA_v1.json"
+      },
+      {
+       "name": "EMSR669/AOI01/GRA_PRODUCT/EMSR669_AOI01_GRA_PRODUCT_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR669/AOI01/GRA_PRODUCT/EMSR669_AOI01_GRA_PRODUCT_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR669/AOI01/GRA_PRODUCT/EMSR669_AOI01_GRA_PRODUCT_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR669/AOI01/GRA_PRODUCT/EMSR669_AOI01_GRA_PRODUCT_physiographyL_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR669/AOI01/GRA_PRODUCT/EMSR669_AOI01_GRA_PRODUCT_physiographyL_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR669/AOI01/GRA_PRODUCT/EMSR669_AOI01_GRA_PRODUCT_physiographyL_v1.json"
+      },
+      {
+       "name": "EMSR669/AOI01/GRA_PRODUCT/EMSR669_AOI01_GRA_PRODUCT_transportationL_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR669/AOI01/GRA_PRODUCT/EMSR669_AOI01_GRA_PRODUCT_transportationL_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR669/AOI01/GRA_PRODUCT/EMSR669_AOI01_GRA_PRODUCT_transportationL_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR669/AOI01/GRA_PRODUCT/EMSR669_AOI01_GRA_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "e1cdc69c-9640-41d2-b0b3-eebd6c24a771",
+      "number": 2,
+      "reason": "The Version 2 was mostly linked to the need to simplify the information reported in the legend.",
+      "deliveryTime": "2023-06-19T10:50:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    }
+   ],
+   "blpPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR669/AOI01/EMSR669_AOI01_BLP.zip"
+  }
+ ],
+ "centroid": "POINT (11.166853 53.268274)",
+ "infobulletins": [],
+ "stats": null,
+ "charterNumber": null,
+ "charterUrl": null,
+ "extent": "POLYGON ((11.073675 53.229465, 11.073675 53.289426, 11.176854 53.289426, 11.176854 53.229465, 11.073675 53.229465))",
+ "aws_bucket": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com",
+ "productsPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR669/EMSR669_products.zip",
+ "relatedevents": []
+}

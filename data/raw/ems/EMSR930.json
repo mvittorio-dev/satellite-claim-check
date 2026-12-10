@@ -1,0 +1,341 @@
+{
+ "code": "EMSR930",
+ "name": "Storm in Basilicata, Italy.",
+ "reason": "On the 2 September 2026, at 13:00 UTC a storm was reported to have affected the cities of Policoro and Scanzano Jonico, in the Basilicata region, Italy. The storm hit the cities, the coast and the countryside, downing trees, damaging beach establishments, structures and greenhouses, ripping off roofs and causing power outages. Copernicus EMS Rapid Mapping is requested to provide damage assessment emergency mapping.",
+ "category": "Storm",
+ "subCategory": "Convective storm",
+ "sensitive": false,
+ "reportLink": "https://storymaps.arcgis.com/stories/16ff3922758c42f6b05cbec7db37ee15",
+ "activator": "Italy|Presidency of the Council of Ministers - Italian Department of Civil Protection",
+ "eventTime": "2026-09-02T13:00:00",
+ "activationTime": "2026-09-07T14:44:00",
+ "closed": true,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  {
+   "name": "Italy"
+  }
+ ],
+ "aois": [
+  {
+   "name": "Policoro",
+   "extent": "POLYGON ((16.71275 40.179862, 16.688051 40.148632, 16.681753 40.144059, 16.664109 40.150203, 16.638277 40.168649, 16.620541 40.178867, 16.602231 40.190663, 16.597505 40.198625, 16.606016 40.208693, 16.627856 40.220212, 16.64041 40.234266, 16.643269 40.23828, 16.64373 40.238201, 16.656186 40.242682, 16.68304 40.236047, 16.701698 40.226306, 16.720033 40.222741, 16.739912 40.222426, 16.740023 40.222532, 16.741327 40.217113, 16.73684 40.204666, 16.71275 40.179862))",
+   "number": 1,
+   "activationCode": "EMSR930",
+   "products": [
+    {
+     "id": 2923,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "d82c8db2-9843-4c94-bda3-f4f349edef5d",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Legion",
+       "resolutionClass": "VHR1",
+       "acquisitionTime": "2026-09-08T10:50:00",
+       "fileName": "EMSR930_AOI01_GRA_PRODUCT_LEGION_20260908_1050_ORTHO.tif"
+      },
+      {
+       "uuid": "587cfa59-efb8-4443-a9d8-819e03bd1248",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "WorldView-3",
+       "resolutionClass": "VHR1",
+       "acquisitionTime": "2026-09-08T09:42:00",
+       "fileName": "EMSR930_AOI01_GRA_PRODUCT_WORLDVIEW3_20260908_0942_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Non-residential farm buildings": {
+        "unit": "",
+        "total": 138,
+        "affected": 129
+       }
+      },
+      "Facilities": {
+       "Sport and recreation constructions": {
+        "unit": "ha",
+        "total": 189.0,
+        "affected": 1.4
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 15000
+       }
+      }
+     },
+     "mapsCount": 3,
+     "activationCode": "EMSR930",
+     "aoiName": "Policoro",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((16.741327 40.217113, 16.73684 40.204666, 16.71275 40.179862, 16.688051 40.148632, 16.681753 40.144059, 16.664109 40.150203, 16.638277 40.168649, 16.620541 40.178867, 16.602231 40.190663, 16.597505 40.198625, 16.606016 40.208693, 16.627856 40.220212, 16.64041 40.234266, 16.643269 40.23828, 16.64373 40.238201, 16.656186 40.242682, 16.68304 40.236047, 16.701698 40.226306, 16.720033 40.222741, 16.739912 40.222426, 16.740023 40.222532, 16.741327 40.217113))",
+     "expectedDelivery": "2026-09-08T23:50:00",
+     "layers": [
+      {
+       "name": "EMSR930/AOI01/GRA_PRODUCT/EMSR930_AOI01_GRA_PRODUCT_LEGION_20260908_1050_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR930/AOI01/GRA_PRODUCT/EMSR930_AOI01_GRA_PRODUCT_WORLDVIEW3_20260908_0942_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR930/AOI01/GRA_PRODUCT/EMSR930_AOI01_GRA_PRODUCT_builtUpP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR930/AOI01/GRA_PRODUCT/EMSR930_AOI01_GRA_PRODUCT_builtUpP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR930/AOI01/GRA_PRODUCT/EMSR930_AOI01_GRA_PRODUCT_builtUpP_v1.json"
+      },
+      {
+       "name": "EMSR930/AOI01/GRA_PRODUCT/EMSR930_AOI01_GRA_PRODUCT_facilitiesA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR930/AOI01/GRA_PRODUCT/EMSR930_AOI01_GRA_PRODUCT_facilitiesA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR930/AOI01/GRA_PRODUCT/EMSR930_AOI01_GRA_PRODUCT_facilitiesA_v1.json"
+      },
+      {
+       "name": "EMSR930/AOI01/GRA_PRODUCT/EMSR930_AOI01_GRA_PRODUCT_notAnalysedA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR930/AOI01/GRA_PRODUCT/EMSR930_AOI01_GRA_PRODUCT_notAnalysedA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR930/AOI01/GRA_PRODUCT/EMSR930_AOI01_GRA_PRODUCT_notAnalysedA_v1.json"
+      },
+      {
+       "name": "EMSR930/AOI01/GRA_PRODUCT/EMSR930_AOI01_GRA_PRODUCT_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR930/AOI01/GRA_PRODUCT/EMSR930_AOI01_GRA_PRODUCT_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR930/AOI01/GRA_PRODUCT/EMSR930_AOI01_GRA_PRODUCT_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR930/AOI01/GRA_PRODUCT/EMSR930_AOI01_GRA_PRODUCT_transportationL_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR930/AOI01/GRA_PRODUCT/EMSR930_AOI01_GRA_PRODUCT_transportationL_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR930/AOI01/GRA_PRODUCT/EMSR930_AOI01_GRA_PRODUCT_transportationL_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR930/AOI01/GRA_PRODUCT/EMSR930_AOI01_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "34ac91ce-2a31-41aa-b4d6-6dd6e7a23572",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-09-08T22:03:36.146038",
+      "lastUpdateTime": "2026-09-08T22:08:26",
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 2928,
+     "type": "GRA",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "08841b46-b12b-4d3c-8d81-95272b557cbb",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "WorldView-3",
+       "resolutionClass": "VHR1",
+       "acquisitionTime": "2026-09-09T09:58:00",
+       "fileName": "EMSR930_AOI01_GRA_MONIT01_WORLDVIEW3_20260909_0958_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Sports halls": {
+        "unit": "",
+        "total": 11,
+        "affected": 1
+       },
+       "Non-residential farm buildings": {
+        "unit": "",
+        "total": 237,
+        "affected": 228
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 777.2,
+        "affected": 0.1
+       }
+      },
+      "Facilities": {
+       "Sport and recreation constructions": {
+        "unit": "ha",
+        "total": 189.4,
+        "affected": 1.7
+       }
+      },
+      "Loss of tree cover": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 0.1
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 15000
+       }
+      }
+     },
+     "mapsCount": 4,
+     "activationCode": "EMSR930",
+     "aoiName": "Policoro",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((16.741327 40.217113, 16.73684 40.204666, 16.71275 40.179862, 16.688051 40.148632, 16.681753 40.144059, 16.664109 40.150203, 16.638277 40.168649, 16.620541 40.178867, 16.602231 40.190663, 16.597505 40.198625, 16.606016 40.208693, 16.627856 40.220212, 16.64041 40.234266, 16.643269 40.23828, 16.64373 40.238201, 16.656186 40.242682, 16.68304 40.236047, 16.701698 40.226306, 16.720033 40.222741, 16.739912 40.222426, 16.740023 40.222532, 16.741327 40.217113))",
+     "expectedDelivery": "2026-09-09T21:10:00",
+     "layers": [
+      {
+       "name": "EMSR930/AOI01/GRA_MONIT01/EMSR930_AOI01_GRA_MONIT01_WORLDVIEW3_20260909_0958_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR930/AOI01/GRA_MONIT01/EMSR930_AOI01_GRA_MONIT01_builtUpP_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR930/AOI01/GRA_MONIT01/EMSR930_AOI01_GRA_MONIT01_builtUpP_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR930/AOI01/GRA_MONIT01/EMSR930_AOI01_GRA_MONIT01_builtUpP_v1.json"
+      },
+      {
+       "name": "EMSR930/AOI01/GRA_MONIT01/EMSR930_AOI01_GRA_MONIT01_facilitiesA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR930/AOI01/GRA_MONIT01/EMSR930_AOI01_GRA_MONIT01_facilitiesA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR930/AOI01/GRA_MONIT01/EMSR930_AOI01_GRA_MONIT01_facilitiesA_v1.json"
+      },
+      {
+       "name": "EMSR930/AOI01/GRA_MONIT01/EMSR930_AOI01_GRA_MONIT01_notAnalysedA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR930/AOI01/GRA_MONIT01/EMSR930_AOI01_GRA_MONIT01_notAnalysedA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR930/AOI01/GRA_MONIT01/EMSR930_AOI01_GRA_MONIT01_notAnalysedA_v1.json"
+      },
+      {
+       "name": "EMSR930/AOI01/GRA_MONIT01/EMSR930_AOI01_GRA_MONIT01_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR930/AOI01/GRA_MONIT01/EMSR930_AOI01_GRA_MONIT01_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR930/AOI01/GRA_MONIT01/EMSR930_AOI01_GRA_MONIT01_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR930/AOI01/GRA_MONIT01/EMSR930_AOI01_GRA_MONIT01_transportationL_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR930/AOI01/GRA_MONIT01/EMSR930_AOI01_GRA_MONIT01_transportationL_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR930/AOI01/GRA_MONIT01/EMSR930_AOI01_GRA_MONIT01_transportationL_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR930/AOI01/GRA_MONIT01/EMSR930_AOI01_GRA_MONIT01_v1.zip",
+     "version": {
+      "uuid": "28946601-a5e2-4f5f-8d37-4bcce9233a3a",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-09-09T17:18:21.257216",
+      "lastUpdateTime": "2026-09-09T18:11:50",
+      "statusCode": "F"
+     }
+    }
+   ],
+   "blpPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR930/AOI01/EMSR930_AOI01_BLP.zip"
+  },
+  {
+   "name": "Scanzano Jonico",
+   "extent": "POLYGON ((16.739912 40.222426, 16.720033 40.222741, 16.701698 40.226306, 16.68304 40.236047, 16.656186 40.242682, 16.64373 40.238201, 16.61644 40.24287, 16.617607 40.252982, 16.645723 40.24814, 16.650613 40.254468, 16.647243 40.264308, 16.650386 40.271096, 16.661052 40.27378, 16.670238 40.27114, 16.68663 40.292116, 16.670765 40.298029, 16.660968 40.307874, 16.658537 40.313278, 16.658845 40.316905, 16.680046 40.315143, 16.70393 40.304013, 16.71764 40.299902, 16.735438 40.297073, 16.740223 40.302128, 16.760312 40.296913, 16.781536 40.293007, 16.753872 40.249774, 16.743003 40.225367, 16.739912 40.222426))",
+   "number": 2,
+   "activationCode": "EMSR930",
+   "products": [
+    {
+     "id": 2924,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "996fc513-948c-479a-ad12-3aae72d42a49",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Legion",
+       "resolutionClass": "VHR1",
+       "acquisitionTime": "2026-09-08T12:10:00",
+       "fileName": "EMSR930_AOI02_GRA_PRODUCT_LEGION_20260908_1210_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "NA": {
+       "None": {
+        "unit": "",
+        "total": "NA"
+       }
+      },
+      "Built-up": {
+       "Non-residential farm buildings": {
+        "unit": "",
+        "total": 46,
+        "affected": 46
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 6600
+       }
+      }
+     },
+     "mapsCount": 1,
+     "activationCode": "EMSR930",
+     "aoiName": "Scanzano Jonico",
+     "aoiNumber": 2,
+     "extent": "POLYGON ((16.743003 40.225367, 16.739912 40.222426, 16.720033 40.222741, 16.701698 40.226306, 16.68304 40.236047, 16.656186 40.242682, 16.64373 40.238201, 16.61644 40.24287, 16.617607 40.252982, 16.645723 40.24814, 16.650613 40.254468, 16.647243 40.264308, 16.650386 40.271096, 16.661052 40.27378, 16.670238 40.27114, 16.68663 40.292116, 16.670765 40.298029, 16.660968 40.307874, 16.658537 40.313278, 16.658845 40.316905, 16.680046 40.315143, 16.70393 40.304013, 16.71764 40.299902, 16.735438 40.297073, 16.740223 40.302128, 16.760312 40.296913, 16.781536 40.293007, 16.753872 40.249774, 16.743003 40.225367))",
+     "expectedDelivery": "2026-09-08T23:28:00",
+     "layers": [
+      {
+       "name": "EMSR930/AOI02/GRA_PRODUCT/EMSR930_AOI02_GRA_PRODUCT_LEGION_20260908_1210_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR930/AOI02/GRA_PRODUCT/EMSR930_AOI02_GRA_PRODUCT_builtUpP_v2_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR930/AOI02/GRA_PRODUCT/EMSR930_AOI02_GRA_PRODUCT_builtUpP_v2.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR930/AOI02/GRA_PRODUCT/EMSR930_AOI02_GRA_PRODUCT_builtUpP_v2.json"
+      },
+      {
+       "name": "EMSR930/AOI02/GRA_PRODUCT/EMSR930_AOI02_GRA_PRODUCT_transportationL_v2_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR930/AOI02/GRA_PRODUCT/EMSR930_AOI02_GRA_PRODUCT_transportationL_v2.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR930/AOI02/GRA_PRODUCT/EMSR930_AOI02_GRA_PRODUCT_transportationL_v2.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR930/AOI02/GRA_PRODUCT/EMSR930_AOI02_GRA_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "1909d8d0-4611-4ca1-ab2c-f40be22b86ee",
+      "number": 2,
+      "reason": "Correction of the Observed Event layer and the Image Footprint layer",
+      "deliveryTime": "2026-09-09T19:17:17.224290",
+      "lastUpdateTime": "2026-09-09T19:20:07",
+      "statusCode": "F"
+     }
+    }
+   ],
+   "blpPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR930/AOI02/EMSR930_AOI02_BLP.zip"
+  }
+ ],
+ "centroid": "POINT (16.688524454669405 40.230673340667245)",
+ "infobulletins": [],
+ "stats": {
+  "Roads [km]": "-",
+  "max_extent": 0.1,
+  "Population [No.]": 0,
+  "Built-up area [ha]": "-",
+  "Identified buildings [No.]": 275
+ },
+ "charterNumber": null,
+ "charterUrl": null,
+ "extent": "POLYGON ((16.597505 40.144059, 16.597505 40.316905, 16.781536 40.316905, 16.781536 40.144059, 16.597505 40.144059))",
+ "aws_bucket": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com",
+ "productsPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR930/EMSR930_products.zip",
+ "relatedevents": []
+}

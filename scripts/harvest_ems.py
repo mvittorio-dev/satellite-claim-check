@@ -118,9 +118,12 @@ def rows(act: dict):
                      for c in countries)
     for aoi in act.get("aois") or []:
         for prod in aoi.get("products") or []:
-            imgs = prod.get("images") or []
-            post = [i for i in imgs if i.get("new")]
-            pre = [i for i in imgs if not i.get("new")]
+            imgs = _maybe(prod.get("images")) or []
+            # "After" by acquisition time, not the API's "new" flag (which is
+            # unreliable: e.g. EMSR664's post-event radar image is new=False)
+            event = str(act.get("eventTime") or "")[:19]
+            post = [i for i in imgs if event and str(i.get("acquisitionTime", ""))[:19] >= event]
+            pre = [i for i in imgs if i not in post]
             sensors = {str(i.get("sensorName", "")) for i in imgs}
             version = _maybe(prod.get("version")) or {}
             yield {
@@ -150,12 +153,17 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--since", default="2015-01-01", help="keep activations from this date")
     ap.add_argument("--limit", type=int, default=0, help="stop after N activations (testing)")
+    ap.add_argument("--offline", action="store_true",
+                    help="rebuild the table from saved raw records only (no network)")
     a = ap.parse_args()
     RAW.mkdir(parents=True, exist_ok=True)
     OUT.parent.mkdir(parents=True, exist_ok=True)
 
-    listing = list_codes()
-    (RAW / "_list.json").write_text(json.dumps(listing, indent=1, ensure_ascii=False))
+    if a.offline:
+        listing = json.loads((RAW / "_list.json").read_text())
+    else:
+        listing = list_codes()
+        (RAW / "_list.json").write_text(json.dumps(listing, indent=1, ensure_ascii=False))
     codes = []
     for it in listing:
         code = it.get("code") if isinstance(it, dict) else str(it)
@@ -184,8 +192,10 @@ def main() -> None:
         w = csv.DictWriter(fh, fieldnames=fields)
         w.writeheader()
         w.writerows(out_rows)
+    old = json.loads(PROVENANCE.read_text()) if (a.offline and PROVENANCE.exists()) else {}
     PROVENANCE.write_text(json.dumps({
-        "retrieved_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "retrieved_utc": old.get("retrieved_utc") or datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "table_rebuilt_offline": date.today().isoformat() if a.offline else None,
         "list_url": f"{BASE}/public-activations-info/",
         "details_url": f"{BASE}/public-activations/?code=<code>",
         "activations": len(codes), "product_rows": len(out_rows), "failed": failed,

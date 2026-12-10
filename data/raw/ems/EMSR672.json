@@ -1,0 +1,372 @@
+{
+ "code": "EMSR672",
+ "name": "Wildfire in Attica, Greece",
+ "reason": "In the early afternoon of 17 July 2023, a wildfire affecting eastern Attica in Greece has been signalled. The event is on-going and spreading through low vegetation. Copernicus EMS Rapid Mapping has been activated to provide initial rough estimation products, in order to support the assessment of the extent of the wildfire and the damage caused.",
+ "category": "Wildfire",
+ "subCategory": "Forest fire",
+ "sensitive": false,
+ "reportLink": "https://storymaps.arcgis.com/stories/f649a4d265c94c6ea6998e6315f0e101",
+ "activator": "Greece|General secretariat for Civil protection - Directorate for Emergency Planning and Response",
+ "eventTime": "2023-07-17T11:30:00",
+ "activationTime": "2023-07-17T13:45:00",
+ "closed": true,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  {
+   "name": "Greece"
+  }
+ ],
+ "aois": [
+  {
+   "name": "Kouvaras",
+   "extent": "POLYGON ((23.939501 37.71515, 23.940572 37.720679, 23.938431 37.720679, 23.93433 37.717469, 23.930406 37.714794, 23.924521 37.711584, 23.919705 37.711762, 23.91489 37.713189, 23.909718 37.71194, 23.9069 37.707401, 23.89259 37.70802, 23.893132 37.711762, 23.894738 37.714972, 23.897056 37.716577, 23.90526 37.719074, 23.904011 37.721749, 23.901170550752788 37.73067688466993, 23.900624 37.730576, 23.900353 37.731712, 23.900266 37.73352, 23.899731 37.74315, 23.899909 37.751711, 23.897769 37.766513, 23.897769 37.77115, 23.894916 37.77329, 23.891349 37.775252, 23.883502 37.770972, 23.882075 37.775073, 23.882075 37.78185, 23.880114 37.787379, 23.871929 37.791584, 23.876841 37.84804, 24.032608 37.838985, 24.025191 37.702285, 23.933444 37.706253, 23.933259 37.708373, 23.935935 37.712119, 23.939501 37.71515))",
+   "number": 1,
+   "activationCode": "EMSR672",
+   "products": [
+    {
+     "id": 139,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "aebc9b63-8b28-4c14-a4e2-b34302a23c28",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Pleiades",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2023-07-18T09:02:00",
+       "fileName": "EMSR672_AOI01_DEL_PRODUCT_PLEIADES_20230718_0902_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 681.0,
+        "affected": 164.4
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 4301.6,
+        "affected": 162.0
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 1006.0,
+        "affected": 122.0
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 347.3,
+        "affected": 113.4
+       },
+       "Permanent crops ": {
+        "unit": "ha",
+        "total": 2678.0,
+        "affected": 14.1
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 4644.2,
+        "affected": 746.2
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 1442.8,
+        "affected": 1122.8
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 4599.1,
+        "affected": 1191.9
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 3472.4
+       }
+      },
+      "Facilities": {
+       "Power plant constructions": {
+        "unit": "ha",
+        "total": 5.3,
+        "affected": 1.4
+       },
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 53.6,
+        "affected": 11.8
+       }
+      },
+      "Transportation": {
+       "Highways": {
+        "unit": "km",
+        "total": 22.0,
+        "affected": 0.3
+       },
+       "Cart Track": {
+        "unit": "km",
+        "total": 610.4,
+        "affected": 84.6
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 706.7,
+        "affected": 31.6
+       },
+       "Primary Road": {
+        "unit": "km",
+        "total": 37.5,
+        "affected": 0.5
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 56.9,
+        "affected": 2.2
+       },
+       "Long-distance railways": {
+        "unit": "km",
+        "total": 14.6,
+        "affected": 0.9
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 30000,
+        "affected": 1500
+       }
+      }
+     },
+     "mapsCount": 1,
+     "activationCode": "EMSR672",
+     "aoiName": "Kouvaras",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((23.933444 37.706253, 23.933259 37.708373, 23.935935 37.712119, 23.939501 37.71515, 23.940572 37.720679, 23.938431 37.720679, 23.93433 37.717469, 23.930406 37.714794, 23.924521 37.711584, 23.919705 37.711762, 23.91489 37.713189, 23.909718 37.71194, 23.9069 37.707401, 23.89259 37.70802, 23.893132 37.711762, 23.894738 37.714972, 23.897056 37.716577, 23.90526 37.719074, 23.904011 37.721749, 23.900266 37.73352, 23.899731 37.74315, 23.899909 37.751711, 23.897769 37.766513, 23.897769 37.77115, 23.894916 37.77329, 23.891349 37.775252, 23.883502 37.770972, 23.882075 37.775073, 23.882075 37.78185, 23.880114 37.787379, 23.871929 37.791584, 23.876841 37.84804, 24.032608 37.838985, 24.025191 37.702285, 23.933444 37.706253))",
+     "expectedDelivery": "2023-07-18T20:15:00",
+     "layers": [
+      {
+       "name": "EMSR672/AOI01/DEL_PRODUCT/EMSR672_AOI01_DEL_PRODUCT_PLEIADES_20230718_0902.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR672/AOI01/DEL_PRODUCT/EMSR672_AOI01_DEL_PRODUCT_PLEIADES_20230718_0902_ORTHO.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR672/AOI01/DEL_PRODUCT/EMSR672_AOI01_DEL_PRODUCT_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR672/AOI01/DEL_PRODUCT/EMSR672_AOI01_DEL_PRODUCT_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR672/AOI01/DEL_PRODUCT/EMSR672_AOI01_DEL_PRODUCT_observedEventA_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR672/AOI01/DEL_PRODUCT/EMSR672_AOI01_DEL_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "0d24172b-7a0b-459a-9972-b142a124a9ea",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2023-07-18T18:35:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    },
+    {
+     "id": 143,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": false,
+     "images": [],
+     "stats": null,
+     "mapsCount": 1,
+     "activationCode": "EMSR672",
+     "aoiName": "Kouvaras",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((23.933444 37.706253, 23.933259 37.708373, 23.935935 37.712119, 23.939501 37.71515, 23.940572 37.720679, 23.938431 37.720679, 23.93433 37.717469, 23.930406 37.714794, 23.924521 37.711584, 23.919705 37.711762, 23.91489 37.713189, 23.909718 37.71194, 23.9069 37.707401, 23.89259 37.70802, 23.893132 37.711762, 23.894738 37.714972, 23.897056 37.716577, 23.90526 37.719074, 23.904011 37.721749, 23.900266 37.73352, 23.899731 37.74315, 23.899909 37.751711, 23.897769 37.766513, 23.897769 37.77115, 23.894916 37.77329, 23.891349 37.775252, 23.883502 37.770972, 23.882075 37.775073, 23.882075 37.78185, 23.880114 37.787379, 23.871929 37.791584, 23.876841 37.84804, 24.032608 37.838985, 24.025191 37.702285, 23.933444 37.706253))",
+     "expectedDelivery": null,
+     "layers": [],
+     "downloadPath": "",
+     "version": {
+      "uuid": "85981d48-d400-48ac-ba5b-d497c3db89fe",
+      "number": 1,
+      "reason": "Product cancelled (because the fire was no longer active) and replaced with a Grading product to provide damage assessment.",
+      "deliveryTime": "2023-07-19T17:12:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     }
+    },
+    {
+     "id": 150,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "ab9c22a0-5975-4e89-a333-ca63d8f98dc8",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Pleiades",
+       "resolutionClass": "VHR2",
+       "acquisitionTime": "2023-07-19T09:44:00",
+       "fileName": "EMSR672_AOI01_GRA_PRODUCT_PLEIADES_20230719_0944_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Built-up": {
+       "Industrial buildings": {
+        "unit": "ha",
+        "total": 59.8,
+        "affected": 2.6
+       },
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 685.9,
+        "affected": 270.9
+       },
+       "Industrial buildings and warehouses": {
+        "unit": "ha",
+        "total": 0.2,
+        "affected": 0.2
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 4301.6,
+        "affected": 196.2
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 1006.0,
+        "affected": 122.0
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 347.3,
+        "affected": 113.4
+       },
+       "Permanent crops ": {
+        "unit": "ha",
+        "total": 2678.0,
+        "affected": 15.1
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 4644.2,
+        "affected": 748.5
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 1442.8,
+        "affected": 1342.1
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 4599.1,
+        "affected": 1331.9
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 3869.2
+       }
+      },
+      "Facilities": {
+       "Power plant constructions": {
+        "unit": "ha",
+        "total": 5.3,
+        "affected": 1.4
+       },
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 53.6,
+        "affected": 11.6
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 30000,
+        "affected": 1700
+       }
+      }
+     },
+     "mapsCount": 1,
+     "activationCode": "EMSR672",
+     "aoiName": "Kouvaras",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((23.995443 37.841145, 23.876841 37.84804, 23.871929 37.791584, 23.880114 37.787379, 23.882075 37.78185, 23.882075 37.775073, 23.883502 37.770972, 23.891349 37.775252, 23.894916 37.77329, 23.897769 37.77115, 23.897769 37.766513, 23.899909 37.751711, 23.899731 37.74315, 23.900266 37.73352, 23.900353 37.731712, 23.900624 37.730576, 23.992582 37.74755, 23.991085 37.758013, 23.995443 37.841145))",
+     "expectedDelivery": "2023-07-20T02:15:00",
+     "layers": [
+      {
+       "name": "EMSR672/AOI01/GRA_PRODUCT/EMSR672_AOI01_GRA_PRODUCT_PLEIADES_20230719_0944_ORTHO.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR672/AOI01/GRA_PRODUCT/EMSR672_AOI01_GRA_PRODUCT_builtUpA_v3_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR672/AOI01/GRA_PRODUCT/EMSR672_AOI01_GRA_PRODUCT_builtUpA_v3.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR672/AOI01/GRA_PRODUCT/EMSR672_AOI01_GRA_PRODUCT_builtUpA_v3.json"
+      },
+      {
+       "name": "EMSR672/AOI01/GRA_PRODUCT/EMSR672_AOI01_GRA_PRODUCT_facilitiesA_v3_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR672/AOI01/GRA_PRODUCT/EMSR672_AOI01_GRA_PRODUCT_facilitiesA_v3.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR672/AOI01/GRA_PRODUCT/EMSR672_AOI01_GRA_PRODUCT_facilitiesA_v3.json"
+      },
+      {
+       "name": "EMSR672/AOI01/GRA_PRODUCT/EMSR672_AOI01_GRA_PRODUCT_facilitiesL_v3_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR672/AOI01/GRA_PRODUCT/EMSR672_AOI01_GRA_PRODUCT_facilitiesL_v3.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR672/AOI01/GRA_PRODUCT/EMSR672_AOI01_GRA_PRODUCT_facilitiesL_v3.json"
+      },
+      {
+       "name": "EMSR672/AOI01/GRA_PRODUCT/EMSR672_AOI01_GRA_PRODUCT_naturalLandUseA_v3_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR672/AOI01/GRA_PRODUCT/EMSR672_AOI01_GRA_PRODUCT_naturalLandUseA_v3.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR672/AOI01/GRA_PRODUCT/EMSR672_AOI01_GRA_PRODUCT_naturalLandUseA_v3.json"
+      },
+      {
+       "name": "EMSR672/AOI01/GRA_PRODUCT/EMSR672_AOI01_GRA_PRODUCT_observedEventA_v3_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR672/AOI01/GRA_PRODUCT/EMSR672_AOI01_GRA_PRODUCT_observedEventA_v3.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR672/AOI01/GRA_PRODUCT/EMSR672_AOI01_GRA_PRODUCT_observedEventA_v3.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR672/AOI01/GRA_PRODUCT/EMSR672_AOI01_GRA_PRODUCT_v3.zip",
+     "version": {
+      "uuid": "eb16839a-6801-4bcc-beb1-dc460023b52a",
+      "number": 3,
+      "reason": "The version 3 was requested to correct the features symbology.",
+      "deliveryTime": "2023-07-21T15:23:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    }
+   ],
+   "blpPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR672/AOI01/EMSR672_AOI01_BLP.zip"
+  }
+ ],
+ "centroid": "POINT (23.95998 37.792795)",
+ "infobulletins": [
+  {
+   "title": "Information Bulletin 169 – The Copernicus Emergency Management Service maps some critical wildfires in Greece - UPDATE",
+   "url": "https://emergency.copernicus.eu/mapping/ems/information-bulletin-169-%E2%80%93-copernicus-emergency-management-service-maps-some-critical-wildfires"
+  }
+ ],
+ "stats": null,
+ "charterNumber": null,
+ "charterUrl": null,
+ "extent": "POLYGON ((23.871929 37.702285, 23.871929 37.84804, 24.032608 37.84804, 24.032608 37.702285, 23.871929 37.702285))",
+ "aws_bucket": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com",
+ "productsPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR672/EMSR672_products.zip",
+ "relatedevents": []
+}

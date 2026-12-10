@@ -1,0 +1,104 @@
+{
+ "code": "EMSR663",
+ "name": "Flood in Mozambique",
+ "reason": "Following Cyclone Freddy several communities in central and northern provinces of Mozambique have been totally isolated. In the framework of the emergency response, WFP is planning to provide food assistance to a community particularly impacted by floods located in an area that is being reported as being accessible only via motorbike. An informal refugee camp has been established in the area and WFP needs to access the status of the roads in the proximity of the camp and identify potential access routes for trucks.",
+ "category": "Flood",
+ "subCategory": "Coastal flood",
+ "sensitive": false,
+ "reportLink": null,
+ "activator": "EC Services|DG ECHO",
+ "eventTime": "2023-03-12T00:00:00",
+ "activationTime": "2023-05-15T13:57:00",
+ "closed": true,
+ "gdacsId": "TC1000961",
+ "continent": "Africa",
+ "countries": [
+  {
+   "name": "Mozambique"
+  }
+ ],
+ "aois": [
+  {
+   "name": "Burnett",
+   "extent": "POLYGON ((35.799154 -15.301506, 35.785915 -15.23562, 35.788193048824624 -15.235627810641535, 35.784763 -15.215646, 35.833977 -15.203229, 35.847405 -15.170622, 35.896239 -15.173418, 35.89597429435668 -15.23599735525526, 35.896454 -15.235999, 35.895683 -15.322705, 35.87488770650119 -15.322450847084385, 35.837539 -15.32262, 35.799584 -15.301986, 35.79953735293068 -15.30171425666517, 35.799154 -15.301506))",
+   "number": 1,
+   "activationCode": "EMSR663",
+   "products": [
+    {
+     "id": 97,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "2735cd2d-388d-4cbf-a840-03ca8b23e62b",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Pleiades",
+       "resolutionClass": "VHR1",
+       "acquisitionTime": "2023-05-18T07:55:00",
+       "fileName": "EMSR663_AOI01_GRA_PRODUCT_PLEIADES_20230518_0755_ORTHO.tif"
+      }
+     ],
+     "stats": null,
+     "mapsCount": 4,
+     "activationCode": "EMSR663",
+     "aoiName": "Burnett",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((35.895609 -15.322357, 35.896239 -15.173418, 35.847405 -15.170622, 35.833977 -15.203229, 35.784763 -15.215646, 35.799584 -15.301986, 35.837539 -15.32262, 35.895609 -15.322357))",
+     "expectedDelivery": "2023-05-18T23:48:00",
+     "layers": [
+      {
+       "name": "EMSR663/AOI01/GRA_PRODUCT/EMSR663_AOI01_GRA_PRODUCT_PLEIADES_20230518_0755_ORTHO.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR663/AOI01/GRA_PRODUCT/EMSR663_AOI01_GRA_PRODUCT_ancillaryCrisisInfoP_v4_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR663/AOI01/GRA_PRODUCT/EMSR663_AOI01_GRA_PRODUCT_ancillaryCrisisInfoP_v4.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR663/AOI01/GRA_PRODUCT/EMSR663_AOI01_GRA_PRODUCT_ancillaryCrisisInfoP_v4.json"
+      },
+      {
+       "name": "EMSR663/AOI01/GRA_PRODUCT/EMSR663_AOI01_GRA_PRODUCT_builtUpP_v4_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR663/AOI01/GRA_PRODUCT/EMSR663_AOI01_GRA_PRODUCT_builtUpP_v4.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR663/AOI01/GRA_PRODUCT/EMSR663_AOI01_GRA_PRODUCT_builtUpP_v4.json"
+      },
+      {
+       "name": "EMSR663/AOI01/GRA_PRODUCT/EMSR663_AOI01_GRA_PRODUCT_observedEventA_v4_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR663/AOI01/GRA_PRODUCT/EMSR663_AOI01_GRA_PRODUCT_observedEventA_v4.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR663/AOI01/GRA_PRODUCT/EMSR663_AOI01_GRA_PRODUCT_observedEventA_v4.json"
+      },
+      {
+       "name": "EMSR663/AOI01/GRA_PRODUCT/EMSR663_AOI01_GRA_PRODUCT_transportationL_v4_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR663/AOI01/GRA_PRODUCT/EMSR663_AOI01_GRA_PRODUCT_transportationL_v4.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR663/AOI01/GRA_PRODUCT/EMSR663_AOI01_GRA_PRODUCT_transportationL_v4.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR663/AOI01/GRA_PRODUCT/EMSR663_AOI01_GRA_PRODUCT_v4.zip",
+     "version": {
+      "uuid": "e73975c7-b051-4f7e-bcc8-0a367f6c080f",
+      "number": 4,
+      "reason": "The Version 2 was mostly linked to the need to improve our symbology files (LYR/SLD) for visualisation purposes and the location of the IDP/Refugee camp was integrated in the map.\r\nAlso, the figures available in the consequence table were improved.",
+      "deliveryTime": "2023-05-21T17:56:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     }
+    }
+   ],
+   "blpPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR663/AOI01/EMSR663_AOI01_BLP.zip"
+  }
+ ],
+ "centroid": "POINT (35.946045 -15.250623000000001)",
+ "infobulletins": [],
+ "stats": null,
+ "charterNumber": null,
+ "charterUrl": null,
+ "extent": "POLYGON ((35.784763 -15.322705, 35.784763 -15.170622, 35.896454 -15.170622, 35.896454 -15.322705, 35.784763 -15.322705))",
+ "aws_bucket": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com",
+ "productsPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR663/EMSR663_products.zip",
+ "relatedevents": []
+}

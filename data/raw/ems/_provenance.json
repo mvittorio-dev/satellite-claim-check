@@ -1,0 +1,12 @@
+{
+ "retrieved_utc": "2026-12-10T02:55:46+00:00",
+ "table_rebuilt_offline": "2026-12-09",
+ "list_url": "https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations-info/",
+ "details_url": "https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations/?code=<code>",
+ "activations": 271,
+ "product_rows": 2624,
+ "failed": [],
+ "csv_sha256": "2f1429b0c74a7327dab27e548cf67de6fbfa1fefcf6280d318e369eecb1ac9e5",
+ "since": "2015-01-01",
+ "run_date": "2026-12-09"
+}

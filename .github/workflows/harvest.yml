@@ -7,7 +7,7 @@ on:
       source:
         description: "Which source"
         type: choice
-        options: [ems]
+        options: [ems, ems_claims]
         default: ems
       limit:
         description: "Stop after N records (0 = all; use a small number to test)"
@@ -24,9 +24,14 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-      - run: pip install requests
+      - run: pip install requests shapely pyproj
       - name: Harvest
-        run: python scripts/harvest_${{ inputs.source }}.py --limit ${{ inputs.limit }} | tee harvest.log
+        run: |
+          if [ "${{ inputs.source }}" = "ems" ]; then
+            python scripts/harvest_ems.py --limit ${{ inputs.limit }} | tee harvest.log
+          else
+            python scripts/harvest_${{ inputs.source }}.py | tee harvest.log
+          fi
       - name: Open pull request
         env:
           GH_TOKEN: ${{ github.token }}
@@ -35,7 +40,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -b "$branch"
-          git add data/raw data/screening
+          git add data/raw data/screening data/claims
           git diff --cached --quiet && { echo "nothing new"; exit 0; }
           git commit -m "Harvest: ${{ inputs.source }}"
           git push origin "$branch"

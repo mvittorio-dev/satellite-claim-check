@@ -1,0 +1,151 @@
+{
+ "code": "EMSR937",
+ "name": "Mass Movement in Manteigas, Portugal",
+ "reason": "On 18 November 2026, heavy rainfall triggered landslides and debris flows affecting the town of Manteigas, Portugal. The event was ongoing at the time of the activation start and additional heavy rainfall forecast for 21 November 2026 was expected to reactivate unstable slopes, causing further ground movements, debris flows, and impacts to buildings, roads, and critical infrastructure. Copernicus EMS Rapid Mapping was requested to provide landslide extent and damage assessment emergency mapping.",
+ "category": "Mass movement",
+ "subCategory": "Landslide",
+ "sensitive": false,
+ "reportLink": "https://storymaps.arcgis.com/stories/020089e5f6cd4f5aaafbc684a4a12c73",
+ "activator": "Portugal|National Command for Relief Operations - National Authority for Civil Protection",
+ "eventTime": "2026-11-18T00:00:00",
+ "activationTime": "2026-11-20T14:51:00",
+ "closed": true,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  {
+   "name": "Portugal"
+  }
+ ],
+ "aois": [
+  {
+   "name": "Manteigas",
+   "extent": "POLYGON ((-7.540024277 40.420536699, -7.53537023 40.421167039, -7.534389406 40.415035861, -7.532299249 40.409106656, -7.528975386 40.400947072, -7.532563932 40.398412144, -7.535321619 40.395733471, -7.538843641 40.392471636, -7.54103316 40.390175373, -7.544443467 40.393007896, -7.547242862 40.394765087, -7.549675148 40.396649928, -7.552828954 40.397846368, -7.556294369 40.402479176, -7.558501521 40.406841665, -7.560078823 40.408872412, -7.562044116 40.411104849, -7.562613788 40.413656243, -7.559381804 40.415689744, -7.557447373 40.417726193, -7.553642668 40.417597252, -7.548882875 40.419157638, -7.544364272 40.419832514, -7.540024277 40.420536699))",
+   "number": 1,
+   "activationCode": "EMSR937",
+   "products": [
+    {
+     "id": 2986,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "images": [
+      {
+       "uuid": "93fc415a-6c54-4a15-8bdd-1b8f3616c951",
+       "new": true,
+       "sensorType": "optical",
+       "sensorName": "Pleiades Neo",
+       "resolutionClass": "VHR1",
+       "acquisitionTime": "2026-11-23T11:41:00",
+       "fileName": "EMSR937_AOI01_GRA_PRODUCT_PNEO_20261123_1141_ORTHO.tif"
+      }
+     ],
+     "stats": {
+      "Mudflow": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 1.8
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 47.2,
+        "affected": 0.8
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 302.1,
+        "affected": 0.1
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 170.3,
+        "affected": 1.0
+       }
+      },
+      "Flood trace": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 0.1
+       }
+      },
+      "Transportation": {
+       "Local Road": {
+        "unit": "km",
+        "total": 25.6,
+        "affected": 0.2
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 2200,
+        "affected": 100
+       }
+      },
+      "Maximum of all extents**": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 1.9
+       }
+      }
+     },
+     "mapsCount": 2,
+     "activationCode": "EMSR937",
+     "aoiName": "Manteigas",
+     "aoiNumber": 1,
+     "extent": "POLYGON ((-7.544364272 40.419832514, -7.540024277 40.420536699, -7.53537023 40.421167039, -7.534389406 40.415035861, -7.532299249 40.409106656, -7.528975386 40.400947072, -7.532563932 40.398412144, -7.535321619 40.395733471, -7.538843641 40.392471636, -7.54103316 40.390175373, -7.544443467 40.393007896, -7.547242862 40.394765087, -7.549675148 40.396649928, -7.552828954 40.397846368, -7.556294369 40.402479176, -7.558501521 40.406841665, -7.560078823 40.408872412, -7.562044116 40.411104849, -7.562613788 40.413656243, -7.559381804 40.415689744, -7.557447373 40.417726193, -7.553642668 40.417597252, -7.548882875 40.419157638, -7.544364272 40.419832514))",
+     "expectedDelivery": "2026-11-24T02:45:00",
+     "layers": [
+      {
+       "name": "EMSR937/AOI01/GRA_PRODUCT/EMSR937_AOI01_GRA_PRODUCT_PNEO_20261123_1141_ORTHO_cog.tif",
+       "format": "cog"
+      },
+      {
+       "name": "EMSR937/AOI01/GRA_PRODUCT/EMSR937_AOI01_GRA_PRODUCT_observedEventA_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR937/AOI01/GRA_PRODUCT/EMSR937_AOI01_GRA_PRODUCT_observedEventA_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR937/AOI01/GRA_PRODUCT/EMSR937_AOI01_GRA_PRODUCT_observedEventA_v1.json"
+      },
+      {
+       "name": "EMSR937/AOI01/GRA_PRODUCT/EMSR937_AOI01_GRA_PRODUCT_transportationL_v1_VT",
+       "format": "vt",
+       "sld": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR937/AOI01/GRA_PRODUCT/EMSR937_AOI01_GRA_PRODUCT_transportationL_v1.sld",
+       "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR937/AOI01/GRA_PRODUCT/EMSR937_AOI01_GRA_PRODUCT_transportationL_v1.json"
+      }
+     ],
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR937/AOI01/GRA_PRODUCT/EMSR937_AOI01_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "b60a0541-9089-43ee-b1fc-61a20527953c",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-11-23T19:33:05.719787",
+      "lastUpdateTime": "2026-11-24T16:27:32",
+      "statusCode": "F"
+     }
+    }
+   ],
+   "blpPath": ""
+  }
+ ],
+ "centroid": "POINT (-7.544756649903161 40.40721481681957)",
+ "infobulletins": [],
+ "stats": {
+  "Roads [km]": 0.2,
+  "max_extent": 2,
+  "Population [No.]": 100,
+  "Built-up area [ha]": "-",
+  "Identified buildings [No.]": "-"
+ },
+ "charterNumber": null,
+ "charterUrl": null,
+ "extent": "POLYGON ((-7.562613788 40.390175373, -7.562613788 40.421167039, -7.528975386 40.421167039, -7.528975386 40.390175373, -7.562613788 40.390175373))",
+ "aws_bucket": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com",
+ "productsPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR937/EMSR937_products.zip",
+ "relatedevents": []
+}
