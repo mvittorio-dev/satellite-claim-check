@@ -1,0 +1,9 @@
+{
+ "retrieved_utc": "2026-12-10T13:56:51+00:00",
+ "api": "https://data.humdata.org/api/3/action/package_search",
+ "query": "organization:unosat, q=damage",
+ "packages": 1460,
+ "damage_datasets": 389,
+ "csv_sha256": "67e8de8ab2d383278ebaf9ddb4a59d5adbd5316fcf314ea0cb9935406b24c415",
+ "run_date": "2026-12-10"
+}
