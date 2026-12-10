@@ -3,6 +3,7 @@
 Prints Markdown tables computed from the cached evidence and config/thresholds.toml.
 Never run on ukr_heldout.jsonl before the protocol is frozen.
 """
+import json
 from itertools import product
 from pathlib import Path
 
@@ -35,6 +36,12 @@ def main() -> None:
             for e in load_cached(c, CACHE):
                 ev.append(dict(kind=kind, source=e.source, usable=e.usable, reason=e.reason,
                                z=e.z, raw=e.absolute))
+            ae = CACHE / c.claim_id / "alphaearth.json"   # stored, no longer used for verdicts
+            if ae.exists():
+                r = json.loads(ae.read_text())
+                ev.append(dict(kind=kind, source="alphaearth", usable=r.get("usable", False),
+                               reason=r.get("reason", ""), z=r.get("z", float("nan")),
+                               raw=r.get("absolute", float("nan"))))
     d, e = pd.DataFrame(rows), pd.DataFrame(ev)
     order = ["supported", "area_changed", "contradicted", "cant_tell"]
     t = pd.crosstab([d.kind, d.cluster], d.verdict).reindex(columns=order, fill_value=0)

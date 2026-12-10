@@ -26,7 +26,7 @@ def results():
         "cant": [ev("sentinel2", 0, 0, usable=False, reason="cloud_over_site")],
         "contra": [ev("sentinel1", 0.1, 1.0), ev("sentinel2", 0.2, 0.01)],
         "area": [ev("sentinel1", 0.3, 8.0)],
-        "evil": [ev("sentinel1", 0.1, 1.0), ev("alphaearth", 0.2, 0.01)],
+        "evil": [ev("sentinel1", 0.1, 1.0), ev("sentinel2", 0.3, 0.02)],
     }
     return claims, [decide(x, evs[x.claim_id]) for x in claims]
 

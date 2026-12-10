@@ -30,11 +30,14 @@ class Truth(str, Enum):
 # Which sources can carry a signal for each claim type (protocol section 4).
 # "untouched" uses every source: it is supported by the absence of change.
 APPLICABLE: dict[ChangeType, tuple[str, ...]] = {
-    ChangeType.DESTROYED: ("sentinel1", "sentinel2", "alphaearth"),
+    # AlphaEarth is not used for destroyed or untouched claims: annual embeddings
+    # do not show a single destroyed building, and their raw distance reads
+    # "quiet" at real destruction (docs/alphaearth_check.md, 11 Dec 2026).
+    ChangeType.DESTROYED: ("sentinel1", "sentinel2"),
     ChangeType.BURNED: ("firms", "sentinel2"),
     ChangeType.FLOODED: ("sentinel1", "sentinel2"),
     ChangeType.BUILT: ("sentinel1", "sentinel2", "alphaearth"),
-    ChangeType.UNTOUCHED: ("sentinel1", "sentinel2", "firms", "alphaearth"),
+    ChangeType.UNTOUCHED: ("sentinel1", "sentinel2", "firms"),
 }
 
 # Days added after the claim window when looking for "after" images.
