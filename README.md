@@ -162,6 +162,7 @@ src/satcheck/
   controls.py    shifted-place and shifted-date negative controls
 docs/protocol.md benchmark protocol (pre-registration style)
 docs/logs.md     data provenance, checks, and every change to the method
+docs/performance.md  run times on free runners, compute problems and fixes
 ```
 
 ## Learning with this repo

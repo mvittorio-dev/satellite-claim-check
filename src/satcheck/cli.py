@@ -31,6 +31,7 @@ def main(argv: list[str] | None = None) -> None:
     g.add_argument("--cache", default="data/evidence")
     g.add_argument("--sources", default="", help="comma list, default all applicable")
     g.add_argument("--refresh", action="store_true")
+    g.add_argument("--shard", default="", help="I/N: only claims whose position modulo N is I")
 
     s = sub.add_parser("score", help="verdicts and scores from cached evidence")
     s.add_argument("claims")
@@ -81,6 +82,10 @@ def main(argv: list[str] | None = None) -> None:
 
     if a.cmd == "gather":
         srcs = tuple(x for x in a.sources.split(",") if x) or None
+        if a.shard:
+            i, n = (int(x) for x in a.shard.split("/"))
+            claims = [c for k, c in enumerate(claims) if k % n == i]
+            print(f"shard {i}/{n}: {len(claims)} claims", flush=True)
         for cl in claims:
             evs = gather(cl, Path(a.cache), srcs, a.refresh,
                          log=lambda m: print(m, flush=True))

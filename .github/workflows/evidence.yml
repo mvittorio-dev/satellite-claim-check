@@ -1,7 +1,10 @@
 name: evidence
 # Fetch satellite evidence for a claims file and open a pull request with the
 # cached results. Runs here because the imagery catalogues are reachable from
-# GitHub Actions.
+# GitHub Actions. Claims are split into shards that run in parallel; each shard
+# stops itself before the job limit and uploads whatever it finished, so a slow
+# run never loses completed evidence. Per-source run times are kept in
+# data/perf/evidence_timings.csv (see docs/performance.md).
 on:
   workflow_dispatch:
     inputs:
@@ -15,25 +18,75 @@ on:
         description: "Refetch even if cached"
         type: boolean
         default: false
+      shards:
+        description: "Parallel shards (1-8)"
+        default: "4"
 permissions:
   contents: write
   pull-requests: write
 jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      idx: ${{ steps.m.outputs.idx }}
+    steps:
+      - id: m
+        run: echo "idx=$(python3 -c "print(list(range(max(1,min(8,int('${{ inputs.shards }}'))))))")" >> "$GITHUB_OUTPUT"
   gather:
+    needs: plan
     runs-on: ubuntu-latest
     timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ${{ fromJson(needs.plan.outputs.idx) }}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - run: pip install -e ".[eo]"
-      - name: Gather evidence
+      - name: Gather evidence (stops itself after 270 min)
         env:
           FIRMS_MAP_KEY: ${{ secrets.FIRMS_MAP_KEY }}
         run: |
-          satcheck gather "${{ inputs.claims }}" --sources "${{ inputs.sources }}" \
-            ${{ inputs.refresh && '--refresh' || '' }} | tee gather.log
+          start=$(date +%s)
+          set +e
+          timeout 270m satcheck gather "${{ inputs.claims }}" --sources "${{ inputs.sources }}" \
+            --shard "${{ matrix.shard }}/${{ inputs.shards }}" \
+            ${{ inputs.refresh && '--refresh' || '' }} 2>&1 | tee gather.log
+          code=${PIPESTATUS[0]}
+          echo "shard ${{ matrix.shard }} exit $code after $(( $(date +%s) - start )) s" | tee -a gather.log
+          exit 0
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: shard-${{ matrix.shard }}
+          path: |
+            data/evidence
+            gather.log
+          if-no-files-found: ignore
+  merge:
+    needs: gather
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[eo]"
+      - uses: actions/download-artifact@v4
+        with:
+          path: shards
+      - name: Merge shards and record run times
+        run: |
+          for d in shards/*/; do
+            [ -d "$d/data/evidence" ] && cp -r "$d/data/evidence/." data/evidence/ || true
+            [ -f "$d/gather.log" ] && python scripts/perf_from_log.py "$d/gather.log" \
+              --claims "${{ inputs.claims }}" --run "${{ github.run_id }}" --out data/perf/evidence_timings.csv
+            tail -n 1 "$d/gather.log" || true
+          done
       - name: Score (development thresholds)
         run: satcheck score "${{ inputs.claims }}" | tee score.log
       - name: Open pull request
@@ -44,7 +97,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -b "$branch"
-          git add data/evidence
+          git add data/evidence data/perf
           git diff --cached --quiet && { echo "no new evidence"; exit 0; }
           git commit -m "Evidence for ${{ inputs.claims }}"
           git push origin "$branch"
