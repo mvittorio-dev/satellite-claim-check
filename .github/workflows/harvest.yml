@@ -7,11 +7,14 @@ on:
       source:
         description: "Which source"
         type: choice
-        options: [ems, ems_claims, unosat]
+        options: [ems, ems_claims, unosat, unosat_probe]
         default: ems
       limit:
         description: "Stop after N records (0 = all; use a small number to test)"
         default: "0"
+      args:
+        description: "Extra arguments for the script (e.g. dataset names)"
+        default: ""
 permissions:
   contents: write
   pull-requests: write
@@ -24,13 +27,13 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-      - run: pip install requests shapely pyproj ijson rasterio scipy numpy
+      - run: pip install requests shapely pyproj ijson rasterio scipy numpy pyogrio pandas
       - name: Harvest
         run: |
           if [ "${{ inputs.source }}" = "ems" ]; then
             python scripts/harvest_ems.py --limit ${{ inputs.limit }} | tee harvest.log
           else
-            python scripts/harvest_${{ inputs.source }}.py | tee harvest.log
+            python scripts/harvest_${{ inputs.source }}.py ${{ inputs.args }} | tee harvest.log
           fi
       - name: Open pull request
         env:

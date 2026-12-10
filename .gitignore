@@ -3,3 +3,4 @@ __pycache__/
 .pytest_cache/
 *.parquet.tmp
 data/raw/ems/observed/
+data/raw/unosat/files/
