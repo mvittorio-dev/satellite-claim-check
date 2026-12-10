@@ -7,14 +7,13 @@ Rules, applied in this order (counts after each step go to the flow table):
 3. Independent of this tool's evidence: at least one post-event image listed
    (by acquisition time) and no Sentinel-1/2 image used for the map.
 4. Event on or after 1 March 2023 (start of this API's coverage).
-5. One area per activation, chosen at random (seed below), so one large event
-   cannot dominate.
+5. One area per activation: the activation's areas are tried in a fixed
+   random order (seed below) and the first whose largest mapped polygon can
+   hold the site circle is used. Activations with no such area are excluded.
+   The site is a 250 m circle; its centre is the point of that polygon
+   farthest from any edge or hole (25 m grid), at least 275 m from the edge.
 6. Period by event date: development before 1 January 2025, held-out after.
 7. At most 40 claims per hazard and period, chosen at random (same seed).
-8. The claimed site is a 500 m circle wholly inside the largest mapped
-   polygon: its centre is the point of that polygon farthest from any edge or
-   hole (on a 25 m grid), kept if at least 525 m from the nearest edge.
-   Areas whose largest polygon cannot hold such a circle are excluded.
 
 Claim window: from the event date to the first post-event image of the map
 (at most 31 days). Truth: true (the change was mapped from independent
@@ -40,14 +39,15 @@ import requests
 csv.field_size_limit(sys.maxsize)   # AOI outlines can be very long
 
 SEED = 20261209
-SITE_M = 500.0
+SITE_M = 250.0
 GRID_M = 25.0
 PER_CELL = 40
 START = date(2023, 3, 1)
 SPLIT = date(2025, 1, 1)
 HAZARDS = {"Flood": "flooded", "Wildfire": "burned"}
 SRC = Path("data/screening/ems_products.csv")
-RAW = Path("data/raw/ems/observed")
+RAW = Path("data/raw/ems/observed")          # not committed (large)
+MANIFEST = Path("data/raw/ems/observed_manifest.csv")
 OUT = Path("data/claims")
 
 
@@ -181,42 +181,49 @@ def main() -> None:
     by_act: dict[str, list[dict]] = {}
     for r in rows:
         by_act.setdefault(r["code"], []).append(r)
-    chosen = [rng.choice(sorted(v, key=lambda r: int(r["aoi_number"] or 0)))
-              for _, v in sorted(by_act.items())]
-    flow["5_one_area_per_activation"] = len(chosen)
+    flow["5a_activations"] = len(by_act)
 
-    cells: dict[tuple[str, str], list[dict]] = {}
-    for r in chosen:
+    RAW.mkdir(parents=True, exist_ok=True)
+    manifest, failed, chosen = [], [], []
+    for n, (code, areas) in enumerate(sorted(by_act.items()), 1):
+        order = sorted(areas, key=lambda r: int(r["aoi_number"] or 0))
+        rng.shuffle(order)
+        for r in order:
+            cache = RAW / f"{r['code']}_AOI{int(r['aoi_number']):02d}.geojson"
+            try:
+                if not cache.exists():
+                    download(r["observed_event_json"], cache)
+                    time.sleep(0.3)
+                    manifest.append({"code": r["code"], "aoi": r["aoi_number"],
+                                     "url": r["observed_event_json"],
+                                     "bytes": cache.stat().st_size,
+                                     "sha256": hashlib.sha256(cache.read_bytes()).hexdigest()})
+                pt = site_point_from_polygons(largest_polygons(cache))
+            except Exception as exc:
+                failed.append(f"{r['code']} AOI{r['aoi_number']}: {type(exc).__name__}: {exc}")
+                continue
+            if pt is not None:
+                chosen.append((r, pt))
+                break
+        print(f"[{n}/{len(by_act)}] {code}: "
+              f"{'area ' + chosen[-1][0]['aoi_number'] if chosen and chosen[-1][0]['code'] == code else 'no area fits'}",
+              flush=True)
+    flow["5b_activations_with_an_area_that_fits"] = len(chosen)
+    flow["5_failed_download"] = failed
+
+    cells: dict[tuple[str, str], list] = {}
+    for r, pt in chosen:
         period = "dev" if _date(r["event_time"]) < SPLIT else "heldout"
-        cells.setdefault((r["hazard"], period), []).append(r)
+        cells.setdefault((r["hazard"], period), []).append((r, pt))
     flow["6_by_hazard_and_period"] = {f"{h}/{p}": len(v) for (h, p), v in sorted(cells.items())}
     sampled = []
     for key in sorted(cells):
-        v = sorted(cells[key], key=lambda r: r["code"])
-        sampled += [(key[1], r) for r in (rng.sample(v, PER_CELL) if len(v) > PER_CELL else v)]
+        v = sorted(cells[key], key=lambda t: t[0]["code"])
+        sampled += [(key[1], t) for t in (rng.sample(v, PER_CELL) if len(v) > PER_CELL else v)]
     flow["7_sampled_at_most_40_per_cell"] = len(sampled)
 
-    RAW.mkdir(parents=True, exist_ok=True)
     claims = {"dev": [], "heldout": []}
-    too_small, failed = 0, []
-    for n, (period, r) in enumerate(sampled, 1):
-        print(f"[{n}/{len(sampled)}] {r['code']} AOI{r['aoi_number']} ({r['hazard']}, {period})",
-              flush=True)
-        cache = RAW / f"{r['code']}_AOI{int(r['aoi_number']):02d}.geojson"
-        try:
-            if not cache.exists():
-                size = download(r["observed_event_json"], cache)
-                print(f"    downloaded {size / 1e6:.1f} MB", flush=True)
-                time.sleep(0.3)
-            t0 = time.time()
-            pt = site_point_from_polygons(largest_polygons(cache))
-            print(f"    site in {time.time() - t0:.0f} s: {pt}", flush=True)
-        except Exception as exc:
-            failed.append(f"{r['code']} AOI{r['aoi_number']}: {type(exc).__name__}: {exc}")
-            continue
-        if pt is None:
-            too_small += 1
-            continue
+    for period, (r, pt) in sampled:
         start = _date(r["event_time"])
         post = _date(r["first_post_image"]) or start
         end = min(max(post, start), start + timedelta(days=30))
@@ -229,15 +236,18 @@ def main() -> None:
             "start": start.isoformat(), "end": end.isoformat(), "object_m2": None,
             "truth": "true",
             "truth_source": f"Copernicus EMS {r['code']} AOI {r['aoi_number']}: first delineation "
-                            f"map from {r['sensors_post'] or 'unlisted imagery'}",
+                            f"map from {r['sensors_post']}",
             "source_url": r["download_path"] or r["observed_event_json"],
             "pool": "true_event", "circular": False,
-            "notes": f"site: 500 m circle inside the largest mapped polygon; window ends at the "
-                     f"map's first post-event image ({r['first_post_image'][:10] or 'n/a'})",
+            "notes": f"site: {SITE_M:.0f} m circle inside the largest mapped polygon, farthest "
+                     f"from its edges; window ends at the map's first post-event image "
+                     f"({r['first_post_image'][:10]})",
             "tags": ["ems", period, r["hazard"].lower()],
         })
-    flow["8_excluded_polygon_too_small_for_500m_site"] = too_small
-    flow["8_failed_download"] = failed
+    with (MANIFEST).open("w", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, fieldnames=["code", "aoi", "url", "bytes", "sha256"])
+        w.writeheader()
+        w.writerows(manifest)
     for period, cl in claims.items():
         path = OUT / f"ems_{period}.jsonl"
         with path.open("w", encoding="utf-8") as fh:
@@ -247,7 +257,7 @@ def main() -> None:
             "claims": len(cl),
             "by_hazard": {h: sum(1 for c in cl if c["change"] == v) for h, v in HAZARDS.items()},
             "sha256": hashlib.sha256(path.read_bytes()).hexdigest()}
-    flow.update({"seed": SEED, "site_radius_m": SITE_M, "per_cell_cap": PER_CELL,
+    flow.update({"seed": SEED, "site_radius_m": SITE_M, "grid_m": GRID_M, "per_cell_cap": PER_CELL,
                  "split_date": SPLIT.isoformat(), "built": date.today().isoformat()})
     (OUT / "ems_flow.json").write_text(json.dumps(flow, indent=1))
     print(json.dumps(flow, indent=1))

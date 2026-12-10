@@ -24,10 +24,9 @@ Built automatically, with no hand choices, from the Copernicus Emergency Managem
 2. The first delineation map of each mapped area (product DEL, monitoring number 0), finished (status F), with its observed-event polygons published.
 3. Independent of this tool's evidence: at least one post-event image listed (by acquisition time) and no Sentinel-1 or Sentinel-2 image used for the map.
 4. Event on or after 1 March 2023.
-5. One mapped area per activation, chosen at random (seed 20261209), so one large event cannot dominate.
+5. One mapped area per activation. The activation's areas are tried in a fixed random order (seed 20261209) and the first whose largest mapped polygon can hold the site circle is used; activations with no such area are excluded. The site is a 250 m circle wholly inside that polygon: its centre is the point farthest from any edge or unaffected hole (computed on a 25 m grid), and must be at least 275 m from the edge.
 6. Period by event date: development before 1 January 2025, held-out from 1 January 2025.
 7. At most 40 claims per hazard and period, chosen at random (same seed).
-8. The claimed site is a 500 m circle wholly inside the largest mapped polygon. Its centre is the point of that polygon farthest from any edge or unaffected hole (computed on a 25 m grid); areas where that point is less than 525 m from an edge are excluded.
 
 Window: from the event date to the map's first post-event image (at most 31 days). Truth: true. The number of records left after each rule is reported as a flow diagram (`data/claims/ems_flow.json`).
 
