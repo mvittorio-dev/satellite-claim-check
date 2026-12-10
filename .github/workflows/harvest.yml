@@ -7,7 +7,7 @@ on:
       source:
         description: "Which source"
         type: choice
-        options: [ems, ems_claims, unosat, unosat_probe]
+        options: [ems, ems_claims, unosat, unosat_probe, unosat_ukraine]
         default: ems
       limit:
         description: "Stop after N records (0 = all; use a small number to test)"
@@ -27,6 +27,7 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq gdal-bin >/dev/null
       - run: pip install requests shapely pyproj ijson rasterio scipy numpy pyogrio pandas geopandas
       - name: Harvest
         run: |
