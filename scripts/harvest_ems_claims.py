@@ -12,8 +12,8 @@ Rules, applied in this order (counts after each step go to the flow table):
 6. Period by event date: development before 1 January 2025, held-out after.
 7. At most 40 claims per hazard and period, chosen at random (same seed).
 8. The claimed site is a 500 m circle wholly inside the largest mapped
-   polygon: its centre is a point of that polygon (simplified to 25 m)
-   shrunk inwards by 525 m.
+   polygon: its centre is the point of that polygon farthest from any edge or
+   hole (on a 25 m grid), kept if at least 525 m from the nearest edge.
    Areas whose largest polygon cannot hold such a circle are excluded.
 
 Claim window: from the event date to the first post-event image of the map
@@ -41,7 +41,7 @@ csv.field_size_limit(sys.maxsize)   # AOI outlines can be very long
 
 SEED = 20261209
 SITE_M = 500.0
-SIMPLIFY_M = 25.0
+GRID_M = 25.0
 PER_CELL = 40
 START = date(2023, 3, 1)
 SPLIT = date(2025, 1, 1)
@@ -93,9 +93,19 @@ def largest_polygons(path: Path, top: int = 5) -> list:
 
 
 def site_point_from_polygons(polys: list) -> tuple[float, float] | None:
-    """Centre of a 500 m circle wholly inside the largest of ``polys``."""
+    """Centre of a 500 m circle wholly inside the largest of ``polys``.
+
+    The largest polygon is drawn on a 25 m grid (holes included) and the grid
+    cell farthest from any edge or hole is taken. It is kept only if it is at
+    least 525 m from the nearest edge (500 m circle plus one grid cell), so the
+    circle lies wholly inside the mapped area. Memory and time stay bounded
+    however complex the outline.
+    """
     import numpy as np
     from pyproj import Transformer
+    from rasterio.features import rasterize
+    from rasterio.transform import from_origin
+    from scipy.ndimage import distance_transform_edt
     from shapely import transform as shp_transform
 
     if not polys:
@@ -109,18 +119,23 @@ def site_point_from_polygons(polys: list) -> tuple[float, float] | None:
         x, y = fwd.transform(coords[:, 0], coords[:, 1])
         return np.column_stack([x, y])
 
-    # Flood outlines can have millions of vertices; buffering them exhausts
-    # memory. Simplify to 25 m first and shrink by 25 m more, so the circle
-    # still lies wholly inside the original outline.
-    proj = []
-    for p in polys:
-        q = shp_transform(p, to_m).simplify(SIMPLIFY_M, preserve_topology=True)
-        proj.append(q if q.is_valid else q.buffer(0))
+    proj = [shp_transform(p, to_m) for p in polys]
     largest = max(proj, key=lambda p: p.area)
-    inner = largest.buffer(-(SITE_M + SIMPLIFY_M))
-    if inner.is_empty:
+    minx, miny, maxx, maxy = largest.bounds
+    pad = GRID_M * 2
+    width = int(np.ceil((maxx - minx + 2 * pad) / GRID_M))
+    height = int(np.ceil((maxy - miny + 2 * pad) / GRID_M))
+    if width * height > 60_000_000:          # > 60 million cells: coarser grid
         return None
-    x, y = inner.representative_point().coords[0]
+    tr = from_origin(minx - pad, maxy + pad, GRID_M, GRID_M)
+    inside = rasterize([(largest, 1)], out_shape=(height, width), transform=tr,
+                       fill=0, dtype="uint8").astype(bool)
+    dist = distance_transform_edt(inside) * GRID_M
+    i, j = np.unravel_index(np.argmax(dist), dist.shape)
+    if dist[i, j] < SITE_M + GRID_M:
+        return None
+    x = minx - pad + (j + 0.5) * GRID_M
+    y = maxy + pad - (i + 0.5) * GRID_M
     lon, lat = back.transform(x, y)
     return round(lat, 6), round(lon, 6)
 

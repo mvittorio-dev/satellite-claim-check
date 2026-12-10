@@ -27,7 +27,7 @@ Built automatically, with no hand choices, from the Copernicus Emergency Managem
 5. One mapped area per activation, chosen at random (seed 20261209), so one large event cannot dominate.
 6. Period by event date: development before 1 January 2025, held-out from 1 January 2025.
 7. At most 40 claims per hazard and period, chosen at random (same seed).
-8. The claimed site is a 500 m circle wholly inside the largest mapped polygon (centre: a point of that polygon, simplified to 25 m, shrunk inwards by 525 m). Areas too small for such a circle are excluded.
+8. The claimed site is a 500 m circle wholly inside the largest mapped polygon. Its centre is the point of that polygon farthest from any edge or unaffected hole (computed on a 25 m grid); areas where that point is less than 525 m from an edge are excluded.
 
 Window: from the event date to the map's first post-event image (at most 31 days). Truth: true. The number of records left after each rule is reported as a flow diagram (`data/claims/ems_flow.json`).
 
