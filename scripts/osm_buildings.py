@@ -13,7 +13,8 @@ from pathlib import Path
 
 import requests
 
-OVERPASS = "https://overpass-api.de/api/interpreter"
+OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter",
+            "https://overpass.private.coffee/api/interpreter"]
 
 
 def main(name: str, lat: float, lon: float, radius: float = 250) -> None:
@@ -22,9 +23,19 @@ def main(name: str, lat: float, lon: float, radius: float = 250) -> None:
  way["landuse"="garages"](around:{radius},{lat},{lon});
  way["amenity"~"college|school|university"](around:{radius},{lat},{lon}););
 out tags geom;"""
-    r = requests.post(OVERPASS, data={"data": q}, timeout=120,
-                      headers={"User-Agent": "satellite-claim-check (geolocation aid)"})
-    r.raise_for_status()
+    import time
+    for attempt in range(6):
+        url = OVERPASS[attempt % len(OVERPASS)]
+        try:
+            r = requests.post(url, data={"data": q}, timeout=120,
+                              headers={"User-Agent": "satellite-claim-check (geolocation aid)"})
+            r.raise_for_status()
+            break
+        except requests.RequestException as exc:
+            print(f"{url}: {exc}; retrying", flush=True)
+            time.sleep(10)
+    else:
+        raise SystemExit("all Overpass servers failed")
     feats = []
     for el in r.json()["elements"]:
         pts = [(g["lon"], g["lat"]) for g in el.get("geometry", [])]
