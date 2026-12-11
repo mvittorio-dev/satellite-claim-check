@@ -1,7 +1,7 @@
 {
  "source": "sentinel1",
- "z": -3.1856638763829985,
- "absolute": 2.042505473098579,
+ "z": -3.185668292891549,
+ "absolute": 2.0425052157180588,
  "usable": true,
  "reason": "",
  "details": {
@@ -22,25 +22,9 @@
    [
     29,
     0
-   ],
-   [
-    5,
-    0
-   ],
-   [
-    5,
-    0
-   ],
-   [
-    4,
-    0
-   ],
-   [
-    4,
-    0
    ]
   ],
   "site_pixels": 1962
  },
- "fingerprint": "e1c05fb2d597dd6f"
+ "fingerprint": "2feb57c6f76485f4"
 }
