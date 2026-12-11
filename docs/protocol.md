@@ -1,4 +1,4 @@
-# Benchmark protocol (draft v0.4, 11 December 2026)
+# Benchmark protocol (draft v0.5, 11 December 2026)
 
 This protocol is written so that it could serve as a pre-registration if the work becomes a paper. It is frozen by a tagged commit (`protocol-v1`) before any claim in the held-out set is scored. Changes after that date go in the deviations table at the end.
 
@@ -100,7 +100,7 @@ For `untouched`: change at the site (either direction) contradicts the claim; tw
 
 Each verdict comes with one plain-language sentence giving its reason, for use in a triage list.
 
-`T_hi`, `T_lo`, `A_lo` and `A_hi` are set per source, and for Sentinel-2 per claim type because each type uses a different index. Where a published scale exists it is used: for the burn index (dNBR), `A_lo` = 0.10 (top of "unburned") and `A_hi` = 0.27 (start of "moderate-low severity"), Key and Benson (2006), Table LA-2; for Sentinel-1, `A_hi` = 3.3 (the Pixel-Wise T-Test default) for fires and floods. For `destroyed`, both ceilings were set to the 90th percentile of the development controls (Sentinel-1 5.7, Sentinel-2 0.40), because at 100 m urban sites the provisional ceilings were exceeded at almost every peacetime control. Others are set on the development set only, to keep the false-contradiction rate at or below 5% on true claims. They are then frozen in `config/thresholds.toml` with the protocol tag.
+`T_hi`, `T_lo`, `A_lo` and `A_hi` are set per source, and for Sentinel-2 per claim type because each type uses a different index. Where a published scale exists it is used: for the burn index (dNBR), `A_lo` = 0.10 (top of "unburned") and `A_hi` = 0.27 (start of "moderate-low severity"), Key and Benson (2006), Table LA-2; for Sentinel-1, `A_hi` = 3.3 (the Pixel-Wise T-Test default) for fires and floods. For `destroyed`, both ceilings were set to the 90th percentile of all development controls pooled, one year earlier and same dates abroad (136 places): Sentinel-1 7.2, Sentinel-2 0.37. The provisional ceilings were exceeded at almost every peacetime control at 100 m urban sites. By construction about 10% of development controls exceed each ceiling, so the false area-change rate on development controls is not an estimate; the held-out controls give it. Radar uses Sentinel-1A only, so that every year has the same number and length of comparisons (Sentinel-1B stopped in December 2021). Others are set on the development set only, to keep the false-contradiction rate at or below 5% on true claims. They are then frozen in `config/thresholds.toml` with the protocol tag.
 
 Claims are hand-structured (place, window, type) for the main analysis. This keeps geocoding errors from the language model out of the satellite evaluation. Automatic extraction is evaluated separately (section 7).
 

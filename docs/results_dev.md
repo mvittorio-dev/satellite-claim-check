@@ -2,9 +2,9 @@
 
 Two claim sets: the main set (Ukraine destroyed buildings, below) and the secondary set (Copernicus EMS fires and floods, after it).
 
-# Main set: Ukraine destroyed buildings, development part (interim, 11 December 2026)
+# Main set: Ukraine destroyed buildings, development part (11 December 2026)
 
-**Status: interim.** The radar method was corrected on 11 December (Sentinel-1A only; see below) and the `destroyed` ceilings are awaiting a decision. Numbers below use the corrected radar and the ceilings still in `config/thresholds.toml` (Sentinel-1 5.7, Sentinel-2 0.40). Every number is printed by `scripts/results_ukr_dev.py`. The held-out part (Kharkiv, Mariupol) has not been scored.
+The radar method was corrected on 11 December (Sentinel-1A only; see below) and the `destroyed` ceilings were reset the same day (Sentinel-1 7.2, Sentinel-2 0.37; approved by Michele). The tables below use both. Every number is printed by `scripts/results_ukr_dev.py`. The held-out part (Kharkiv, Mariupol) has not been scored.
 
 Three sets of 68: buildings UNOSAT recorded as destroyed in spring 2022 (Kyiv west, Borodyanka, Chernihiv); the same places one year earlier (2021); and the same dates at places within 1 km of town centres in Poland, Slovakia, Hungary and Romania (2022).
 
@@ -15,21 +15,21 @@ Three sets of 68: buildings UNOSAT recorded as destroyed in spring 2022 (Kyiv we
 3. **Fix:** radar uses **Sentinel-1A only**, the satellite flying through the whole period, so every year has the same number and length of comparisons. Year diagnostic at 24 peaceful places (median radar change): 7.0 (2021), 6.2 (2022), 5.8 (2023). The remaining year-to-year variation is of the size expected from season and weather.
 4. AlphaEarth is no longer used for `destroyed` claims (`docs/alphaearth_check.md`); its numbers below are for the record only.
 
-## Summary (corrected radar, current ceilings)
+## Summary (corrected radar, ceilings 7.2 / 0.37)
 
 - **0 of 68 true claims contradicted** (95% interval 0% to 5%); no control was contradicted either.
 - **Building-level support: 15 of 68 true claims (22%)** vs 2 of 68 one-year-earlier controls and 1 of 68 controls abroad.
 - **Radar raw change separates true claims from both control sets** (AUC 0.95 against one year earlier, 0.89 against same dates abroad); the site-versus-surroundings score is weaker (0.69 and 0.76).
-- **The current ceilings flag most controls as "area changed"** (48 and 56 of 68), so the area-level verdict needs new ceilings (below).
+- **Clear change at or around the site: 57 of 68 true claims (84%)** vs 15 of 68 (22%) one year earlier and 13 of 68 (19%) abroad. The control rates are in-sample: the ceilings were set on these controls (about 10% per source by construction), so they are not estimates of the false area-change rate; the held-out controls are.
 
-## Proposed ceilings (for decision)
+## Ceilings: options considered (decision 11 December: pooled 90th percentile)
 
 Same rule as before (90th percentile of development controls), applied to **both control sets pooled** (136 places):
 
 | Ceilings (Sentinel-1 / Sentinel-2) | True: supported / area / contradicted / can't tell | One year earlier | Same dates abroad |
 |---|---|---|---|
 | Current 5.7 / 0.40 | 15 / 53 / 0 / 0 | 2 / 48 / 0 / 18 | 1 / 56 / 0 / 11 |
-| **Proposed: pooled 90th percentile 7.2 / 0.37** | 15 / 42 / 0 / 11 | 2 / 13 / 0 / 53 | 1 / 12 / 0 / 55 |
+| **Chosen: pooled 90th percentile 7.2 / 0.37** | 15 / 42 / 0 / 11 | 2 / 13 / 0 / 53 | 1 / 12 / 0 / 55 |
 | Abroad only, 90th percentile 7.4 / 0.28 | 15 / 40 / 0 / 13 | 2 / 27 / 0 / 39 | 1 / 13 / 0 / 54 |
 
 With the proposed ceilings, clear change at or around the site: 57 of 68 true claims (84%) vs 15 of 68 (22%) and 13 of 68 (19%) controls. These control rates are in-sample by construction; the held-out set is the test.
@@ -38,31 +38,31 @@ With the proposed ceilings, clear change at or around the site: 57 of 68 true cl
 
 |                           |   supported |   area_changed |   contradicted |   cant_tell |
 |:--------------------------|------------:|---------------:|---------------:|------------:|
-| ('abroad', 'borodyanka')  |           0 |              7 |              0 |           1 |
-| ('abroad', 'chernihiv')   |           1 |             23 |              0 |           6 |
-| ('abroad', 'kyiv-west')   |           0 |             26 |              0 |           4 |
-| ('control', 'borodyanka') |           0 |              7 |              0 |           1 |
-| ('control', 'chernihiv')  |           1 |             23 |              0 |           6 |
-| ('control', 'kyiv-west')  |           1 |             18 |              0 |          11 |
-| ('true', 'borodyanka')    |           2 |              6 |              0 |           0 |
-| ('true', 'chernihiv')     |           7 |             23 |              0 |           0 |
-| ('true', 'kyiv-west')     |           6 |             24 |              0 |           0 |
+| ('abroad', 'borodyanka')  |           0 |              1 |              0 |           7 |
+| ('abroad', 'chernihiv')   |           1 |              7 |              0 |          22 |
+| ('abroad', 'kyiv-west')   |           0 |              4 |              0 |          26 |
+| ('control', 'borodyanka') |           0 |              1 |              0 |           7 |
+| ('control', 'chernihiv')  |           1 |             11 |              0 |          18 |
+| ('control', 'kyiv-west')  |           1 |              1 |              0 |          28 |
+| ('true', 'borodyanka')    |           2 |              5 |              0 |           1 |
+| ('true', 'chernihiv')     |           7 |             16 |              0 |           7 |
+| ('true', 'kyiv-west')     |           6 |             21 |              0 |           3 |
 
 - true: supported 15/68 (22%; 95% CI 14% to 33%)
-- true: area_changed 53/68 (78%; 95% CI 67% to 86%)
+- true: area_changed 42/68 (62%; 95% CI 50% to 72%)
 - true: contradicted 0/68 (0%; 95% CI 0% to 5%)
-- true: cant_tell 0/68 (0%; 95% CI 0% to 5%)
-- true: clear change at or around the site 68/68 (100%; 95% CI 95% to 100%)
+- true: cant_tell 11/68 (16%; 95% CI 9% to 27%)
+- true: clear change at or around the site 57/68 (84%; 95% CI 73% to 91%)
 - control: supported 2/68 (3%; 95% CI 1% to 10%)
-- control: area_changed 48/68 (71%; 95% CI 59% to 80%)
+- control: area_changed 13/68 (19%; 95% CI 12% to 30%)
 - control: contradicted 0/68 (0%; 95% CI 0% to 5%)
-- control: cant_tell 18/68 (26%; 95% CI 17% to 38%)
-- control: clear change at or around the site 50/68 (74%; 95% CI 62% to 83%)
+- control: cant_tell 53/68 (78%; 95% CI 67% to 86%)
+- control: clear change at or around the site 15/68 (22%; 95% CI 14% to 33%)
 - abroad: supported 1/68 (1%; 95% CI 0% to 8%)
-- abroad: area_changed 56/68 (82%; 95% CI 72% to 90%)
+- abroad: area_changed 12/68 (18%; 95% CI 10% to 28%)
 - abroad: contradicted 0/68 (0%; 95% CI 0% to 5%)
-- abroad: cant_tell 11/68 (16%; 95% CI 9% to 27%)
-- abroad: clear change at or around the site 57/68 (84%; 95% CI 73% to 91%)
+- abroad: cant_tell 55/68 (81%; 95% CI 70% to 88%)
+- abroad: clear change at or around the site 13/68 (19%; 95% CI 12% to 30%)
 
 ### Raw readings and separation (usable readings)
 
