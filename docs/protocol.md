@@ -106,7 +106,7 @@ Claims are hand-structured (place, window, type) for the main analysis. This kee
 
 ## 5. Split and replication
 
-- **Main set, by place.** The five clusters are taken in a fixed random order (seed 20261210) into the held-out set until it holds at least 40% of the claims; the rest form the development set. Result: development = Kyiv west, Borodyanka, Chernihiv (68 claims); held-out = Kharkiv, Mariupol (47 claims). Splitting by place, not by structure, keeps nearby buildings seen on the same images out of both sets at once.
+- **Main set, by place.** The five clusters are taken in a fixed random order (seed 20261210) into the held-out set until it holds at least 40% of the claims; the rest form the development set. Result: development = Kyiv west, Borodyanka, Chernihiv (68 claims); held-out = Kharkiv, Mariupol (47 claims). Splitting by place, not by structure, keeps nearby buildings seen on the same images out of both sets at once. Held-out results are reported for Kharkiv and Mariupol separately as well as pooled, because the two cities differ (Mariupol was damaged almost everywhere, so more claims there are expected to come out as *area changed*).
 - **Secondary set, by time.** Development: events before 1 January 2025; held-out: 1 January 2025 to 31 October 2026.
 - Thresholds are tuned on development sets only (section 4). Held-out sets are built by the same rules at the same time, checksummed (`ukr_flow.json`, `ems_flow.json`), and scored **once**, after the development results are written up and audited. The held-out run is never repeated.
 
