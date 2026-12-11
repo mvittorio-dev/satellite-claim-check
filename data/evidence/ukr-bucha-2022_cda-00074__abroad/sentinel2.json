@@ -1,0 +1,15 @@
+{
+ "source": "sentinel2",
+ "z": 1.1178695250951607,
+ "absolute": 0.11992999393492935,
+ "usable": true,
+ "reason": "",
+ "details": {
+  "site_missing_fraction": 0.038,
+  "catalogue": "planetary-computer",
+  "scenes_pre": 13,
+  "scenes_post": 5,
+  "resolution_m": 10.0
+ },
+ "fingerprint": "d9ff4b61f8134f44"
+}
