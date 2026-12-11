@@ -1,30 +1,12 @@
 {
  "source": "sentinel1",
- "z": -0.5750289797093363,
- "absolute": 3.932972678091083,
- "usable": true,
- "reason": "",
+ "z": null,
+ "absolute": null,
+ "usable": false,
+ "reason": "error:RasterioIOError",
  "details": {
-  "orbits_used": 4,
-  "counts": [
-   [
-    54,
-    6
-   ],
-   [
-    61,
-    5
-   ],
-   [
-    58,
-    5
-   ],
-   [
-    60,
-    5
-   ]
-  ],
-  "site_pixels": 314
+  "message": "'/vsicurl/https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/7/21/IW/DV/S1B_IW_GRDH_1SDV_20200721T040234_20200721T040259_022564_02AD38_F92D/measurement/iw-vh.rtc.tiff?st=2026-12-10T01%3A01%3A00Z&se=2026-12-11T01%3A46%3A00Z&sp=rl&sv=2025-07-05&sr=c&skoid=9c8ff44a-6a2c-4dfb-b298-1c9212f64d9a&sktid=72f988bf-86f1-41af-91ab-2d7cd011db47&skt=2026-12-10T03%3A03%3A29Z&ske=2026-12-17T03%3A03%3A29Z&sks=b&skv=2025-07-05&sig=o%2BxyMR54pHGIfyQl0QMuwWvkYH%2BuKUNQkVYQUuUdu7k%3D' not re",
+  "trace": "skv=2025-07-05&sig=o%2BxyMR54pHGIfyQl0QMuwWvkYH%2BuKUNQkVYQUuUdu7k%3D' not recognized as being in a supported file format.\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/satellite-claim-check/satellite-claim-check/src/satcheck/engine.py\", line 85, in gather\n    e = ev_mod.get(name).evidence(claim)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/satellite-claim-check/satellite-claim-check/src/satcheck/evidence/sentinel1.py\", line 136, in evidence\n    by_orbit, site, copies, _ = _load(claim)\n                                ^^^^^^^^^^^^\n  File \"/home/runner/work/satellite-claim-check/satellite-claim-check/src/satcheck/evidence/sentinel1.py\", line 121, in _load\n    ds = odc.stac.load(orbit_items, bands=[\"vv\", \"vh\"], crs=f\"EPSG:{epsg}\",\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nrasterio.errors.RasterioIOError: '/vsicurl/https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/7/21/IW/DV/S1B_IW_GRDH_1SDV_20200721T040234_20200721T040259_022564_02AD38_F92D/measurement/iw-vh.rtc.tiff?st=2026-12-10T01%3A01%3A00Z&se=2026-12-11T01%3A46%3A00Z&sp=rl&sv=2025-07-05&sr=c&skoid=9c8ff44a-6a2c-4dfb-b298-1c9212f64d9a&sktid=72f988bf-86f1-41af-91ab-2d7cd011db47&skt=2026-12-10T03%3A03%3A29Z&ske=2026-12-17T03%3A03%3A29Z&sks=b&skv=2025-07-05&sig=o%2BxyMR54pHGIfyQl0QMuwWvkYH%2BuKUNQkVYQUuUdu7k%3D' not recognized as being in a supported file format.\n"
  },
- "fingerprint": "d2083f55c5413e0e"
+ "fingerprint": "6c9dd7ab7295bd2d"
 }
