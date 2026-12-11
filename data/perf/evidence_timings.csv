@@ -1451,3 +1451,6 @@ data/claims/case_kramatorsk.jsonl,48811867679,case-kramatorsk-dorm28-20230108,se
 data/claims/case_kramatorsk.jsonl,48811867679,case-kramatorsk-dorm28-20230108,sentinel2,ok,53.0
 data/claims/case_kramatorsk.jsonl,48811867679,case-kramatorsk-dorm47-20230108,sentinel1,ok,109.0
 data/claims/case_kramatorsk.jsonl,48811867679,case-kramatorsk-dorm47-20230108,sentinel2,ok,35.0
+data/claims/examples.jsonl,48813067986,example-mariupol-theatre,sentinel1,ok,59.0
+data/claims/examples.jsonl,48813067986,example-oleshky-flood,sentinel1,ok,155.0
+data/claims/examples.jsonl,48813067986,example-evia-fire,firms,ok,20.0
