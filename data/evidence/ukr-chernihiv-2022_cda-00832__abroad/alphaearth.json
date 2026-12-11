@@ -1,0 +1,16 @@
+{
+ "source": "alphaearth",
+ "z": -0.6879419209073664,
+ "absolute": 0.04045776045890004,
+ "usable": true,
+ "reason": "",
+ "details": {
+  "site_pixels": 501,
+  "years": [
+   2021,
+   2022
+  ],
+  "step": 1
+ },
+ "fingerprint": "0882e931535454dd"
+}
