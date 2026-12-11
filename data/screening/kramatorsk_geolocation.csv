@@ -1,5 +1,5 @@
 object,lat,lon,photos_matched,features_used,basemap_and_date,confidence,annotator,date,notes
 dormitory_28,,,,,,,,,
 crater_near_dormitory_28,,,,,,,,,
-dormitory_47,,,,,,,,,
-crater_courtyard_dormitory_47,,,,,,,,,
+dormitory_47,48.722303,37.608699,"TV5Monde video report, 8 Jan 2023: https://information.tv5monde.com/international/guerre-en-ukraine-la-russie-affirme-avoir-mene-des-frappes-sur-kramatorsk-1598681",,,good (annotator),Michele Vittorio,2026-12-11,basemap and features to be added
+crater_courtyard_dormitory_47,48.722211,37.608936,"TV5Monde video report, 8 Jan 2023: https://information.tv5monde.com/international/guerre-en-ukraine-la-russie-affirme-avoir-mene-des-frappes-sur-kramatorsk-1598681",,,good (annotator),Michele Vittorio,2026-12-11,"given as 48°43'19.96""N 37°36'32.17""E; crater in front of the building, 20 m from the building point"
