@@ -47,6 +47,7 @@
 | 2026-12-11 | Michele approved `destroyed` ceilings from the pooled development controls (Sentinel-1 7.2, Sentinel-2 0.37) and asked that the paper explain the rule and its in-sample nature | True 15/42/0/11; one year earlier 2/13/0/53; abroad 1/12/0/55; protocol v0.5 |
 | 2026-12-11 | Retried the 2 optical readings that had failed for technical reasons (Hostomel, Irpin): both now usable | Verdicts unchanged; no technical failures left in the Ukraine development sets (3 abroad optical readings unusable for cloud, a physical reason) |
 | 2026-12-11 | Reporting (Michele): when only one source can look, say what it saw and that it is not confirmed by a second source (e.g. radar quiet, optical blocked by cloud). Added `explain_sources()` (one line per source) to the triage report; table labels "not available (reason)" and "within normal range"; clearer wording for the in-between case | Wording only; verdict rules and scores unchanged |
+| 2026-12-11 | Case series: Kramatorsk dormitories (Russian MoD claim of 8 Jan 2023; verified false by reporters on site). Geolocation by Michele, checked against OSM names; sites first swapped, corrected from photos. Tool run after geolocation | Both can't tell: radar and optical within the peacetime range at both sites; claim neither supported nor contradicted (`docs/case_series.md`) |
 
 ## To verify on the first Actions run
 
