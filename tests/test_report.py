@@ -53,7 +53,8 @@ def test_write_markdown_and_html(tmp_path):
     assert "A <b>bold</b> \\| piped claim" in m          # pipes escaped for tables/headings
     assert "known outcome: false \u2014 fact-check" in m
     assert "| radar (Sentinel-1) | site stands out | 9.0 | 9 |" in m
-    assert "| optical images (Sentinel-2) | not usable |  | cloud over site |" in m
+    assert "| optical images (Sentinel-2) | not available |  | cloud over the site |" in m
+    assert "Optical images (Sentinel-2): not available (cloud over the site)" in m
     h = htm.read_text()
     assert "<b>bold</b>" not in h and "&lt;b&gt;bold&lt;/b&gt;" in h   # escaped
     assert "data:image/png;base64," in h and "a=1&amp;b=2" in h

@@ -162,7 +162,8 @@ _REASONS = {
                 "surroundings and in absolute terms.",
     "only_one_quiet_source": "Only one source could look, and it saw no change; one source is "
                              "not enough to contradict a claim.",
-    "between_thresholds": "Some change at the site, but not enough to call either way.",
+    "between_thresholds": "Nothing clear either way: the change at the site is within the normal range, "
+                          "but not small enough to rule the claim out.",
 }
 
 VERDICT_LABEL = {
@@ -180,6 +181,36 @@ _UNUSABLE = {
     "late_in_year": "the event is late in the year and the next yearly layer is not out yet",
     "year_not_available": "no yearly layer for that year",
 }
+
+
+def source_status(e: Evidence, th: Thresholds, change: ChangeType) -> str:
+    """What one source saw, in plain words (independent of the verdict rules)."""
+    name = SOURCE_NAMES.get(e.source, e.source)
+    name = name[0].upper() + name[1:]
+    if not e.usable:
+        why = _UNUSABLE.get(e.reason.split(":")[0], e.reason.split(":")[0].replace("_", " "))
+        return f"{name}: not available ({why})"
+    if e.z > th.t_hi:
+        return f"{name}: the site stands out from its surroundings"
+    if e.absolute >= limit(th.abs_hi, e.source, change):
+        return f"{name}: the wider area clearly changed, the site does not stand out"
+    if _quiet(e, th, change):
+        return f"{name}: no sign of change"
+    return f"{name}: no unusual change at the site (within the range seen at places where nothing happened)"
+
+
+def explain_sources(result: Result, th: Thresholds, change: ChangeType) -> str:
+    """One line per source, and a note when only one source could look, e.g.
+    'Radar ...: no unusual change at the site; Optical ...: not available (cloud
+    over the site). Seen by radar only, not confirmed by a second source.'
+    """
+    lines = [source_status(e, th, change) for e in result.evidence]
+    text = "; ".join(lines) + "."
+    usable = [e for e in result.evidence if e.usable]
+    if len(usable) == 1 and len(result.evidence) > 1:
+        text += (f" Seen by {SOURCE_NAMES.get(usable[0].source, usable[0].source)} only, "
+                 "not confirmed by a second source.")
+    return text
 
 
 def explain(result: Result) -> str:

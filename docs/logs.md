@@ -46,6 +46,7 @@
 | 2026-12-11 | Radar rerun with Sentinel-1A only: all 282 radar readings current (fingerprints checked); pre-window 25–34 images per orbit in every year. Year diagnostic medians 7.01 / 6.21 / 5.83 (2021/2022/2023). Ukraine true 15 supported, 53 area changed, 0 contradicted, 0 can't tell; controls one year earlier 2/48/0/18; abroad 1/56/0/11. Radar raw AUC 0.95 (vs year earlier) and 0.89 (vs abroad). EMS fires and floods verdicts unchanged | Proposed `destroyed` ceilings from pooled development controls (7.2 / 0.37) await Michele |
 | 2026-12-11 | Michele approved `destroyed` ceilings from the pooled development controls (Sentinel-1 7.2, Sentinel-2 0.37) and asked that the paper explain the rule and its in-sample nature | True 15/42/0/11; one year earlier 2/13/0/53; abroad 1/12/0/55; protocol v0.5 |
 | 2026-12-11 | Retried the 2 optical readings that had failed for technical reasons (Hostomel, Irpin): both now usable | Verdicts unchanged; no technical failures left in the Ukraine development sets (3 abroad optical readings unusable for cloud, a physical reason) |
+| 2026-12-11 | Reporting (Michele): when only one source can look, say what it saw and that it is not confirmed by a second source (e.g. radar quiet, optical blocked by cloud). Added `explain_sources()` (one line per source) to the triage report; table labels "not available (reason)" and "within normal range"; clearer wording for the in-between case | Wording only; verdict rules and scores unchanged |
 
 ## To verify on the first Actions run
 

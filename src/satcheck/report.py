@@ -17,7 +17,7 @@ from datetime import date
 from pathlib import Path
 
 from .claims import Claim, Truth
-from .verdict import SOURCE_NAMES, Result, Thresholds, Verdict, explain, limit
+from .verdict import SOURCE_NAMES, _UNUSABLE, Result, Thresholds, Verdict, explain, explain_sources, limit
 
 ORDER = {Verdict.CONTRADICTED: 0, Verdict.SUPPORTED: 1, Verdict.AREA_CHANGED: 2,
          Verdict.CANT_TELL: 3}
@@ -60,7 +60,8 @@ def _source_rows(r: Result, th: Thresholds, change=None) -> list[tuple[str, str,
     for e in r.evidence:
         name = SOURCE_NAMES.get(e.source, e.source)
         if not e.usable:
-            rows.append((name, "not usable", "", e.reason.split(":")[0].replace("_", " ")))
+            code = e.reason.split(":")[0]
+            rows.append((name, "not available", "", _UNUSABLE.get(code, code.replace("_", " "))))
             continue
         z = "" if math.isnan(e.z) else f"{round(e.z, 1) + 0.0:.1f}"   # no "-0.0"
         raw = f"{e.absolute:.3g}" if not math.isnan(e.absolute) else ""
@@ -72,7 +73,7 @@ def _source_rows(r: Result, th: Thresholds, change=None) -> list[tuple[str, str,
               and not math.isnan(e.absolute) and e.absolute < limit(th.abs_lo, e.source, change)):
             state = "quiet"
         else:
-            state = "some change"
+            state = "within normal range"
         rows.append((name, state, z, raw))
     return rows
 
@@ -145,7 +146,7 @@ def write(claims: list[Claim], results: list[Result], out_dir: str | Path,
         for c, r in group:
             n += 1
             md += [f"### {n}. {_md_cell(c.text)}", "",
-                   f"**{sym} {explain(r)}**", "", _meta(c)]
+                   f"**{sym} {explain(r)}**", "", explain_sources(r, th, c.change), "", _meta(c)]
             links = []
             if c.source_url:
                 links.append(f"[source]({c.source_url})")
@@ -209,6 +210,7 @@ img{max-width:100%;height:auto;margin:.6rem 0}.note{background:#f6f6f6;border-le
             h.append(f"<div class='card'><h3>{n}. {e(c.text)}</h3>"
                      f"<p><span class='badge'>{e(sym)} {e(BADGE[r.verdict][1])}</span>"
                      f"{e(explain(r).split('. ', 1)[1] if '. ' in explain(r) else explain(r))}</p>"
+                     f"<p>{e(explain_sources(r, th, c.change))}</p>"
                      f"<p class='muted'>{e(_meta(c))}")
             if c.source_url:
                 h.append(f" \u00b7 <a href='{e(c.source_url, quote=True)}'>source</a>")

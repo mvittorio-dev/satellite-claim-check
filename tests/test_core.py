@@ -346,3 +346,14 @@ def test_radar_uses_sentinel1a_only_grouped_by_orbit():
     items.append(SimpleNamespace(properties={"sat:relative_orbit": 7, "platform": "SENTINEL-1A"}))
     g = group_items(items)
     assert {k: len(v) for k, v in g.items()} == {36: 2, 7: 1}
+
+
+def test_explain_sources_says_when_only_radar_could_look():
+    from satcheck.verdict import Result, Verdict, explain_sources
+    th = Thresholds()
+    r = Result("x", Verdict.CANT_TELL, "between_thresholds",
+               [ev("sentinel1", 0.5, 2.5), Evidence("sentinel2", float("nan"), float("nan"), False, "cloud_over_site")])
+    text = explain_sources(r, th, ChangeType.DESTROYED)
+    assert "Optical images (Sentinel-2): not available (cloud over the site)" in text
+    assert "not confirmed by a second source" in text
+    assert text.startswith("Radar (Sentinel-1):")
