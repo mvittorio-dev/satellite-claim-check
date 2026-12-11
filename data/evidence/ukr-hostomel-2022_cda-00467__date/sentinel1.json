@@ -1,26 +1,38 @@
 {
  "source": "sentinel1",
- "z": 0.250138144249463,
- "absolute": 5.227840268347133,
+ "z": 0.9524007423682163,
+ "absolute": 7.630455096180412,
  "usable": true,
  "reason": "",
  "details": {
-  "orbits_used": 3,
+  "orbits_used": 5,
   "counts": [
    [
-    54,
-    5
+    24,
+    3
    ],
    [
-    58,
-    5
+    30,
+    3
    ],
    [
-    58,
-    4
+    30,
+    3
+   ],
+   [
+    30,
+    2
+   ],
+   [
+    28,
+    2
+   ],
+   [
+    28,
+    1
    ]
   ],
   "site_pixels": 314
  },
- "fingerprint": "201291f3ed01870e"
+ "fingerprint": "3af2d9059865fc60"
 }

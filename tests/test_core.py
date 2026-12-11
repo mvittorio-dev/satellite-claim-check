@@ -338,12 +338,11 @@ def test_claim_type_thresholds_for_sentinel2():
     assert r.verdict is Verdict.AREA_CHANGED
 
 
-def test_radar_scenes_grouped_by_orbit_and_satellite():
+def test_radar_uses_sentinel1a_only_grouped_by_orbit():
     from types import SimpleNamespace
     from satcheck.evidence.sentinel1 import group_items
     items = [SimpleNamespace(properties={"sat:relative_orbit": 36, "platform": p})
-             for p in ("SENTINEL-1A", "SENTINEL-1B", "SENTINEL-1A")]
+             for p in ("SENTINEL-1A", "SENTINEL-1B", "SENTINEL-1A", "SENTINEL-1C")]
     items.append(SimpleNamespace(properties={"sat:relative_orbit": 7, "platform": "SENTINEL-1A"}))
     g = group_items(items)
-    assert {k: len(v) for k, v in g.items()} == {(36, "sentinel-1a"): 2, (36, "sentinel-1b"): 1,
-                                                 (7, "sentinel-1a"): 1}
+    assert {k: len(v) for k, v in g.items()} == {36: 2, 7: 1}

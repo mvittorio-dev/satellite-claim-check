@@ -76,20 +76,25 @@ def from_arrays(by_orbit: list[tuple[dict, dict]], change: ChangeType,
                              "site_pixels": int(s.size)})
 
 
-def group_items(items) -> dict:
-    """Group scenes by (relative orbit, satellite).
+PLATFORM = "sentinel-1a"   # the one Sentinel-1 satellite flying through the whole study period
 
-    Before and after images are compared only within one satellite. Mixing
-    Sentinel-1A and -1B (or -1C) in one comparison inflated the change
-    statistic: at peaceful places, spring 2022 (after Sentinel-1B stopped in
-    December 2021) read about 50% higher than spring 2021 or 2023
-    (docs/results_dev.md, radar year diagnostic, 11 Dec 2026).
+
+def group_items(items) -> dict:
+    """Sentinel-1A scenes grouped by relative orbit.
+
+    Only Sentinel-1A is used. Mixing Sentinel-1A and -1B in one comparison
+    inflated the change statistic in spring 2022, after Sentinel-1B stopped in
+    December 2021; keeping both satellites but comparing each with itself
+    doubled the number of comparisons in years with two satellites, and the
+    largest of them was then higher by chance. One satellite keeps the number
+    and length of comparisons the same in every year (docs/results_dev.md,
+    radar year diagnostic, 11 Dec 2026).
     """
     groups: dict = {}
     for it in items:
-        key = (it.properties.get("sat:relative_orbit"),
-               str(it.properties.get("platform", "")).lower())
-        groups.setdefault(key, []).append(it)
+        if str(it.properties.get("platform", "")).lower() != PLATFORM:
+            continue
+        groups.setdefault(it.properties.get("sat:relative_orbit"), []).append(it)
     return groups
 
 

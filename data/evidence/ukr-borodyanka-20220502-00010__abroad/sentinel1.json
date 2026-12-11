@@ -1,12 +1,46 @@
 {
  "source": "sentinel1",
- "z": null,
- "absolute": null,
- "usable": false,
- "reason": "error:RasterioIOError",
+ "z": -0.8855094544679407,
+ "absolute": 5.987008642468457,
+ "usable": true,
+ "reason": "",
  "details": {
-  "message": "'/vsicurl/https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2021/12/15/IW/DV/S1B_IW_GRDH_1SDV_20211215T043610_20211215T043635_030031_0395F8_3E54/measurement/iw-vh.rtc.tiff?st=2026-12-09T22%3A40%3A12Z&se=2026-12-10T23%3A25%3A12Z&sp=rl&sv=2025-07-05&sr=c&skoid=9c8ff44a-6a2c-4dfb-b298-1c9212f64d9a&sktid=72f988bf-86f1-41af-91ab-2d7cd011db47&skt=2026-12-10T19%3A28%3A45Z&ske=2026-12-17T19%3A28%3A45Z&sks=b&skv=2025-07-05&sig=iqlbTT4RMOCGdJpgzvdqnLiiheW2EMMSvGdFiLj7Uu0%3D' not recog",
-  "trace": "&sks=b&skv=2025-07-05&sig=iqlbTT4RMOCGdJpgzvdqnLiiheW2EMMSvGdFiLj7Uu0%3D' not recognized as being in a supported file format.\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/satellite-claim-check/satellite-claim-check/src/satcheck/engine.py\", line 85, in gather\n    e = ev_mod.get(name).evidence(claim)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/satellite-claim-check/satellite-claim-check/src/satcheck/evidence/sentinel1.py\", line 121, in evidence\n    by_orbit, site, copies, _ = _load(claim)\n                                ^^^^^^^^^^^^\n  File \"/home/runner/work/satellite-claim-check/satellite-claim-check/src/satcheck/evidence/sentinel1.py\", line 106, in _load\n    ds = odc.stac.load(orbit_items, bands=[\"vv\", \"vh\"], crs=f\"EPSG:{epsg}\",\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nrasterio.errors.RasterioIOError: '/vsicurl/https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2021/12/15/IW/DV/S1B_IW_GRDH_1SDV_20211215T043610_20211215T043635_030031_0395F8_3E54/measurement/iw-vh.rtc.tiff?st=2026-12-09T22%3A40%3A12Z&se=2026-12-10T23%3A25%3A12Z&sp=rl&sv=2025-07-05&sr=c&skoid=9c8ff44a-6a2c-4dfb-b298-1c9212f64d9a&sktid=72f988bf-86f1-41af-91ab-2d7cd011db47&skt=2026-12-10T19%3A28%3A45Z&ske=2026-12-17T19%3A28%3A45Z&sks=b&skv=2025-07-05&sig=iqlbTT4RMOCGdJpgzvdqnLiiheW2EMMSvGdFiLj7Uu0%3D' not recognized as being in a supported file format.\n"
+  "orbits_used": 4,
+  "counts": [
+   [
+    28,
+    3
+   ],
+   [
+    31,
+    3
+   ],
+   [
+    29,
+    3
+   ],
+   [
+    29,
+    2
+   ],
+   [
+    25,
+    0
+   ],
+   [
+    23,
+    0
+   ],
+   [
+    24,
+    0
+   ],
+   [
+    24,
+    0
+   ]
+  ],
+  "site_pixels": 311
  },
- "fingerprint": "0f3640b4def872c2"
+ "fingerprint": "1ac25295346d08b8"
 }

@@ -58,13 +58,18 @@ jobs:
           code=${PIPESTATUS[0]}
           echo "shard ${{ matrix.shard }} exit $code after $(( $(date +%s) - start )) s" | tee -a gather.log
           exit 0
+      - name: Keep only files this shard changed
+        if: always()
+        run: |
+          mkdir -p out
+          git ls-files -m -o --exclude-standard data/evidence | xargs -r -I{} cp --parents {} out/
+          cp gather.log out/ || true
+          echo "$(find out/data -type f 2>/dev/null | wc -l) changed evidence files"
       - if: always()
         uses: actions/upload-artifact@v4
         with:
           name: shard-${{ matrix.shard }}
-          path: |
-            data/evidence
-            gather.log
+          path: out
           if-no-files-found: ignore
   merge:
     needs: gather
@@ -82,6 +87,7 @@ jobs:
       - name: Merge shards and record run times
         run: |
           for d in shards/*/; do
+            # each shard uploads only the files it changed, so shards never overwrite each other
             [ -d "$d/data/evidence" ] && cp -r "$d/data/evidence/." data/evidence/ || true
             [ -f "$d/gather.log" ] && python scripts/perf_from_log.py "$d/gather.log" \
               --claims "${{ inputs.claims }}" --run "${{ github.run_id }}" --out data/perf/evidence_timings.csv

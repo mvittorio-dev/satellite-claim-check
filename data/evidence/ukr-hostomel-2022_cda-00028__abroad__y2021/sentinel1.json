@@ -1,12 +1,46 @@
 {
  "source": "sentinel1",
- "z": null,
- "absolute": null,
- "usable": false,
- "reason": "error:RasterioIOError",
+ "z": 1.4618975087352963,
+ "absolute": 8.340616185066992,
+ "usable": true,
+ "reason": "",
  "details": {
-  "message": "HTTP response code: 403",
-  "trace": "Traceback (most recent call last):\n  File \"rasterio/_base.pyx\", line 322, in rasterio._base.DatasetBase.__init__\n  File \"rasterio/_base.pyx\", line 234, in rasterio._base.open_dataset\n  File \"rasterio/_err.pyx\", line 359, in rasterio._err.exc_wrap_pointer\nrasterio._err.CPLE_HttpResponseError: HTTP response code: 403\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/satellite-claim-check/satellite-claim-check/src/satcheck/engine.py\", line 85, in gather\n    e = ev_mod.get(name).evidence(claim)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/satellite-claim-check/satellite-claim-check/src/satcheck/evidence/sentinel1.py\", line 121, in evidence\n    by_orbit, site, copies, _ = _load(claim)\n                                ^^^^^^^^^^^^\n  File \"/home/runner/work/satellite-claim-check/satellite-claim-check/src/satcheck/evidence/sentinel1.py\", line 106, in _load\n    ds = odc.stac.load(orbit_items, bands=[\"vv\", \"vh\"], crs=f\"EPSG:{epsg}\",\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nrasterio.errors.RasterioIOError: HTTP response code: 403\n"
+  "orbits_used": 7,
+  "counts": [
+   [
+    29,
+    3
+   ],
+   [
+    29,
+    2
+   ],
+   [
+    30,
+    3
+   ],
+   [
+    30,
+    3
+   ],
+   [
+    31,
+    2
+   ],
+   [
+    31,
+    2
+   ],
+   [
+    27,
+    1
+   ],
+   [
+    28,
+    2
+   ]
+  ],
+  "site_pixels": 313
  },
- "fingerprint": "60caf1e3742185d0"
+ "fingerprint": "7aba191fbabcc31f"
 }

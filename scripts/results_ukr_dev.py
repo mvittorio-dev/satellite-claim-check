@@ -16,7 +16,8 @@ from satcheck.scoring import wilson
 from satcheck.verdict import Thresholds
 
 CACHE = Path("data/evidence")
-SETS = [("data/claims/ukr_dev.jsonl", "true"), ("data/claims/ukr_dev_controls.jsonl", "control")]
+SETS = [("data/claims/ukr_dev.jsonl", "true"), ("data/claims/ukr_dev_controls.jsonl", "control"),
+        ("data/claims/ukr_dev_abroad.jsonl", "abroad")]
 CLUSTERS = ("kyiv-west", "chernihiv", "borodyanka")
 
 
@@ -48,7 +49,7 @@ def main() -> None:
     print("## Verdicts by cluster\n")
     print(t.to_markdown())
     print()
-    for kind in ("true", "control"):
+    for kind in ("true", "control", "abroad"):
         x = d[d.kind == kind]
         n = len(x)
         for v in order:
@@ -62,13 +63,17 @@ def main() -> None:
     out = []
     for s in ("sentinel1", "sentinel2", "alphaearth"):
         u = e[(e.source == s) & e.usable]
-        tr, co = u[u.kind == "true"], u[u.kind == "control"]
-        out.append(dict(source=s, n_true=len(tr), n_control=len(co),
-                        raw_median_true=round(tr.raw.median(), 3), raw_median_control=round(co.raw.median(), 3),
-                        raw_p90_control=round(np.percentile(co.raw, 90), 3),
-                        auc_raw=round(auc(tr.raw.values, co.raw.values), 3),
-                        z_gt3_true=int((tr.z > 3).sum()), z_gt3_control=int((co.z > 3).sum()),
-                        auc_z=round(auc(tr.z.values, co.z.values), 3)))
+        tr = u[u.kind == "true"]
+        for ck in ("control", "abroad"):
+            co = u[u.kind == ck]
+            if co.empty:
+                continue
+            out.append(dict(source=s, controls=ck, n_true=len(tr), n_control=len(co),
+                            raw_median_true=round(tr.raw.median(), 3), raw_median_control=round(co.raw.median(), 3),
+                            raw_p90_control=round(np.percentile(co.raw, 90), 3),
+                            auc_raw=round(auc(tr.raw.values, co.raw.values), 3),
+                            z_gt3_true=int((tr.z > 3).sum()), z_gt3_control=int((co.z > 3).sum()),
+                            auc_z=round(auc(tr.z.values, co.z.values), 3)))
     print(pd.DataFrame(out).to_markdown(index=False))
     print("\n## Unusable readings\n")
     print(e[~e.usable].groupby(["kind", "source", "reason"]).size().to_markdown())

@@ -1,12 +1,46 @@
 {
  "source": "sentinel1",
- "z": null,
- "absolute": null,
- "usable": false,
- "reason": "error:RasterioIOError",
+ "z": 0.2758295931317226,
+ "absolute": 7.723432216834787,
+ "usable": true,
+ "reason": "",
  "details": {
-  "message": "Read failed. See previous exception for details.",
-  "trace": "_read\n  File \"rasterio/_io.pyx\", line 173, in rasterio._io.io_multi_band\n  File \"rasterio/_io.pyx\", line 179, in rasterio._io.io_multi_band\nrasterio._err.CPLE_AppDefinedError: iw-vv.rtc.tiff?st=2026-12-09T18%3A34%3A55Z&se=2026-12-10T19%3A19%3A55Z&sp=rl&sv=2025-07-05&sr=c&skoid=9c8ff44a-6a2c-4dfb-b298-1c9212f64d9a&sktid=72f988bf-86f1-41af-91ab-2d7cd011db47&skt=2026-12-09T21%3A30%3A11Z&ske=2026-12-16T21%3A30%3A11Z&sks=b&skv=2025-07-05&sig=xkCeutxcj4UaiVDhCl%2BB0i0duA6fCOagwOoPjsQfCTA%3D, band 1: IReadBlock failed at X offset 13, Y offset 4: _TIFFPartialReadStripArray:Cannot read offset/size for strile around ~237\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/satellite-claim-check/satellite-claim-check/src/satcheck/engine.py\", line 85, in gather\n    e = ev_mod.get(name).evidence(claim)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/satellite-claim-check/satellite-claim-check/src/satcheck/evidence/sentinel1.py\", line 121, in evidence\n    by_orbit, site, copies, _ = _load(claim)\n                                ^^^^^^^^^^^^\n  File \"/home/runner/work/satellite-claim-check/satellite-claim-check/src/satcheck/evidence/sentinel1.py\", line 106, in _load\n    ds = odc.stac.load(orbit_items, bands=[\"vv\", \"vh\"], crs=f\"EPSG:{epsg}\",\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nrasterio.errors.RasterioIOError: Read failed. See previous exception for details.\n"
+  "orbits_used": 4,
+  "counts": [
+   [
+    30,
+    3
+   ],
+   [
+    30,
+    2
+   ],
+   [
+    30,
+    2
+   ],
+   [
+    31,
+    2
+   ],
+   [
+    25,
+    0
+   ],
+   [
+    24,
+    0
+   ],
+   [
+    24,
+    0
+   ],
+   [
+    24,
+    0
+   ]
+  ],
+  "site_pixels": 316
  },
- "fingerprint": "62b38952d03319a8"
+ "fingerprint": "7bf6478d3d38fb77"
 }

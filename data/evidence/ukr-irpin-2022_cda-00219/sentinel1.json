@@ -1,12 +1,38 @@
 {
  "source": "sentinel1",
- "z": null,
- "absolute": null,
- "usable": false,
- "reason": "error:APIError",
+ "z": -0.25847344903139685,
+ "absolute": 6.591704313926886,
+ "usable": true,
+ "reason": "",
  "details": {
-  "message": "upstream request timeout",
-  "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/satellite-claim-check/satellite-claim-check/src/satcheck/engine.py\", line 85, in gather\n    e = ev_mod.get(name).evidence(claim)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/satellite-claim-check/satellite-claim-check/src/satcheck/evidence/sentinel1.py\", line 121, in evidence\n    by_orbit, site, copies, _ = _load(claim)\n                                ^^^^^^^^^^^^\n  File \"/home/runner/work/satellite-claim-check/satellite-claim-check/src/satcheck/evidence/sentinel1.py\", line 94, in _load\n    items = list(cat.search(collections=[COLLECTION], bbox=bbox_lonlat(claim, fp),\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\npystac_client.exceptions.APIError: upstream request timeout\n"
+  "orbits_used": 3,
+  "counts": [
+   [
+    30,
+    3
+   ],
+   [
+    31,
+    2
+   ],
+   [
+    27,
+    2
+   ],
+   [
+    25,
+    0
+   ],
+   [
+    24,
+    0
+   ],
+   [
+    17,
+    0
+   ]
+  ],
+  "site_pixels": 318
  },
- "fingerprint": "caf14b120ac1f130"
+ "fingerprint": "7366c4b9540f6fbf"
 }
