@@ -1451,3 +1451,6 @@ data/claims/case_kramatorsk.jsonl,48811867679,case-kramatorsk-dorm28-20230108,se
 data/claims/case_kramatorsk.jsonl,48811867679,case-kramatorsk-dorm28-20230108,sentinel2,ok,53.0
 data/claims/case_kramatorsk.jsonl,48811867679,case-kramatorsk-dorm47-20230108,sentinel1,ok,109.0
 data/claims/case_kramatorsk.jsonl,48811867679,case-kramatorsk-dorm47-20230108,sentinel2,ok,35.0
+data/claims/ems_dev_controls.jsonl,48813053479,ems-emsr659-aoi01__date,sentinel2,error:RasterioIOError,9.0
+data/claims/ems_dev_controls.jsonl,48813053479,ems-emsr664-aoi01__date,sentinel2,error:RasterioIOError,7.0
+data/claims/ems_dev_controls.jsonl,48813053479,ems-emsr672-aoi01__date,sentinel2,ok,369.0
