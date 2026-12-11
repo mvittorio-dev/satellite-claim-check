@@ -1447,3 +1447,7 @@ data/claims/ems_dev_controls.jsonl,48700436321,ems-emsr754-aoi04__date,sentinel1
 data/claims/ems_dev_controls.jsonl,48700436321,ems-emsr773-aoi03__date,sentinel1,ok,105.0
 data/claims/ukr_dev.jsonl,48770101770,ukr-hostomel-2022_cda-00864,sentinel2,ok,142.0
 data/claims/ukr_dev.jsonl,48770101770,ukr-irpin-2022_cda-00219,sentinel2,ok,98.0
+data/claims/case_kramatorsk.jsonl,48811867679,case-kramatorsk-dorm28-20230108,sentinel1,ok,68.0
+data/claims/case_kramatorsk.jsonl,48811867679,case-kramatorsk-dorm28-20230108,sentinel2,ok,53.0
+data/claims/case_kramatorsk.jsonl,48811867679,case-kramatorsk-dorm47-20230108,sentinel1,ok,109.0
+data/claims/case_kramatorsk.jsonl,48811867679,case-kramatorsk-dorm47-20230108,sentinel2,ok,35.0
