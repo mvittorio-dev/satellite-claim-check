@@ -1,12 +1,15 @@
 {
  "source": "sentinel2",
- "z": null,
- "absolute": null,
- "usable": false,
- "reason": "error:APIError",
+ "z": 0.659702731997534,
+ "absolute": 0.2896550001204014,
+ "usable": true,
+ "reason": "",
  "details": {
-  "message": "upstream request timeout",
-  "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/satellite-claim-check/satellite-claim-check/src/satcheck/engine.py\", line 85, in gather\n    e = ev_mod.get(name).evidence(claim)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/satellite-claim-check/satellite-claim-check/src/satcheck/evidence/sentinel2.py\", line 172, in evidence\n    post = load_stack(claim.lon, claim.lat, fp.half_width_m, *windows[1],\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/satellite-claim-check/satellite-claim-check/src/satcheck/evidence/sentinel2.py\", line 131, in load_stack\n    items = list(client.search(collections=[cat[\"collection\"]], bbox=bbox,\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\npystac_client.exceptions.APIError: upstream request timeout\n"
+  "site_missing_fraction": 0.0,
+  "catalogue": "planetary-computer",
+  "scenes_pre": 11,
+  "scenes_post": 4,
+  "resolution_m": 10.0
  },
  "fingerprint": "ee66c18c2880ee94"
 }

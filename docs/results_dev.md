@@ -70,8 +70,8 @@ With the proposed ceilings, clear change at or around the site: 57 of 68 true cl
 |:-----------|:-----------|---------:|------------:|------------------:|---------------------:|------------------:|----------:|-------------:|----------------:|--------:|
 | sentinel1  | control    |       68 |          68 |             8.239 |                6.03  |             6.96  |     0.95  |           15 |               2 |   0.686 |
 | sentinel1  | abroad     |       68 |          68 |             8.239 |                6.648 |             7.425 |     0.892 |           15 |               1 |   0.759 |
-| sentinel2  | control    |       66 |          68 |             0.242 |                0.21  |             0.399 |     0.573 |            0 |               0 |   0.445 |
-| sentinel2  | abroad     |       66 |          65 |             0.242 |                0.098 |             0.282 |     0.857 |            0 |               0 |   0.469 |
+| sentinel2  | control    |       68 |          68 |             0.242 |                0.21  |             0.399 |     0.573 |            0 |               0 |   0.45  |
+| sentinel2  | abroad     |       68 |          65 |             0.242 |                0.098 |             0.282 |     0.857 |            0 |               0 |   0.474 |
 | alphaearth | control    |       68 |          68 |             0.062 |                0.121 |             0.164 |     0.073 |            0 |               0 |   0.506 |
 | alphaearth | abroad     |       68 |          68 |             0.062 |                0.031 |             0.063 |     0.822 |            0 |               0 |   0.535 |
 
@@ -80,7 +80,6 @@ With the proposed ceilings, clear change at or around the site: 57 of 68 true cl
 |                                            |   0 |
 |:-------------------------------------------|----:|
 | ('abroad', 'sentinel2', 'cloud_over_site') |   3 |
-| ('true', 'sentinel2', 'error:APIError')    |   2 |
 
 ## Notes for interpretation
 
