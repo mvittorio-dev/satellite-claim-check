@@ -2,67 +2,91 @@
 
 Two claim sets: the main set (Ukraine destroyed buildings, below) and the secondary set (Copernicus EMS fires and floods, after it).
 
-# Main set: Ukraine destroyed buildings, development part (protocol v0.3, 10 December 2026)
+# Main set: Ukraine destroyed buildings, development part (interim, 11 December 2026)
 
-68 buildings recorded as destroyed by UNOSAT in Kyiv west (Bucha, Irpin, Hostomel, Vorzel), Borodyanka and Chernihiv, spring 2022, and the same 68 places one year earlier (2021) as controls. Every number below is printed by `scripts/results_ukr_dev.py` from the stored evidence and `config/thresholds.toml`. The held-out part (Kharkiv, Mariupol) has not been scored.
+**Status: interim.** The radar method was corrected on 11 December (Sentinel-1A only; see below) and the `destroyed` ceilings are awaiting a decision. Numbers below use the corrected radar and the ceilings still in `config/thresholds.toml` (Sentinel-1 5.7, Sentinel-2 0.40). Every number is printed by `scripts/results_ukr_dev.py`. The held-out part (Kharkiv, Mariupol) has not been scored.
 
-## Summary
+Three sets of 68: buildings UNOSAT recorded as destroyed in spring 2022 (Kyiv west, Borodyanka, Chernihiv); the same places one year earlier (2021); and the same dates at places within 1 km of town centres in Poland, Slovakia, Hungary and Romania (2022).
 
-- **Primary outcome: 0 of 68 true claims contradicted** (95% interval 0% to 5%).
-- **The 2021 controls were never contradicted either.** In these towns radar always showed some change, so the engine never reached "no visible change". It therefore cannot support a denial ("nothing was hit") at any of these places: the harmful error in both directions was absent.
-- **Site-level support: 11 of 68 true claims (16%) vs 1 of 68 controls.** In most cases the destroyed building did not stand out from its surroundings, because the surroundings were damaged too: 53 of 68 true claims were "area changed, site not confirmed".
-- **Radar is the only useful open source at this scale.** The raw radar change at the site separated war-time true claims from peacetime controls almost perfectly (AUC 0.997). Optical change (Sentinel-2) did not (AUC 0.57), and AlphaEarth's raw year-to-year distance ran the wrong way (AUC 0.07; see notes).
-- After the thresholds change below, clear change at or around the site: 64 of 68 true claims (94%) vs 12 of 68 controls (18%). The control figure is in-sample (the ceilings were set on these controls), so the held-out set is the real test.
+## What changed on 11 December
 
-## Threshold change on these data (before the held-out set)
+1. **Same-dates controls abroad** showed that the near-perfect radar separation reported on 10 December was mostly a 2022 effect: at peaceful places, spring 2022 read about 50% higher than spring 2021 or 2023.
+2. **Cause:** "before" images from two satellites (Sentinel-1A and -1B) were compared with "after" images from Sentinel-1A only, because Sentinel-1B stopped in December 2021. The two instruments differ by about 0.3 dB, which a t-statistic over many images turns into "change". Comparing each satellite with itself removed the 2022 excess but made 2021 read high (twice as many comparisons, larger maximum by chance).
+3. **Fix:** radar uses **Sentinel-1A only**, the satellite flying through the whole period, so every year has the same number and length of comparisons. Year diagnostic at 24 peaceful places (median radar change): 7.0 (2021), 6.2 (2022), 5.8 (2023). The remaining year-to-year variation is of the size expected from season and weather.
+4. AlphaEarth is no longer used for `destroyed` claims (`docs/alphaearth_check.md`); its numbers below are for the record only.
 
-With the provisional ceilings, 67 of 68 peacetime controls were marked "area changed": radar |t| at a 100 m urban site never fell below 3.9 in spring-versus-previous-year comparisons (the 3.3 default comes from PWTT, which uses a different statistic), and the general optical change index exceeded 0.10 at most controls (seasonal change). Following the rule already used for the flood index, both ceilings for `destroyed` claims were set to the 90th percentile of the development controls: Sentinel-1 5.7, Sentinel-2 0.40. Floors (the "quiet" levels) were not changed.
+## Summary (corrected radar, current ceilings)
+
+- **0 of 68 true claims contradicted** (95% interval 0% to 5%); no control was contradicted either.
+- **Building-level support: 15 of 68 true claims (22%)** vs 2 of 68 one-year-earlier controls and 1 of 68 controls abroad.
+- **Radar raw change separates true claims from both control sets** (AUC 0.95 against one year earlier, 0.89 against same dates abroad); the site-versus-surroundings score is weaker (0.69 and 0.76).
+- **The current ceilings flag most controls as "area changed"** (48 and 56 of 68), so the area-level verdict needs new ceilings (below).
+
+## Proposed ceilings (for decision)
+
+Same rule as before (90th percentile of development controls), applied to **both control sets pooled** (136 places):
+
+| Ceilings (Sentinel-1 / Sentinel-2) | True: supported / area / contradicted / can't tell | One year earlier | Same dates abroad |
+|---|---|---|---|
+| Current 5.7 / 0.40 | 15 / 53 / 0 / 0 | 2 / 48 / 0 / 18 | 1 / 56 / 0 / 11 |
+| **Proposed: pooled 90th percentile 7.2 / 0.37** | 15 / 42 / 0 / 11 | 2 / 13 / 0 / 53 | 1 / 12 / 0 / 55 |
+| Abroad only, 90th percentile 7.4 / 0.28 | 15 / 40 / 0 / 13 | 2 / 27 / 0 / 39 | 1 / 13 / 0 / 54 |
+
+With the proposed ceilings, clear change at or around the site: 57 of 68 true claims (84%) vs 15 of 68 (22%) and 13 of 68 (19%) controls. These control rates are in-sample by construction; the held-out set is the test.
 
 ### Verdicts by cluster
 
 |                           |   supported |   area_changed |   contradicted |   cant_tell |
 |:--------------------------|------------:|---------------:|---------------:|------------:|
-| ('control', 'borodyanka') |           0 |              1 |              0 |           7 |
-| ('control', 'chernihiv')  |           0 |              7 |              0 |          23 |
-| ('control', 'kyiv-west')  |           1 |              3 |              0 |          26 |
-| ('true', 'borodyanka')    |           1 |              7 |              0 |           0 |
-| ('true', 'chernihiv')     |           5 |             23 |              0 |           2 |
-| ('true', 'kyiv-west')     |           5 |             23 |              0 |           2 |
+| ('abroad', 'borodyanka')  |           0 |              7 |              0 |           1 |
+| ('abroad', 'chernihiv')   |           1 |             23 |              0 |           6 |
+| ('abroad', 'kyiv-west')   |           0 |             26 |              0 |           4 |
+| ('control', 'borodyanka') |           0 |              7 |              0 |           1 |
+| ('control', 'chernihiv')  |           1 |             23 |              0 |           6 |
+| ('control', 'kyiv-west')  |           1 |             18 |              0 |          11 |
+| ('true', 'borodyanka')    |           2 |              6 |              0 |           0 |
+| ('true', 'chernihiv')     |           7 |             23 |              0 |           0 |
+| ('true', 'kyiv-west')     |           6 |             24 |              0 |           0 |
 
-- true: supported 11/68 (16%; 95% CI 9% to 27%)
+- true: supported 15/68 (22%; 95% CI 14% to 33%)
 - true: area_changed 53/68 (78%; 95% CI 67% to 86%)
 - true: contradicted 0/68 (0%; 95% CI 0% to 5%)
-- true: cant_tell 4/68 (6%; 95% CI 2% to 14%)
-- true: clear change at or around the site 64/68 (94%; 95% CI 86% to 98%)
-- control: supported 1/68 (1%; 95% CI 0% to 8%)
-- control: area_changed 11/68 (16%; 95% CI 9% to 27%)
+- true: cant_tell 0/68 (0%; 95% CI 0% to 5%)
+- true: clear change at or around the site 68/68 (100%; 95% CI 95% to 100%)
+- control: supported 2/68 (3%; 95% CI 1% to 10%)
+- control: area_changed 48/68 (71%; 95% CI 59% to 80%)
 - control: contradicted 0/68 (0%; 95% CI 0% to 5%)
-- control: cant_tell 56/68 (82%; 95% CI 72% to 90%)
-- control: clear change at or around the site 12/68 (18%; 95% CI 10% to 28%)
+- control: cant_tell 18/68 (26%; 95% CI 17% to 38%)
+- control: clear change at or around the site 50/68 (74%; 95% CI 62% to 83%)
+- abroad: supported 1/68 (1%; 95% CI 0% to 8%)
+- abroad: area_changed 56/68 (82%; 95% CI 72% to 90%)
+- abroad: contradicted 0/68 (0%; 95% CI 0% to 5%)
+- abroad: cant_tell 11/68 (16%; 95% CI 9% to 27%)
+- abroad: clear change at or around the site 57/68 (84%; 95% CI 73% to 91%)
 
 ### Raw readings and separation (usable readings)
 
-| source     |   n_true |   n_control |   raw_median_true |   raw_median_control |   raw_p90_control |   auc_raw |   z_gt3_true |   z_gt3_control |   auc_z |
-|:-----------|---------:|------------:|------------------:|---------------------:|------------------:|----------:|-------------:|----------------:|--------:|
-| sentinel1  |       64 |          65 |             9.958 |                5.153 |             5.698 |     0.997 |           11 |               1 |   0.705 |
-| sentinel2  |       66 |          68 |             0.242 |                0.21  |             0.399 |     0.573 |            0 |               0 |   0.445 |
-| alphaearth |       68 |          68 |             0.062 |                0.121 |             0.164 |     0.073 |            0 |               0 |   0.506 |
+| source     | controls   |   n_true |   n_control |   raw_median_true |   raw_median_control |   raw_p90_control |   auc_raw |   z_gt3_true |   z_gt3_control |   auc_z |
+|:-----------|:-----------|---------:|------------:|------------------:|---------------------:|------------------:|----------:|-------------:|----------------:|--------:|
+| sentinel1  | control    |       68 |          68 |             8.239 |                6.03  |             6.96  |     0.95  |           15 |               2 |   0.686 |
+| sentinel1  | abroad     |       68 |          68 |             8.239 |                6.648 |             7.425 |     0.892 |           15 |               1 |   0.759 |
+| sentinel2  | control    |       66 |          68 |             0.242 |                0.21  |             0.399 |     0.573 |            0 |               0 |   0.445 |
+| sentinel2  | abroad     |       66 |          65 |             0.242 |                0.098 |             0.282 |     0.857 |            0 |               0 |   0.469 |
+| alphaearth | control    |       68 |          68 |             0.062 |                0.121 |             0.164 |     0.073 |            0 |               0 |   0.506 |
+| alphaearth | abroad     |       68 |          68 |             0.062 |                0.031 |             0.063 |     0.822 |            0 |               0 |   0.535 |
 
 ### Unusable readings
 
-|                                                   |   0 |
-|:--------------------------------------------------|----:|
-| ('control', 'sentinel1', 'error:RasterioIOError') |   3 |
-| ('true', 'sentinel1', 'error:APIError')           |   2 |
-| ('true', 'sentinel1', 'error:RasterioIOError')    |   2 |
-| ('true', 'sentinel2', 'error:APIError')           |   2 |
+|                                            |   0 |
+|:-------------------------------------------|----:|
+| ('abroad', 'sentinel2', 'cloud_over_site') |   3 |
+| ('true', 'sentinel2', 'error:APIError')    |   2 |
 
 ## Notes for interpretation
 
-- **Sentinel-1 revisit.** Sentinel-1B failed in December 2021, so the 2022 after-windows had 2–3 radar passes per track, the 2021 controls mostly 4–6 (counted from the stored evidence). Fewer passes make the t-statistic smaller, so the radar difference between true claims and controls is, if anything, understated.
-- **AlphaEarth.** At the same places, the distance between the 2020 and 2021 annual embeddings (controls, median 0.12) was larger than between 2021 and 2022 (destroyed buildings, median 0.06), and the site did not stand out from its comparison patches in either case. This looks like a year-to-year shift of the embeddings that is larger than the signal of a destroyed house at 10 m. It has not been checked against other places or years and is not yet explained; until it is, AlphaEarth raw distances are not comparable across year pairs.
-- **Single buildings at 10 m.** Most destroyed structures here are houses smaller than one Sentinel-2 pixel block; the 100 m site holds many undamaged pixels. Site-level confirmation is rare for that reason, not because the destruction did not happen.
-- **Dependence.** Buildings within one cluster share images and surroundings; the interval assumes independence and is too narrow to that extent.
+- **Single buildings at 10 m.** Most destroyed structures are houses smaller than a 100 m site; site-level confirmation is rare for that reason, not because the destruction did not happen.
+- **Controls abroad differ in landscape** (Polish, Slovak, Hungarian and Romanian towns): optical change in particular is lower there (median 0.10 vs 0.21 in the same Ukrainian places a year earlier), which is why the two control sets are pooled.
+- **Dependence.** Buildings within one cluster share images and surroundings; intervals assume independence and are too narrow to that extent.
 
 # Secondary set: fires and floods (protocol v0.2, 10 December 2026)
 
