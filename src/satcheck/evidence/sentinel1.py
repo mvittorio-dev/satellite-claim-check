@@ -76,6 +76,23 @@ def from_arrays(by_orbit: list[tuple[dict, dict]], change: ChangeType,
                              "site_pixels": int(s.size)})
 
 
+def group_items(items) -> dict:
+    """Group scenes by (relative orbit, satellite).
+
+    Before and after images are compared only within one satellite. Mixing
+    Sentinel-1A and -1B (or -1C) in one comparison inflated the change
+    statistic: at peaceful places, spring 2022 (after Sentinel-1B stopped in
+    December 2021) read about 50% higher than spring 2021 or 2023
+    (docs/results_dev.md, radar year diagnostic, 11 Dec 2026).
+    """
+    groups: dict = {}
+    for it in items:
+        key = (it.properties.get("sat:relative_orbit"),
+               str(it.properties.get("platform", "")).lower())
+        groups.setdefault(key, []).append(it)
+    return groups
+
+
 def _load(claim: Claim):  # pragma: no cover - needs network (runs in Actions)
     import odc.stac
     import planetary_computer
@@ -95,14 +112,12 @@ def _load(claim: Claim):  # pragma: no cover - needs network (runs in Actions)
                             datetime=f"{pre_start}/{post_end}").items())
     if not items:
         return None, None, None, None
-    groups: dict = {}
-    for it in items:
-        groups.setdefault(it.properties.get("sat:relative_orbit"), []).append(it)
+    groups = group_items(items)
     by_orbit, site, copies, grid = [], None, None, None
     start = np.datetime64(claim.start)
     for orbit_items in groups.values():
-        # Load each relative orbit on its own so passes with different look
-        # geometry are never merged; same grid for all orbits.
+        # Load each relative orbit and satellite on its own, so passes with
+        # different look geometry or sensor are never merged; same grid for all.
         ds = odc.stac.load(orbit_items, bands=["vv", "vh"], crs=f"EPSG:{epsg}",
                            resolution=resolution_m(fp), x=(cx - h, cx + h),
                            y=(cy - h, cy + h), groupby="solar_day", dtype="float32")

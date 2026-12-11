@@ -336,3 +336,14 @@ def test_claim_type_thresholds_for_sentinel2():
     # built claims keep the general-change ceiling
     r = decide(claim("built"), [ev("sentinel2", 0.2, 0.12)], th)
     assert r.verdict is Verdict.AREA_CHANGED
+
+
+def test_radar_scenes_grouped_by_orbit_and_satellite():
+    from types import SimpleNamespace
+    from satcheck.evidence.sentinel1 import group_items
+    items = [SimpleNamespace(properties={"sat:relative_orbit": 36, "platform": p})
+             for p in ("SENTINEL-1A", "SENTINEL-1B", "SENTINEL-1A")]
+    items.append(SimpleNamespace(properties={"sat:relative_orbit": 7, "platform": "SENTINEL-1A"}))
+    g = group_items(items)
+    assert {k: len(v) for k, v in g.items()} == {(36, "sentinel-1a"): 2, (36, "sentinel-1b"): 1,
+                                                 (7, "sentinel-1a"): 1}
