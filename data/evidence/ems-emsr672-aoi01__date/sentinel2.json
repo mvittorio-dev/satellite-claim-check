@@ -1,12 +1,15 @@
 {
  "source": "sentinel2",
- "z": null,
- "absolute": null,
- "usable": false,
- "reason": "error:RasterioIOError",
+ "z": 1.746022513457748,
+ "absolute": 0.08274644763108287,
+ "usable": true,
+ "reason": "",
  "details": {
-  "message": "HTTP response code: 403",
-  "trace": "Traceback (most recent call last):\n  File \"rasterio/_base.pyx\", line 322, in rasterio._base.DatasetBase.__init__\n  File \"rasterio/_base.pyx\", line 234, in rasterio._base.open_dataset\n  File \"rasterio/_err.pyx\", line 359, in rasterio._err.exc_wrap_pointer\nrasterio._err.CPLE_HttpResponseError: HTTP response code: 403\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/satellite-claim-check/satellite-claim-check/src/satcheck/engine.py\", line 83, in gather\n    e = ev_mod.get(name).evidence(claim)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/satellite-claim-check/satellite-claim-check/src/satcheck/evidence/sentinel2.py\", line 172, in evidence\n    post = load_stack(claim.lon, claim.lat, fp.half_width_m, *windows[1],\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/satellite-claim-check/satellite-claim-check/src/satcheck/evidence/sentinel2.py\", line 141, in load_stack\n    ds = odc.stac.load(items, bands=list(b.values()), crs=f\"EPSG:{epsg}\",\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nrasterio.errors.RasterioIOError: HTTP response code: 403\n"
+  "site_missing_fraction": 0.0,
+  "catalogue": "planetary-computer",
+  "scenes_pre": 18,
+  "scenes_post": 6,
+  "resolution_m": 10.0
  },
  "fingerprint": "4035ee80c1970451"
 }

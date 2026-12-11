@@ -13,7 +13,7 @@ This library takes a claim about a physical event at a place and time, looks at 
 
 It is a triage tool for fact-checkers, analysts and researchers. It ranks claims worth a closer look and shows the pictures. It does not replace human verification.
 
-> **Status, December 2026.** The engine works end to end on real imagery (examples below). The benchmark of real claims is being collected under a fixed [protocol](docs/protocol.md); there are no accuracy figures yet. Thresholds are provisional until that benchmark sets them.
+> **Status, December 2026.** The engine works end to end on real imagery (examples below). Thresholds were set on development data ([results](docs/results_dev.md)); the method is about to be frozen and registered, and only then tested once on held-out claims. There are no final accuracy figures yet.
 
 ---
 
@@ -31,16 +31,16 @@ satcheck report my_claims.jsonl --out reports/my-check --draw
 
 **The claim.** On 16 March 2022 an air strike destroyed the Donetsk Regional Academic Drama Theatre in Mariupol, Ukraine, where hundreds of civilians were sheltering. Amnesty International documented the attack ([report EUR 50/5713/2022](https://www.amnesty.org/en/documents/eur50/5713/2022/en/)). In the tool, the claim is one line: a point (47.0960 N, 37.5487 E, from Amnesty's satellite image caption), a date, the type *destroyed* and an approximate building size.
 
-![Mariupol Drama Theatre: Sentinel-2 before and after, Sentinel-1 radar change, AlphaEarth year-on-year change](docs/img/example-mariupol-theatre.png)
+![Mariupol Drama Theatre: Sentinel-2 before and after, Sentinel-1 radar change, AlphaEarth year-on-year change (not used for the verdict)](docs/img/example-mariupol-theatre.png)
 
 **What each panel shows**
 
 1. **Before, 14 November 2021** (Sentinel-2, 10 m pixels). The theatre's red roof is visible inside the orange circle.
 2. **After, 19 March 2022**, three days after the strike. The roof is gone.
 3. **Radar change** (Sentinel-1, before vs after). Darker blue means a bigger change in the radar echo. The whole city is dark: Mariupol was under siege and damaged everywhere, so the theatre does **not** stand out from the patches around it (dashed circles).
-4. **Year-on-year change** (AlphaEarth embeddings, 2021 to 2022). The theatre stands out from its surroundings.
+4. **Year-on-year change** (AlphaEarth embeddings, 2021 to 2022). Shown for reference only: AlphaEarth is no longer used for destroyed buildings, because on 68 test buildings it did not tell destroyed houses from normal year-to-year change ([check](docs/alphaearth_check.md)). Here the theatre, a large building, does stand out.
 
-**Verdict: supported.** AlphaEarth shows the site changing more than the patches around it (z = 3.1, just above the provisional threshold of 3; z measures how many "typical spreads" the site sits above its neighbours). The radar shows heavy change at the site in raw terms, but so much changed nearby that it cannot single the theatre out.
+**Verdict: area changed, site not confirmed.** The radar change at the site is large (7.3, above the 7.2 ceiling set on peaceful places), but the site does not stand out from the patches around it (z = 0.2; z measures how many "typical spreads" the site sits above its neighbours), because the whole city was damaged. The optical change index over the 100 m circle is small (0.045): the lost roof is clear to the eye but covers only part of the circle. So the tool reports that the area clearly changed without claiming it can single out the theatre.
 
 **Why this case matters.** A tool that only asked "does the site look different from its neighbours?" would see the radar panel and conclude *nothing special happened here*. In a city destroyed everywhere, it could then "contradict" a true claim. That is the most harmful mistake this tool can make, so the rules forbid it: a *contradicted* verdict needs every source to be quiet both relative to the surroundings **and** in absolute terms. Here the raw radar change is large, so contradiction is impossible.
 
@@ -88,10 +88,10 @@ A *contradicted* verdict means the open data show no change of the claimed kind 
 
    | Source | What it measures | Strength | Limit |
    |---|---|---|---|
-   | Sentinel-1 radar | change in radar echo, before vs after (in the style of the Pixel-Wise T-Test, Ballinger 2024) | sees through cloud and at night | noisy; one pass every 6–12 days per track, depending on the year |
+   | Sentinel-1 radar | change in radar echo, before vs after (in the style of the Pixel-Wise T-Test, Ballinger 2024); Sentinel-1A only, so every year is compared the same way | sees through cloud and at night | noisy; one pass every 12 days per track |
    | Sentinel-2 optical | burn, water or colour change between cloud-free images | easy to read, 10 m | blocked by cloud |
    | NASA FIRMS | satellite fire detections vs the same weeks in earlier years (archive, or near-real-time for recent months) | daily | fires only |
-   | AlphaEarth Foundations | how much the yearly "fingerprint" of each 10 m pixel changed | sums up a whole year of imagery | annual: no date within the year; events late in a year are compared with the next year's layer |
+   | AlphaEarth Foundations | how much the yearly "fingerprint" of each 10 m pixel changed (used for new construction only) | sums up a whole year of imagery | annual: no date within the year; does not see single destroyed buildings |
 
 3. **Fair comparison.** Each source compares the claimed site with 6 to 24 patches of the same size and shape around it (the dashed circles). Whole patches are used, not scattered pixels, because real landscapes are patchy. In simulations, the scattered-pixel shortcut overstated how unusual a site was by a factor of 6 to 16.
 4. **Fixed rules** turn the evidence into a verdict ([protocol, section 4](docs/protocol.md)). They are set on past events and frozen before the final test. Two rules matter most in practice:
@@ -101,7 +101,7 @@ A *contradicted* verdict means the open data show no change of the claimed kind 
 Example output for a list of claims:
 
 ```
-mariupol-theatre: Supported. In yearly change (AlphaEarth), the site changes more than the area around it.
+mariupol-theatre: Area changed, site not confirmed. In radar (Sentinel-1), the wider area clearly changed, but the site does not stand out from its surroundings, so this specific place cannot be confirmed.
 evia-fire:        Supported. Far more fires were detected at the site than in the same weeks of earlier years (NASA FIRMS).
 single-vehicle:   Can't tell. The object is too small for free 10 m satellite images.
 ```

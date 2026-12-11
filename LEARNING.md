@@ -34,9 +34,10 @@ For each claim type, explain why these sources are used:
 
 - *burned:* FIRMS and Sentinel-2;
 - *flooded:* Sentinel-1 and Sentinel-2;
-- *destroyed:* Sentinel-1, Sentinel-2 and AlphaEarth.
+- *destroyed:* Sentinel-1 and Sentinel-2;
+- *built:* Sentinel-1, Sentinel-2 and AlphaEarth.
 
-Why is AlphaEarth not used for floods or fires? (Hint: it gives one summary per year.)
+Why is AlphaEarth not used for floods or fires? (Hint: it gives one summary per year.) And why was it dropped for destroyed buildings? (Hint: read `docs/alphaearth_check.md`.)
 
 ---
 
@@ -89,20 +90,20 @@ from satcheck.verdict import Evidence, decide
 c = Claim("x", "a building was destroyed", "destroyed", 47.1, 37.5, 0.1, "2022-03-10", "2022-03-20")
 cases = {
     "damage everywhere": [Evidence("sentinel1", z=0.4, absolute=6.0, usable=True),
-                          Evidence("alphaearth", z=0.5, absolute=0.4, usable=True)],
+                          Evidence("sentinel2", z=0.5, absolute=0.4, usable=True)],
     "truly quiet x2":    [Evidence("sentinel1", z=0.4, absolute=1.5, usable=True),
-                          Evidence("alphaearth", z=0.5, absolute=0.05, usable=True)],
+                          Evidence("sentinel2", z=0.5, absolute=0.02, usable=True)],
     "one quiet, cloud":  [Evidence("sentinel1", z=0.4, absolute=1.5, usable=True),
                           Evidence("sentinel2", usable=False, reason="cloud")],
     "one clear":         [Evidence("sentinel1", z=0.4, absolute=6.0, usable=True),
-                          Evidence("alphaearth", z=3.1, absolute=0.4, usable=True)],
+                          Evidence("sentinel2", z=3.1, absolute=0.4, usable=True)],
 }
 for name, ev in cases.items():
     r = decide(c, ev)
     print(name, r.verdict.value, r.reason)
 ```
 
-You should get, in order: *area changed, site not confirmed* (large raw change everywhere, but the site does not stand out), *contradicted* (quiet in both sources), *can't tell* (only one quiet source) and *supported* (change in AlphaEarth).
+You should get, in order: *area changed, site not confirmed* (large raw change everywhere, but the site does not stand out), *contradicted* (quiet in both sources), *can't tell* (only one quiet source) and *supported* (the site stands out in Sentinel-2).
 
 1. Explain each result from the code.
 2. Change the claim type to `"untouched"` and run "truly quiet x2" again: the verdict becomes *supported*. Why?
