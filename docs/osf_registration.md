@@ -1,9 +1,9 @@
 # OSF Preregistration: text for each field
 
-Prepared 15 December 2026 for the OSF Preregistration form. Copy each block into the matching field. If a field allows files, attach `docs/protocol.md` (draft v0.5). If this text and the protocol differ, the protocol applies. For the journal (double-blind review), share the registration through an anonymised view-only link.
+Prepared 15 December 2026 for the OSF Preregistration form. Copy each block into the matching field. If a field allows files, attach `docs/protocol.md` (version 1.0). If this text and the protocol differ, the protocol applies. For the journal (double-blind review), share the registration through an anonymised view-only link.
 
 Fixed version of the protocol and code:
-https://github.com/mvittorio-dev/satellite-claim-check/tree/5da00f1f054b4d332e59b9c76089d6e8b9a63283
+https://github.com/mvittorio-dev/satellite-claim-check/tree/483d69f1aa45016e726335133ff4c273f44cfae6
 
 ---
 
@@ -13,7 +13,7 @@ https://github.com/mvittorio-dev/satellite-claim-check/tree/5da00f1f054b4d332e59
 Checking physical claims in war reporting with open satellite data: a preregistered test on destroyed buildings in Ukraine
 
 **Description**
-Claims about the war in Ukraine often depend on a physical fact: a building was destroyed, or it was not. This study tests whether free satellite data can check such claims without causing harm. An open-source method compares Sentinel-1 radar and Sentinel-2 optical images of the claimed site with its surroundings. It returns one of four verdicts: supported; area changed, site not confirmed; contradicted; can't tell. Buildings recorded as destroyed by the UN Satellite Centre (UNOSAT) in 2022 are the true claims. The same places one year earlier, and the same dates in towns outside the war zone, are the controls. The main outcome is the share of real destruction marked contradicted, because that error would support denial propaganda. Rules and thresholds were set on the Kyiv region and Chernihiv and will be tested once on Kharkiv and Mariupol. A small case series checks physical claims from pro-Kremlin disinformation catalogued by EUvsDisinfo. Protocol and code: https://github.com/mvittorio-dev/satellite-claim-check/tree/5da00f1f054b4d332e59b9c76089d6e8b9a63283
+Claims about the war in Ukraine often depend on a physical fact: a building was destroyed, or it was not. This study tests whether free satellite data can check such claims without causing harm. An open-source method compares Sentinel-1 radar and Sentinel-2 optical images of the claimed site with its surroundings. It returns one of four verdicts: supported; area changed, site not confirmed; contradicted; can't tell. Buildings recorded as destroyed by the UN Satellite Centre (UNOSAT) in 2022 are the true claims. The same places one year earlier, and the same dates in towns outside the war zone, are the controls. The main outcome is the share of real destruction marked contradicted, because that error would support denial propaganda. Rules and thresholds were set on the Kyiv region and Chernihiv and will be tested once on Kharkiv and Mariupol. A small case series checks physical claims from pro-Kremlin disinformation catalogued by EUvsDisinfo. Protocol and code: https://github.com/mvittorio-dev/satellite-claim-check/tree/483d69f1aa45016e726335133ff4c273f44cfae6
 
 **License:** CC-BY 4.0.
 **Subjects:** Geographic Information Sciences (or Remote Sensing); Journalism Studies (or Communication); International Relations (or Peace and Conflict Studies).
@@ -143,7 +143,7 @@ Labelled as exploratory:
 
 ## Other
 
-Documents in the repository: full plan `docs/protocol.md` (draft v0.5); development results `docs/results_dev.md`; change log and audit `docs/logs.md`; performance log `docs/performance.md`. Code is MIT-licensed; claim files keep the licences of their sources.
+Documents in the repository: full plan `docs/protocol.md` (version 1.0); development results `docs/results_dev.md`; change log and audit `docs/logs.md`; performance log `docs/performance.md`. Code is MIT-licensed; claim files keep the licences of their sources.
 
 Changes made on development data before registration (all logged):
 - AlphaEarth dropped for destroyed and untouched claims;
