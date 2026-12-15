@@ -1,22 +1,22 @@
 {
  "example-mariupol-theatre": {
-  "verdict": "supported",
-  "reason": "change_in:alphaearth",
-  "explanation": "Supported. In yearly change (AlphaEarth), the site changes more than the area around it.",
+  "verdict": "area_changed",
+  "reason": "area_change_in:sentinel1",
+  "explanation": "Area changed, site not confirmed. In radar (Sentinel-1), the wider area clearly changed, but the site does not stand out from its surroundings, so this specific place cannot be confirmed.",
   "evidence": {
    "sentinel1": {
-    "z": -0.01,
-    "absolute": 8.191,
+    "z": 0.22,
+    "absolute": 7.308,
     "usable": true,
     "reason": "",
     "orbits_used": 2,
     "counts": [
      [
-      53,
+      30,
       3
      ],
      [
-      52,
+      30,
       2
      ]
     ],
@@ -32,24 +32,20 @@
     "scenes_pre": 5,
     "scenes_post": 4,
     "resolution_m": 10.0
-   },
-   "alphaearth": {
-    "z": 3.07,
-    "absolute": 0.073,
-    "usable": true,
-    "reason": "",
-    "site_pixels": 463,
-    "years": [
-     2021,
-     2022
-    ],
-    "step": 1
    }
   },
+  "panels": [
+   "Before: 14 Nov 2021",
+   "After: 19 Mar 2022",
+   "Radar change, Sentinel-1A",
+   "AlphaEarth, 2021 to 2022 (reference only)"
+  ],
   "photos": {
    "before": "2021-11-14",
    "after": "2022-03-19",
-   "catalogue": "earth-search"
+   "catalogue": "earth-search",
+   "clear_before": 1.0,
+   "clear_after": 1.0
   }
  },
  "example-oleshky-flood": {
@@ -95,57 +91,56 @@
     "resolution_m": 20.0
    }
   },
+  "panels": [
+   "Before: 03 Jun 2023",
+   "After: 18 Jun 2023",
+   "Radar change, Sentinel-1A"
+  ],
   "photos": {
    "before": "2023-06-03",
    "after": "2023-06-18",
-   "catalogue": "earth-search"
+   "catalogue": "earth-search",
+   "clear_before": 0.99,
+   "clear_after": 0.9
   }
  },
  "example-single-vehicle": {
   "verdict": "cant_tell",
   "reason": "below_resolution",
   "explanation": "Can't tell. The object is too small for free 10 m satellite images.",
+  "evidence": {}
+ },
+ "example-evia-fire": {
+  "verdict": "supported",
+  "reason": "change_in:firms",
+  "explanation": "Supported. Far more fires were detected at the site than in the same weeks of earlier years (NASA FIRMS).",
   "evidence": {
-   "sentinel1": {
-    "z": -0.01,
-    "absolute": 8.191,
+   "firms": {
+    "z": 528.0,
+    "absolute": 528.0,
     "usable": true,
     "reason": "",
-    "orbits_used": 2,
-    "counts": [
-     [
-      53,
-      3
-     ],
-     [
-      52,
-      2
-     ]
+    "count": 528,
+    "baseline": [
+     0,
+     0,
+     0
     ],
-    "site_pixels": 312
+    "products": [
+     "MODIS_SP",
+     "VIIRS_SNPP_SP"
+    ]
    },
    "sentinel2": {
-    "z": -0.01,
-    "absolute": 0.045,
+    "z": 0.62,
+    "absolute": 0.94,
     "usable": true,
     "reason": "",
-    "site_missing_fraction": 0.0,
-    "catalogue": "planetary-computer",
-    "scenes_pre": 5,
-    "scenes_post": 4,
-    "resolution_m": 10.0
-   },
-   "alphaearth": {
-    "z": 3.07,
-    "absolute": 0.073,
-    "usable": true,
-    "reason": "",
-    "site_pixels": 463,
-    "years": [
-     2021,
-     2022
-    ],
-    "step": 1
+    "site_missing_fraction": 0.166,
+    "catalogue": "earth-search",
+    "scenes_pre": 34,
+    "scenes_post": 13,
+    "resolution_m": 40.0
    }
   }
  }
