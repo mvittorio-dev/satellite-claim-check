@@ -153,7 +153,7 @@ Copernicus Sentinel-1 and Sentinel-2 (open data); NASA FIRMS (open, free key); A
 ## References (to be checked against their sources before submission)
 
 - Anderson, M., Klassen, M., Hoover, A., Cahoy, K. (2026). A multi-agent feedback system for detecting and describing news events in satellite imagery (SkyScraper). arXiv:2604.12772.
-- Ballinger, O. (2024). Open access battle damage detection via pixel-wise t-test on Sentinel-1 imagery. arXiv:2405.06323.
+- Ballinger, O. (2025). Open access battle damage detection via Pixel-Wise T-Test on Sentinel-1 imagery. Remote Sensing of Environment, 331, 115025. https://doi.org/10.1016/j.rse.2025.115025 (preprint 2024, arXiv:2405.06323). The default damage threshold T > 3.3 is from the PWTT code repository (https://github.com/oballinger/PWTT); the paper itself uses 2.9 and 3.2.
 - Brown, C. F. et al. (2025). AlphaEarth Foundations. arXiv:2507.22291.
 - Key, C. H., Benson, N. C. (2006). Landscape Assessment (LA). In: Lutes, D. C. et al., FIREMON: Fire effects monitoring and inventory system. USDA Forest Service Gen. Tech. Rep. RMRS-GTR-164-CD, LA-1 to LA-55.
 - Leite, J. A., Razuvayevskaya, O., Bontcheva, K., Scarton, C. (2024). EUvsDisinfo: a dataset for multilingual detection of pro-Kremlin disinformation in news articles. CIKM '24. arXiv:2406.12614.

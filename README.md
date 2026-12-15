@@ -88,7 +88,7 @@ A *contradicted* verdict means the open data show no change of the claimed kind 
 
    | Source | What it measures | Strength | Limit |
    |---|---|---|---|
-   | Sentinel-1 radar | change in radar echo, before vs after (in the style of the Pixel-Wise T-Test, Ballinger 2024); Sentinel-1A only, so every year is compared the same way | sees through cloud and at night | noisy; one pass every 12 days per track |
+   | Sentinel-1 radar | change in radar echo, before vs after (in the style of the Pixel-Wise T-Test, Ballinger 2025); Sentinel-1A only, so every year is compared the same way | sees through cloud and at night | noisy; one pass every 12 days per track |
    | Sentinel-2 optical | burn, water or colour change between cloud-free images | easy to read, 10 m | blocked by cloud |
    | NASA FIRMS | satellite fire detections vs the same weeks in earlier years (archive, or near-real-time for recent months) | daily | fires only |
    | AlphaEarth Foundations | how much the yearly "fingerprint" of each 10 m pixel changed (used for new construction only) | sums up a whole year of imagery | annual: no date within the year; does not see single destroyed buildings |
@@ -172,7 +172,7 @@ If you are studying open-source verification, this repo doubles as a course modu
 ## Related work
 
 - **SkyScraper** (Anderson et al. 2026, [arXiv:2604.12772](https://arxiv.org/abs/2604.12772)) finds news events visible in satellite imagery. This library instead judges claims, and says when it cannot.
-- **Pixel-Wise T-Test** (Ballinger 2024, [arXiv:2405.06323](https://arxiv.org/abs/2405.06323)) and Dietrich et al. (2025, [arXiv:2406.02506](https://arxiv.org/abs/2406.02506)) map war damage from Sentinel-1; the radar test here follows the PWTT idea.
+- **Pixel-Wise T-Test** (Ballinger 2025, Remote Sensing of Environment, [doi:10.1016/j.rse.2025.115025](https://doi.org/10.1016/j.rse.2025.115025); preprint [arXiv:2405.06323](https://arxiv.org/abs/2405.06323)) and Dietrich et al. (2025, [arXiv:2406.02506](https://arxiv.org/abs/2406.02506)) map war damage from Sentinel-1; the radar test here follows the PWTT idea.
 - [influence-ops-analytics](https://github.com/mvittorio-dev/influence-ops-analytics) (same author) studies the narratives and networks behind influence operations; this repository checks the physical claims inside them.
 
 ## Responsible use
