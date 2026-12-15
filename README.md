@@ -31,7 +31,7 @@ satcheck report my_claims.jsonl --out reports/my-check --draw
 
 **The claim.** On 16 March 2022 an air strike destroyed the Donetsk Regional Academic Drama Theatre in Mariupol, Ukraine, where hundreds of civilians were sheltering. Amnesty International documented the attack ([report EUR 50/5713/2022](https://www.amnesty.org/en/documents/eur50/5713/2022/en/)). In the tool, the claim is one line: a point (47.0960 N, 37.5487 E, from Amnesty's satellite image caption), a date, the type *destroyed* and an approximate building size.
 
-![Mariupol Drama Theatre: Sentinel-2 before and after, Sentinel-1 radar change, AlphaEarth year-on-year change (not used for the verdict)](docs/img/example-mariupol-theatre.png)
+![Mariupol Drama Theatre: Sentinel-2 before and after, Sentinel-1A radar change, AlphaEarth year-on-year change (reference only)](docs/img/example-mariupol-theatre.png)
 
 **What each panel shows**
 
@@ -48,7 +48,7 @@ satcheck report my_claims.jsonl --out reports/my-check --draw
 
 **The claim.** After the Kakhovka dam was breached on 6 June 2023, the town of Oleshky (Kherson region) was almost completely flooded.
 
-![Oleshky: Sentinel-2 before and after the Kakhovka dam breach, and Sentinel-1 radar change](docs/img/example-oleshky-flood.png)
+![Oleshky: Sentinel-2 before and after the Kakhovka dam breach, and Sentinel-1A radar change](docs/img/example-oleshky-flood.png)
 
 **What each panel shows**
 
