@@ -18,6 +18,8 @@ Label only the physical part. Ignore who did it and why. "Ukraine shelled its ow
 
 Rows C01 and C02 claim that something did **not** happen ("the plant was not attacked"; "the bombing was staged"). Label them true if it really did not happen, false if it did.
 
+Any internet source is fine if you can link to it. AI tools (Grok, ChatGPT and the like) may help you find sources, but they are not a source: open the page they point to, check it, and cite that page. If an AI tool helped you find a source, write "found via <tool>" in the note column.
+
 For each row, write the main source you relied on (a link), and a second one if you used it. Add a short note if the case was hard.
 
 ## Please do not
