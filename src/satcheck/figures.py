@@ -7,7 +7,7 @@ Panels, left to right:
 - before and after: the clearest Sentinel-2 dates either side of the claim,
   the claimed site circled;
 - a change map with the site and its comparison patches: radar change
-  (Sentinel-1) for every type, burn severity (dNBR, Sentinel-2) for
+  (Sentinel-1A) for every type, burn severity (dNBR, Sentinel-2) for
   ``burned``, and year-on-year change (AlphaEarth) for ``destroyed``/``built``.
 """
 
@@ -178,7 +178,7 @@ def case_figure(claim: Claim, out_path: str | Path, log=print) -> dict:
         log(f"radar map failed: {type(exc).__name__}: {exc}")
         rm = None
     if rm is not None:
-        panels.append(("radar", rm[0], rm[1], "Radar change, Sentinel-1"))
+        panels.append(("radar", rm[0], rm[1], "Radar change, Sentinel-1A"))
     if claim.change in (ChangeType.DESTROYED, ChangeType.BUILT):
         try:
             am = alphaearth_map(claim)
@@ -187,7 +187,7 @@ def case_figure(claim: Claim, out_path: str | Path, log=print) -> dict:
             am = None
         if am is not None:
             panels.append(("aef", am[0], am[1],
-                           f"Year-on-year change, AlphaEarth ({am[2][0]} to {am[2][1]})"))
+                           f"AlphaEarth, {am[2][0]} to {am[2][1]} (reference only)"))
     if not panels:
         return {"skipped": "no imagery"}
 

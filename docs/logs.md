@@ -52,6 +52,7 @@
 | 2026-12-11 | Michele confirmed the held-out split by place (Kharkiv + Mariupol held out, drawn by seeded random order on 10 Dec 2026, before any held-out evidence existed); results to be reported by city as well as pooled | Protocol 2.4 |
 | 2026-12-15 | Protocol rewritten in the author's plain style as version 1.0 for registration: no change to rules, thresholds, sets or outcomes. Small consistency fixes: section 4 no longer says automatic extraction is "evaluated separately" (section 7 leaves it out); question numbering made explicit; the author named as "the author" for anonymous review; technical vs physical failures stated in section 6 | Protocol v1.0 |
 | 2026-12-15 | Registered on OSF (OSF Preregistration, public, no embargo): https://doi.org/10.17605/OSF.IO/FGKMY, 15 Dec 2026 16:41 UTC. Registered code: commit 483d69f, tag `protocol-v1`. Small typos in the frozen OSF text ("are stays", a double bracket, "around the sit") do not change the meaning | Held-out run allowed from now, once only |
+| 2026-12-15 | README figures: panel titles say "Sentinel-1A" and "AlphaEarth … (reference only)"; figures rebuilt with the registered method (the old image was made on 6 Dec, before radar was limited to Sentinel-1A) | Figure labels only; method and verdicts unchanged |
 
 ## To verify on the first Actions run
 
