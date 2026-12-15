@@ -1,0 +1,55 @@
+event,stage2,claim_type,provisional_label,note
+znpp-mar2022,include,untouched,false,"Claim: plant not attacked. Fire in training building during capture, 4 Mar 2022"
+mariupol-hospital,include,untouched,false,"Claim: bombing staged. Maternity hospital No. 3 hit 9 Mar 2022; Mariupol is a held-out place, reported apart"
+kramatorsk-station,exclude,,,"Strike with cluster munition: damage, no destruction or fire (not one of the five types)"
+kyiv-arms-factory-jun2022,exclude,,,No independent record that the named factory was hit
+kremenchuk-mall,include,destroyed,true,Attribution claim; mall destroyed by fire 27 Jun 2022 (UNOSAT assessment)
+vinnytsia-officers-house,include,destroyed,true,Attribution claim; officers house and nearby buildings hit 14 Jul 2022; extent of destruction to verify
+olenivka-barracks,include,destroyed,true,Attribution claim; barracks destroyed 29 Jul 2022
+znpp-shelling-2022,exclude,,,Shelling spread over weeks: window over 31 days
+crimea-bridge-2022,include,destroyed,true,"Attribution/legality claim; road spans collapsed and fire, 8 Oct 2022"
+przewodow-missile,exclude,,,Missile impact on a farm: below resolution
+polish-mercenaries-strike-2022,exclude,,,"Claim about casualties (people), no physical target named"
+engels-dyagilevo-airfields,exclude,,,Damage to single aircraft: below resolution
+dnipro-apartment-block,include,destroyed,true,Attribution claim; section of apartment block collapsed 14 Jan 2023
+kharkiv-enlistment-office,exclude,,,"Office not named or located (city only, over 5 km); claim false (video from Moscow 2014)"
+kakhovka-dam,include,flooded,true,Attribution claim; dam destroyed and flooding 6 Jun 2023
+crimea-bridge-2023,include,destroyed,true,"Cases cover the 8 Oct 2022 event (merged with crimea-bridge-2022) and the 17 Jul 2023 attack, a separate event: road span damaged"
+kramatorsk-restaurant-2023,include,destroyed,true,"Claimed army base was the RIA Lounge restaurant, destroyed 27 Jun 2023"
+zaporizhzhia-mercenary-base-2023,exclude,,,Place given only as Zaporizhzhia region (over 5 km)
+chernihiv-theatre,exclude,,,"Damage, no destruction or fire"
+kostiantynivka-market,include,burned,true,Attribution claim; market strike and fire 6 Sep 2023
+hroza,include,destroyed,true,Attribution claim; cafe and shop destroyed 5 Oct 2023; size to check against 400 m2
+kharkiv-strike-jan2024,exclude,,,Claim about casualties (people)
+donetsk-market-2024,exclude,,,Shelling damage below resolution
+il76-belgorod,exclude,,,Aircraft crash attribution; crash site below resolution
+french-hq-strike-2024,exclude,,,"Claim about casualties (people), no place named"
+crocus-city-hall,include,burned,true,"Attribution claim; concert hall burned, roof collapsed 22 Mar 2024"
+znpp-drones-apr2024,exclude,,,Drone hits below resolution
+hpp-water-release-2024,exclude,,,"No specific event, place or date"
+kharkiv-epicentr,include,burned,true,Claim: hidden military store; hypermarket burned 25 May 2024
+okhmatdyt,include,destroyed,true,Attribution claim; hospital building partly destroyed 8 Jul 2024
+npp-drone-aug2024,exclude,,,Same event as znpp-cooling-tower-2024 (merged)
+znpp-cooling-tower-2024,include,burned,true,Attribution claim; cooling tower fire 11 Aug 2024 (IAEA)
+romania-warehouse-fire,include,burned,false,Claim: warehouse fire near Brasov; Brasov emergency inspectorate: no fire. Site to locate within 5 km
+belgorod-aug2024,exclude,,,No specific site
+kyiv-embassies-2024,exclude,,,"Damage, no destruction or fire"
+znpp-drone-jan2025,exclude,,,No independent record; drone hit below resolution
+sudzha-school,include,destroyed,true,Attribution claim; boarding school hit 1 Feb 2025 (merged with sudzha-nursing-home); extent to verify
+sudzha-nursing-home,exclude,,,Same event as sudzha-school (merged)
+chornobyl-shelter,exclude,,,Hole in shelter roof below resolution
+kryvyi-rih-2025,exclude,,,"Damage, no destruction or fire, and claim mainly about casualties"
+sumy-2025,exclude,,,"Claim about people (human shields); damage, no destruction"
+kherson-market-2025,exclude,,,Drone strikes below resolution
+airfields-june2025,include,burned,true,"Partial denial (attacks repelled); aircraft burned at Belaya and Olenya, 1 Jun 2025"
+kyiv-eu-mission-2025,exclude,,,"Blast damage, no destruction or fire"
+yarova,exclude,,,Claim about casualties; bomb in open ground below resolution
+poland-drones-2025,exclude,,,Drone debris below resolution
+romania-drones,exclude,,,No physical change claimed
+valdai-residence,exclude,,,Attack claimed but no physical change named
+oreshnik-2026,exclude,,,"Claim about gas quantities, not a surface change"
+romania-depot-2026,include,destroyed,false,"Claim: NATO depot in Vylkove destroyed; EUvsDisinfo: no such attack (AI-generated story). Site = town, within 5 km"
+znpp-2026,exclude,,,No independent record either way
+wildberries-warehouse,include,burned,true,"Legality claim; warehouses in Moscow and Tambov regions struck, Jul 2026; fire extent to verify; one site to choose by rule"
+leipzig-airport,exclude,,,"Attempted attack, no physical change"
+data-centres-2026,exclude,,,No specific site

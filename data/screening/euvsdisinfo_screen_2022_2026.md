@@ -20,9 +20,13 @@ Source: EUvsDisinfo database (https://euvsdisinfo.eu/disinformation-cases/), rea
 
 Every title was read. A case passes if its claim includes a physical change at a named place and date. 1,420 excluded (no such claim: intentions, people, weapons, policy or general statements); 231 passed, grouped into 54 distinct events (one claim per event). Decisions per case: `euvsdisinfo_screen_2022_2026_stage1.csv`.
 
-## Stage 2: case pages (to do)
+## Stage 2: case pages (15 December 2026)
 
-For each event, the case page is read and the inclusion rules applied: place within 5 km, window of at most 31 days, one of the five claim types, a label from a source independent of Sentinel change detection. Labels are then checked by a second annotator who does not see the method's output.
+One case page per event was read (claim and EUvsDisinfo response, `euvsdisinfo_stage2_pages.json`) and the inclusion rules applied: place within 5 km, window of at most 31 days, one of the five claim types, a label from a source independent of Sentinel change detection. Decisions and reasons per event: `euvsdisinfo_screen_2022_2026_stage2.csv`.
+
+21 events included (17 provisional label true, 4 false), 33 excluded. Main reasons for exclusion: change below resolution (drone hits, single aircraft, small craters), damage without destruction or fire (not one of the five claim types), claims about people only, place not given within 5 km, no specific event. Two pairs of events were merged (same physical event).
+
+The provisional labels are the author's. A second annotator, who asked not to be named, checks every label without seeing the method's output; disagreements and how they were resolved will be listed here. Sites are then geolocated by the author with a confidence level, and all included events are run once.
 
 ## Note on events found outside the screen
 
