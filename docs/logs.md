@@ -51,6 +51,7 @@
 | 2026-12-11 | Pre-registration audit: held-out claim files unchanged since built and checksums match the flow tables; no held-out evidence exists in the repository or its history; all development evidence current (fingerprints); Ukraine and EMS development numbers reproduce from scripts; protocol text aligned with code (Sentinel-1A only, `destroyed` ceilings, second control set); README examples and LEARNING exercise updated (Mariupol theatre now "area changed, site not confirmed" without AlphaEarth); 1 of 3 technical errors in EMS controls cleared by retry | Remaining technical failures: 2 optical readings (EMS controls); verdicts unchanged |
 | 2026-12-11 | Michele confirmed the held-out split by place (Kharkiv + Mariupol held out, drawn by seeded random order on 10 Dec 2026, before any held-out evidence existed); results to be reported by city as well as pooled | Protocol 2.4 |
 | 2026-12-15 | Protocol rewritten in the author's plain style as version 1.0 for registration: no change to rules, thresholds, sets or outcomes. Small consistency fixes: section 4 no longer says automatic extraction is "evaluated separately" (section 7 leaves it out); question numbering made explicit; the author named as "the author" for anonymous review; technical vs physical failures stated in section 6 | Protocol v1.0 |
+| 2026-12-15 | Registered on OSF (OSF Preregistration, public, no embargo): https://doi.org/10.17605/OSF.IO/FGKMY, 15 Dec 2026 16:41 UTC. Registered code: commit 483d69f, tag `protocol-v1`. Small typos in the frozen OSF text ("are stays", a double bracket, "around the sit") do not change the meaning | Held-out run allowed from now, once only |
 
 ## To verify on the first Actions run
 
@@ -60,4 +61,4 @@
 
 ## Deviations from the protocol
 
-None yet (protocol not frozen).
+None yet. Protocol frozen and registered on 15 December 2026.

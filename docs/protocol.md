@@ -1,6 +1,6 @@
 # Study protocol, version 1.0 (15 December 2026)
 
-This protocol is registered on OSF before any held-out claim is scored. The code that implements it is frozen at git tag `protocol-v1`. Any later change is listed in the deviations table at the end.
+This protocol is registered on OSF before any held-out claim is scored: https://doi.org/10.17605/OSF.IO/FGKMY (registered 15 December 2026, 16:41 UTC). The code that implements it is frozen at git tag `protocol-v1`. Any later change is listed in the deviations table at the end.
 
 ## 1. Questions
 

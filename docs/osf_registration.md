@@ -1,5 +1,7 @@
 # OSF Preregistration: text for each field
 
+Registered on 15 December 2026, 16:41 UTC: https://doi.org/10.17605/OSF.IO/FGKMY. The registered text is the record; this file is the working copy.
+
 Prepared 15 December 2026 for the OSF Preregistration form. Copy each block into the matching field. If a field allows files, attach `docs/protocol.md` (version 1.0). If this text and the protocol differ, the protocol applies. For the journal (double-blind review), share the registration through an anonymised view-only link.
 
 Fixed version of the protocol and code:
