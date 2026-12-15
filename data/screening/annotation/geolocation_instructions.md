@@ -12,3 +12,4 @@ Notes:
 - C17 (Brasov) and C20 (Vylkove) are probably false claims: locate the place the claim names as precisely as the claim allows (the named company site; the town), and say how precise it is.
 - C22 (Kramatorsk dormitories) is already done; copy the points from `data/screening/kramatorsk_geolocation.csv`.
 - Do not look at any satellite change map of these sites before you finish.
+- Google Earth historical imagery (timeline) may be used to locate sites. Place the point where the claim says, not where damage is visible (above all for C01, C02, C17, C20). Use the imagery to locate, not to label: if it contradicts a label, write it in the note column. Record the image date used (e.g. "Google Earth Pro, image of 12 Jul 2024"); do not save Google Earth screenshots in the repository or the paper.
