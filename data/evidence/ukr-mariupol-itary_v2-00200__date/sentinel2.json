@@ -1,0 +1,9 @@
+{
+ "source": "sentinel2",
+ "z": null,
+ "absolute": null,
+ "usable": false,
+ "reason": "no_scenes",
+ "details": {},
+ "fingerprint": "a33fb6c9c6d96435"
+}
