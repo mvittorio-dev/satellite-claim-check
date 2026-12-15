@@ -1,0 +1,11 @@
+Retrieved 2026-12-15T19:26:02.773Z via euvsdisinfo.eu database, date filter 24.02.2022 - 31.10.2026, 60 per page
+Military	shown 502	collected 502	/disinformation-cases/?disinfo_keywords[]=keyword_77492&date=24.02.2022%20-%2031.10.2026&numberposts=60
+Chemical weapons/attack	shown 72	collected 72	/disinformation-cases/?disinfo_keywords[]=keyword_77353&date=24.02.2022%20-%2031.10.2026&numberposts=60
+War crimes	shown 499	collected 499	/disinformation-cases/?disinfo_keywords[]=e1efb753-8ccf-4703-8373-ca846c5f6821&date=24.02.2022%20-%2031.10.2026&numberposts=60
+MH17	shown 18	collected 18	/disinformation-cases/?disinfo_keywords[]=keyword_77107&date=24.02.2022%20-%2031.10.2026&numberposts=60
+Kakhovka dam	shown 19	collected 19	/disinformation-cases/?disinfo_keywords[]=bfb788ad-1ee4-4434-bd87-ba5a461ef0c8&date=24.02.2022%20-%2031.10.2026&numberposts=60
+Terrorism	shown 389	collected 389	/disinformation-cases/?disinfo_keywords[]=keyword_77120&date=24.02.2022%20-%2031.10.2026&numberposts=60
+Nuclear issues	shown 301	collected 301	/disinformation-cases/?disinfo_keywords[]=keyword_77386&date=24.02.2022%20-%2031.10.2026&numberposts=60
+Military exercise	shown 49	collected 49	/disinformation-cases/?disinfo_keywords[]=keyword_77413&date=24.02.2022%20-%2031.10.2026&numberposts=60
+Lithuanian military	shown 9	collected 9	/disinformation-cases/?disinfo_keywords[]=keyword_77412&date=24.02.2022%20-%2031.10.2026&numberposts=60
+Syrian War	shown 43	collected 43	/disinformation-cases/?disinfo_keywords[]=keyword_77109&date=24.02.2022%20-%2031.10.2026&numberposts=60
