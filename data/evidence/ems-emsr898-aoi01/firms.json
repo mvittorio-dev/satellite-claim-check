@@ -1,0 +1,20 @@
+{
+ "source": "firms",
+ "z": 4.0,
+ "absolute": 4.0,
+ "usable": true,
+ "reason": "",
+ "details": {
+  "count": 4,
+  "baseline": [
+   0,
+   0,
+   0
+  ],
+  "products": [
+   "MODIS_SP",
+   "VIIRS_SNPP_SP"
+  ]
+ },
+ "fingerprint": "fca8293e2cb868e8"
+}
