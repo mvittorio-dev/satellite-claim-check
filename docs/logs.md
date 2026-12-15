@@ -54,6 +54,7 @@
 | 2026-12-15 | Registered on OSF (OSF Preregistration, public, no embargo): https://doi.org/10.17605/OSF.IO/FGKMY, 15 Dec 2026 16:41 UTC. Registered code: commit 483d69f, tag `protocol-v1`. Small typos in the frozen OSF text ("are stays", a double bracket, "around the sit") do not change the meaning | Held-out run allowed from now, once only |
 | 2026-12-15 | README figures: panel titles say "Sentinel-1A" and "AlphaEarth … (reference only)"; figures rebuilt with the registered method (the old image was made on 6 Dec, before radar was limited to Sentinel-1A) | Figure labels only; method and verdicts unchanged |
 | 2026-12-15 | Held-out controls built with the tagged code (protocol-v1, 483d69f): ukr_heldout_controls.jsonl (47, one year earlier, SHA-256 c3b14731…), ukr_heldout_abroad.jsonl (47, same dates abroad, seed 20261211, SHA-256 5f8e6867…), ems_heldout_controls.jsonl (41, SHA-256 164824e0…). Same commands reproduce the development control files byte for byte. Held-out claim files unchanged (checksums match). Code on main differs from the tag only in figure labels | Held-out evidence run started (once) |
+| 2026-12-15 | Held-out sets scored once (`scripts/results_heldout.py`, `docs/results_heldout.md`). Evidence fingerprints all current; no technical failures, no retries. Not technical: Sentinel-2 `no_scenes` at 6 Mariupol one-year-earlier controls (window 24 Feb to 14 Mar 2021) and 3 EMS sites | Q1: Ukraine 0/47, EMS 0/41 contradicted. Results final; not to be rerun |
 
 ## To verify on the first Actions run
 

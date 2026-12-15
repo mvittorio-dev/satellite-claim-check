@@ -1,0 +1,224 @@
+set,kind,group,claim,verdict,reason
+ukraine,true,kharkiv,ukr-kharkiv-20220424-00237,area_changed,area_change_in:sentinel2
+ukraine,true,kharkiv,ukr-kharkiv-20220424-00338,supported,change_in:sentinel1
+ukraine,true,kharkiv,ukr-kharkiv-20220424-00082,area_changed,area_change_in:sentinel2
+ukraine,true,kharkiv,ukr-kharkiv-20220424-00091,area_changed,area_change_in:sentinel2
+ukraine,true,kharkiv,ukr-kharkiv-20220424-00445,area_changed,area_change_in:sentinel2
+ukraine,true,kharkiv,ukr-kharkiv-20220424-00379,cant_tell,between_thresholds
+ukraine,true,kharkiv,ukr-kharkiv-20220424-00037,cant_tell,between_thresholds
+ukraine,true,kharkiv,ukr-kharkiv-20220424-00124,area_changed,area_change_in:sentinel2
+ukraine,true,kharkiv,ukr-kharkiv-20220424-00492,area_changed,area_change_in:sentinel2
+ukraine,true,kharkiv,ukr-kharkiv-20220424-00375,cant_tell,between_thresholds
+ukraine,true,kharkiv,ukr-kharkiv-20220424-00394,supported,change_in:sentinel1
+ukraine,true,kharkiv,ukr-kharkiv-20220424-00207,area_changed,area_change_in:sentinel2
+ukraine,true,kharkiv,ukr-kharkiv-20220424-00202,area_changed,area_change_in:sentinel2
+ukraine,true,kharkiv,ukr-kharkiv-20220424-00418,supported,change_in:sentinel1
+ukraine,true,kharkiv,ukr-kharkiv-20220424-00287,area_changed,area_change_in:sentinel2
+ukraine,true,kharkiv,ukr-kharkiv-20220424-00446,area_changed,area_change_in:sentinel2
+ukraine,true,kharkiv,ukr-kharkiv-20220424-00020,area_changed,area_change_in:sentinel2
+ukraine,true,mariupol,ukr-mariupol-itary_v2-00316,area_changed,area_change_in:sentinel1
+ukraine,true,mariupol,ukr-azovstal-2022_cda-00011,supported,change_in:sentinel1
+ukraine,true,mariupol,ukr-unosat-2may2022-01109,area_changed,area_change_in:sentinel1
+ukraine,true,mariupol,ukr-unosat-2may2022-03882,area_changed,area_change_in:sentinel1
+ukraine,true,mariupol,ukr-unosat-2may2022-04000,area_changed,area_change_in:sentinel1
+ukraine,true,mariupol,ukr-unosat-2may2022-00299,cant_tell,between_thresholds
+ukraine,true,mariupol,ukr-unosat-2may2022-00484,area_changed,area_change_in:sentinel1
+ukraine,true,mariupol,ukr-unosat-2may2022-02715,area_changed,area_change_in:sentinel1
+ukraine,true,mariupol,ukr-unosat-2may2022-03103,area_changed,area_change_in:sentinel1
+ukraine,true,mariupol,ukr-unosat-2may2022-04656,area_changed,area_change_in:sentinel1
+ukraine,true,mariupol,ukr-unosat-2may2022-03603,area_changed,area_change_in:sentinel1
+ukraine,true,mariupol,ukr-unosat-2may2022-02802,area_changed,area_change_in:sentinel1
+ukraine,true,mariupol,ukr-mariupol-itary_v2-00467,cant_tell,between_thresholds
+ukraine,true,mariupol,ukr-unosat-2may2022-02554,cant_tell,between_thresholds
+ukraine,true,mariupol,ukr-mariupol-itary_v2-00200,area_changed,area_change_in:sentinel1
+ukraine,true,mariupol,ukr-unosat-2may2022-00847,area_changed,area_change_in:sentinel1
+ukraine,true,mariupol,ukr-unosat-2may2022-05251,area_changed,area_change_in:sentinel1
+ukraine,true,mariupol,ukr-unosat-2may2022-04131,area_changed,area_change_in:sentinel1
+ukraine,true,mariupol,ukr-unosat-2may2022-05079,area_changed,area_change_in:sentinel1
+ukraine,true,mariupol,ukr-unosat-2may2022-05399,area_changed,area_change_in:sentinel1
+ukraine,true,mariupol,ukr-mariupol-itary_v2-00158,area_changed,area_change_in:sentinel1
+ukraine,true,mariupol,ukr-unosat-2may2022-02216,area_changed,area_change_in:sentinel1
+ukraine,true,mariupol,ukr-unosat-2may2022-03316,area_changed,area_change_in:sentinel1
+ukraine,true,mariupol,ukr-azovstal-2022_cda-00286,area_changed,area_change_in:sentinel1
+ukraine,true,mariupol,ukr-unosat-2may2022-03285,cant_tell,between_thresholds
+ukraine,true,mariupol,ukr-azovstal-2022_cda-00363,area_changed,area_change_in:sentinel1
+ukraine,true,mariupol,ukr-unosat-2may2022-03512,area_changed,area_change_in:sentinel1
+ukraine,true,mariupol,ukr-unosat-2may2022-04262,area_changed,area_change_in:sentinel1
+ukraine,true,mariupol,ukr-unosat-2may2022-01466,area_changed,area_change_in:sentinel1
+ukraine,true,mariupol,ukr-mariupol-itary_v2-00241,area_changed,area_change_in:sentinel1
+ukraine,control: one year earlier,kharkiv,ukr-kharkiv-20220424-00237__date,cant_tell,between_thresholds
+ukraine,control: one year earlier,kharkiv,ukr-kharkiv-20220424-00338__date,cant_tell,between_thresholds
+ukraine,control: one year earlier,kharkiv,ukr-kharkiv-20220424-00082__date,cant_tell,between_thresholds
+ukraine,control: one year earlier,kharkiv,ukr-kharkiv-20220424-00091__date,cant_tell,between_thresholds
+ukraine,control: one year earlier,kharkiv,ukr-kharkiv-20220424-00445__date,area_changed,area_change_in:sentinel2
+ukraine,control: one year earlier,kharkiv,ukr-kharkiv-20220424-00379__date,cant_tell,between_thresholds
+ukraine,control: one year earlier,kharkiv,ukr-kharkiv-20220424-00037__date,cant_tell,between_thresholds
+ukraine,control: one year earlier,kharkiv,ukr-kharkiv-20220424-00124__date,cant_tell,between_thresholds
+ukraine,control: one year earlier,kharkiv,ukr-kharkiv-20220424-00492__date,cant_tell,between_thresholds
+ukraine,control: one year earlier,kharkiv,ukr-kharkiv-20220424-00375__date,area_changed,area_change_in:sentinel2
+ukraine,control: one year earlier,kharkiv,ukr-kharkiv-20220424-00394__date,cant_tell,between_thresholds
+ukraine,control: one year earlier,kharkiv,ukr-kharkiv-20220424-00207__date,cant_tell,between_thresholds
+ukraine,control: one year earlier,kharkiv,ukr-kharkiv-20220424-00202__date,cant_tell,between_thresholds
+ukraine,control: one year earlier,kharkiv,ukr-kharkiv-20220424-00418__date,area_changed,area_change_in:sentinel2
+ukraine,control: one year earlier,kharkiv,ukr-kharkiv-20220424-00287__date,cant_tell,between_thresholds
+ukraine,control: one year earlier,kharkiv,ukr-kharkiv-20220424-00446__date,area_changed,area_change_in:sentinel2
+ukraine,control: one year earlier,kharkiv,ukr-kharkiv-20220424-00020__date,cant_tell,between_thresholds
+ukraine,control: one year earlier,mariupol,ukr-mariupol-itary_v2-00316__date,cant_tell,between_thresholds
+ukraine,control: one year earlier,mariupol,ukr-azovstal-2022_cda-00011__date,cant_tell,between_thresholds
+ukraine,control: one year earlier,mariupol,ukr-unosat-2may2022-01109__date,cant_tell,between_thresholds
+ukraine,control: one year earlier,mariupol,ukr-unosat-2may2022-03882__date,cant_tell,between_thresholds
+ukraine,control: one year earlier,mariupol,ukr-unosat-2may2022-04000__date,cant_tell,between_thresholds
+ukraine,control: one year earlier,mariupol,ukr-unosat-2may2022-00299__date,cant_tell,between_thresholds
+ukraine,control: one year earlier,mariupol,ukr-unosat-2may2022-00484__date,area_changed,area_change_in:sentinel1
+ukraine,control: one year earlier,mariupol,ukr-unosat-2may2022-02715__date,cant_tell,between_thresholds
+ukraine,control: one year earlier,mariupol,ukr-unosat-2may2022-03103__date,cant_tell,between_thresholds
+ukraine,control: one year earlier,mariupol,ukr-unosat-2may2022-04656__date,cant_tell,between_thresholds
+ukraine,control: one year earlier,mariupol,ukr-unosat-2may2022-03603__date,cant_tell,between_thresholds
+ukraine,control: one year earlier,mariupol,ukr-unosat-2may2022-02802__date,cant_tell,between_thresholds
+ukraine,control: one year earlier,mariupol,ukr-mariupol-itary_v2-00467__date,cant_tell,between_thresholds
+ukraine,control: one year earlier,mariupol,ukr-unosat-2may2022-02554__date,cant_tell,between_thresholds
+ukraine,control: one year earlier,mariupol,ukr-mariupol-itary_v2-00200__date,cant_tell,between_thresholds
+ukraine,control: one year earlier,mariupol,ukr-unosat-2may2022-00847__date,cant_tell,between_thresholds
+ukraine,control: one year earlier,mariupol,ukr-unosat-2may2022-05251__date,cant_tell,between_thresholds
+ukraine,control: one year earlier,mariupol,ukr-unosat-2may2022-04131__date,cant_tell,between_thresholds
+ukraine,control: one year earlier,mariupol,ukr-unosat-2may2022-05079__date,cant_tell,between_thresholds
+ukraine,control: one year earlier,mariupol,ukr-unosat-2may2022-05399__date,cant_tell,between_thresholds
+ukraine,control: one year earlier,mariupol,ukr-mariupol-itary_v2-00158__date,cant_tell,between_thresholds
+ukraine,control: one year earlier,mariupol,ukr-unosat-2may2022-02216__date,cant_tell,between_thresholds
+ukraine,control: one year earlier,mariupol,ukr-unosat-2may2022-03316__date,cant_tell,between_thresholds
+ukraine,control: one year earlier,mariupol,ukr-azovstal-2022_cda-00286__date,cant_tell,between_thresholds
+ukraine,control: one year earlier,mariupol,ukr-unosat-2may2022-03285__date,cant_tell,between_thresholds
+ukraine,control: one year earlier,mariupol,ukr-azovstal-2022_cda-00363__date,cant_tell,between_thresholds
+ukraine,control: one year earlier,mariupol,ukr-unosat-2may2022-03512__date,cant_tell,between_thresholds
+ukraine,control: one year earlier,mariupol,ukr-unosat-2may2022-04262__date,cant_tell,between_thresholds
+ukraine,control: one year earlier,mariupol,ukr-unosat-2may2022-01466__date,cant_tell,between_thresholds
+ukraine,control: one year earlier,mariupol,ukr-mariupol-itary_v2-00241__date,cant_tell,between_thresholds
+ukraine,control: same dates abroad,mariupol,ukr-unosat-2may2022-01109__abroad,cant_tell,between_thresholds
+ukraine,control: same dates abroad,mariupol,ukr-mariupol-itary_v2-00241__abroad,cant_tell,between_thresholds
+ukraine,control: same dates abroad,mariupol,ukr-unosat-2may2022-03512__abroad,cant_tell,between_thresholds
+ukraine,control: same dates abroad,kharkiv,ukr-kharkiv-20220424-00394__abroad,cant_tell,between_thresholds
+ukraine,control: same dates abroad,mariupol,ukr-unosat-2may2022-04262__abroad,cant_tell,between_thresholds
+ukraine,control: same dates abroad,kharkiv,ukr-kharkiv-20220424-00379__abroad,area_changed,area_change_in:sentinel1
+ukraine,control: same dates abroad,kharkiv,ukr-kharkiv-20220424-00082__abroad,cant_tell,between_thresholds
+ukraine,control: same dates abroad,mariupol,ukr-mariupol-itary_v2-00200__abroad,cant_tell,between_thresholds
+ukraine,control: same dates abroad,kharkiv,ukr-kharkiv-20220424-00338__abroad,cant_tell,between_thresholds
+ukraine,control: same dates abroad,kharkiv,ukr-kharkiv-20220424-00037__abroad,cant_tell,between_thresholds
+ukraine,control: same dates abroad,mariupol,ukr-unosat-2may2022-03882__abroad,area_changed,area_change_in:sentinel1
+ukraine,control: same dates abroad,kharkiv,ukr-kharkiv-20220424-00020__abroad,cant_tell,between_thresholds
+ukraine,control: same dates abroad,kharkiv,ukr-kharkiv-20220424-00375__abroad,area_changed,area_change_in:sentinel1
+ukraine,control: same dates abroad,mariupol,ukr-mariupol-itary_v2-00316__abroad,cant_tell,between_thresholds
+ukraine,control: same dates abroad,mariupol,ukr-unosat-2may2022-00847__abroad,supported,change_in:sentinel2
+ukraine,control: same dates abroad,kharkiv,ukr-kharkiv-20220424-00445__abroad,cant_tell,between_thresholds
+ukraine,control: same dates abroad,mariupol,ukr-unosat-2may2022-02802__abroad,cant_tell,between_thresholds
+ukraine,control: same dates abroad,kharkiv,ukr-kharkiv-20220424-00124__abroad,cant_tell,between_thresholds
+ukraine,control: same dates abroad,mariupol,ukr-unosat-2may2022-00484__abroad,cant_tell,between_thresholds
+ukraine,control: same dates abroad,kharkiv,ukr-kharkiv-20220424-00237__abroad,cant_tell,between_thresholds
+ukraine,control: same dates abroad,mariupol,ukr-unosat-2may2022-02216__abroad,area_changed,area_change_in:sentinel1
+ukraine,control: same dates abroad,kharkiv,ukr-kharkiv-20220424-00418__abroad,cant_tell,between_thresholds
+ukraine,control: same dates abroad,mariupol,ukr-unosat-2may2022-00299__abroad,cant_tell,between_thresholds
+ukraine,control: same dates abroad,mariupol,ukr-unosat-2may2022-05079__abroad,cant_tell,between_thresholds
+ukraine,control: same dates abroad,mariupol,ukr-unosat-2may2022-04000__abroad,area_changed,area_change_in:sentinel1
+ukraine,control: same dates abroad,kharkiv,ukr-kharkiv-20220424-00202__abroad,cant_tell,between_thresholds
+ukraine,control: same dates abroad,mariupol,ukr-unosat-2may2022-01466__abroad,cant_tell,between_thresholds
+ukraine,control: same dates abroad,kharkiv,ukr-kharkiv-20220424-00207__abroad,cant_tell,between_thresholds
+ukraine,control: same dates abroad,mariupol,ukr-unosat-2may2022-03316__abroad,cant_tell,between_thresholds
+ukraine,control: same dates abroad,mariupol,ukr-unosat-2may2022-02715__abroad,cant_tell,between_thresholds
+ukraine,control: same dates abroad,mariupol,ukr-azovstal-2022_cda-00286__abroad,cant_tell,between_thresholds
+ukraine,control: same dates abroad,kharkiv,ukr-kharkiv-20220424-00446__abroad,cant_tell,between_thresholds
+ukraine,control: same dates abroad,mariupol,ukr-unosat-2may2022-03103__abroad,cant_tell,between_thresholds
+ukraine,control: same dates abroad,mariupol,ukr-azovstal-2022_cda-00363__abroad,cant_tell,between_thresholds
+ukraine,control: same dates abroad,mariupol,ukr-unosat-2may2022-03603__abroad,area_changed,area_change_in:sentinel1
+ukraine,control: same dates abroad,mariupol,ukr-unosat-2may2022-03285__abroad,cant_tell,between_thresholds
+ukraine,control: same dates abroad,mariupol,ukr-unosat-2may2022-05251__abroad,cant_tell,between_thresholds
+ukraine,control: same dates abroad,kharkiv,ukr-kharkiv-20220424-00091__abroad,cant_tell,between_thresholds
+ukraine,control: same dates abroad,kharkiv,ukr-kharkiv-20220424-00492__abroad,cant_tell,between_thresholds
+ukraine,control: same dates abroad,mariupol,ukr-unosat-2may2022-04131__abroad,cant_tell,between_thresholds
+ukraine,control: same dates abroad,mariupol,ukr-unosat-2may2022-04656__abroad,cant_tell,between_thresholds
+ukraine,control: same dates abroad,mariupol,ukr-mariupol-itary_v2-00158__abroad,cant_tell,between_thresholds
+ukraine,control: same dates abroad,mariupol,ukr-unosat-2may2022-02554__abroad,cant_tell,between_thresholds
+ukraine,control: same dates abroad,mariupol,ukr-azovstal-2022_cda-00011__abroad,cant_tell,between_thresholds
+ukraine,control: same dates abroad,mariupol,ukr-mariupol-itary_v2-00467__abroad,cant_tell,between_thresholds
+ukraine,control: same dates abroad,kharkiv,ukr-kharkiv-20220424-00287__abroad,cant_tell,between_thresholds
+ukraine,control: same dates abroad,mariupol,ukr-unosat-2may2022-05399__abroad,area_changed,area_change_in:sentinel1
+ems,true,flood,ems-emsr788-aoi06,area_changed,area_change_in:sentinel1
+ems,true,flood,ems-emsr799-aoi03,area_changed,"area_change_in:sentinel1,sentinel2"
+ems,true,wildfire,ems-emsr801-aoi01,cant_tell,between_thresholds
+ems,true,wildfire,ems-emsr806-aoi01,supported,change_in:firms
+ems,true,wildfire,ems-emsr811-aoi01,supported,change_in:firms
+ems,true,wildfire,ems-emsr815-aoi01,area_changed,area_change_in:sentinel2
+ems,true,wildfire,ems-emsr818-aoi01,area_changed,"area_change_in:firms,sentinel2"
+ems,true,wildfire,ems-emsr819-aoi01,area_changed,"area_change_in:firms,sentinel2"
+ems,true,wildfire,ems-emsr822-aoi03,area_changed,"area_change_in:firms,sentinel2"
+ems,true,wildfire,ems-emsr824-aoi03,supported,change_in:firms
+ems,true,wildfire,ems-emsr825-aoi01,supported,change_in:firms
+ems,true,wildfire,ems-emsr828-aoi01,area_changed,area_change_in:sentinel2
+ems,true,wildfire,ems-emsr830-aoi01,supported,change_in:firms
+ems,true,wildfire,ems-emsr831-aoi02,supported,change_in:firms
+ems,true,wildfire,ems-emsr832-aoi01,supported,change_in:firms
+ems,true,wildfire,ems-emsr834-aoi01,area_changed,area_change_in:sentinel2
+ems,true,wildfire,ems-emsr835-aoi01,supported,change_in:firms
+ems,true,wildfire,ems-emsr836-aoi05,supported,change_in:firms
+ems,true,wildfire,ems-emsr837-aoi03,supported,change_in:firms
+ems,true,flood,ems-emsr838-aoi08,area_changed,"area_change_in:sentinel1,sentinel2"
+ems,true,flood,ems-emsr848-aoi18,area_changed,area_change_in:sentinel1
+ems,true,wildfire,ems-emsr852-aoi01,cant_tell,between_thresholds
+ems,true,flood,ems-emsr854-aoi02,supported,"change_in:sentinel1,sentinel2"
+ems,true,flood,ems-emsr856-aoi01,supported,change_in:sentinel1
+ems,true,flood,ems-emsr857-aoi03,area_changed,area_change_in:sentinel1
+ems,true,wildfire,ems-emsr859-aoi03,supported,change_in:firms
+ems,true,flood,ems-emsr861-aoi14,area_changed,area_change_in:sentinel1
+ems,true,flood,ems-emsr864-aoi02,supported,change_in:sentinel1
+ems,true,wildfire,ems-emsr888-aoi01,supported,change_in:firms
+ems,true,wildfire,ems-emsr895-aoi01,supported,change_in:firms
+ems,true,wildfire,ems-emsr896-aoi01,area_changed,area_change_in:sentinel2
+ems,true,wildfire,ems-emsr897-aoi01,area_changed,area_change_in:sentinel2
+ems,true,wildfire,ems-emsr898-aoi01,supported,change_in:firms
+ems,true,wildfire,ems-emsr899-aoi01,supported,change_in:firms
+ems,true,wildfire,ems-emsr902-aoi01,supported,change_in:firms
+ems,true,wildfire,ems-emsr909-aoi01,supported,change_in:firms
+ems,true,wildfire,ems-emsr913-aoi01,supported,change_in:firms
+ems,true,wildfire,ems-emsr914-aoi02,supported,change_in:firms
+ems,true,wildfire,ems-emsr921-aoi01,supported,change_in:firms
+ems,true,wildfire,ems-emsr931-aoi01,area_changed,area_change_in:sentinel2
+ems,true,flood,ems-emsr935-aoi01,area_changed,area_change_in:sentinel2
+ems,control: one year earlier,flood,ems-emsr788-aoi06__date,cant_tell,between_thresholds
+ems,control: one year earlier,flood,ems-emsr799-aoi03__date,supported,change_in:sentinel2
+ems,control: one year earlier,wildfire,ems-emsr801-aoi01__date,contradicted,"quiet_in:firms,sentinel2"
+ems,control: one year earlier,wildfire,ems-emsr806-aoi01__date,cant_tell,between_thresholds
+ems,control: one year earlier,wildfire,ems-emsr811-aoi01__date,cant_tell,between_thresholds
+ems,control: one year earlier,wildfire,ems-emsr815-aoi01__date,contradicted,"quiet_in:firms,sentinel2"
+ems,control: one year earlier,wildfire,ems-emsr818-aoi01__date,contradicted,"quiet_in:firms,sentinel2"
+ems,control: one year earlier,wildfire,ems-emsr819-aoi01__date,contradicted,"quiet_in:firms,sentinel2"
+ems,control: one year earlier,wildfire,ems-emsr822-aoi03__date,area_changed,area_change_in:sentinel2
+ems,control: one year earlier,wildfire,ems-emsr824-aoi03__date,cant_tell,between_thresholds
+ems,control: one year earlier,wildfire,ems-emsr825-aoi01__date,contradicted,"quiet_in:firms,sentinel2"
+ems,control: one year earlier,wildfire,ems-emsr828-aoi01__date,contradicted,"quiet_in:firms,sentinel2"
+ems,control: one year earlier,wildfire,ems-emsr830-aoi01__date,contradicted,"quiet_in:firms,sentinel2"
+ems,control: one year earlier,wildfire,ems-emsr831-aoi02__date,cant_tell,between_thresholds
+ems,control: one year earlier,wildfire,ems-emsr832-aoi01__date,contradicted,"quiet_in:firms,sentinel2"
+ems,control: one year earlier,wildfire,ems-emsr834-aoi01__date,contradicted,"quiet_in:firms,sentinel2"
+ems,control: one year earlier,wildfire,ems-emsr835-aoi01__date,contradicted,"quiet_in:firms,sentinel2"
+ems,control: one year earlier,wildfire,ems-emsr836-aoi05__date,cant_tell,between_thresholds
+ems,control: one year earlier,wildfire,ems-emsr837-aoi03__date,cant_tell,between_thresholds
+ems,control: one year earlier,flood,ems-emsr838-aoi08__date,cant_tell,between_thresholds
+ems,control: one year earlier,flood,ems-emsr848-aoi18__date,area_changed,"area_change_in:sentinel1,sentinel2"
+ems,control: one year earlier,wildfire,ems-emsr852-aoi01__date,contradicted,"quiet_in:firms,sentinel2"
+ems,control: one year earlier,flood,ems-emsr854-aoi02__date,cant_tell,between_thresholds
+ems,control: one year earlier,flood,ems-emsr856-aoi01__date,cant_tell,between_thresholds
+ems,control: one year earlier,flood,ems-emsr857-aoi03__date,area_changed,area_change_in:sentinel1
+ems,control: one year earlier,wildfire,ems-emsr859-aoi03__date,contradicted,"quiet_in:firms,sentinel2"
+ems,control: one year earlier,flood,ems-emsr861-aoi14__date,cant_tell,between_thresholds
+ems,control: one year earlier,flood,ems-emsr864-aoi02__date,cant_tell,only_one_quiet_source
+ems,control: one year earlier,wildfire,ems-emsr888-aoi01__date,contradicted,"quiet_in:firms,sentinel2"
+ems,control: one year earlier,wildfire,ems-emsr895-aoi01__date,contradicted,"quiet_in:firms,sentinel2"
+ems,control: one year earlier,wildfire,ems-emsr896-aoi01__date,contradicted,"quiet_in:firms,sentinel2"
+ems,control: one year earlier,wildfire,ems-emsr897-aoi01__date,contradicted,"quiet_in:firms,sentinel2"
+ems,control: one year earlier,wildfire,ems-emsr898-aoi01__date,cant_tell,between_thresholds
+ems,control: one year earlier,wildfire,ems-emsr899-aoi01__date,cant_tell,between_thresholds
+ems,control: one year earlier,wildfire,ems-emsr902-aoi01__date,cant_tell,between_thresholds
+ems,control: one year earlier,wildfire,ems-emsr909-aoi01__date,contradicted,"quiet_in:firms,sentinel2"
+ems,control: one year earlier,wildfire,ems-emsr913-aoi01__date,contradicted,"quiet_in:firms,sentinel2"
+ems,control: one year earlier,wildfire,ems-emsr914-aoi02__date,contradicted,"quiet_in:firms,sentinel2"
+ems,control: one year earlier,wildfire,ems-emsr921-aoi01__date,contradicted,"quiet_in:firms,sentinel2"
+ems,control: one year earlier,wildfire,ems-emsr931-aoi01__date,contradicted,"quiet_in:firms,sentinel2"
+ems,control: one year earlier,flood,ems-emsr935-aoi01__date,cant_tell,only_one_quiet_source
