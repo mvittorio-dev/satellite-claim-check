@@ -1,69 +1,102 @@
 # OSF Preregistration: text for each field
 
-Prepared 15 December 2026 for the "OSF Preregistration" template. Copy each block into the matching field. Attach `docs/protocol.md` (draft v0.5) as the full plan; if anything here differs from it, the protocol governs. For journal review (double-blind), share the registration through an **anonymised** view-only link.
+Prepared 15 December 2026 for the OSF Preregistration form. Copy each block into the matching field. If a field allows files, attach `docs/protocol.md` (draft v0.5). If this text and the protocol differ, the protocol applies. For the journal (double-blind review), share the registration through an anonymised view-only link.
+
+Fixed version of the protocol and code:
+https://github.com/mvittorio-dev/satellite-claim-check/tree/5da00f1f054b4d332e59b9c76089d6e8b9a63283
+
+---
+
+## Registration metadata
+
+**Title**
+Checking physical claims in war reporting with open satellite data: a preregistered test on destroyed buildings in Ukraine
+
+**Description**
+Claims about the war in Ukraine often depend on a physical fact: a building was destroyed, or it was not. This study tests whether free satellite data can check such claims without causing harm. An open-source method compares Sentinel-1 radar and Sentinel-2 optical images of the claimed site with its surroundings. It returns one of four verdicts: supported; area changed, site not confirmed; contradicted; can't tell. Buildings recorded as destroyed by the UN Satellite Centre (UNOSAT) in 2022 are the true claims. The same places one year earlier, and the same dates in towns outside the war zone, are the controls. The main outcome is the share of real destruction marked contradicted, because that error would support denial propaganda. Rules and thresholds were set on the Kyiv region and Chernihiv and will be tested once on Kharkiv and Mariupol. A small case series checks physical claims from pro-Kremlin disinformation catalogued by EUvsDisinfo. Protocol and code: https://github.com/mvittorio-dev/satellite-claim-check/tree/5da00f1f054b4d332e59b9c76089d6e8b9a63283
+
+**License:** CC-BY 4.0.
+**Subjects:** Geographic Information Sciences (or Remote Sensing); Journalism Studies (or Communication); International Relations (or Peace and Conflict Studies).
+**Tags:** satellite imagery, Sentinel-1, Sentinel-2, disinformation, fact-checking, OSINT, Ukraine, war damage, UNOSAT, preregistration, verification
 
 ---
 
 ## Study information
 
-**Title**
-Can open satellite data check physical claims in war reporting? A preregistered test on destroyed buildings in Ukraine
-
-**Authors**
-Michele Vittorio (University of New Haven). Second annotator for the case series: to be named before any further case is labelled.
-
-**Description**
-Claims about the war in Ukraine often turn on a physical fact: a building was destroyed, or it was not. This study tests a fixed, open-source method that checks such claims with free satellite data (Sentinel-1 radar and Sentinel-2 optical imagery) and returns one of four verdicts: *supported*, *area changed, site not confirmed*, *contradicted* or *can't tell*. The main test uses buildings recorded as destroyed in 2022 by the UN Satellite Centre (UNOSAT), written as claims. The main concern is harm: a tool that says real destruction cannot be seen would echo denial propaganda. The method and thresholds were developed on one set of places; this registration fixes them before a single test on held-out places (Kharkiv and Mariupol). Mapped fires and floods serve as a secondary set, and physical claims from catalogued pro-Kremlin disinformation are reported case by case.
-
 **Hypotheses**
-The study is descriptive and tests no causal hypothesis; it estimates rates with 95% intervals.
-- Primary estimate: the false-contradiction rate, i.e. the share of true held-out claims of destroyed buildings that the method marks *contradicted*. Expectation (directional, from development data, where it was 0 of 68): below 5%.
-- Secondary estimates: the share of true claims decided at site level (*supported* or *contradicted*); the shares marked *area changed, site not confirmed* and *can't tell* (with reasons); the false-support rate in negative controls (controls marked *supported*); the same outcomes for mapped fires and floods.
-- Expectation: site-level confirmation of single destroyed buildings will be uncommon at 10 m resolution (22% in development), most true claims coming out as *area changed*.
+The study is descriptive. It estimates rates with 95% intervals and tests no causal hypothesis.
+
+Primary estimate: the false-contradiction rate, i.e. the share of true held-out claims of destroyed buildings that the method marks contradicted. Expected below 5% (0 of 68 in the development set).
+
+Secondary estimates:
+- the share of true claims decided at site level (supported or contradicted);
+- the shares marked "area changed, site not confirmed" and "can't tell", with reasons;
+- the false-support rate in the negative controls (controls marked supported);
+- the same outcomes for fires and floods mapped by Copernicus EMS.
+
+Expected: the method will rarely single out one destroyed building at 10 m (15 of 68 in development). Most true claims will be marked "area changed, site not confirmed".
 
 ## Design plan
 
 **Study type**
-Observational study: evaluation of a fixed measurement method against independent reference records (no manipulation, no human participants).
+Observational. A fixed method is compared with independent reference records. No intervention, no human participants.
 
 **Blinding**
-No blinding involving human participants. The method is fully automatic and frozen before scoring; reference labels come from UNOSAT and Copernicus EMS records by fixed rules, with no hand judgement. For the case series, annotators do not see the method's output before labelling.
+No participants to blind. The method runs automatically and is frozen before the test. Reference labels come from UNOSAT and Copernicus EMS records by fixed rules, with no hand judgement. In the case series, annotators label each claim before seeing the method's output.
 
 **Study design**
-One automatic method, fixed rules and thresholds (`config/thresholds.toml`, frozen with git tag `protocol-v1`), applied to:
-1. *Main set:* buildings UNOSAT recorded as destroyed in Ukraine in 2022, each written as the claim "this building was destroyed between date A and date B"; site = 100 m circle.
-2. *Negative controls:* (a) the same places and windows moved back one year (2021); (b) the same windows at places within 1 km of town centres in Poland, Slovakia, Hungary and Romania, none attacked.
-3. *Secondary set:* areas burned or flooded, mapped by Copernicus EMS (2023–2026), with one-year-earlier controls.
-4. *Case series:* physical parts of claims catalogued by EUvsDisinfo, labelled from independent records.
-Each claim receives one verdict from the evidence of each usable source (site compared with 6–24 surrounding patches of the same size, plus the raw change), by the rules in protocol section 4.
+One method, with rules and thresholds fixed in `config/thresholds.toml` (git tag `protocol-v1`), is applied to:
+1. Main set: buildings recorded as destroyed by UNOSAT in Ukraine in 2022. Each becomes the claim "this building was destroyed between date A and date B". The site is a 100 m circle.
+2. Negative controls: (a) the same places and windows one year earlier (2021); (b) the same windows at places within 1 km of town centres in Poland, Slovakia, Hungary and Romania, none of them attacked.
+3. Secondary set: areas burned or flooded and mapped by Copernicus EMS, 2023–2026, with one-year-earlier controls.
+4. Case series: the physical part of claims catalogued by EUvsDisinfo, labelled from independent records.
+
+For each source, the site is compared with 6–24 surrounding patches of the same size, and the raw change is recorded. The verdict follows the rules in section 4 of the protocol.
 
 **Randomization**
-The main set was split by place: five place clusters (Kyiv west, Borodyanka, Chernihiv, Kharkiv, Mariupol) were drawn in a fixed random order (seed 20261210) into the held-out set until it held at least 40% of claims. Within clusters, buildings were drawn in seeded random order (seed 20261210), at least 500 m apart, up to 30 per cluster. Control towns abroad were assigned in seeded random order (seed 20261211).
+The main set was split by place. Five clusters (Kyiv west, Borodyanka, Chernihiv, Kharkiv, Mariupol) were drawn in a fixed random order (seed 20261210) into the held-out set until it held at least 40% of the claims. Within each cluster, buildings were drawn in a fixed random order (same seed), at least 500 m apart, up to 30 per cluster. Control towns abroad were assigned in a fixed random order (seed 20261211).
 
 ## Sampling plan
 
 **Existing data**
-Registration prior to analysis of the data (held-out sets). The reference records (UNOSAT, Copernicus EMS) and satellite archives already exist. The held-out claim files were built and checksummed on 10 December 2026, but no satellite evidence has been computed or viewed for any held-out claim.
+Registration before analysis of the held-out data. The UNOSAT and EMS records and the satellite archives already exist. The held-out claim files were built and checksummed on 10 December 2026. No satellite evidence has been computed or looked at for any held-out claim.
 
 **Explanation of existing data**
-- Development sets were analysed and used to set thresholds and to correct the method; every change is logged in `docs/logs.md` (repository commit history is public).
-- Held-out files, unchanged since built: `data/claims/ukr_heldout.jsonl` (47 claims, SHA-256 82c0b5c641aaf4a65ecf1bb6b3bdc98643e3314b22f25e7c827a9b98baa09a08); `data/claims/ems_heldout.jsonl` (41 claims, SHA-256 8b27a57f3d227ff14a0e6443532097f226a8f27b6bbc384b9f38212da393dc9e). No evidence for them exists in the repository or its history.
-- Prior exposure to disclose: (1) a worked example, the Mariupol Drama Theatre, was run before the split for the project's landing page; it is not a held-out claim, but its comparison area overlaps held-out Mariupol claims (nearest about 500 m away). (2) One case-series event (Kramatorsk dormitories, January 2023) was run before registration, after independent geolocation; the case series is descriptive and not part of the rates.
+The development sets were analysed and used to set thresholds and correct the method. Every change is logged in `docs/logs.md`, and the repository history is public.
+
+Held-out files, unchanged since they were built:
+- `data/claims/ukr_heldout.jsonl`: 47 claims, SHA-256 82c0b5c641aaf4a65ecf1bb6b3bdc98643e3314b22f25e7c827a9b98baa09a08
+- `data/claims/ems_heldout.jsonl`: 41 claims, SHA-256 8b27a57f3d227ff14a0e6443532097f226a8f27b6bbc384b9f38212da393dc9e
+
+No evidence for these claims exists in the repository or its history.
+
+Prior exposure:
+1. The Mariupol Drama Theatre was run as a worked example before the split. It is not a held-out claim, but its comparison area overlaps held-out Mariupol claims (the nearest is about 500 m away).
+2. One case-series event, the Kramatorsk dormitories (January 2023), was run before registration, after independent geolocation. The case series is reported case by case and is not part of the rates.
 
 **Data collection procedures**
-- Main set: UNOSAT structure-level damage assessments for Ukraine (activation CE20220223UKR, Humanitarian Data Exchange): 10,720 structures, 1,192 classed destroyed. Rules: destroyed; confidence very high or medium; image not from Sentinel-1/2/3 (all retained use WorldView-2/3, Pléiades or Kompsat-2); window from 24 February 2022 (or the previous UNOSAT image) to the first image showing it destroyed, at most 92 days. 1,185 structures passed; 115 sampled (Kyiv west 30, Chernihiv 30, Mariupol 30, Kharkiv 17, Borodyanka 8). Scripts: `scripts/harvest_unosat_ukraine.py`, `scripts/build_unosat_claims.py`.
-- Secondary set: Copernicus EMS Rapid Mapping activations, fires and floods, March 2023–October 2026, excluding products made from Sentinel-1/2 imagery (`scripts/harvest_ems_claims.py`).
-- Satellite evidence: Sentinel-1A radar (Microsoft Planetary Computer), Sentinel-2 L2A (Earth Search, Planetary Computer as fallback), NASA FIRMS for fires; run on GitHub Actions; evidence cached with fingerprints of claim and method version.
-- Case series: EUvsDisinfo cases about the war since 24 February 2022 with a physical part, one claim per distinct event; labels from independent records (UNOSAT, UN, on-site reporting); geolocation recorded with sources and confidence.
+Main set: UNOSAT building-level damage assessments for Ukraine (activation CE20220223UKR, Humanitarian Data Exchange), 10,720 structures, 1,192 classed destroyed. Rules:
+- classed destroyed;
+- confidence very high or medium;
+- image not from Sentinel-1, -2 or -3 (all retained buildings were assessed on WorldView-2/3, Pléiades or Kompsat-2 images);
+- window from 24 February 2022, or the previous UNOSAT image, to the first image showing the building destroyed; at most 92 days.
+
+1,185 structures met the rules. 115 were sampled: Kyiv west 30, Chernihiv 30, Mariupol 30, Kharkiv 17, Borodyanka 8. Scripts: `scripts/harvest_unosat_ukraine.py`, `scripts/build_unosat_claims.py`.
+
+Secondary set: Copernicus EMS Rapid Mapping activations for fires and floods, March 2023 to October 2026, excluding maps made from Sentinel-1 or -2 images (`scripts/harvest_ems_claims.py`).
+
+Satellite evidence: Sentinel-1A radar (Microsoft Planetary Computer), Sentinel-2 L2A (Earth Search, with Planetary Computer as fallback) and NASA FIRMS for fires. Runs on GitHub Actions. Evidence is cached with a fingerprint of the claim and the method version.
+
+Case series: EUvsDisinfo cases about the war since 24 February 2022 with a physical part, one claim per event. Labels come from independent records (UNOSAT, UN, on-site reporting). Geolocation is recorded with sources and confidence.
 
 **Sample size**
-Main set held-out: 47 true claims (Mariupol 30, Kharkiv 17), plus 47 one-year-earlier controls and 47 same-dates controls abroad. Secondary held-out: 41 claims (10 floods, 31 fires) plus 41 controls. Development (already analysed): 68 + 136 controls (main), 42 + 42 controls (secondary).
+Main set, held out: 47 true claims (Mariupol 30, Kharkiv 17), 47 one-year-earlier controls and 47 same-date controls abroad. Secondary set, held out: 41 claims (10 floods, 31 fires) and 41 controls. Development, already analysed: 68 claims and 136 controls (main); 42 claims and 42 controls (secondary).
 
 **Sample size rationale**
-Fixed by the available reference records and the sampling rules (spacing, per-cluster cap), not by a power analysis. With 47 held-out claims, a 95% Wilson interval around 0 of 47 runs from 0% to about 8%; around 2 of 47, from about 1% to 14%.
+Set by the available records and the sampling rules (spacing and the cap per cluster), not by a power analysis. With 47 held-out claims, the 95% Wilson interval for 0 of 47 runs from 0% to about 8%, and for 2 of 47 from about 1% to 14%.
 
 **Stopping rule**
-None needed: all held-out claims are scored in one run. The held-out run is done once and never repeated; technical read failures are retried, and any still failing are reported as technical failures.
+Not needed. All held-out claims are scored in one run, once. Technical read failures are retried; any that still fail are reported as technical failures.
 
 ## Variables
 
@@ -71,38 +104,51 @@ None needed: all held-out claims are scored in one run. The held-out run is done
 None.
 
 **Measured variables**
-- Verdict per claim: *supported*, *area changed, site not confirmed*, *contradicted*, *can't tell* (with reason).
-- Per source: site z-score (site vs. surrounding patches), raw change on a fixed scale, usability and reason if unusable (e.g. cloud, too few images, technical error).
-- Reference label per claim: true / false / unresolved, with its source.
+- Verdict for each claim: supported; area changed, site not confirmed; contradicted; can't tell (with the reason).
+- For each source: the site z-score (site compared with the surrounding patches), the raw change on a fixed scale, and whether the source could be used (if not, why: cloud, too few images, technical error).
+- Reference label for each claim: true, false or unresolved, with its source.
 
 **Indices**
-- False-contradiction rate = *contradicted* / all true claims (primary).
-- Site-level coverage = (*supported* + *contradicted*) / all claims.
-- Area-level change = (*supported* + *area changed*) / all claims.
-- False-support rate = *supported* / all negative controls.
+- False-contradiction rate = contradicted / all true claims (primary).
+- Site-level coverage = (supported + contradicted) / all claims.
+- Change at or around the site = (supported + area changed) / all claims.
+- False-support rate = supported / all negative controls.
 
 ## Analysis plan
 
 **Statistical models**
-No models. Proportions with Wilson 95% intervals, for development and held-out separately; main set overall and by city (Kharkiv, Mariupol); secondary set overall and by hazard (fire, flood); each control set separately.
+None. Proportions with Wilson 95% intervals, reported separately for development and held-out data: the main set overall and by city (Kharkiv, Mariupol); the secondary set overall and by hazard (fire, flood); each control set separately.
 
 **Transformations**
-None beyond the registered method: Sentinel-1 Welch t-statistics per orbit (Sentinel-1A only), 90th percentile over the site; Sentinel-2 change indices (dNBR for fires, water index for floods, mean band change otherwise); site z-scores against 6–24 same-size patches.
+Only those in the registered method: Sentinel-1 Welch t-statistics per orbit (Sentinel-1A only), 90th percentile over the site; Sentinel-2 change indices (dNBR for fires, a water index for floods, mean band change otherwise); site z-scores against 6–24 patches of the same size.
 
 **Inference criteria**
-No significance tests. Results are interpreted from estimates and intervals. Frozen thresholds (`config/thresholds.toml` at tag `protocol-v1`): z above 3 = site stands out; z below 1 = site quiet; at least two quiet sources needed to contradict; ceilings for *area changed*: Sentinel-1 3.3 (fires, floods) and 7.2 (destroyed buildings); Sentinel-2 0.27 (burn index), 0.25 (water index), 0.37 (destroyed buildings), 0.10 otherwise; FIRMS 3.0.
+No significance tests. Results are read from estimates and intervals. Thresholds frozen in `config/thresholds.toml` at tag `protocol-v1`:
+- z above 3: the site stands out; z below 1: the site is quiet;
+- at least two quiet sources are needed to contradict a claim;
+- "area changed" ceilings: Sentinel-1 3.3 (fires, floods) and 7.2 (destroyed buildings); Sentinel-2 0.27 (burn index), 0.25 (water index), 0.37 (destroyed buildings), 0.10 otherwise; FIRMS 3.0.
 
 **Data exclusion**
-By the registered claim rules only (protocol sections 2–3). Claims smaller than 400 m² or located less precisely than 5 km are reported as *can't tell* by rule, not excluded. Unresolved labels are reported but excluded from the true-claim rates.
+Only by the registered claim rules (protocol sections 2 and 3). Claims smaller than 400 m², or located less precisely than 5 km, are marked "can't tell" by rule rather than dropped. Claims with unresolved labels are reported but left out of the true-claim rates.
 
 **Missing data**
-A source that cannot read a site (cloud, too few images, technical error) is marked unusable with its reason; the verdict uses the remaining sources; a claim with no usable source is *can't tell*. Technical failures are counted and reported separately from physical ones.
+A source that cannot read a site (cloud, too few images, technical error) is marked unusable, with the reason. The verdict uses the other sources. A claim with no usable source is "can't tell". Technical failures are counted separately from physical ones.
 
 **Exploratory analysis**
-Labelled as exploratory: comparisons between sources (e.g. radar alone vs. optical alone), separation of true claims from controls by each source's raw change (AUC), the radar year diagnostic (2021–2023), and the AlphaEarth embedding check (dropped for destroyed buildings on development data).
+Labelled as exploratory:
+- comparisons between sources (radar alone, optical alone);
+- how well each source's raw change separates true claims from controls (AUC);
+- the radar year diagnostic (2021–2023);
+- the AlphaEarth embedding check (dropped for destroyed buildings on development data).
 
 ## Other
 
-- Full plan: `docs/protocol.md` (draft v0.5); development results: `docs/results_dev.md`; change log and audit: `docs/logs.md`; performance log: `docs/performance.md`. Code and data: public GitHub repository (MIT code; claim files under the licences of their sources).
-- Method changes made on development data before registration (all logged): AlphaEarth dropped for destroyed and untouched claims; radar restricted to Sentinel-1A after mixing Sentinel-1A and -1B was found to inflate 2022 change; ceilings for destroyed buildings set to the 90th percentile of the pooled development controls; a second control set (same dates abroad) added.
-- AI use: the software, analyses and documents were prepared with the help of an AI assistant (Claude, Anthropic), under the author's direction; the author checked the results and is responsible for the content.
+Documents in the repository: full plan `docs/protocol.md` (draft v0.5); development results `docs/results_dev.md`; change log and audit `docs/logs.md`; performance log `docs/performance.md`. Code is MIT-licensed; claim files keep the licences of their sources.
+
+Changes made on development data before registration (all logged):
+- AlphaEarth dropped for destroyed and untouched claims;
+- radar limited to Sentinel-1A, after mixing Sentinel-1A and -1B was found to inflate change in 2022;
+- "area changed" ceilings for destroyed buildings set to the 90th percentile of the pooled development controls;
+- a second control set added (same dates, towns outside the war zone).
+
+AI use: the software, analyses and documents were prepared with an AI assistant (Claude, Anthropic) under the author's direction. The author checked the results and is responsible for the content.
