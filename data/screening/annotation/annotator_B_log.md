@@ -1,5 +1,7 @@
 # Annotator B log
 
+Annotator B: a national security professional, who agreed to the role and asked not to be named. Identity kept privately by the author.
+
 - 2026-12-17: C01-C09 received (annotator's own work).
 - 2026-12-17: a batch C10-C22 was received and then withdrawn: the annotator confirmed that an AI tool (Grok) had produced it, labels included. It was discarded and is not used.
 - 2026-12-17: C11-C22 received again, done by the annotator. C10 still missing; C06 and C07 under recheck.
