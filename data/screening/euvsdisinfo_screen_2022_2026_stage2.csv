@@ -48,8 +48,8 @@ poland-drones-2025,exclude,,,Drone debris below resolution
 romania-drones,exclude,,,No physical change claimed
 valdai-residence,exclude,,,Attack claimed but no physical change named
 oreshnik-2026,exclude,,,"Claim about gas quantities, not a surface change"
-romania-depot-2026,include,destroyed,False,"Claim: NATO depot in Vylkove destroyed; EUvsDisinfo: no such attack (AI-generated story). Site = town, within 5 km"
+romania-depot-2026,include,destroyed,unresolved,"Claim: NATO depot in Vylkove destroyed; EUvsDisinfo: no such attack (AI-generated story). Changed from false on 17 Dec 2026: no independent source, and real Russian drone strikes hit Odesa-region port infrastructure near Vylkove on 12-13 Mar 2026 (mezha.net), so ""nothing destroyed"" cannot be shown"
 znpp-2026,exclude,,,No independent record either way
-wildberries-warehouse,include,burned,True,"Legality claim; warehouses in Moscow and Tambov regions struck, Jul 2026; fire extent to verify; one site to choose by rule"
+wildberries-warehouse,include,burned,True,"Legality claim; Wildberries warehouses at Elektrostal (Moscow region, destroyed by fire) and Kotovsk (Tambov region, burned), 18 Jul 2026"
 leipzig-airport,exclude,,,"Attempted attack, no physical change"
 data-centres-2026,exclude,,,No specific site
