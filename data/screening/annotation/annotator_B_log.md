@@ -9,3 +9,4 @@
 - 2026-12-17: C17 source replaced (first sources were the outlets making the claim); now newsbv.ro, 20 Aug 2024, quoting ISU Brasov: no emergency response.
 - 2026-12-17: C21 sources replaced (first sources were about 26 Aug 2026, outside the window); now BBC and Wikipedia: Elektrostal (Moscow region) and Kotovsk (Tambov region) warehouses burned on 18 Jul 2026.
 - 2026-12-17: C20: annotator's only source is EUvsDisinfo, the catalogue the claim comes from, so not independent; to recheck.
+- 2026-12-17: C20 changed by the annotator from false to unresolved after he could find no independent source. Labels complete (22).
