@@ -5,3 +5,4 @@
 - 2026-12-17: C11-C22 received again, done by the annotator. C10 still missing; C06 and C07 under recheck.
 - 2026-12-17: C10 received.
 - 2026-12-17: C06 corrected by the annotator (first entry cited a 2026 source outside the window; now true, 2022 sources).
+- 2026-12-17: C07 completed (first entry was empty).
