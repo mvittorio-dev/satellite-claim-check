@@ -6,3 +6,4 @@
 - 2026-12-17: C10 received.
 - 2026-12-17: C06 corrected by the annotator (first entry cited a 2026 source outside the window; now true, 2022 sources).
 - 2026-12-17: C07 completed (first entry was empty).
+- 2026-12-17: C17 source replaced (first sources were the outlets making the claim); now newsbv.ro, 20 Aug 2024, quoting ISU Brasov: no emergency response.
